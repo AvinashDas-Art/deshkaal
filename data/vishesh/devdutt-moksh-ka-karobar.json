@@ -1,0 +1,207 @@
+{
+ "id": "devdutt-moksh-ka-karobar",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-11-29",
+ "pub": "2026-11-29T06:00:00+05:30",
+ "active": true,
+ "h": "मोक्ष और मुक्ति का सदियों पुराना कारोबार",
+ "dek": "सोचिए, अगर मोक्ष ख़रीदा जा सकता, अपना आध्यात्मिक सूचकांक सुधारा जा सकता, निवेश करके स्वर्ग पहुंचा जा सकता? यह ख़याल नया नहीं है। यह सभ्यता जितना ही पुराना है।",
+ "by": "देवदत्त पटनायक",
+ "src": "The Economic Times",
+ "srcDate": "23 अक्टूबर 2026",
+ "srcUrl": "https://economictimes.indiatimes.com/news/india/the-age-old-business-of-liberation-salvation/articleshow/135153542.cms",
+ "mirror": {
+  "label": "devdutt.com",
+  "url": "https://devdutt.com/the-age-old-business-of-liberation-and-salvation/"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "photoAlt": "देवदत्त पटनायक, पीली पोलो टी-शर्ट में मुस्कुराते हुए",
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "note": "पांच सौ साल पहले यूरोप में चर्च पैसे लेकर पाप माफ़ करने का पर्चा बेचता था, और उसी के ख़िलाफ़ मार्टिन लूथर ने विद्रोह किया था। देवदत्त पटनायक इस छोटे से लेख में दिखाते हैं कि यह धंधा कभी बंद नहीं हुआ, बस उसका नाम बदलता रहा। इस्लामी बैंकिंग में ब्याज को मुनाफ़ा कहकर जायज़ बना दिया गया, और भारत में अब अहिंसा और पवित्रता के नाम पर ऐसे निवेश फ़ंड बिकते हैं, जिनमें बूचड़ख़ाना अपवित्र है मगर खदानों पर टिका डेटा सेंटर पवित्र। लेखक बताते हैं कि मठों की अहिंसा अपरिग्रह के बिना अधूरी थी, और यह भी कि गंदगी से दूरी को पवित्रता मानने वाली जाति-व्यवस्था सीधे शेयर बाज़ार में उतर आयी है, जहां किसान और चर्मकार ग़ायब हैं और बैंकर का हिस्सा सबसे बड़ा। आख़िर में बात तिरुपति और अयोध्या जैसे मंदिर-नगरों के वीआईपी दर्शन तक पहुंचती है, जहां अमीर को देवता की निकटता मिलती है और ग़रीब को क़तार। यह लेख इसलिए पढ़ने लायक़ है कि यह आस्था और पैसे के रिश्ते पर वह सवाल पूछता है, जिसे हम रोज़ देखते हुए भी अनदेखा कर देते हैं।",
+ "pull": "बूचड़ख़ाना अपवित्र है। लोहा गलाने वाली धमन भट्ठी पवित्र है।",
+ "body": [
+  "पांच सदियों पहले आप अपनी मां को पर्गेटरी (शुद्धिलोक) से ख़रीदकर छुड़ा सकते थे। चर्च को एक शुल्क दीजिए और उसका इंतज़ार छोटा हो जाता। इसके इर्द-गिर्द धर्मशास्त्र तो था, मगर तंत्र सीधा-सादा था। चर्च को गिरजाघरों और युद्धों के लिए पैसा चाहिए था। पाप एक जिंस बन गया। योहान टेट्ज़ेल नाम का एक फ़्रायर पूरे जर्मनी में घूम-घूमकर एक तुकबंदी के साथ माफ़ीनामे (इंडल्जेंस) बेचता था: कटोरे में सिक्का गिरा और पर्गेटरी से एक आत्मा बाहर आयी। मार्टिन लूथर ने एतराज़ किया, अपनी शिकायतें एक दरवाज़े पर कीलों से टांग दीं और प्रोटेस्टेंट सुधार आंदोलन के जनक बन गये।",
+  "माफ़ीनामों के पीछे का विचार मरा नहीं। उसने बस अपना नाम बदल लिया।",
+  "इस्लामी वित्त यही कहानी दूसरी ज़बान में सुनाता है। क़ुरआन रिबा, यानी क़र्ज़ पर ब्याज, पर पाबंदी लगाता है, ताकि अमीर मजबूरों का शोषण न कर सकें। मगर बैंकों को उधार देना और लेना होता है, इसलिए मुराबहा और इजारा जैसे अनुबंध ईजाद किये गये। बैंक कोई चीज़ ख़रीदता है और उसे मुनाफ़ा जोड़कर ग्राहक को दोबारा बेच देता है, जिसकी क़ीमत क़िस्तों में चुकायी जाती है। कोई ब्याज नहीं, बस मुनाफ़ा। विद्वानों के शरिया बोर्ड इन अनुबंधों को प्रमाणित करते हैं, फ़ीस लेकर। सूदख़ोरी पर पाबंदी से सूदख़ोरी ख़त्म नहीं हुई। उसका बस नाम बदल गया।",
+  "भारत का अपना संस्करण है, संस्कृत का लिबास पहने हुए। वेल्थ मैनेजर अब पवित्रता, अहिंसा और सचेत जीवन के इर्द-गिर्द पोर्टफ़ोलियो बनाते हैं। किसे शुद्ध माना जाए, यह हर फ़ंड की पुस्तिका के साथ बदल जाता है, मगर ढर्रा वही रहता है। बैंक, सीमेंट, पेट्रोलियम और प्लास्टिक अंदर हैं। शराब, मांस, तंबाकू, चमड़ा और हथियार बाहर। जो हिंसा परदे के पीछे होती है, वह मंज़ूर है। बूचड़ख़ाना अपवित्र है। लोहा गलाने वाली धमन भट्ठी पवित्र है। चमड़ा कमाने का कारख़ाना अपवित्र है। नाइंसाफ़ी से खोदे गये खनिजों पर चलने वाला डेटा सेंटर पवित्र है, क्योंकि वहां कोई बकरी नहीं मरी, जहां शेयरधारक उसे देख सकें।",
+  "ये सारी व्यवस्थाएं मुश्किल हिस्सा निकाल फेंकती हैं और ठप्पा बचा लेती हैं। माफ़ीनामों के साथ सच्चा पश्चाताप जुड़ा होना था। टेट्ज़ेल उन्हें उसके बिना बेचता था। रिबा पर पाबंदी ग़रीबों की हिफ़ाज़त के लिए थी, बैंकों को पैसा देने के लिए नहीं। अहिंसा भी कभी अकेले खड़ी होने के लिए नहीं थी। मठों के आचरण में वह अस्तेय, यानी चोरी न करने, और अपरिग्रह, यानी जमा न करने, के साथ बंधी आती थी। अहिंसा का पालन करने वाले भिक्षु के पास कुछ भी नहीं होता था। शुद्ध निवेश अहिंसा को रख लेता है और बाक़ी सब छोड़ देता है। वह पुराने मूल्यों की हामी भरता है, जबकि असल हिंसा को खेतों की ओर धकेल देता है, जहां उसे भूल जाना आसान है।",
+  "भारत के मामले में जाति का पहलू साफ़ दिखता है। यहां गंदगी से दूरी हमेशा पवित्रता की निशानी रही है। ब्राह्मण लाश, खाल या मैला नहीं छूते। यह काम कोई और करता है, और उस कोई और को इस काम के लिए एक जाति और एक नाम दे दिया गया। शेयर बाज़ार को यह इंतज़ाम बस विरासत में मिल गया है। किसान, मछुआरा, चमड़े का कारीगर, सब पोर्टफ़ोलियो से ग़ायब हैं। बैंकर, जो न मिट्टी छूता है न ख़ून, उसका लगभग एक तिहाई हिस्सा पाता है। फ़ंड ने यह ऊंच-नीच ईजाद नहीं की। उसे यह पहले से बनी-बनायी मिली, उसने इसे ब्लूमबर्ग से गुज़ारा और नतीजे को नैतिकता कह दिया।",
+  "माफ़ीनामे, इस्लामी बैंकिंग और शुद्ध निवेश, तीनों यही दिखाते हैं कि बाज़ार धार्मिक भाषा से कतराते नहीं। वे उसके इर्द-गिर्द जमा होते हैं। अमीर समाज हमेशा ऐसी कहानी के लिए पैसा देगा, जो उसकी दौलत को साफ़-सुथरा महसूस कराये। चर्च यह कहानी लातीनी में, रसीद के साथ बेचता था। बैंक इसे शरिया प्रमाणपत्र के साथ बेचते हैं। बंबई इसे फ़ंड फ़ैक्ट शीट के साथ बेचती है।",
+  "सतह के नीचे वही काम चलता रहता है: क़र्ज़ वसूली, मुनाफ़े का मार्जिन, औद्योगिक दोहन। बदलता है सिर्फ़ ठप्पा, और असली पैसा ठप्पे में ही बनता है।",
+  "जब अपराधबोध जिंस बना, तो पर्गेटरी बंद नहीं हुई। वह खिसक गयी। आज भारत के किसी भी बड़े मंदिर-नगर को देख लीजिए। मक्का ने यह बात अयोध्या से बहुत पहले समझ ली थी। अब वहां कोटे हैं और लाइसेंसशुदा संचालक। पैकेज दर्जों में आते हैं। अमीरों को देवता की निकटता मिलती है। ग़रीबों को क़तार। तिरुपति भी इसी तर्क पर चलता है: जो पैसा दे सकते हैं, उनके लिए विशेष प्रवेश टिकट, और जो नहीं दे सकते, उनके लिए घंटों खड़े रहना। मंदिर न्यास कॉरपोरेशनों की तरह चलते हैं, सोने के भंडार और आतिथ्य शाखाओं समेत। तीर्थयात्री ग्राहक बन गया है। क़तार में बीता वक़्त नया यील्ड कर्व है। अब कोई माफ़ीनामे नहीं बेचता। अब पहुंच बेची जाती है, और भक्त हमेशा क़तार में लग जाता है। अमीर मानते हैं कि पैसे से मोक्ष ख़रीदा जा सकता है। ज्ञानी हमेशा कहते आये हैं कि यही विश्वास असली माया है।"
+ ],
+ "sawal": "अगर मंदिर में देवता की निकटता टिकट से मिलती है, तो पैसे से मोक्ष ख़रीदने वाले माफ़ीनामे सच में ख़त्म हुए या नहीं?",
+ "homePoints": [
+  "पांच सौ साल पहले चर्च पैसे लेकर पर्गेटरी से आत्माएं छुड़ाता था; लूथर ने इसी के ख़िलाफ़ विद्रोह किया।",
+  "इस्लामी बैंकिंग और भारत के \"शुद्ध\" निवेश फ़ंड, दोनों में मुश्किल हिस्सा ग़ायब है और बस ठप्पा बचा है।",
+  "मंदिर-नगरों में अमीर को देवता की निकटता मिलती है और ग़रीब को क़तार।"
+ ],
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "en": {
+  "h": "The Age-old Business of Liberation and Salvation",
+  "dek": "Imagine if you could buy moksa, improve your spiritual index, invest your way to paradise? This is not a new thought; it’s as old as civilisation",
+  "by": "Devdutt Pattanaik",
+  "tag": "Special Hamsafar",
+  "translationNote": "",
+  "photoAlt": "Devdutt Pattanaik smiling in a yellow polo shirt",
+  "note": "Five hundred years ago the Church in Europe sold slips that forgave sin for money, and Martin Luther rebelled against exactly that. In this short essay Devdutt Pattanaik shows that the trade never stopped; it only kept changing its name. Islamic banking made interest permissible by calling it profit, and in India investment funds now sell non-violence and purity, in which a slaughterhouse is impure but a data centre resting on mines is pure. He reminds us that monastic ahimsa was incomplete without non-hoarding, and that the caste order which equates distance from filth with purity has walked straight into the stock market, where the farmer and the leather worker are absent and the banker takes the largest share. Finally the argument reaches the VIP darshan of temple towns like Tirupati and Ayodhya, where the rich get closeness to the deity and the poor get the queue. It is worth reading because it asks a question about faith and money that we see every day and still look past.",
+  "pull": "A slaughterhouse is impure. A blast furnace is pure.",
+  "body": [
+   "Five centuries ago, you could buy your mother out of purgatory. A fee to the Church shortened her wait. There was theology around it, but the mechanics were simple. The Church needed money for cathedrals and wars. Sin became a commodity. A friar named Johann Tetzel toured Germany selling indulgences with a jingle: drop a coin in the bowl and a soul drops out of purgatory. Martin Luther objected, nailed his complaints to a door, and became the father of the Protestant Reformation.",
+   "The idea behind indulgences did not die. It just changed its name.",
+   "Islamic finance tells the same story in a different language. The Quran bans riba, interest on loans, to stop the rich from exploiting the desperate. But banks need to lend and borrow, so contracts like murabaha and ijara were invented. The bank buys something and resells it to the customer at a markup, paid over time. No interest, just profit. Sharia boards of scholars certify these contracts, for a fee. The ban on usury did not end usury. It renamed it.",
+   "India has its own version, dressed in Sanskrit. Wealth managers now build portfolios around purity, non-violence and conscious living. What counts as purified changes with each fund’s brochure, but the pattern holds. Banks, cement, petroleum and plastic are in. Alcohol, meat, tobacco, leather and weapons are out. Violence that happens off-screen is acceptable. A slaughterhouse is impure. A blast furnace is pure. A tannery is impure. A data centre running on minerals mined unjustly is pure, because no goat died where the shareholders could see it.",
+   "Every one of these systems strips out the hard part and keeps the label. Indulgences were supposed to come with genuine penitence. Tetzel sold them without it. The ban on riba was meant to protect the poor, not fund banks. Ahimsa was never meant to stand alone either. In monastic practice, it came bundled with not stealing and not hoarding. A monk who practiced ahimsa owned nothing. Purified investing keeps the ahimsa and drops the rest. It affirms old values while pushing the actual violence out to the fields, where it is easy to forget.",
+   "The Indian case makes the caste angle obvious. Distance from filth has always been a mark of purity here. Brahmins do not touch corpses, skin, or waste. Someone else does that, and that someone was given a caste and a name for the job. The stock exchange has simply inherited this arrangement. The farmer, the fisherman, the leather worker are absent from the portfolio. The banker, who touches neither soil nor blood, gets roughly a third of it. The fund did not invent this hierarchy. It found it already built, ran it through Bloomberg, and called the result ethics.",
+   "What indulgences, Islamic banking and purified investing all show is that markets do not shy away from religious language. They gather around it. A wealthy society will always pay for a story that makes its wealth feel clean. The Church sold that story in Latin, with a receipt. The banks sell it with a Sharia certificate. Bombay sells it with a fund fact sheet.",
+   "Underneath, the same activity continues: debt collection, profit margins, industrial extraction. Only the label changes, and the label is where the real money gets made.",
+   "Purgatory did not close when guilt became a commodity. It moved. Look at any major temple town in India today. Mecca figured this out long before Ayodhya did. Now there are quotas and licensed operators. Packages come in tiers. The rich get proximity to the deity. The poor get the queue. Tirupati runs on the same logic, with a special entry ticket for those who can pay and hours of standing for those who cannot. Temple trusts operate like corporations, complete with gold reserves and hospitality wings. The pilgrim has become a customer. Queue time is the new yield curve. Nobody sells indulgences anymore. They sell access instead, and the devotee always lines up. The rich believe money can buy salvation. That belief, the wise have always said, is the real illusion."
+  ],
+  "sawal": "If closeness to the deity in a temple comes with a ticket, did the indulgences that sold salvation for money ever really end?",
+  "homePoints": [
+   "Five centuries ago the Church freed souls from purgatory for a fee; Luther rebelled against exactly that.",
+   "Islamic banking and India's 'purified' investment funds both drop the hard part and keep the label.",
+   "In temple towns the rich get closeness to the deity and the poor get the queue."
+  ],
+  "srcDate": "23 October 2026",
+  "bio": "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+  "tr": "Original English text by Devdutt Pattanaik."
+ },
+ "ur": {
+  "h": "موکش اور نجات کا صدیوں پرانا کاروبار",
+  "dek": "سوچیے، اگر موکش خریدا جا سکتا، اپنا روحانی اشاریہ سدھارا جا سکتا، سرمایہ لگا کر جنت پہنچا جا سکتا؟ یہ خیال نیا نہیں ہے۔ یہ تہذیب جتنا ہی پرانا ہے۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "photoAlt": "پیلی پولو شرٹ میں مسکراتے ہوئے دیودت پٹنایک",
+  "note": "پانچ سو سال پہلے یورپ میں چرچ پیسے لے کر گناہ معاف کرنے کے پرچے بیچتا تھا، اور اسی کے خلاف مارٹن لوتھر نے بغاوت کی تھی۔ دیودت پٹنایک اس مختصر مضمون میں دکھاتے ہیں کہ یہ دھندا کبھی بند نہیں ہوا، بس اس کا نام بدلتا رہا۔ اسلامی بینکاری میں سود کو منافع کہہ کر جائز بنا دیا گیا، اور ہندوستان میں اب اہنسا اور پاکیزگی کے نام پر ایسے سرمایہ کاری فنڈ بکتے ہیں جن میں مذبح ناپاک ہے مگر کانوں پر ٹکا ڈیٹا سینٹر پاک۔ مصنف بتاتے ہیں کہ خانقاہی اہنسا ذخیرہ نہ کرنے کے اصول کے بغیر ادھوری تھی، اور یہ بھی کہ گندگی سے دوری کو پاکیزگی ماننے والا ذات کا نظام سیدھا اسٹاک ایکسچینج میں اتر آیا ہے، جہاں کسان اور چمڑے کا کاریگر غائب ہیں اور بینکر کا حصہ سب سے بڑا۔ آخر میں بات تروپتی اور ایودھیا جیسے مندر نگروں کے وی آئی پی درشن تک پہنچتی ہے، جہاں امیر کو دیوتا کی قربت ملتی ہے اور غریب کو قطار۔ یہ مضمون اس لیے پڑھنے لائق ہے کہ یہ عقیدے اور پیسے کے رشتے پر وہ سوال پوچھتا ہے جسے ہم روز دیکھتے ہوئے بھی نظرانداز کر دیتے ہیں۔",
+  "pull": "مذبح ناپاک ہے۔ لوہا پگھلانے والی بھٹی پاک ہے۔",
+  "body": [
+   "پانچ صدیاں پہلے آپ اپنی ماں کو پرگیٹری (اعراف) سے خرید کر چھڑا سکتے تھے۔ چرچ کو ایک فیس دیجیے اور اس کا انتظار چھوٹا ہو جاتا۔ اس کے گرد دینیات تو تھی، مگر طریقہ سیدھا سادہ تھا۔ چرچ کو گرجا گھروں اور جنگوں کے لیے پیسہ چاہیے تھا۔ گناہ ایک جنس بن گیا۔ یوہان ٹیٹزل نام کا ایک راہب پورے جرمنی میں گھوم گھوم کر ایک تک بندی کے ساتھ معافی نامے (انڈلجنس) بیچتا تھا: پیالے میں سکہ گرا اور پرگیٹری سے ایک روح باہر آئی۔ مارٹن لوتھر نے اعتراض کیا، اپنی شکایتیں ایک دروازے پر کیلوں سے ٹانک دیں اور پروٹسٹنٹ اصلاحی تحریک کے بانی بن گئے۔",
+   "معافی ناموں کے پیچھے کا خیال مرا نہیں۔ اس نے بس اپنا نام بدل لیا۔",
+   "اسلامی مالیات یہی کہانی دوسری زبان میں سناتی ہے۔ قرآن ربا، یعنی قرض پر سود، کی ممانعت کرتا ہے تاکہ امیر مجبوروں کا استحصال نہ کر سکیں۔ مگر بینکوں کو قرض دینا اور لینا ہوتا ہے، اس لیے مرابحہ اور اجارہ جیسے معاہدے ایجاد کیے گئے۔ بینک کوئی چیز خریدتا ہے اور اسے منافع جوڑ کر گاہک کو دوبارہ بیچ دیتا ہے، جس کی قیمت قسطوں میں ادا ہوتی ہے۔ کوئی سود نہیں، بس منافع۔ علما کے شریعہ بورڈ ان معاہدوں کی تصدیق کرتے ہیں، فیس لے کر۔ سود خوری کی ممانعت سے سود خوری ختم نہیں ہوئی۔ اس کا بس نام بدل گیا۔",
+   "ہندوستان کا اپنا روپ ہے، سنسکرت کا لباس پہنے ہوئے۔ ویلتھ منیجر اب پاکیزگی، اہنسا اور باشعور زندگی کے گرد پورٹ فولیو بناتے ہیں۔ کسے پاک مانا جائے، یہ ہر فنڈ کے کتابچے کے ساتھ بدل جاتا ہے، مگر ڈھرا وہی رہتا ہے۔ بینک، سیمنٹ، پیٹرولیم اور پلاسٹک اندر ہیں۔ شراب، گوشت، تمباکو، چمڑا اور ہتھیار باہر۔ جو تشدد پردے کے پیچھے ہوتا ہے، وہ قبول ہے۔ مذبح ناپاک ہے۔ لوہا پگھلانے والی بھٹی پاک ہے۔ چمڑا رنگنے کا کارخانہ ناپاک ہے۔ ناانصافی سے کھودی گئی معدنیات پر چلنے والا ڈیٹا سینٹر پاک ہے، کیونکہ وہاں کوئی بکری نہیں مری جہاں حصص دار اسے دیکھ سکیں۔",
+   "یہ سارے نظام مشکل حصہ نکال پھینکتے ہیں اور ٹھپہ بچا لیتے ہیں۔ معافی ناموں کے ساتھ سچی توبہ جڑی ہونی تھی۔ ٹیٹزل انہیں اس کے بغیر بیچتا تھا۔ ربا کی ممانعت غریبوں کی حفاظت کے لیے تھی، بینکوں کو پیسہ دینے کے لیے نہیں۔ اہنسا بھی کبھی اکیلے کھڑی ہونے کے لیے نہیں تھی۔ خانقاہی ریاضت میں وہ استیہ، یعنی چوری نہ کرنے، اور اپری گرہ، یعنی ذخیرہ نہ کرنے، کے ساتھ بندھی آتی تھی۔ اہنسا پر چلنے والے بھکشو کے پاس کچھ بھی نہیں ہوتا تھا۔ پاک سرمایہ کاری اہنسا کو رکھ لیتی ہے اور باقی سب چھوڑ دیتی ہے۔ وہ پرانی قدروں کی تائید کرتی ہے جبکہ اصل تشدد کو کھیتوں کی طرف دھکیل دیتی ہے، جہاں اسے بھول جانا آسان ہے۔",
+   "ہندوستان کے معاملے میں ذات کا پہلو صاف دکھائی دیتا ہے۔ یہاں گندگی سے دوری ہمیشہ پاکیزگی کی نشانی رہی ہے۔ برہمن لاش، کھال یا غلاظت نہیں چھوتے۔ یہ کام کوئی اور کرتا ہے، اور اس کوئی اور کو اس کام کے لیے ایک ذات اور ایک نام دے دیا گیا۔ اسٹاک ایکسچینج کو یہ انتظام بس ورثے میں مل گیا ہے۔ کسان، مچھیرا، چمڑے کا کاریگر، سب پورٹ فولیو سے غائب ہیں۔ بینکر، جو نہ مٹی چھوتا ہے نہ خون، اس کا تقریباً ایک تہائی حصہ پاتا ہے۔ فنڈ نے یہ اونچ نیچ ایجاد نہیں کی۔ اسے یہ پہلے سے بنی بنائی ملی، اس نے اسے بلومبرگ سے گزارا اور نتیجے کو اخلاقیات کہہ دیا۔",
+   "معافی نامے، اسلامی بینکاری اور پاک سرمایہ کاری، تینوں یہی دکھاتے ہیں کہ بازار مذہبی زبان سے کتراتے نہیں۔ وہ اس کے گرد جمع ہوتے ہیں۔ امیر سماج ہمیشہ ایسی کہانی کے لیے پیسہ دے گا جو اس کی دولت کو صاف ستھرا محسوس کرائے۔ چرچ یہ کہانی لاطینی میں، رسید کے ساتھ بیچتا تھا۔ بینک اسے شریعہ سرٹیفکیٹ کے ساتھ بیچتے ہیں۔ بمبئی اسے فنڈ فیکٹ شیٹ کے ساتھ بیچتی ہے۔",
+   "سطح کے نیچے وہی کام چلتا رہتا ہے: قرض کی وصولی، منافع کا مارجن، صنعتی استحصال۔ بدلتا صرف ٹھپہ ہے، اور اصل پیسہ ٹھپے میں ہی بنتا ہے۔",
+   "جب احساسِ جرم جنس بنا تو پرگیٹری بند نہیں ہوئی۔ وہ کھسک گئی۔ آج ہندوستان کے کسی بھی بڑے مندر نگر کو دیکھ لیجیے۔ مکہ نے یہ بات ایودھیا سے بہت پہلے سمجھ لی تھی۔ اب وہاں کوٹے ہیں اور لائسنس یافتہ آپریٹر۔ پیکیج درجوں میں آتے ہیں۔ امیروں کو دیوتا کی قربت ملتی ہے۔ غریبوں کو قطار۔ تروپتی بھی اسی منطق پر چلتا ہے: جو پیسہ دے سکتے ہیں ان کے لیے خصوصی داخلہ ٹکٹ، اور جو نہیں دے سکتے ان کے لیے گھنٹوں کھڑے رہنا۔ مندر ٹرسٹ کارپوریشنوں کی طرح چلتے ہیں، سونے کے ذخائر اور مہمان نوازی کے شعبوں سمیت۔ زائر گاہک بن گیا ہے۔ قطار میں گزرا وقت نیا ییلڈ کرو ہے۔ اب کوئی معافی نامے نہیں بیچتا۔ اب رسائی بیچی جاتی ہے، اور عقیدت مند ہمیشہ قطار میں لگ جاتا ہے۔ امیر مانتے ہیں کہ پیسے سے نجات خریدی جا سکتی ہے۔ دانا ہمیشہ کہتے آئے ہیں کہ یہی عقیدہ اصل مایا ہے۔"
+  ],
+  "sawal": "اگر مندر میں دیوتا کی قربت ٹکٹ سے ملتی ہے، تو پیسے سے نجات بیچنے والے معافی نامے کیا سچ مچ ختم ہوئے؟",
+  "homePoints": [
+   "پانچ سو سال پہلے چرچ فیس لے کر پرگیٹری سے روحیں چھڑاتا تھا؛ لوتھر نے اسی کے خلاف بغاوت کی۔",
+   "اسلامی بینکاری اور ہندوستان کے 'پاک' سرمایہ کاری فنڈ، دونوں میں مشکل حصہ غائب ہے اور بس ٹھپہ باقی ہے۔",
+   "مندر نگروں میں امیر کو دیوتا کی قربت ملتی ہے اور غریب کو قطار۔"
+  ],
+  "srcDate": "23 اکتوبر 2026",
+  "bio": "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+  "tr": "انگریزی سے ترجمہ: دیش کال ڈیسک"
+ },
+ "firstPub": {
+  "hi": "यह लेख सबसे पहले द इकोनॉमिक टाइम्स में छपा था।",
+  "en": "This article first appeared in The Economic Times.",
+  "ur": "یہ مضمون سب سے پہلے دی اکنامک ٹائمز میں شائع ہوا تھا۔"
+ }
+}
