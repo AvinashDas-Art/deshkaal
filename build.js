@@ -183,7 +183,7 @@ ${["/", "/en/", "/ur/"].includes(url) ? `<script type="application/ld+json">${JS
   <footer>
     <a class="mast small totop-mast" href="#top" aria-label="${LG === "en" ? "Back to top" : LG === "ur" ? "اوپر جائیں" : "सबसे ऊपर जाएं"}"><span class="w">${MAST[LG]}</span></a>
     <span>${T.foot}</span>
-    <span><a href="/bhejiye/" style="color:var(--geru)">${LG === "ur" ? "تحریر بھیجیے" : LG === "en" ? "Send your work" : "रचना भेजिए"}</a> · <a href="/hamsafar/" style="color:var(--geru)">${LG === "ur" ? "ہم سفر" : LG === "en" ? "Hamsafar" : "हमसफ़र"}</a> · <a href="${PRE}/tasveeren/" style="color:var(--geru)">${LG === "ur" ? "تصویریں" : LG === "en" ? "Photos" : "तस्वीरें"}</a> · <a href="/niti/" style="color:var(--geru)">${T.policy}</a> · <a href="/nijta/" style="color:var(--geru)">${T.privacy}</a> · <a href="${PRE}/purane/" style="color:var(--geru)">${T.archive}</a> · ${LANGS.filter(l => l !== LG).map(l => `<a href="${pageIn(l)}" lang="${l}" style="color:var(--geru)">${LANGNAME[l]}</a>`).join(" · ")}</span>
+    <span><a href="/bhejiye/" style="color:var(--geru)">${LG === "ur" ? "تحریر بھیجیے" : LG === "en" ? "Send your work" : "रचना भेजिए"}</a> · <a href="/hamsafar/" style="color:var(--geru)">${LG === "ur" ? "ہم سفر" : LG === "en" ? "Hamsafar" : "हमसफ़र"}</a> · <a href="/niti/" style="color:var(--geru)">${T.policy}</a> · <a href="/nijta/" style="color:var(--geru)">${T.privacy}</a> · <a href="${PRE}/purane/" style="color:var(--geru)">${T.archive}</a> · ${LANGS.filter(l => l !== LG).map(l => `<a href="${pageIn(l)}" lang="${l}" style="color:var(--geru)">${LANGNAME[l]}</a>`).join(" · ")}</span>
   </footer>
   <p class="ginti" id="ginti" hidden></p>
 </div>
@@ -722,19 +722,6 @@ function liveArchivePage() {
   return layout({ title: A.t, desc: A.s, url: PRE + "/live/", body, tab: "purane", catOn: "सब", alt: { hi: "/live/", en: "/en/live/", ur: "/ur/live/" } });
 }
 
-/* तस्वीर-पुस्तकालय: फ़ोटोग्राफ़रों की तस्वीरें, क्रेडिट के साथ (data/photographers.json) */
-const PHOTOS = fs.existsSync("data/photographers.json") ? JSON.parse(fs.readFileSync("data/photographers.json", "utf8")) : null;
-function photosPage(lg) {
-  if (!PHOTOS) return null;
-  const X = { hi: { k: "तस्वीर-पुस्तकालय", t: "देशकाल के फ़ोटोग्राफ़र", s: "ये तस्वीरें देशकाल के किसी भी अंक में क्रेडिट के साथ इस्तेमाल की जा सकती हैं। तस्वीर पर क्लिक करके बड़ी देखिए; क्रेडिट पंक्ति हर तस्वीर के नीचे दी है।", n: "तस्वीरें", credit: "क्रेडिट" },
-    en: { k: "Photo library", t: "Deshkaal's photographers", s: "These photographs can be used in any issue of Deshkaal with credit. Click a photograph to see it large; the credit line is printed under each.", n: "photographs", credit: "Credit" },
-    ur: { k: "تصویری لائبریری", t: "دیش کال کے فوٹوگرافر", s: "یہ تصویریں دیش کال کے کسی بھی شمارے میں بشکریہ استعمال کی جا سکتی ہیں۔ تصویر پر کلک کر کے بڑی دیکھیے؛ کریڈٹ ہر تصویر کے نیچے ہے۔", n: "تصویریں", credit: "کریڈٹ" } }[lg];
-  const body = `<section class="photo-lib"><p class="kicker">${esc(X.k)}</p><h1>${esc(X.t)}</h1><p class="pl-s">${esc(X.s)}</p>
-  ${PHOTOS.photographers.map(f => `<div class="pl-grp"><h2>${esc(f.name[lg] || f.name.hi)} <small>${f.count} ${esc(X.n)}</small></h2><p class="pl-cr">${esc(f.credit[lg] || f.credit.hi)}</p><div class="pl-grid">${f.photos.map(p => `<figure><a href="${p.file}" target="_blank" rel="noopener"><img src="${p.file}" alt="${esc((f.credit[lg]||f.credit.hi))}" width="${p.w}" height="${p.h}" loading="lazy"></a><figcaption>${esc(f.credit[lg] || f.credit.hi)}${p.date ? ` · ${esc(p.date)}` : ""}</figcaption></figure>`).join("")}</div></div>`).join("")}
-  </section>`;
-  return layout({ title: X.t, desc: X.s, url: PRE + "/tasveeren/", body, tab: "purane", catOn: "सब", alt: { hi: "/tasveeren/", en: "/en/tasveeren/", ur: "/ur/tasveeren/" } });
-}
-
 function archivePage() {
   /* आर्काइव की "विशेष" शेल्फ़: लंबी प्रस्तुतियां यहां भी मिलें, सिर्फ़ मुखपृष्ठ के भरोसे न रहें */
   const AR = { hi: "विशेष", en: "Special features", ur: "خصوصی تحریریں" }[LG];
@@ -945,7 +932,6 @@ for (const l of LANGS) {
   SITE_CATS.forEach(c => out(`${P}shreni/${SLUG[c]}/index.html`, catPage(c)));
   all.forEach(a => out(`${P}lekh/${a.id}/index.html`, articlePage(a)));
   out(P + "purane/index.html", archivePage());
-  if (PHOTOS) out(P + "tasveeren/index.html", photosPage(l));
   if (PS.active) out(P + "parisiman/index.html", PS.page(l));
   if (WEEKLY) out(P + "weekly/index.html", weeklyPage());
   if (T100) out(P + "time100/index.html", time100Page());
