@@ -7,6 +7,9 @@ function load() {
   if (!fs.existsSync(f)) return null;
   const d = JSON.parse(fs.readFileSync(f, "utf8"));
   if (!d || d.active === false) return null;
+  /* until के बाद विशेष ख़ुद हट जाए (IST) */
+  const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+  if (d.until && today > d.until) return null;
   return d;
 }
 
