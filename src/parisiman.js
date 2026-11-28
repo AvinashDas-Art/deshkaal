@@ -62,7 +62,7 @@ module.exports = function (H) {
     const more = lg === "en" ? "All cartoons" : lg === "ur" ? "سارے کارٹون" : "सारे कार्टून";
     return `<section class="pst" id="toons">
   <div class="pst-head"><p class="pst-k">${lg === "en" ? "CARTOONS" : lg === "ur" ? "کارٹون" : "कार्टून"}</p><h3>${esc(t.toons)}</h3><p>${esc(t.toonsSub)}</p><a href="${url(lg)}#toons">${more} <i aria-hidden="true">→</i></a></div>
-  <div class="pst-row">${tw.map((c, i) => frame(c, i, lg)).join("")}</div>
+  <div class="pst-row">${tw.map((c, i) => frame(c, i, lg)).join("")}<a class="pst-more" href="${url(lg)}#toons"><b>${esc(more)}</b><span>${tw.length} ${lg === "en" ? "cartoons" : lg === "ur" ? "کارٹون" : "कार्टून"}</span><i aria-hidden="true">→</i></a></div>
 </section>`;
   }
 
