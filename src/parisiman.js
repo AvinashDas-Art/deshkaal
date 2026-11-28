@@ -26,7 +26,7 @@ module.exports = function (H) {
 
   function frame(c, i, lg) {
     const cfg = artistCfg(c), name = cfg[lg] || cfg.hi;
-    return `<figure class="psw-f${i === 0 ? " lead" : ""}" style="--r:${(((i * 47) % 5) - 2) * 0.55}deg">
+    return `<figure class="psw-f${i === 0 ? " big" : ""}" style="--r:${(((i * 47) % 5) - 2) * 0.55}deg">
       <a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="${i < 3 ? "eager" : "lazy"}" decoding="async"></a>
       <figcaption><b>${esc(name)}</b><span>${esc(c.artist)}</span></figcaption></figure>`;
   }
