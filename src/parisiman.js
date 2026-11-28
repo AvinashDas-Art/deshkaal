@@ -104,6 +104,7 @@ module.exports = function (H) {
   ${qs.length ? `<aside class="psp-qs"><p class="psp-k">${esc(t.q)}</p><ol>${qs.map(q => `<li>${esc(q)}</li>`).join("")}</ol></aside>` : ""}
   ${eds.length ? `<section class="psp-press" id="press"><div class="psp-sh"><h2>${esc(t.press)}</h2><p>${esc(t.pressSub)}</p></div><div class="psp-egrid">${cards}</div></section>` : ""}
   ${tw.length ? `<section class="psp-toons" id="toons"><div class="psp-sh"><h2>${esc(t.toons)}</h2><p>${esc(t.toonsSub)}</p></div><div class="psw">${tw.map((c, i) => frame(c, i, lg)).join("")}</div><p class="psp-credit">${esc(t.credit)}</p></section>` : ""}
+  ${(W.related || []).length ? `<nav class="psp-more"><p class="psp-k">${esc(t.more)}</p>${W.related.map(([id, h], i) => `<a href="${P(lg)}/hamsafar/${esc(id)}/"><span>${String(i + 1).padStart(2, "0")}</span><b>${esc(typeof h === "string" ? h : (h[lg] || h.hi || id))}</b></a>`).join("")}</nav>` : ""}
   <p class="psp-back"><a href="${P(lg)}/">${esc(t.back)}</a></p>
 </article>`,
     });
