@@ -1,0 +1,834 @@
+{
+ "photographers": [
+  {
+   "slug": "shailesh-mishra",
+   "name": {
+    "hi": "शैलेश मिश्र",
+    "en": "Shailesh Mishra",
+    "ur": "شَیلش مِشر"
+   },
+   "credit": {
+    "hi": "तस्वीर: शैलेश मिश्र",
+    "en": "Photograph: Shailesh Mishra",
+    "ur": "تصویر: شیلش مشر"
+   },
+   "count": 130,
+   "photos": [
+    {
+     "file": "/photos/shailesh-mishra/01.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/02.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/03.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/04.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/05.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/06.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/07.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/08.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": ""
+    },
+    {
+     "file": "/photos/shailesh-mishra/09.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/10.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/11.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/12.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/13.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/14.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/15.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/16.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/17.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/18.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/19.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/shailesh-mishra/20.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-02"
+    },
+    {
+     "file": "/photos/shailesh-mishra/21.jpg",
+     "w": 1400,
+     "h": 1400,
+     "date": "2026-11-04"
+    },
+    {
+     "file": "/photos/shailesh-mishra/22.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-05"
+    },
+    {
+     "file": "/photos/shailesh-mishra/23.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-11"
+    },
+    {
+     "file": "/photos/shailesh-mishra/24.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-13"
+    },
+    {
+     "file": "/photos/shailesh-mishra/25.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-14"
+    },
+    {
+     "file": "/photos/shailesh-mishra/26.jpg",
+     "w": 737,
+     "h": 556,
+     "date": "2026-11-15"
+    },
+    {
+     "file": "/photos/shailesh-mishra/27.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-17"
+    },
+    {
+     "file": "/photos/shailesh-mishra/28.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-18"
+    },
+    {
+     "file": "/photos/shailesh-mishra/29.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-19"
+    },
+    {
+     "file": "/photos/shailesh-mishra/30.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-20"
+    },
+    {
+     "file": "/photos/shailesh-mishra/31.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-21"
+    },
+    {
+     "file": "/photos/shailesh-mishra/32.jpg",
+     "w": 1080,
+     "h": 1080,
+     "date": "2026-11-22"
+    },
+    {
+     "file": "/photos/shailesh-mishra/33.jpg",
+     "w": 1086,
+     "h": 1326,
+     "date": "2026-11-23"
+    },
+    {
+     "file": "/photos/shailesh-mishra/34.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/35.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/36.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/37.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/38.jpg",
+     "w": 788,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/39.jpg",
+     "w": 1400,
+     "h": 788,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/40.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/41.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/42.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/43.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/44.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/45.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/46.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/47.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/48.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/49.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/50.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/51.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/52.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/53.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/54.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/55.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/56.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/57.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/58.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/59.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/60.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/61.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/62.jpg",
+     "w": 1400,
+     "h": 630,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/63.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/64.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/65.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/66.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/67.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/68.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/69.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/70.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/71.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/72.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/73.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/74.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/75.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/76.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/77.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/78.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/79.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/80.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/81.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/82.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/83.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/84.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/85.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/86.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/87.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/88.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/89.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/90.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/91.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/92.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/93.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/94.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/95.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/96.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/97.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/98.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/99.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/100.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/101.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/102.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/103.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/104.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/105.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/106.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/107.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/108.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/109.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/110.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/111.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/112.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/113.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/114.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/115.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/116.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/117.jpg",
+     "w": 960,
+     "h": 1280,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/118.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/119.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/120.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/121.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/122.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/123.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/124.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/125.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/126.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/127.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/128.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/129.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    },
+    {
+     "file": "/photos/shailesh-mishra/130.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "slug": "satya-prakash",
+   "name": {
+    "hi": "सत्य प्रकाश",
+    "en": "Satya Prakash",
+    "ur": "ستیہ پرکاش"
+   },
+   "credit": {
+    "hi": "तस्वीर: सत्य प्रकाश",
+    "en": "Photograph: Satya Prakash",
+    "ur": "تصویر: ستیہ پرکاش"
+   },
+   "count": 3,
+   "photos": [
+    {
+     "file": "/photos/satya-prakash/01.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/satya-prakash/02.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    },
+    {
+     "file": "/photos/satya-prakash/03.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-11-27"
+    }
+   ]
+  }
+ ]
+}

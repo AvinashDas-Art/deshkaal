@@ -183,7 +183,7 @@ ${["/", "/en/", "/ur/"].includes(url) ? `<script type="application/ld+json">${JS
   <footer>
     <a class="mast small totop-mast" href="#top" aria-label="${LG === "en" ? "Back to top" : LG === "ur" ? "اوپر جائیں" : "सबसे ऊपर जाएं"}"><span class="w">${MAST[LG]}</span></a>
     <span>${T.foot}</span>
-    <span><a href="/bhejiye/" style="color:var(--geru)">${LG === "ur" ? "تحریر بھیجیے" : LG === "en" ? "Send your work" : "रचना भेजिए"}</a> · <a href="/hamsafar/" style="color:var(--geru)">${LG === "ur" ? "ہم سفر" : LG === "en" ? "Hamsafar" : "हमसफ़र"}</a> · <a href="/niti/" style="color:var(--geru)">${T.policy}</a> · <a href="/nijta/" style="color:var(--geru)">${T.privacy}</a> · <a href="${PRE}/purane/" style="color:var(--geru)">${T.archive}</a> · ${LANGS.filter(l => l !== LG).map(l => `<a href="${pageIn(l)}" lang="${l}" style="color:var(--geru)">${LANGNAME[l]}</a>`).join(" · ")}</span>
+    <span><a href="/bhejiye/" style="color:var(--geru)">${LG === "ur" ? "تحریر بھیجیے" : LG === "en" ? "Send your work" : "रचना भेजिए"}</a> · <a href="/hamsafar/" style="color:var(--geru)">${LG === "ur" ? "ہم سفر" : LG === "en" ? "Hamsafar" : "हमसफ़र"}</a> · <a href="${PRE}/tasveeren/" style="color:var(--geru)">${LG === "ur" ? "تصویریں" : LG === "en" ? "Photos" : "तस्वीरें"}</a> · <a href="/niti/" style="color:var(--geru)">${T.policy}</a> · <a href="/nijta/" style="color:var(--geru)">${T.privacy}</a> · <a href="${PRE}/purane/" style="color:var(--geru)">${T.archive}</a> · ${LANGS.filter(l => l !== LG).map(l => `<a href="${pageIn(l)}" lang="${l}" style="color:var(--geru)">${LANGNAME[l]}</a>`).join(" · ")}</span>
   </footer>
   <p class="ginti" id="ginti" hidden></p>
 </div>
@@ -338,7 +338,13 @@ const CARTOONISTS = {
   "rakesh-ranjan": { hi: "रंजन की रेखा", en: "Ranjan's Line", ur: "رنجن کی لکیر", artist: "राकेश रंजन", artist_en: "Rakesh Ranjan", artist_ur: "راکیش رنجن" },
   "subhani": { hi: "सुभानी की लकीर", en: "Subhani's Line", ur: "سبحانی کی لکیر", artist: "सुभानी", artist_en: "Subhani", artist_ur: "سبحانی" },
   "nala-ponnappa": { hi: "पोनप्पा की पैनी नज़र", en: "Ponnappa's Point", ur: "پونپا کی تیز نظر", artist: "नाला पोनप्पा", artist_en: "Nala Ponnappa", artist_ur: "نالا پونپا" },
-  "hemant-bagoriya": { hi: "बगोरिया का ब्रश", en: "Bagoriya's Brush", ur: "باگوریا کا برش", artist: "हेमंत बगोरिया", artist_en: "Hemant Bagoriya", artist_ur: "ہیمنت باگوریا" }
+  "hemant-bagoriya": { hi: "बगोरिया का ब्रश", en: "Bagoriya's Brush", ur: "باگوریا کا برش", artist: "हेमंत बगोरिया", artist_en: "Hemant Bagoriya", artist_ur: "ہیمنت باگوریا" },
+  "kajal-kumar": { hi: "काजल की लकीर", en: "Kajal's Line", ur: "کاجل کی لکیر", artist: "काजल कुमार", artist_en: "Kajal Kumar", artist_ur: "کاجل کمار" },
+  "kapil-gholap": { hi: "घोलप का घेरा", en: "Gholap's Circle", ur: "گھولاپ کا دائرہ", artist: "कपिल घोलप", artist_en: "Kapil Gholap", artist_ur: "کپل گھولاپ" },
+  "mansoor-naqvi": { hi: "नक़वी का निशाना", en: "Naqvi's Aim", ur: "نقوی کا نشانہ", artist: "मंसूर नक़वी", artist_en: "Mansoor Naqvi", artist_ur: "منصور نقوی" },
+  "irfan": { hi: "इरफ़ान की स्याही", en: "Irfan's Ink", ur: "عرفان کی سیاہی", artist: "इरफ़ान", artist_en: "Irfan", artist_ur: "عرفان" },
+  "narsim": { hi: "नरसिम का निशाना", en: "Narsim's Mark", ur: "نرسِم کا نشانہ", artist: "पी. नरसिम", artist_en: "P. Narsim", artist_ur: "پی نرسِم" },
+  "chandra-shekhar-hada": { hi: "हाड़ा का हस्ताक्षर", en: "Hada's Hand", ur: "ہاڑا کا دستخط", artist: "चंद्रशेखर हाड़ा", artist_en: "Chandra Shekhar Hada", artist_ur: "چندر شیکھر ہاڑا" }
 };
 const TOON = { hi: ["तिरछी नज़र", "का कार्टून", "कार्टून बड़ा देखें"], en: ["Sideways Glance", "'s cartoon", "See it large"], ur: ["ترچھی نظر", " کا کارٹون", "کارٹون بڑا دیکھیں"] };
 const LATEST_DAY = DAYS_HI.map(d => d.date).sort().pop();
@@ -382,6 +388,10 @@ function cartoonPage(c0) {
 }
 
 function artistPage(slug) { const cfg = CARTOONISTS[slug], list = PUB_TOONS.filter(c => artistSlug(c) === slug).sort((a, b) => b.date.localeCompare(a.date)), cards = list.map(c0 => { const c = toonL(c0); return `<a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"><span>${dayLabel(c.date)}</span></a>`; }).join(""); return layout({ title: cfg[LG], desc: `${cfg[LG]} · ${cfg.artist || cfg.artist_en}`, url: artistURL(slug), body: `<section class="toon-page artist-page"><a class="back" href="${PRE}/">${T.back}</a><p class="kicker" style="margin-top:22px">${LG === "en" ? "CARTOONIST" : LG === "ur" ? "کارٹونسٹ" : "कार्टूनिस्ट"}</p><h1>${esc(cfg[LG])}</h1><p class="artist-intro">${esc(cfg.artist || cfg.artist_en)}</p><div class="toon-grid">${cards}</div></section>`, alt: { hi: `/cartoon/${slug}/`, en: `/en/cartoon/${slug}/`, ur: `/ur/cartoon/${slug}/` } }); }
+
+/* परिसीमन विशेष: एक फ़ाइल (data/parisiman.json) से विशेष आमुख और पूरा पन्ना */
+const PS = require("./src/parisiman.js")({ layout: (...a) => layout(...a), esc, dayLabel, SITE,
+  PUB_TOONS, toonByKey: k => PUB_TOONS.find(c => c.key === k || c.file === k), cartoonURL, artistCfg, artistSlug });
 
 const connect = () => `<section class="band">
   <div><h4>${T.sunT}</h4><p>${T.sunP}</p><div class="act"><span class="chip">${T.sunChip}</span></div></div>
@@ -626,8 +636,8 @@ function homePage() {
   const kRow = a => `<article><a href="${href(a)}"><p class="kicker">${cn(a.cat)} · ${esc(a.pub)}</p><h4>${esc(a.h)}</h4><p class="dek">${esc(a.dek)}</p></a><p class="src">${esc(a.by)} · ${esc(a.date)} · ${saveBtn(a)}</p></article>`;
   const NT = fs.existsSync("data/notice.json") ? JSON.parse(fs.readFileSync("data/notice.json", "utf8")) : null;
   const notice = NT && NT.date === IST_TODAY && NT[LG] ? `<aside class="notice" data-date="${NT.date}"><span class="nt-k">${LG === "en" ? "A note" : LG === "ur" ? "ایک گزارش" : "एक गुज़ारिश"}</span><p>${esc(NT[LG])}</p></aside>` : "";
-  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
-  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${humDekhengeBlock()}${VJ.promo(LG)}
+  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${PS.front(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
+  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${PS.active ? PS.toonWall(LG) : ""}${humDekhengeBlock()}${VJ.promo(LG)}
   ${VOICES(LG, today, PRE)}${M ? liveTeaser() + morchaBand(M) + "</section>" : liveTeaser()}
   ${rajaji.length ? `<section class="rajaji">${head("rajaji")}${rajaji[0].photo ? `<article class="rj-lead"><a href="${href(rajaji[0])}">${art(rajaji[0])}<div class="in"><p class="kicker">${esc(rajaji[0].pub)} · ${esc(rajaji[0].date)}</p><h3>${esc(rajaji[0].h)}</h3><p class="dek">${esc(rajaji[0].dek)}</p></div></a></article>` : ""}<div class="clist">${(rajaji[0].photo ? rajaji.slice(1) : rajaji).map(kRow).join("")}</div></section>` : ""}
   ${janBand(jan, head)}
@@ -638,7 +648,7 @@ function homePage() {
   ${pari.length ? `<section class="pariband">${head("pari")}<div class="grid g3 gv${PV.pari}">${pari.map(card).join("")}</div></section>` : ""}
   ${vid ? videoBand(vid) : ""}
   ${lits.length ? `<section class="litband">${head("sahitya")}<div class="litgrid">${lits.map(lit).join("")}</div></section>` : ""}
-  ${toonDuoBand()}
+  ${PS.active ? "" : toonDuoBand()}
   ${HS.band(LG)}
   ${connect()}`;
   return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body, tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
@@ -710,6 +720,19 @@ function liveArchivePage() {
     ${LIVE_ON ? `<p><a class="lv-open" href="/live/">${A.liveNow}</a></p>` : ""}
     <div class="lv-days">${days_.length ? days_.map(d => `<a class="lv-day" href="${PRE}/live/${d.date}/"><b>${dayLabel(d.date)}</b><span>${(d.items || []).length} ${LG === "en" ? "updates" : LG === "ur" ? "اپ ڈیٹ" : "अपडेट"}</span><i>${A.open}</i></a>`).join("") : `<p>${A.empty}</p>`}</div></section>`;
   return layout({ title: A.t, desc: A.s, url: PRE + "/live/", body, tab: "purane", catOn: "सब", alt: { hi: "/live/", en: "/en/live/", ur: "/ur/live/" } });
+}
+
+/* तस्वीर-पुस्तकालय: फ़ोटोग्राफ़रों की तस्वीरें, क्रेडिट के साथ (data/photographers.json) */
+const PHOTOS = fs.existsSync("data/photographers.json") ? JSON.parse(fs.readFileSync("data/photographers.json", "utf8")) : null;
+function photosPage(lg) {
+  if (!PHOTOS) return null;
+  const X = { hi: { k: "तस्वीर-पुस्तकालय", t: "देशकाल के फ़ोटोग्राफ़र", s: "ये तस्वीरें देशकाल के किसी भी अंक में क्रेडिट के साथ इस्तेमाल की जा सकती हैं। तस्वीर पर क्लिक करके बड़ी देखिए; क्रेडिट पंक्ति हर तस्वीर के नीचे दी है।", n: "तस्वीरें", credit: "क्रेडिट" },
+    en: { k: "Photo library", t: "Deshkaal's photographers", s: "These photographs can be used in any issue of Deshkaal with credit. Click a photograph to see it large; the credit line is printed under each.", n: "photographs", credit: "Credit" },
+    ur: { k: "تصویری لائبریری", t: "دیش کال کے فوٹوگرافر", s: "یہ تصویریں دیش کال کے کسی بھی شمارے میں بشکریہ استعمال کی جا سکتی ہیں۔ تصویر پر کلک کر کے بڑی دیکھیے؛ کریڈٹ ہر تصویر کے نیچے ہے۔", n: "تصویریں", credit: "کریڈٹ" } }[lg];
+  const body = `<section class="photo-lib"><p class="kicker">${esc(X.k)}</p><h1>${esc(X.t)}</h1><p class="pl-s">${esc(X.s)}</p>
+  ${PHOTOS.photographers.map(f => `<div class="pl-grp"><h2>${esc(f.name[lg] || f.name.hi)} <small>${f.count} ${esc(X.n)}</small></h2><p class="pl-cr">${esc(f.credit[lg] || f.credit.hi)}</p><div class="pl-grid">${f.photos.map(p => `<figure><a href="${p.file}" target="_blank" rel="noopener"><img src="${p.file}" alt="${esc((f.credit[lg]||f.credit.hi))}" width="${p.w}" height="${p.h}" loading="lazy"></a><figcaption>${esc(f.credit[lg] || f.credit.hi)}${p.date ? ` · ${esc(p.date)}` : ""}</figcaption></figure>`).join("")}</div></div>`).join("")}
+  </section>`;
+  return layout({ title: X.t, desc: X.s, url: PRE + "/tasveeren/", body, tab: "purane", catOn: "सब", alt: { hi: "/tasveeren/", en: "/en/tasveeren/", ur: "/ur/tasveeren/" } });
 }
 
 function archivePage() {
@@ -922,6 +945,8 @@ for (const l of LANGS) {
   SITE_CATS.forEach(c => out(`${P}shreni/${SLUG[c]}/index.html`, catPage(c)));
   all.forEach(a => out(`${P}lekh/${a.id}/index.html`, articlePage(a)));
   out(P + "purane/index.html", archivePage());
+  if (PHOTOS) out(P + "tasveeren/index.html", photosPage(l));
+  if (PS.active) out(P + "parisiman/index.html", PS.page(l));
   if (WEEKLY) out(P + "weekly/index.html", weeklyPage());
   if (T100) out(P + "time100/index.html", time100Page());
   VH.ALL.forEach(w => out(`${P}vishesh/${w.id}/index.html`, VH.page(w, l)));

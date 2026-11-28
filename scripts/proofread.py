@@ -213,6 +213,22 @@ def scan(rep, path):
     kind = (d.get("kind") if isinstance(d, dict) else "") or ""
     # कविता/कार्टून/तस्वीरों में पद्य-पंक्तियां होती हैं: वहां विराम और फुल स्टॉप के नियम नहीं
     verse = kind in ("kavita", "cartoon", "photo")
+    # बहुभाषी विशेष फ़ाइल (जैसे data/parisiman.json): h/dek/body हर भाषा में dict
+    if isinstance(d, dict) and isinstance(d.get("h"), dict):
+        check_hindi_text(rep, path, "h[hi]", d.get("h", {}).get("hi", ""), level="warn")
+        check_hindi_text(rep, path, "dek[hi]", d.get("dek", {}).get("hi", ""), level="warn")
+        hb = (d.get("body") or {}).get("hi") or []
+        for n, p2 in enumerate(hb, 1):
+            if is_prose_para(p2):
+                check_hindi_text(rep, path, f"body[hi][{n}]", p2, level="error")
+                check_para_end(rep, path, f"body[hi][{n}]", p2)
+        for k in ("en", "ur"):
+            if k in (d.get("h") or {}) and not (d.get("h") or {}).get(k):
+                rep.add("error", path, "h", f"h[{k}] ख़ाली है")
+            nb = len((d.get("body") or {}).get(k) or [])
+            if nb and abs(nb - len(hb)) > 1:
+                rep.add("error", path, "body", f"{k} में {nb} अनुच्छेद, हिंदी में {len(hb)}")
+        return
     if isinstance(d, dict) and body:
         for n, p in enumerate(body, 1):
             if is_prose_para(p):

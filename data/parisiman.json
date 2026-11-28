@@ -1,0 +1,404 @@
+{
+ "active": true,
+ "until": "2026-12-31",
+ "date": "2026-11-29",
+ "h": {
+  "hi": "लोकतंत्र की नयी लकीर",
+  "en": "The new line of democracy",
+  "ur": "جمہوریت کی نئی لکیر"
+ },
+ "dek": {
+  "hi": "सरकार इसे सिर्फ़ सीटों का गणित कहती है। पर 543 से 850 तक का यह सफ़र जिस नक़्शे पर ख़त्म होगा, वह उसी आयोग की क़लम से बनेगा जिसकी साख पर आज सवाल उठ रहे हैं।",
+  "en": "The government calls it arithmetic. But the map on which this journey from 543 to 850 ends will be drawn by the very commission whose credibility is now in question.",
+  "ur": "حکومت اسے صرف نشستوں کا حساب کہتی ہے۔ مگر 543 سے 850 تک کا یہ سفر جس نقشے پر ختم ہوگا، وہ اُسی کمیشن کے قلم سے بنے گا جس کی ساکھ پر آج سوال اٹھ رہے ہیں۔"
+ },
+ "points": {
+  "hi": [
+   "हर राज्य में 50% सीटें, 2051 तक हिस्सेदारी फ़्रीज़",
+   "आयोग के आदेश अदालत में चुनौती नहीं",
+   "महिला आरक्षण को परिसीमन से बांधा गया"
+  ],
+  "en": [
+   "50% more seats for every state, shares frozen till 2051",
+   "The commission's orders cannot be challenged in court",
+   "Women's reservation tied to delimitation"
+  ],
+  "ur": [
+   "ہر ریاست میں 50 فیصد نشستیں، 2051 تک حصے منجمد",
+   "کمیشن کے احکام عدالت میں چیلنج نہیں ہو سکتے",
+   "خواتین کی مخصوص نشستیں حد بندی سے باندھی گئیں"
+  ]
+ },
+ "stats": [
+  {
+   "n": {
+    "hi": "543 → 850",
+    "en": "543 → 850",
+    "ur": "543 سے 850"
+   },
+   "l": {
+    "hi": "लोकसभा की अधिकतम सीटें",
+    "en": "Maximum Lok Sabha seats",
+    "ur": ""
+   }
+  },
+  {
+   "n": "2051",
+   "l": {
+    "hi": "नयी सीमाएं इतने साल तक फ़्रीज़",
+    "en": "New boundaries frozen till this year",
+    "ur": ""
+   }
+  },
+  {
+   "n": {
+    "hi": "30 नवंबर",
+    "en": "30 November",
+    "ur": "30 نومبر"
+   },
+   "l": {
+    "hi": "विशेष सत्र में विधेयक",
+    "en": "The bill in the special session",
+    "ur": ""
+   }
+  }
+ ],
+ "body": {
+  "hi": [
+   "देश में चुनाव सीटों पर लड़े जाते हैं, पर सीटें कहां बनेंगी और कितनी होंगी - यह तय करने वाली क़लम किसी पार्टी के हाथ में नहीं, संविधान के हाथ में होनी चाहिए। 30 नवंबर से बुलाये गये विशेष सत्र में सरकार जो विधेयक ला रही है, उसका असली सवाल सीटों की गिनती नहीं, गिनती करने वाले की साख है।",
+   "मसौदे के मुताबिक़ यह संविधान का 132वां संशोधन है। लोकसभा की अधिकतम संख्या 543 से 850 हो जाएगी - 815 राज्यों से और 35 केंद्र शासित प्रदेशों से। विधानसभाओं की सीमा 500 से 650 होगी। हर राज्य की सीटें 50 फ़ीसदी बढ़ेंगी और नयी सीमाएं 2051 तक फ़्रीज़ रहेंगी। महिलाओं के लिए 33 फ़ीसदी आरक्षण परिसीमन के साथ बांधा गया है। अप्रैल में यही प्रस्ताव 131वें संशोधन के रूप में लोकसभा में गिरा था, जब मौजूद 489 सदस्यों में 211 ने उसके ख़िलाफ़ वोट दिया।",
+   "सुनने में यह संतुलित समझौता लगता है: सबको बराबर बढ़ोतरी, और 2051 तक किसी की हिस्सेदारी नहीं छिनेगी। पर सवाल इस सौदे का नहीं, उस हाथ का है जो नक़्शा खींचेगा। परिसीमन आयोग के आदेश अदालत में चुनौती नहीं दिये जा सकते। और आयोग वही है जिस पर मतदाता सूचियों से बड़े पैमाने पर नाम काटे जाने के आरोप हैं, जिसके क़दम सुप्रीम कोर्ट बार-बार पलटवा रहा है।",
+   "यह बहस इसलिए तकनीकी नहीं, संवैधानिक है। 1976 से सीटों की हिस्सेदारी फ़्रीज़ है, और दक्षिणी राज्यों के पास आज लोकसभा की क़रीब 23.8 फ़ीसदी सीटें हैं। जनसंख्या के हिसाब से नक़्शा दोबारा खिंचा तो यह हिस्सा घटेगा और उत्तर के राज्यों का बढ़ेगा। सरकार कहती है कि 50 फ़ीसदी बढ़ोतरी और 2051 तक फ़्रीज़ इस डर को ख़त्म करते हैं। पर जिस आयोग पर सवाल हैं, उसी को सीमाएं खींचने और चुनावी नक़्शा तय करने का हक़ देना भरोसा नहीं, ख़तरा है।",
+   "इसे सिर्फ़ सीटों का फेरबदल कहना बेईमानी होगी। यह पूरे चुनावी ढांचे को एक बार, एक पीढ़ी के लिए, और एक ही हाथ से तय कर देने की कोशिश है: आयोग किसका, नक़्शा किसका, और अगले पच्चीस साल लोकतंत्र की लकीर किसकी।",
+   "देशकाल इस विधेयक को भारत के लोकतंत्र को कमज़ोर करने की साज़िश मानता है। लोकतंत्र की नयी लकीर वही खींच सकता है जिसे उस लकीर के दोनों तरफ़ खड़े लोगों ने चुना हो - न कि वह, जो पहले जनगणना बदले, फिर मतदाता सूची, और फिर नक़्शा।"
+  ],
+  "en": [
+   "Elections are fought over seats, but the question of where those seats are drawn and how many there are should not rest with a party. It should rest with the Constitution. The bill the government is bringing to the special session from 30 November is not really about counting seats; it is about the credibility of the person doing the counting.",
+   "By the draft, this is the 132nd amendment. The maximum strength of the Lok Sabha rises from 543 to 850 — 815 from the states and 35 from Union territories. Assemblies go from 500 to 650. Every state gets a 50 per cent increase, and the new boundaries stay frozen till 2051. The 33 per cent reservation for women is tied to the delimitation. In April the same proposal fell in the Lok Sabha as the 131st amendment, when 211 of the 489 members present voted against it.",
+   "On paper this looks like a fair bargain: everyone gains 50 per cent, and no one's share is taken away until 2051. But the question is not the bargain; it is the hand that will draw the map. The delimitation commission's orders cannot be challenged in court. And this is the same commission accused of mass deletions from the voter rolls, whose steps the Supreme Court has repeatedly overturned.",
+   "This is why the argument is constitutional, not technical. The share of seats has been frozen since 1976, and the southern states today hold roughly 23.8 per cent of Lok Sabha seats. Redraw the map by population and that share shrinks while the north's grows. The government says the 50 per cent increase and the freeze till 2051 end that fear. But handing the power to draw boundaries and settle the electoral map to a commission under a cloud is not reassurance; it is risk.",
+   "To call this a mere reshuffle of seats would be dishonest. It is an attempt to settle the entire electoral architecture once, for a generation, by one hand: whose commission, whose map, and whose line of democracy for the next twenty-five years.",
+   "Deshkaal holds this bill to be a conspiracy to weaken India's democracy. A new line of democracy can only be drawn by those chosen by the people standing on both sides of that line — not by a government that changes the census first, then the voter roll, and then the map."
+  ],
+  "ur": [
+   "ملک میں انتخابات نشستوں پر لڑے جاتے ہیں، مگر یہ فیصلہ کہ نشستیں کہاں بنیں گی اور کتنی ہوں گی، کسی پارٹی کے ہاتھ میں نہیں، آئین کے ہاتھ میں ہونا چاہیے۔ 30 نومبر سے بلائے گئے خصوصی اجلاس میں حکومت جو بل لا رہی ہے، اُس کا اصل سوال نشستوں کی گنتی نہیں، گنتی کرنے والے کی ساکھ ہے۔",
+   "مسودے کے مطابق یہ آئین کی 132ویں ترمیم ہے۔ لوک سبھا کی زیادہ سے زیادہ تعداد 543 سے 850 ہو جائے گی — 815 ریاستوں سے اور 35 مرکز کے زیرِ انتظام علاقوں سے۔ اسمبلیوں کی حد 500 سے 650 ہوگی۔ ہر ریاست کی نشستیں 50 فیصد بڑھیں گی اور نئی حدود 2051 تک منجمد رہیں گی۔ خواتین کے لیے 33 فیصد مخصوص نشستیں حد بندی سے باندھی گئی ہیں۔ اپریل میں یہی تجویز 131ویں ترمیم کے طور پر لوک سبھا میں گری تھی، جب موجود 489 ارکان میں سے 211 نے اِس کے خلاف ووٹ دیا۔",
+   "سننے میں یہ متوازن سودا لگتا ہے: سب کو برابر اضافہ، اور 2051 تک کسی کا حصہ نہیں چھنے گا۔ مگر سوال اِس سودے کا نہیں، اُس ہاتھ کا ہے جو نقشہ کھینچے گا۔ حد بندی کمیشن کے احکام عدالت میں چیلنج نہیں کیے جا سکتے۔ اور کمیشن وہی ہے جس پر ووٹر فہرستوں سے بڑے پیمانے پر نام کاٹنے کے الزام ہیں، جس کے قدم سپریم کورٹ بار بار پلٹوا رہا ہے۔",
+   "یہ بحث اِس لیے تکنیکی نہیں، آئینی ہے۔ 1976 سے نشستوں کا حصہ منجمد ہے، اور جنوبی ریاستوں کے پاس آج لوک سبھا کی تقریباً 23.8 فیصد نشستیں ہیں۔ آبادی کے حساب سے نقشہ دوبارہ کھنچا تو یہ حصہ گھٹے گا اور شمال کی ریاستوں کا بڑھے گا۔ حکومت کہتی ہے کہ 50 فیصد اضافہ اور 2051 تک منجمد رکھنا اِس خوف کو ختم کرتا ہے۔ مگر جس کمیشن پر سوال ہیں، اُسی کو حدود کھینچنے اور انتخابی نقشہ طے کرنے کا حق دینا بھروسہ نہیں، خطرہ ہے۔",
+   "اِسے صرف نشستوں کی ادلا بدلی کہنا بے ایمانی ہوگی۔ یہ پورے انتخابی ڈھانچے کو ایک بار، ایک نسل کے لیے، اور ایک ہی ہاتھ سے طے کر دینے کی کوشش ہے: کمیشن کس کا، نقشہ کس کا، اور اگلے پچیس سال جمہوریت کی لکیر کس کی۔",
+   "دیش کال اِس بل کو بھارت کی جمہوریت کو کمزور کرنے کی سازش مانتا ہے۔ جمہوریت کی نئی لکیر وہی کھینچ سکتا ہے جسے اُس لکیر کے دونوں طرف کھڑے لوگوں نے چنا ہو — نہ کہ وہ، جو پہلے مردم شماری بدلے، پھر ووٹر فہرست، اور پھر نقشہ۔"
+  ]
+ },
+ "questions": {
+  "hi": [
+   "सीटें किस जनगणना पर बढ़ेंगी — 1971, 2011 या 2026 की?",
+   "परिसीमन आयोग का अध्यक्ष कौन होगा, और उसके आदेश अदालत में चुनौती क्यों नहीं दिये जा सकेंगे?",
+   "जिस आयोग पर मतदाता सूचियों से नाम काटने के आरोप हैं, उसे नक़्शा खींचने का हक़ क्यों?",
+   "2051 तक फ़्रीज़ का मतलब क्या — एक पीढ़ी के लिए लोकतंत्र का नक़्शा ताला?",
+   "महिला आरक्षण को परिसीमन के साथ जोड़कर क्यों आगे बढ़ाया जा रहा है?"
+  ],
+  "en": [
+   "Which census will the seats be based on — 1971, 2011 or 2026?",
+   "Who will chair the delimitation commission, and why should its orders be beyond challenge in court?",
+   "Why should a commission accused of mass deletions from voter rolls draw the map?",
+   "What does a freeze till 2051 mean — a lock on the democratic map for a generation?",
+   "Why is women's reservation being tied to delimitation?"
+  ],
+  "ur": [
+   "نشستیں کس مردم شماری پر بڑھیں گی — 1971، 2011 یا 2026 کی؟",
+   "حد بندی کمیشن کا چیئرمین کون ہوگا، اور اُس کے احکام عدالت میں چیلنج کیوں نہیں کیے جا سکیں گے؟",
+   "جس کمیشن پر ووٹر فہرستوں سے نام کاٹنے کے الزام ہیں، اُسے نقشہ کھینچنے کا حق کیوں؟",
+   "2051 تک منجمد رکھنے کا مطلب کیا — ایک نسل کے لیے جمہوریت کے نقشے پر تالا؟",
+   "خواتین کی مخصوص نشستوں کو حد بندی کے ساتھ جوڑ کر کیوں آگے بڑھایا جا رہا ہے؟"
+  ]
+ },
+ "editorials": [
+  {
+   "outlet": "The Straits Times",
+   "country": "सिंगापुर",
+   "h": {
+    "hi": "मोदी सरकार संसद बढ़ाने की योजना फिर उठा रही है",
+    "en": "Modi’s government to revive plan to expand India’s Parliament",
+    "ur": "مودی حکومت پارلیمنٹ بڑھانے کا منصوبہ پھر اٹھا رہی ہے"
+   },
+   "by": "ब्लूमबर्ग",
+   "date": "27 नवंबर 2026",
+   "url": "https://www.straitstimes.com/asia/south-asia/modis-government-to-revive-plan-to-expand-indias-parliament",
+   "gist": {
+    "hi": "अप्रैल की हार के बाद मोदी सरकार 30 नवंबर के विशेष सत्र में विस्तार की योजना फिर ला रही है। नये प्रस्ताव में हर राज्य की हिस्सेदारी लगभग वही रखी गई है ताकि दक्षिण को भरोसा दिया जा सके। रिपोर्ट इसे मोदी की साख और विपक्ष की एकजुटता की परीक्षा बताती है।",
+    "en": "Bloomberg reports that after April’s defeat Modi is reviving the expansion, with a special session from 30 November and a revised plan that keeps each state’s share broadly unchanged to reassure the south. It frames passage as a test of Modi’s authority and opposition cohesion.",
+    "ur": "بلومبرگ کی رپورٹ: اپریل کی شکست کے بعد مودی حکومت 30 نومبر کے خصوصی اجلاس میں توسیع کا منصوبہ پھر لا رہی ہے۔ نئی تجویز میں ہر ریاست کا حصہ تقریباً وہی رکھا گیا ہے تاکہ جنوب کو یقین دلایا جا سکے۔"
+   },
+   "quote": {
+    "hi": "दक्षिणी राज्यों को डर है कि आबादी के आधार पर सीमाएं फिर खींचने से तेज़ी से बढ़ते उत्तरी राज्यों को ज़्यादा सीटें मिलेंगी और दशकों तक कम आबादी वृद्धि रखने वाले दक्षिण का असर घटेगा।",
+    "en": "Southern states fear that redrawing constituencies based on population could give faster-growing northern states more seats while reducing their own influence after decades of lower population growth.",
+    "ur": "جنوبی ریاستوں کو خدشہ ہے کہ آبادی کی بنیاد پر حلقے دوبارہ کھینچنے سے تیزی سے بڑھتی شمالی ریاستوں کو زیادہ نشستیں ملیں گی اور کئی دہائیوں تک کم آبادی والے جنوب کا اثر گھٹے گا۔"
+   }
+  },
+  {
+   "outlet": "AFP (via Free Malaysia Today)",
+   "country": "फ़्रांस",
+   "h": {
+    "hi": "मोदी महिला कोटा से जुड़ा संसद-विस्तार विधेयक फिर ला रहे हैं",
+    "en": "India’s Modi to revive parliament expansion bill tied to women’s quota",
+    "ur": "مودی خواتین کوٹہ سے جڑا پارلیمنٹ توسیع بل پھر لا رہے ہیں"
+   },
+   "by": "एएफपी",
+   "date": "27 नवंबर 2026",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/11/27/india-s-modi-to-revive-parliament-expansion-bill-tied-to-women-s-quota",
+   "gist": {
+    "hi": "कैबिनेट ने शुक्रवार को संशोधित विधेयक मंजूर किया, जो लोकसभा 50 फ़ीसदी बढ़ाता है और 2051 तक फ़्रीज़ रखता है। विपक्ष का आरोप है कि नक़्शा बदलना सिस्टम को अपने पक्ष में मोड़ने की कोशिश है।",
+    "en": "AFP reports the cabinet approved a revised bill on Friday, expanding the lower house by 50 per cent and freezing the revision until 2051. It notes the opposition’s charge that the boundary redraw is a bid to manipulate the system in the government’s favour.",
+    "ur": "اے ایف پی: کابینہ نے جمعے کو نظرثانی شدہ بل منظور کیا، جو ایوانِ زیریں کو 50 فیصد بڑھاتا ہے اور 2051 تک حصے منجمد رکھتا ہے۔ حزبِ اختلاف کا الزام ہے کہ نقشہ بدلنا نظام کو اپنے حق میں موڑنے کی کوشش ہے۔"
+   },
+   "quote": {
+    "hi": "विधेयक को दो-तिहाई बहुमत चाहिए; अप्रैल में इसे पर्याप्त वोट नहीं मिले थे, क्योंकि विपक्ष ने कहा था कि सीमाओं का बड़े पैमाने पर पुनर्निर्धारण सरकार के पक्ष में सिस्टम को मोड़ने की कोशिश है।",
+    "en": "The bill, which requires a two-thirds majority, did not get enough votes when it was first put forward in April, with opposition groups saying the mass redrawing of constituency boundaries was a bid to manipulate the system in the government’s favour.",
+    "ur": "بل کو دو تہائی اکثریت درکار ہے؛ اپریل میں اسے کافی ووٹ نہیں ملے تھے، کیوں کہ حزبِ اختلاف نے کہا تھا کہ حلقوں کی بڑے پیمانے پر دوبارہ ترتیب حکومت کے حق میں نظام کو موڑنے کی کوشش ہے۔"
+   }
+  },
+  {
+   "outlet": "BBC News",
+   "country": "ब्रिटेन",
+   "h": {
+    "hi": "परिसीमन: उत्तर का फ़ायदा दक्षिण का नुक़सान?",
+    "en": "Delimitation: Will north India’s gain be south India’s loss?",
+    "ur": "حد بندی: شمال کا فائدہ جنوب کا نقصان؟"
+   },
+   "by": "सौतिक बिस्वास",
+   "date": "16 अप्रैल 2026",
+   "url": "https://www.bbc.com/news/articles/ckgeel8g27po",
+   "gist": {
+    "hi": "दक्षिणी नेता आबादी के आधार पर नक़्शा बदलने को जनसंख्या नियंत्रण की सज़ा मानते हैं। महिला कोटा को परिसीमन से जोड़ने से एक लैंगिक सुधार पूरे चुनावी ढांचे का फेरबदल बन जाता है।",
+    "en": "Biswas explains why southern leaders see a population-based redraw as punishment for successful population control and stronger economies, and why tying the women’s quota to delimitation turns a gender reform into a wider political overhaul.",
+    "ur": "بسواس کی وضاحت: جنوبی رہنما آبادی کی بنیاد پر نقشہ بدلنے کو آبادی کنٹرول کی کامیابی کی سزا سمجھتے ہیں، اور خواتین کوٹہ کو حد بندی سے جوڑنے سے ایک صنفی اصلاح پورے انتخابی ڈھانچے کی تبدیلی بن جاتی ہے۔"
+   },
+   "quote": {
+    "hi": "इस बदलाव से विपक्षी दल, ख़ास तौर पर दक्षिण के, डरे हुए हैं; उन्हें लगता है कि इससे उनकी सीटें और असर घटेगा — यानी कम आबादी वृद्धि और मज़बूत अर्थव्यवस्था वाले इलाक़ों को सज़ा मिलेगी।",
+    "en": "That shift has alarmed opposition parties - especially in the south - who fear it could cost them seats and influence, effectively penalising regions with lower population growth and stronger economies.",
+    "ur": "اس تبدیلی سے حزبِ اختلاف، خاص طور پر جنوب کے، خوفزدہ ہیں؛ انہیں لگتا ہے کہ اس سے ان کی نشستیں اور اثر گھٹے گا — یعنی کم آبادی اور مضبوط معیشت والے علاقوں کو سزا ملے گی۔"
+   }
+  },
+  {
+   "outlet": "The Guardian",
+   "country": "ब्रिटेन",
+   "h": {
+    "hi": "महिला प्रतिनिधित्व बढ़ाने वाला विधेयक परिसीमन विवाद में गिरा",
+    "en": "India fails to pass bill to boost women’s representation after delimitation row",
+    "ur": "خواتین کی نمائندگی بڑھانے والا بل حد بندی کے تنازعے میں گر گیا"
+   },
+   "by": "",
+   "date": "17 अप्रैल 2026",
+   "url": "https://www.theguardian.com/world/2026/apr/17/india-narendra-modi-women-representation-delimitationl",
+   "gist": {
+    "hi": "अप्रैल में मोदी सरकार का संविधान संशोधन 12 साल में पहली बार गिरा, क्योंकि महिला आरक्षण को परिसीमन से जोड़ा गया था। शशि थरूर ने ‘जनसांख्यिक बहुमत के अत्याचार’ की चेतावनी दी थी।",
+    "en": "The Guardian reports the April defeat — the first time in 12 years a Modi-proposed constitutional amendment failed — after the government tied women’s reservation to a delimitation that would raise the House from 543 to about 850.",
+    "ur": "گارڈین: اپریل میں مودی حکومت کی آئینی ترمیم 12 برسوں میں پہلی بار گری، کیوں کہ خواتین کی مخصوص نشستوں کو حد بندی سے جوڑا گیا تھا۔"
+   },
+   "quote": {
+    "hi": "यह तमिलनाडु और केरल जैसे समृद्ध दक्षिणी राज्यों के लिए ख़ास तौर पर विवादास्पद है, जहां आबादी की वृद्धि कम हुई है और जिन्हें डर है कि उनके राजनीतिक प्रतिनिधित्व को सज़ा मिलेगी।",
+    "en": "It is particularly contentious in more prosperous southern states such as Tamil Nadu and Kerala, which have reduced population growth in recent years and fear their political representation would be penalised.",
+    "ur": "یہ تمل ناڈو اور کیرالہ جیسی خوشحال جنوبی ریاستوں کے لیے خاص طور پر متنازع ہے، جہاں آبادی کی افزائش کم ہوئی ہے اور جنہیں خدشہ ہے کہ ان کی سیاسی نمائندگی کو سزا ملے گی۔"
+   }
+  },
+  {
+   "outlet": "Al Jazeera",
+   "country": "क़तर",
+   "h": {
+    "hi": "भारत महिलाओं के लिए सीटें बढ़ाने को ‘परिसीमन’ से जोड़ रहा है",
+    "en": "India plans more seats for women in parliament, links it to ‘delimitation’",
+    "ur": "بھارت خواتین کے لیے نشستیں بڑھانے کو ’حد بندی‘ سے جوڑ رہا ہے"
+   },
+   "by": "अल जज़ीरा स्टाफ़",
+   "date": "16 अप्रैल 2026",
+   "url": "https://www.aljazeera.com/news/2026/4/16/india-plans-more-seats-for-women-in-parliament-links-it-to-delimitation",
+   "gist": {
+    "hi": "तीन विधेयक, 850 सीटों का विस्तार और 2029 के चुनाव के लिए 2011 की जनगणना का इस्तेमाल। विपक्ष जेरीमैंडरिंग का आरोप लगा रहा है और स्टालिन ने विधेयक की प्रति जलाई थी।",
+    "en": "Al Jazeera’s explainer sets out the three bills, the 850-seat expansion and the plan to use the 2011 Census for 2029. It records the opposition’s gerrymandering charge and southern fears.",
+    "ur": "الجزیرہ کی وضاحت: تین بل، 850 نشستوں کی توسیع اور 2029 کے انتخابات کے لیے 2011 کی مردم شماری کا استعمال۔ حزبِ اختلاف جیریمنڈرنگ کا الزام لگا رہی ہے۔"
+   },
+   "quote": {
+    "hi": "विपक्षी दलों ने चुनावी सीमाएं बदलने पर चिंता जताई है और चेतावनी दी है कि इससे राजनीतिक संतुलन मोदी की हिंदू बहुल भाजपा के पक्ष में झुक सकता है।",
+    "en": "Opposition parties have raised concerns over changing the voting boundaries, warning it could tilt the political balance in favour of Modi’s Hindu majoritarian Bharatiya Janata Party (BJP).",
+    "ur": "حزبِ اختلاف نے انتخابی حدود بدلنے پر تشویش ظاہر کی ہے اور خبردار کیا ہے کہ اس سے سیاسی توازن مودی کی ہندو اکثریتی بھارتیہ جنتا پارٹی کے حق میں جھک سکتا ہے۔"
+   }
+  },
+  {
+   "outlet": "The Washington Post (AP)",
+   "country": "अमेरिका",
+   "h": {
+    "hi": "मोदी महिलाओं को संसद में लाना चाहते हैं, पर नतीजे और भी हो सकते हैं",
+    "en": "Modi is pushing to get more women into India’s Parliament. That could have other consequences",
+    "ur": "مودی خواتین کو پارلیمنٹ میں لانا چاہتے ہیں، مگر نتائج اور بھی ہو سکتے ہیں"
+   },
+   "by": "शेख़ सालिक (एपी)",
+   "date": "16 अप्रैल 2026",
+   "url": "https://www.washingtonpost.com/world/2026/04/16/india-women-reservation-bill-delimitation/869bce64-3965-11f1-90c4-9772c7fabc03_story.html",
+   "gist": {
+    "hi": "संसद में महिलाओं के लिए एक-तिहाई सीटें आरक्षित करने वाला विधेयक बहस में आया, जो चुनावी सीमाओं का बड़ा पुनर्निर्धारण शुरू कर सकता है और देश भर में राजनीतिक तनाव बढ़ा सकता है।",
+    "en": "AP’s dispatch reports the opening of debate on a package that could set off a sweeping redraw of voting boundaries, sharpening political tensions nationwide.",
+    "ur": "اے پی کی رپورٹ: خواتین کے لیے ایک تہائی نشستیں مخصوص کرنے والا بل بحث میں آیا، جو انتخابی حدود کی بڑی دوبارہ ترتیب کا آغاز کر سکتا ہے اور ملک بھر میں سیاسی تناؤ بڑھا سکتا ہے۔"
+   },
+   "quote": {
+    "hi": "भारत की संसद में गुरुवार को महिलाओं के लिए विधायी सीटों का एक-तिहाई आरक्षित करने वाले ऐतिहासिक विधेयक पर बहस शुरू हुई, जो चुनावी सीमाओं का व्यापक पुनर्निर्धारण कर सकता है और देश भर में राजनीतिक तनाव तेज़ कर सकता है।",
+    "en": "India’s Parliament opened debate Thursday on a landmark bill to reserve one-third of legislative seats for women, which could set off a sweeping redrawing of voting boundaries that could sharpen political tensions nationwide.",
+    "ur": "بھارت کی پارلیمنٹ میں جمعرات کو خواتین کے لیے قانون ساز نشستوں کا ایک تہائی مخصوص کرنے والے تاریخی بل پر بحث شروع ہوئی، جو انتخابی حدود کی وسیع دوبارہ ترتیب کر سکتا ہے اور ملک بھر میں سیاسی تناؤ تیز کر سکتا ہے۔"
+   }
+  },
+  {
+   "outlet": "Deutsche Welle",
+   "country": "जर्मनी",
+   "h": {
+    "hi": "भारत: महिला कोटा वाला मोदी का प्लान वोट में गिरा",
+    "en": "India: Modi plan for women's quota in parliament fails vote",
+    "ur": "بھارت: خواتین کوٹہ والا مودی کا منصوبہ ووٹ میں گر گیا"
+   },
+   "by": "धर्वी वैद-धुलिया",
+   "date": "17 अप्रैल 2026",
+   "url": "https://www.dw.com/en/india-parliament-votes-on-womens-quota-delimitation-amid-opposition-row/a-76818089",
+   "gist": {
+    "hi": "12 घंटे की बहस के बाद अप्रैल में विधेयक गिरा; विपक्ष ने कहा कि कोटा अपने पक्ष में नक़्शा बनवाने का ज़रिया था। तीन विधेयकों में 850 सीटों की सीमा और 2011 की जनगणना आधार शामिल थे।",
+    "en": "DW reports the April defeat after a 12-hour debate, noting the opposition’s charge that the quota was a vehicle for a favourable redraw. It explains the three bills, including the 850-seat ceiling and the 2011 Census basis.",
+    "ur": "ڈی ڈبلیو: 12 گھنٹے کی بحث کے بعد اپریل میں بل گرا؛ حزبِ اختلاف نے کہا کہ کوٹہ اپنے حق میں نقشہ بنوانے کا ذریعہ تھا۔"
+   },
+   "quote": {
+    "hi": "विपक्ष ने आरोप लगाया कि मोदी की भाजपा के नेतृत्व वाली सरकार महिला कोटा के मुद्दे का इस्तेमाल 2029 के चुनावों से पहले ज़्यादा वोट हासिल करने की चाल के तौर पर कर रही है।",
+    "en": "The opposition accused Modi’s Bharatiya Janata Party (BJP)-led government of using the women’s quota issue as a ploy to secure more votes ahead of the 2029 polls.",
+    "ur": "حزبِ اختلاف نے الزام لگایا کہ مودی کی بھارتیہ جنتا پارٹی کی حکومت خواتین کوٹہ کے مسئلے کو 2029 کے انتخابات سے پہلے زیادہ ووٹ حاصل کرنے کی چال کے طور پر استعمال کر رہی ہے۔"
+   }
+  },
+  {
+   "outlet": "The Indian Express",
+   "country": "भारत",
+   "h": {
+    "hi": "बेवक़ूफ़ मत बनिए: परिसीमन भाजपा के लिए ट्रोजन हॉर्स है",
+    "en": "Don’t be fooled. Delimitation is a Trojan Horse for BJP to manufacture majorities",
+    "ur": "بیوقوف مت بنیے: حد بندی بھاجپا کے لیے ٹروجن ہارس ہے"
+   },
+   "by": "जॉन ब्रिटास",
+   "date": "28 नवंबर 2026",
+   "url": "https://indianexpress.com/article/opinion/columns/delimitation-trojan-horse-for-bjp-to-manufacture-majorities-10982299/",
+   "gist": {
+    "hi": "50 फ़ीसदी की बराबर बढ़ोतरी धोखा है, क्योंकि फ़र्स्ट-पास्ट-द-पोस्ट में जीत पूर्ण संख्या से होती है — यूपी की 80 सीटें 120 होना केरल की 20 का 30 होना नहीं है। असम और जम्मू-कश्मीर का नक़्शा नमूना है।",
+    "en": "Brittas argues that a uniform 50% expansion is a confidence trick: in a first-past-the-post system absolute numbers, not proportions, decide power, so Uttar Pradesh’s 80 seats becoming 120 outweighs Kerala’s 20 becoming 30.",
+    "ur": "برٹاس کی دلیل: یکساں 50 فیصد اضافہ دھوکہ ہے، کیوں کہ فرسٹ پاسٹ دی پوسٹ میں طاقت مطلق تعداد سے طے ہوتی ہے — یوپی کی 80 نشستیں 120 ہونا کیرالہ کی 20 کا 30 ہونا نہیں ہے۔"
+   },
+   "quote": {
+    "hi": "महिला आरक्षण के नाम पर मोदी सरकार जो परिसीमन विधेयक लाई है, वह 24 कैरेट का ट्रोजन हॉर्स है।",
+    "en": "The Delimitation Bill brought by the Modi government in the name of women’s reservation is a 24-carat Trojan Horse.",
+    "ur": "خواتین کی مخصوص نشستوں کے نام پر مودی حکومت جو حد بندی بل لائی ہے، وہ 24 قیراط کا ٹروجن ہارس ہے۔"
+   }
+  },
+  {
+   "outlet": "The Indian Express",
+   "country": "भारत",
+   "h": {
+    "hi": "परिसीमन परियोजना फिर ताज़ा, सवाल बाक़ी",
+    "en": "Delimitation project refreshed, questions remain beyond yes and no",
+    "ur": "حد بندی منصوبہ پھر تازہ، سوال باقی"
+   },
+   "by": "संपादकीय",
+   "date": "28 नवंबर 2026",
+   "url": "https://indianexpress.com/article/opinion/editorials/delimitation-project-refreshed-questions-remain-beyond-yes-and-no-10981706/",
+   "gist": {
+    "hi": "सरकार ने बराबर 50 फ़ीसदी बढ़ोतरी मानकर अप्रैल की ज़मीन वापस पाई, पर सवाल वही हैं — 2029 के चुनाव के लिए 2011 की जनगणना क्यों, चुनावी कैलेंडर क्या होगा, और विवादित मुख्य चुनाव आयुक्त की भूमिका क्या रहेगी।",
+    "en": "The editorial says the government has recovered ground since April by accepting a uniform 50% rise, but warns that the bill is too consequential for a numbers game.",
+    "ur": "اداریہ: حکومت نے یکساں 50 فیصد اضافہ مان کر اپریل کی زمین واپس حاصل کی، مگر سوال وہی ہیں — 2029 کے انتخابات کے لیے 2011 کی مردم شماری کیوں، اور متنازع چیف الیکشن کمشنر کا کردار کیا ہوگا۔"
+   },
+   "quote": {
+    "hi": "2029 के चुनाव का परिसीमन 18 साल पुरानी जनगणना पर क्यों हो, जबकि नयी जनगणना चल रही है?",
+    "en": "Why must the delimitation for an election in 2029 follow a census from 18 years before, when a new census is underway?",
+    "ur": "2029 کے انتخابات کی حد بندی 18 سال پرانی مردم شماری پر کیوں ہو، جبکہ نئی مردم شماری چل رہی ہے؟"
+   }
+  },
+  {
+   "outlet": "The Hindu",
+   "country": "भारत",
+   "h": {
+    "hi": "न्याय: लोकसभा सीटों का जल्दबाज़ी में परिसीमन",
+    "en": "Fair play: on a hurried delimitation of Lok Sabha constituencies",
+    "ur": "انصاف: لوک سبھا نشستوں کی جلد بازی میں حد بندی"
+   },
+   "by": "संपादकीय",
+   "date": "28 नवंबर 2026",
+   "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece",
+   "gist": {
+    "hi": "2051 तक हिस्सेदारी फ़्रीज़, 850 की सीमा और 2011 की जनगणना पर सीमाएं — यह ‘एक व्यक्ति, एक वोट’ और संघवाद के बीच संतुलन है, पर इतना बड़ा सवाल जल्दबाज़ी में तय नहीं होना चाहिए।",
+    "en": "The Hindu calls the revised package a reasonable balance between ‘one person, one vote’ and federalism, but insists that a question this central cannot be settled in haste.",
+    "ur": "دی ہندو: 2051 تک حصے منجمد، 850 کی حد اور 2011 کی مردم شماری پر حدود — یہ ’ایک شخص، ایک ووٹ‘ اور وفاقیت کے درمیان توازن ہے، مگر اتنا بڑا سوال جلد بازی میں طے نہیں ہونا چاہیے۔"
+   },
+   "quote": {
+    "hi": "लोकसभा सीटों का राज्यों के बीच बंटवारा लोकतंत्र और संघवाद का इतना केंद्रीय सवाल है कि किसी भी बदलाव से पहले कई स्तरों पर गंभीर विचार-विमर्श होना चाहिए।",
+    "en": "That said, the inter-State distribution of Lok Sabha seats is such a central question of democracy and federalism that any changes must be preceded by thoughtful deliberations at multiple levels.",
+    "ur": "لوک سبھا نشستوں کی ریاستوں کے درمیان تقسیم جمہوریت اور وفاقیت کا اتنا مرکزی سوال ہے کہ کسی بھی تبدیلی سے پہلے کئی سطحوں پر سنجیدہ غور و خوض ہونا چاہیے۔"
+   }
+  }
+ ],
+ "cartoons": [
+  "2026-11-28-kajal-kumar.json",
+  "2026-11-28.json",
+  "2026-11-28-capil-gholap.json",
+  "2026-11-28-kumar-alok.json",
+  "2026-11-28-p-narsim.json",
+  "2026-11-28-satish-acharya-c.json",
+  "2026-11-28-mansoor-naqvi.json",
+  "2026-11-28-hemant-bagoriya.json",
+  "2026-11-28-irfan.json",
+  "2026-11-28-chandra-shekhar-hada.json",
+  "2026-11-28-b.json"
+ ],
+ "related": [
+  [
+   "2026-11-28-dilip-khan-parisiman-bill",
+   "परिसीमन बिल: अंपायर भी, खिलाड़ी भी"
+  ],
+  [
+   "2026-11-28-dilip-khan-parisiman-2",
+   "परिसीमन क्या है, और 2011 पर फ़्रीज़ क्यों"
+  ],
+  [
+   "2026-11-28-dilip-khan-parisiman-3",
+   "दक्षिण का डर, और उत्तर का गणित"
+  ]
+ ],
+ "voice": {
+  "name": {
+   "hi": "अरुंधति रॉय",
+   "en": "Arundhati Roy",
+   "ur": "اروندھتی رائے"
+  },
+  "role": {
+   "hi": "लेखिका",
+   "en": "Writer",
+   "ur": "مصنفہ"
+  },
+  "when": {
+   "hi": "28 नवंबर 2026, जवाहर भवन, दिल्ली — लेखकों, कलाकारों और सांस्कृतिक कार्यकर्ताओं के राष्ट्रीय सम्मेलन में",
+   "en": "28 November 2026, Jawahar Bhavan, Delhi — at a national convention of writers, artists and cultural workers",
+   "ur": "28 نومبر 2026، جواہر بھون، دہلی — لکھنے والوں، فن کاروں اور ثقافتی کارکنوں کی قومی کانفرنس میں"
+  },
+  "quote": {
+   "hi": [
+    "परिसीमन लोकतंत्र की कमर तोड़ देगा। किसी को आपको यह विश्वास नहीं दिलाने देना चाहिए कि यह सिर्फ़ निर्वाचन क्षेत्रों और सांसदों की संख्या बढ़ाने के बारे में है। यह भी मत मानिए कि महिला आरक्षण विधेयक का महिलाओं के अधिकारों से कोई लेना-देना है। इसका मक़सद जाति, धर्म और समुदाय के विभाजन को और मज़बूत करने के लिए निर्वाचन क्षेत्रों का नक़्शा नए सिरे से बनाना है।",
+    "अगर यह विधेयक संसद में पारित हो जाता है, तो परिसीमन लोकतंत्र के साथ वही करेगा जो नोटबंदी ने अर्थव्यवस्था के साथ किया था।",
+    "जिस तरह के दमन की योजना बनाई जा रही है, वह अविश्वसनीय है। परिसीमन विधेयक इस पूरी प्रक्रिया को व्यवस्थित और मज़बूत करने का एक तरीक़ा है। यह हमेशा के लिए फ़ासीवाद स्थापित करने की दीर्घकालिक योजना है।"
+   ],
+   "en": [
+    "Delimitation will break the back of democracy. Do not let anyone convince you that this is only about increasing the number of constituencies and MPs. Nor believe that the women's reservation bill has anything to do with women's rights. Its aim is to redraw the map of constituencies to further harden the divisions of caste, religion and community.",
+    "If this bill is passed in Parliament, delimitation will do to democracy what demonetisation did to the economy.",
+    "The kind of repression being planned is unbelievable. The delimitation bill is a way of systematising and strengthening this whole process. It is a long-term plan to establish forever fascism."
+   ],
+   "ur": [
+    "حد بندی جمہوریت کی کمر توڑ دے گی۔ کسی کو یہ یقین نہ دلانے دیجیے کہ یہ صرف حلقوں اور ارکان کی تعداد بڑھانے کے بارے میں ہے۔ یہ بھی مت مانیے کہ خواتین کی مخصوص نشستوں والے بل کا خواتین کے حقوق سے کوئی تعلق ہے۔ اس کا مقصد ذات، مذہب اور برادری کی تقسیم کو مزید مضبوط کرنے کے لیے حلقوں کا نقشہ دوبارہ بنانا ہے۔",
+    "اگر یہ بل پارلیمنٹ میں پاس ہو گیا تو حد بندی جمہوریت کے ساتھ وہی کرے گی جو نوٹ بندی نے معیشت کے ساتھ کیا تھا۔",
+    "جس قسم کی دبیز کا منصوبہ بنایا جا رہا ہے، وہ ناقابلِ یقین ہے۔ حد بندی بل اس پورے عمل کو منظم اور مضبوط کرنے کا طریقہ ہے۔ یہ ہمیشہ کے لیے فاشزم قائم کرنے کا طویل مدتی منصوبہ ہے۔"
+   ]
+  },
+  "url": "https://thewirehindi.com/342097/delimitation-is-a-plan-for-forever-fascism-says-arundhati-roy/",
+  "source": {
+   "hi": "साभार: द वायर हिंदी",
+   "en": "Courtesy: The Wire Hindi",
+   "ur": "بشکریہ: دی وائر ہندی"
+  }
+ }
+}
