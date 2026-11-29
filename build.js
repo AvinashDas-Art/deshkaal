@@ -344,7 +344,10 @@ const CARTOONISTS = {
   "mansoor-naqvi": { hi: "नक़वी का निशाना", en: "Naqvi's Aim", ur: "نقوی کا نشانہ", artist: "मंसूर नक़वी", artist_en: "Mansoor Naqvi", artist_ur: "منصور نقوی" },
   "irfan": { hi: "इरफ़ान की स्याही", en: "Irfan's Ink", ur: "عرفان کی سیاہی", artist: "इरफ़ान", artist_en: "Irfan", artist_ur: "عرفان" },
   "narsim": { hi: "नरसिम का निशाना", en: "Narsim's Mark", ur: "نرسِم کا نشانہ", artist: "पी. नरसिम", artist_en: "P. Narsim", artist_ur: "پی نرسِم" },
-  "chandra-shekhar-hada": { hi: "हाड़ा का हस्ताक्षर", en: "Hada's Hand", ur: "ہاڑا کا دستخط", artist: "चंद्रशेखर हाड़ा", artist_en: "Chandra Shekhar Hada", artist_ur: "چندر شیکھر ہاڑا" }
+  "chandra-shekhar-hada": { hi: "हाड़ा का हस्ताक्षर", en: "Hada's Hand", ur: "ہاڑا کا دستخط", artist: "चंद्रशेखर हाड़ा", artist_en: "Chandra Shekhar Hada", artist_ur: "چندر شیکھر ہاڑا" },
+  "balraj-kapini": { hi: "कपिनी का कमेंट", en: "Kapini's Comment", ur: "کپنی کا کمنٹ", artist: "बलराज कपिनी", artist_en: "Balraj Kapini", artist_ur: "بلراج کپنی" },
+  "hm": { hi: "एच. एम. की लकीर", en: "H.M.'s Line", ur: "ایچ ایم کی لکیر", artist: "एच. एम.", artist_en: "H.M.", artist_ur: "ایچ ایم" },
+  "cabukar": { hi: "काबुकर का कैनवास", en: "Cabukar's Canvas", ur: "کابوکر کا کینوس", artist: "काबुकर", artist_en: "Cabukar", artist_ur: "کابوکر" }
 };
 const TOON = { hi: ["तिरछी नज़र", "का कार्टून", "कार्टून बड़ा देखें"], en: ["Sideways Glance", "'s cartoon", "See it large"], ur: ["ترچھی نظر", " کا کارٹون", "کارٹون بڑا دیکھیں"] };
 const LATEST_DAY = DAYS_HI.map(d => d.date).sort().pop();
@@ -630,14 +633,14 @@ function homePage() {
   /* गांव-जवार: PARI, ख़बर लहरिया और अन्य ग्रामीण पत्रकारिता (sec "pari") */
   const pari = today.items.filter(a => isRuralReport(a));
   
-  const vid = all.find(a => a.sec === "video");
+  const vid = today.items.find(a => a.sec === "video");
   const PV = presPick(today.date, { vichar: vichar.length, pari: pari.length });
   const head = k => `<div class="sechead sec-${k}"><h3>${T.sec[k][0]}</h3><p>${T.sec[k][1]}</p></div>`;
   const kRow = a => `<article><a href="${href(a)}"><p class="kicker">${cn(a.cat)} · ${esc(a.pub)}</p><h4>${esc(a.h)}</h4><p class="dek">${esc(a.dek)}</p></a><p class="src">${esc(a.by)} · ${esc(a.date)} · ${saveBtn(a)}</p></article>`;
   const NT = fs.existsSync("data/notice.json") ? JSON.parse(fs.readFileSync("data/notice.json", "utf8")) : null;
   const notice = NT && NT.date === IST_TODAY && NT[LG] ? `<aside class="notice" data-date="${NT.date}"><span class="nt-k">${LG === "en" ? "A note" : LG === "ur" ? "ایک گزارش" : "एक गुज़ारिश"}</span><p>${esc(NT[LG])}</p></aside>` : "";
-  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${PS.front(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
-  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${PS.active ? PS.toonWall(LG) : ""}${humDekhengeBlock()}${VJ.promo(LG)}
+  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${PS.front(LG)}${PS.toonWall(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
+  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${humDekhengeBlock()}${VJ.promo(LG)}
   ${VOICES(LG, today, PRE)}${M ? liveTeaser() + morchaBand(M) + "</section>" : liveTeaser()}
   ${rajaji.length ? `<section class="rajaji">${head("rajaji")}${rajaji[0].photo ? `<article class="rj-lead"><a href="${href(rajaji[0])}">${art(rajaji[0])}<div class="in"><p class="kicker">${esc(rajaji[0].pub)} · ${esc(rajaji[0].date)}</p><h3>${esc(rajaji[0].h)}</h3><p class="dek">${esc(rajaji[0].dek)}</p></div></a></article>` : ""}<div class="clist">${(rajaji[0].photo ? rajaji.slice(1) : rajaji).map(kRow).join("")}</div></section>` : ""}
   ${janBand(jan, head)}

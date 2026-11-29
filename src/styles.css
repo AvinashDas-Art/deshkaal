@@ -2171,18 +2171,9 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 .psf-cta{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:var(--lal);color:#fff;font-family:var(--f-ui);font-weight:600;font-size:16px;padding:11px 20px;border-radius:2px}
 .psf-cta:hover{background:#E5503F}
 .psf-cta i{font-style:normal}
-.psf-art{position:relative;height:min(44vw,480px);min-height:430px}
-.psf-art .psw-f{position:absolute;width:64%;margin:0;background:#fff;padding:8px 8px 0;border:1px solid #000;box-shadow:0 18px 40px rgba(0,0,0,.5);transform:rotate(var(--r))}
-.psf-art .psw-f:nth-child(1){left:0;top:0;z-index:3;width:64%}
-.psf-art .psw-f:nth-child(2){right:0;top:27%;z-index:2;width:56%}
-.psf-art .psw-f:nth-child(3){left:14%;bottom:0;z-index:1;width:54%}
-.psf-art .psw-f img{display:block;width:100%;height:auto}
-.psf-art .psw-f figcaption{display:none}
 .psf-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:20px;align-items:center;border-top:1px solid rgba(242,239,228,.22);padding:16px 0 18px}
 .psf-s b{display:block;font-family:var(--f-poster);font-weight:600;font-size:clamp(30px,3.4vw,44px);line-height:1;color:#F2EFE4}
 .psf-s span{display:block;font-family:var(--f-ui);font-size:13.5px;color:#BDB9AC;margin-top:4px;line-height:1.45}
-.psf-toons{font-family:var(--f-ui);font-size:14.5px;color:#F2EFE4;border:1px solid rgba(242,239,228,.4);padding:8px 14px;border-radius:999px;white-space:nowrap}
-.psf-toons:hover{background:rgba(242,239,228,.12)}
 @media (max-width:520px){
   .psf-h{font-size:clamp(32px,10vw,44px)}
   .psf-dek{font-size:17px}
@@ -2190,11 +2181,8 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 }
 @media (max-width:860px){
   .psf-grid{grid-template-columns:1fr;gap:18px}
-  .psf-art{height:auto;display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
-  .psf-art .psw-f{position:static;width:64%;flex:0 0 64%}
   .psf-pts{grid-template-columns:1fr}
   .psf-stats{grid-template-columns:1fr 1fr;gap:14px}
-  .psf-toons{grid-column:1/-1;text-align:center}
   .psf-850{font-size:150px;top:-10px;right:0}
 }
 
@@ -2229,44 +2217,15 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 .psp-e-g{font-size:17px;line-height:1.7;color:var(--ink-2);margin:10px 0 0}
 .psp-e blockquote{margin:12px 0 0;padding-left:14px;border-left:3px solid var(--lal);font-family:var(--f-hand);font-size:19px;line-height:1.6;color:var(--ink)}
 .psp-e-l{display:inline-block;margin-top:10px;font-family:var(--f-ui);font-size:14px;color:var(--geru);font-weight:600}
-.psw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 24px;align-items:start}
-.psw-f{margin:0;grid-column:span 2;background:#fff;padding:10px 10px 0;border:2px solid var(--ink);box-shadow:9px 11px 0 var(--ink);transform:rotate(var(--r));transition:transform .3s ease,box-shadow .3s ease}
-.psw-f:hover{transform:rotate(0) translateY(-3px);box-shadow:12px 15px 0 var(--lal)}
-.psw-f.big,.psw-f:nth-child(2){grid-column:span 3}
-.psw-f img{display:block;width:100%;height:auto}
-.psw-f figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 2px 10px;font-family:var(--f-ui);font-size:13.5px;color:var(--ink-2)}
-.psw-f figcaption b{font-family:var(--f-hand);font-size:22px;font-weight:700;color:var(--ink);line-height:1.1}
 .psp-credit{font-family:var(--f-ui);font-size:12.5px;color:var(--ink-2);margin:22px 0 0}
 .psp-back{font-family:var(--f-ui);font-size:15px;margin:34px 0 0}
 .psp-back a{color:var(--geru)}
 @media (max-width:860px){
   .psp-stats{grid-template-columns:1fr 1fr}
   .psp-egrid{grid-template-columns:1fr}
-  .psw{grid-template-columns:1fr 1fr;gap:18px}
-  .psw-f,.psw-f.big,.psw-f:nth-child(2){grid-column:span 1}
-  .psw-f.big{grid-column:span 2}
   .psp-txt{font-size:19px}
 }
 
-/* कार्टून-दीवार: आमुख के ठीक नीचे */
-.pst{margin:26px 0 10px;padding:26px 0 30px;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
-.pst-head{display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:end;margin-bottom:20px}
-.pst-k{grid-column:1;font-family:var(--f-ui);font-size:13px;letter-spacing:.12em;color:var(--lal);font-weight:700;margin:0}
-.pst-head h3{grid-column:1;font-family:var(--f-paint);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.03;margin:2px 0 0;transform:rotate(-1.4deg);transform-origin:left}
-.pst-head p{grid-column:1;font-family:var(--f-ui);font-size:15px;color:var(--ink-2);margin:6px 0 0}
-.pst-head a{grid-column:2;grid-row:1/4;align-self:end;font-family:var(--f-ui);font-size:15px;font-weight:700;color:var(--geru);white-space:nowrap}
-.pst-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start}
-.pst-row .psw-f{grid-column:auto;padding:7px 7px 0;border-width:1px;box-shadow:6px 7px 0 var(--ink)}
-.pst-row .psw-f:nth-child(1){grid-column:auto}
-.pst-row .psw-f figcaption{display:none}
-.pst-row .psw-f img{aspect-ratio:4/3;object-fit:cover;object-position:top}
-.pst-row .psw-f.big img{aspect-ratio:4/3;object-fit:cover}
-.pst-more{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-height:150px;border:2px dashed var(--geru);color:var(--geru);font-family:var(--f-ui);background:transparent;padding:14px}
-.pst-more b{font-family:var(--f-paint);font-weight:400;font-size:30px;line-height:1.1}
-.pst-more span{font-size:13px;color:var(--ink-2)}
-.pst-more i{font-style:normal;font-size:22px}
-.pst-more:hover{background:var(--paper-2)}
-@media (max-width:860px){.pst-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 
 /* अरुंधति रॉय की आवाज़ */
 .psp-voice{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:34px;margin:38px 0;padding:26px 0;border-top:3px solid var(--lal);border-bottom:1px solid var(--rule)}
@@ -2278,6 +2237,7 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 .psp-v-src{font-family:var(--f-ui);font-size:13.5px;margin-top:6px}
 .psp-v-src a{color:var(--geru)}
 @media (max-width:760px){.psp-voice{grid-template-columns:1fr;gap:16px}}
+
 
 /* ===== परिसीमन विशेष: प्रतीकात्मक तस्वीर, रोज़ की पट्टी, दिन-वार गुच्छे ===== */
 .psf-art{position:relative;height:auto;min-height:0;display:flex;justify-content:flex-end;overflow:visible;gap:0;padding:0}
@@ -2317,3 +2277,44 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 .psp-back2{opacity:.96}
 .psp-e-n{margin:12px 0 0;padding:11px 14px;background:var(--paper-2);border-left:4px solid var(--haldi);font-size:16.5px;line-height:1.7;color:var(--ink)}
 .psp-e-n b{display:block;font-family:var(--f-ui);font-size:12.5px;letter-spacing:.06em;color:var(--lal);margin-bottom:3px}
+
+
+/* कार्टून-दीवार: विशेष आमुख के नीचे, एक दीवार में छह कार्टून (30 नवंबर 2026) */
+.pst{position:relative;background:#14151A;color:#F2EFE4;margin:0 -20px;padding:30px 20px 46px;border-top:1px solid rgba(242,239,228,.16);isolation:isolate}
+.pst::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 320px at 90% 0%,rgba(207,58,46,.12),transparent 70%);pointer-events:none;z-index:0}
+.pst-in{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+.pst-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:end;margin-bottom:26px}
+.pst-k{grid-column:1;margin:0;font-family:var(--f-ui);font-size:12.5px;letter-spacing:.18em;font-weight:700;color:#E9B64A}
+.pst-head h3{grid-column:1;margin:0;font-family:var(--f-paint);font-weight:400;font-size:clamp(38px,5.4vw,70px);line-height:1;transform:rotate(-1.6deg);transform-origin:left}
+.pst-head p{grid-column:1;margin:8px 0 0;font-family:var(--f-ui);font-size:15.5px;line-height:1.55;color:#C9C5B8}
+.pst-head a{grid-column:2;grid-row:1/4;align-self:end;font-family:var(--f-ui);font-size:14.5px;font-weight:700;color:#F2EFE4;border:1px solid rgba(242,239,228,.42);padding:8px 16px;border-radius:999px;white-space:nowrap}
+.pst-head a:hover{background:rgba(242,239,228,.12)}
+.pst-head a i{font-style:normal}
+.pst-wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.pst-f{position:relative;margin:0;background:#F2EFE4;padding:7px 7px 0;border:1px solid rgba(0,0,0,.25);box-shadow:7px 8px 0 rgba(0,0,0,.4);transform:rotate(var(--r,0deg));transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s;aspect-ratio:1/1;overflow:hidden}
+.pst-f:hover{transform:rotate(0) translateY(-5px);box-shadow:10px 12px 0 var(--lal);z-index:2}
+.pst-f a{display:block;position:absolute;inset:7px 7px 0}
+.pst-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;background:#fff}
+.pst-f.big{grid-column:span 2;grid-row:span 2;padding:9px 9px 0;box-shadow:11px 13px 0 var(--lal);aspect-ratio:auto}
+.pst-f.big a{inset:9px 9px 0}
+.pst-f.big img{object-fit:contain;background:#F7F3E6}
+.pst-f figcaption{position:absolute;left:7px;right:7px;bottom:7px;display:flex;flex-direction:column;gap:2px;padding:16px 9px 7px;background:linear-gradient(180deg,transparent,rgba(20,21,26,.9) 45%);color:#F2EFE4;font-family:var(--f-ui);font-size:11.5px;line-height:1.35;opacity:1;transition:.22s;pointer-events:none}
+.pst-f figcaption span{display:none}
+.pst-f:hover figcaption span,.pst-f:focus-within figcaption span{display:block}
+.pst-f figcaption b{font-size:12.5px;color:#E9B64A}
+.pst-more{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-height:120px;border:2px dashed rgba(242,239,228,.45);color:#F2EFE4;font-family:var(--f-ui);background:rgba(242,239,228,.04);padding:14px;text-align:center}
+.pst-more b{font-family:var(--f-paint);font-weight:400;font-size:26px;line-height:1.1}
+.pst-more span{font-size:12.5px;color:#C9C5B8}
+.pst-more i{font-style:normal;font-size:22px}
+.pst-more:hover{background:rgba(207,58,46,.18);border-color:var(--lal)}
+@media (max-width:900px){
+  .pst-head{grid-template-columns:1fr}
+  .pst-head a{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}
+  .pst-wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .pst-f.big{grid-column:span 2;grid-row:auto;aspect-ratio:1/1}
+  .pst-f.big img{object-fit:contain}
+  .pst-f figcaption{opacity:1;transform:none;position:static;background:transparent;color:#1a1b20;padding:6px 2px 7px;font-size:10.5px}
+  .pst-f figcaption b{color:#1a1b20;font-size:11.5px}
+  .pst-more{min-height:90px}
+  .pst-more b{font-size:21px}
+}
