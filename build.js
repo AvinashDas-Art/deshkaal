@@ -973,7 +973,9 @@ out("akhbar.css", fs.readFileSync("src/akhbar.css", "utf8"));
 PUB_TOONS.forEach(c => out(cartoonURL(c).slice(1) + "index.html", cartoonPage(c)));
 LIVE_ARTISTS.forEach(slug => out(`cartoon/${slug}/index.html`, artistPage(slug)));
 PUB_TOONS.forEach(c => { const src = path.join("data/cartoons/img", c.file || (c.date + ".jpg")), dst = path.join("dist", c.img.replace(/^\//, "")); fs.mkdirSync(path.dirname(dst), { recursive: true }); fs.copyFileSync(src, dst); });
-out("sitemap.xml", require("./src/seo.js").sitemap("dist", SITE));
+const pageSitemap = require("./src/seo.js").sitemap("dist", SITE);
+out("sitemap.xml", pageSitemap);
+out("sitemap-pages.xml", pageSitemap);
 /* Google News sitemap: पिछले दो दिनों के लेख, हमसफ़र और कार्टून (Google News / Discover के लिए; SEO, 11 नवंबर 2026) */
 out("news-sitemap.xml", require("./src/seo.js").newsSitemap("dist", SITE));
 /* IndexNow (Bing, Yandex, Seznam, Naver): हर पुश पर नये पन्ने भेजे जाते हैं (scripts/indexnow.js) */
