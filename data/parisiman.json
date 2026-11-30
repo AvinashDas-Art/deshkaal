@@ -1,71 +1,64 @@
 {
  "active": true,
- "until": "2026-12-07",
- "date": "2026-11-30",
+ "until": "2026-12-08",
+ "date": "2026-12-01",
  "h": {
-  "hi": "लोकतंत्र की नयी लकीर",
-  "en": "The new line of democracy",
-  "ur": "جمہوریت کی نئی لکیر"
+  "hi": "आज चार बजे की गिनती",
+  "en": "The count at four",
+  "ur": "آج چار بجے کی گنتی"
  },
  "dek": {
-  "hi": "आज विशेष सत्र में विधेयक पेश हो रहा है। सरकार कहती है 50 फ़ीसदी बढ़ोतरी और 2051 तक फ़्रीज़ सबको बचा लेंगे। पर नक़्शा वही आयोग खींचेगा जिसके आदेश अदालत में चुनौती नहीं दिये जा सकते।",
-  "en": "The bill is being introduced in the special session today. The government says a 50 per cent rise and a freeze until 2051 will protect everyone. But the map will be drawn by the same commission whose orders cannot be challenged in court.",
-  "ur": "آج خصوصی اجلاس میں بل پیش ہو رہا ہے۔ حکومت کہتی ہے کہ 50 فیصد اضافہ اور 2051 تک منجمندی سب کو بچا لے گی۔ مگر نقشہ وہی کمیشن کھینچے گا جس کے احکام عدالت میں چیلنج نہیں کیے جا سکتے۔"
+  "hi": "आज शाम चार बजे परिसीमन बिल पर वोट है। पास होने के लिए 360 वोट चाहिए, सरकार के पास 353 का हिसाब है और सात वोट कहीं भी जा सकते हैं। यही सात वोट तय करेंगे कि अगले पच्चीस साल नक़्शा कौन खींचेगा।",
+  "en": "The vote on the delimitation bill is at four this evening. 360 votes are needed, the government counts 353, and seven votes can go either way. Those seven will decide who draws the map for the next twenty-five years.",
+  "ur": "آج شام چار بجے حد بندی بل پر ووٹ ہے۔ پاس ہونے کے لیے 360 ووٹ چاہیے، حکومت کے پاس 353 کا حساب ہے اور سات ووٹ کہیں بھی جا سکتے ہیں۔ یہی سات ووٹ طے کریں گے کہ اگلے پچیس سال نقشہ کون کھینچے گا۔"
  },
  "points": {
   "hi": [
+   "आज चार बजे वोट: 360 चाहिए, 353 का हिसाब",
    "हर राज्य में 50% सीटें, 2051 तक हिस्सेदारी फ़्रीज़",
-   "आयोग के आदेश अदालत में चुनौती नहीं",
-   "महिला आरक्षण को परिसीमन से बांधा गया"
+   "आयोग के आदेश अदालत में चुनौती नहीं"
   ],
   "en": [
-   "50% more seats for every state, shares frozen till 2051",
-   "The commission's orders cannot be challenged in court",
-   "Women's reservation tied to delimitation"
+   "Vote at four: 360 needed, 353 counted",
+   "Every state up 50%, shares frozen till 2051",
+   "The commission’s orders cannot be challenged in court"
   ],
   "ur": [
-   "ہر ریاست میں 50 فیصد نشستیں، 2051 تک حصے منجمد",
-   "کمیشن کے احکام عدالت میں چیلنج نہیں ہو سکتے",
-   "خواتین کی مخصوص نشستیں حد بندی سے باندھی گئیں"
+   "چار بجے ووٹ: 360 چاہیے، 353 کا حساب",
+   "ہر ریاست میں 50% نشستیں، 2051 تک حصہ منجمد",
+   "کمیشن کے احکام عدالت میں چیلنج نہیں"
   ]
  },
  "stats": [
   {
-   "n": {
-    "hi": "543 → 850",
-    "en": "543 → 850",
-    "ur": "543 سے 850"
-   },
+   "n": "360",
    "l": {
-    "hi": "लोकसभा की अधिकतम सीटें",
-    "en": "Maximum Lok Sabha seats",
-    "ur": "لوک سبھا کی زیادہ سے زیادہ نشستیں"
+    "hi": "पास होने के लिए चाहिए वोट",
+    "en": "Votes needed to pass",
+    "ur": "پاس ہونے کے لیے مطلوب ووٹ"
    }
   },
   {
-   "n": "2051",
+   "n": "353",
    "l": {
-    "hi": "नयी सीमाएं इतने साल तक फ़्रीज़",
-    "en": "New boundaries frozen till this year",
-    "ur": "نئی حدود اس سال تک منجمد"
+    "hi": "सरकार के पास का हिसाब",
+    "en": "The government’s count",
+    "ur": "حکومت کا حساب"
    }
   },
   {
-   "n": {
-    "hi": "30 नवंबर",
-    "en": "30 November",
-    "ur": "30 نومبر"
-   },
+   "n": "7",
    "l": {
-    "hi": "विशेष सत्र में विधेयक",
-    "en": "The bill in the special session",
-    "ur": "خصوصی اجلاس میں بل"
+    "hi": "फ़ासला, सात वोट",
+    "en": "The gap, seven votes",
+    "ur": "فرق، سات ووٹ"
    }
   }
  ],
  "body": {
   "hi": [
-   "आज से विशेष सत्र में सरकार 132वां संविधान संशोधन और परिसीमन (दूसरा) विधेयक पेश कर रही है। अप्रैल में यही प्रस्ताव 298 के मुक़ाबले 230 वोटों से गिरा था, दो-तिहाई के लिए 54 वोट कम थे। सात महीने में सरकार ने वही प्रस्ताव नये लिफ़ाफ़े में रखा है।",
+   "आज शाम चार बजे लोकसभा में परिसीमन बिल पर वोट है। कल तीन विधेयक पेश हुए, एसआईआर पर हंगामे के बीच कार्यवाही दो बार स्थगित हुई और सोलह घंटे की बहस तय हुई। पास होने के लिए 360 वोट चाहिए; सरकार के पास 353 का हिसाब है।",
+   "कल विशेष सत्र में सरकार 132वां संविधान संशोधन और परिसीमन (दूसरा) विधेयक पेश कर चुकी है। अप्रैल में यही प्रस्ताव 298 के मुक़ाबले 230 वोटों से गिरा था, दो-तिहाई के लिए 54 वोट कम थे। सात महीने में सरकार ने वही प्रस्ताव नये लिफ़ाफ़े में रखा है।",
    "लोकसभा 543 से 850 होगी, विधानसभाएं 500 से 650। हर राज्य की सीटें 50 फ़ीसदी बढ़ेंगी और 1971 की जनगणना पर टिकी हिस्सेदारी 2051 तक फ़्रीज़ रहेगी। महिलाओं के लिए 33 फ़ीसदी आरक्षण परिसीमन से बंधा है। सुनने में यह दक्षिण के डर का इलाज है।",
    "पर यह सौदा नहीं, सवाल है: नक़्शा कौन खींचेगा? परिसीमन आयोग केंद्र बनाएगा, उसमें मुख्य चुनाव आयुक्त होंगे, और उसके आदेशों को संविधान के अनुच्छेद 329 के ज़रिए अदालत में चुनौती नहीं दी जा सकेगी। जिस आयोग पर मतदाता सूचियों से नाम काटने के आरोप हैं, उसे सीमाएं खींचने का हक़ देना भरोसा नहीं, जोखिम है।",
    "सीमाएं 2011 की जनगणना पर खिंचेंगी, जो पंद्रह साल पुरानी है, जबकि 2027 की जनगणना चल रही है। यानी नक़्शा उस आबादी पर बनेगा जो अब नहीं है, और वह 2051 तक चलेगा। जम्मू-कश्मीर और असम में ऐसा हो चुका है।",
@@ -73,6 +66,7 @@
    "अरुंधती रॉय ने 28 नवंबर को कहा था कि परिसीमन लोकतंत्र की कमर तोड़ देगा और यह हमेशा के लिए फ़ासीवाद स्थापित करने की दीर्घकालिक योजना है। देशकाल इस बात से सहमत है। लोकतंत्र की नयी लकीर वही खींच सकता है जिसे उस लकीर के दोनों तरफ़ खड़े लोगों ने चुना हो, न कि वह, जो पहले जनगणना बदले, फिर मतदाता सूची, और फिर नक़्शा।"
   ],
   "en": [
+   "The vote on the delimitation bill is in the Lok Sabha at four this evening. Three bills were introduced yesterday, proceedings were adjourned twice amid protests over the SIR, and sixteen hours were set for debate. Passing needs 360 votes; the government counts 353.",
    "From today the government is introducing the 132nd constitutional amendment and the Delimitation (Second) Bill in the special session. In April the same proposal fell by 230 votes to 298, 54 short of two-thirds. In seven months the government has put the same proposal in a new envelope.",
    "The Lok Sabha will go from 543 to 850, the assemblies from 500 to 650. Every state's seats will rise by 50 per cent, and the share fixed on the 1971 Census will stay frozen until 2051. The 33 per cent reservation for women is tied to delimitation. On the face of it, this is a cure for the southern fear.",
    "But this is not a bargain; it is a question: who will draw the map? The Centre will constitute the delimitation commission, it will include the Chief Election Commissioner, and its orders cannot be challenged in court under Article 329. Giving the power to draw boundaries to a commission accused of mass deletions from voter rolls is not reassurance but risk.",
@@ -81,6 +75,7 @@
    "On 28 November Arundhati Roy said delimitation would break democracy's back and that it is a long-term plan to establish fascism for ever. Deshkaal agrees. A new line of democracy can only be drawn by those chosen by the people standing on both sides of that line, not by a government that changes the census first, then the voter roll, and then the map."
   ],
   "ur": [
+   "آج شام چار بجے لوک سبھا میں حد بندی بل پر ووٹ ہے۔ کل تین بل پیش ہوئے، ایس آئی آر پر ہنگامے کے باعث کارروائی دو بار ملتوی ہوئی اور سولہ گھنٹے کی بحث طے ہوئی۔ پاس ہونے کے لیے 360 ووٹ چاہیے؛ حکومت کے پاس 353 کا حساب ہے۔",
    "آج سے خصوصی اجلاس میں حکومت 132ویں آئینی ترمیم اور حد بندی (دوسرا) بل پیش کر رہی ہے۔ اپریل میں یہی تجویز 298 کے مقابلے 230 ووٹوں سے گری تھی، دو تہائی کے لیے 54 ووٹ کم تھے۔ سات ماہ میں حکومت نے وہی تجویز نئے لفافے میں رکھی ہے۔",
    "لوک سبھا 543 سے 850 ہوگی، اسمبلیاں 500 سے 650۔ ہر ریاست کی نشستیں 50 فیصد بڑھیں گی اور 1971 کی مردم شماری پر منحصر حصہ 2051 تک منجمد رہے گا۔ خواتین کے لیے 33 فیصد تحفظ حد بندی سے بندھا ہے۔ سننے میں یہ جنوبی خوف کا علاج ہے۔",
    "مگر یہ سودا نہیں، سوال ہے: نقشہ کون کھینچے گا؟ حد بندی کمیشن مرکز بنائے گا، اس میں چیف الیکشن کمشنر ہوں گے، اور اس کے احکام کو آئین کے آرٹیکل 329 کے ذریعے عدالت میں چیلنج نہیں کیا جا سکے گا۔ جس کمیشن پر ووٹر فہرستوں سے نام کاٹنے کے الزام ہیں، اسے حدود کھینچنے کا حق دینا بھروسا نہیں، خطرہ ہے۔",
@@ -715,6 +710,73 @@
    "by_ur": "اداریہ",
    "date_en": "28 November 2026",
    "date_ur": "28 نومبر 2026"
+  },
+  {
+   "outlet": "अल जज़ीरा",
+   "outlet_en": "Al Jazeera",
+   "outlet_ur": "الجزیرہ",
+   "country": "क़तर",
+   "country_en": "Qatar",
+   "country_ur": "قطر",
+   "date": "29 नवंबर 2026",
+   "date_en": "29 November 2026",
+   "date_ur": "29 نومبر 2026",
+   "added": "2026-12-01",
+   "by": "प्रियंका शंकर",
+   "by_en": "Priyanka Shankar",
+   "by_ur": "پریانکا شنکر",
+   "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications",
+   "h": {
+    "hi": "850 सीटें, और नक़्शा किसके हाथ?",
+    "en": "850 seats, and whose hand draws the map?",
+    "ur": "850 نشستیں، اور نقشہ کس کے ہاتھ؟"
+   },
+   "gist": {
+    "hi": "अल जज़ीरा का यह समझाने वाला लेख कहता है कि लोकसभा 543 से क़रीब 850 होगी और 2051 तक राज्यों की हिस्सेदारी फ़्रीज़ रहेगी, पर नक़्शा 2011 की जनगणना पर बनेगा। लेख सुप्रीम कोर्ट की वकील करुणा नंदी का यह कहना छापता है कि महिला आरक्षण बिल परिसीमन को अंदर लाने का ट्रोजन हॉर्स है, और अर्थशास्त्री संतोष मेहरोत्रा का यह कि 850 सदस्यों वाले सदन में बहस ख़त्म हो जाएगी।",
+    "en": "Al Jazeera’s explainer says the Lok Sabha will go from 543 to about 850 and state shares will be frozen until 2051, but the map will be drawn on the 2011 census. It quotes Supreme Court advocate Karuna Nundy calling the women’s quota a Trojan horse for delimitation, and economist Santosh Mehrotra warning that debate will die in a House of 850.",
+    "ur": "الجزیرہ کا یہ وضاحتی مضمون کہتا ہے کہ لوک سبھا 543 سے تقریباً 850 ہوگی اور 2051 تک ریاستوں کا حصہ منجمد رہے گا، مگر نقشہ 2011 کی مردم شماری پر بنے گا۔ مضمون سپریم کورٹ کی وکیل کرونا نندی کا یہ قول چھاپتا ہے کہ خواتین کے تحفظ کا بل حد بندی کو اندر لانے کا ٹروجن ہارس ہے، اور ماہر معاشیات سنتوش مہروترا کا یہ کہ 850 ارکان والے ایوان میں بحث ختم ہو جائے گی۔"
+   },
+   "nazar": {
+    "hi": "लेख के दोनों तरफ़ सच हैं: सरकार 2051 का फ़्रीज़ बेच रही है, और आलोचक 2011 का नक़्शा। पाठक के लिए पकड़ने वाली बात यह है कि महिला आरक्षण दरवाज़ा है, और उस दरवाज़े से अंदर जाने वाला पहला आदमी परिसीमन आयोग है।",
+    "en": "Both sides are true: the government is selling the 2051 freeze, the critics the 2011 map. What to hold on to is that the women’s quota is the door, and the first man through it is the delimitation commission.",
+    "ur": "دونوں طرف سچ ہے: حکومت 2051 کی منجمندی بیچ رہی ہے، ناقدین 2011 کا نقشہ۔ پکڑنے کی بات یہ ہے کہ خواتین کا تحفظ دروازہ ہے، اور اس دروازے سے پہلے اندر جانے والا حد بندی کمیشن ہے۔"
+   },
+   "quote": {
+    "hi": "महिला आरक्षण विधेयक परिसीमन को अंदर लाने का ट्रोजन हॉर्स है।",
+    "en": "The Women’s Reservation Bill is a Trojan horse to bring in Delimitation.",
+    "ur": "خواتین کے تحفظ کا بل حد بندی کو اندر لانے کا ٹروجن ہارس ہے۔"
+   }
+  },
+  {
+   "outlet": "दिप्रिंट",
+   "outlet_en": "ThePrint",
+   "outlet_ur": "دی پرنٹ",
+   "country": "भारत",
+   "country_en": "India",
+   "country_ur": "بھارت",
+   "date": "30 नवंबर 2026",
+   "date_en": "30 November 2026",
+   "date_ur": "30 نومبر 2026",
+   "added": "2026-12-01",
+   "by": "दिप्रिंट डेस्क",
+   "by_en": "ThePrint Desk",
+   "by_ur": "دی پرنٹ ڈیسک",
+   "url": "https://theprint.in/india/lok-sabha-rajya-sabha-the-census-freeze-the-3-constitutional-questions-over-delimitation-bill/3111847/",
+   "h": {
+    "hi": "तीन संवैधानिक सवाल, जिनका जवाब बिल में नहीं",
+    "en": "Three constitutional questions the bill does not answer",
+    "ur": "تین آئینی سوال، جن کا جواب بل میں نہیں"
+   },
+   "gist": {
+    "hi": "दिप्रिंट तीन सवाल उठाता है: लोकसभा बढ़ रही है पर राज्यसभा नहीं, जिससे ऊपरी सदन का वज़न घटेगा; सीमाएं 2011 की जनगणना पर खिंचेंगी और 2051 तक ताला लगेगा, जिससे आने वाली संसदें बंध जाएंगी; और आयोग के आदेशों को अदालत से बाहर रखा जा रहा है।",
+    "en": "ThePrint raises three questions: the Lok Sabha grows but the Rajya Sabha does not, so the upper House loses weight; boundaries will use the 2011 census and be locked till 2051, binding future parliaments; and the commission’s orders are being placed beyond the courts.",
+    "ur": "دی پرنٹ تین سوال اٹھاتا ہے: لوک سبھا بڑھ رہی ہے مگر راجیہ سبھا نہیں، جس سے ایوان بالا کا وزن گھٹے گا؛ حدود 2011 کی مردم شماری پر کھنچیں گی اور 2051 تک تالا لگے گا، جس سے آنے والی پارلیمانیں بندھ جائیں گی؛ اور کمیشن کے احکام عدالتوں سے باہر رکھے جا رہے ہیں۔"
+   },
+   "nazar": {
+    "hi": "इन तीन सवालों तक सोलह घंटे की बहस शायद न पहुंचे। चार बजे का वोट इन्हें हल नहीं करेगा, सिर्फ़ टाल देगा।",
+    "en": "The sixteen-hour debate may not reach these three questions. The four o’clock vote will not settle them, only postpone them.",
+    "ur": "سولہ گھنٹے کی بحث شاید ان تین سوالوں تک نہ پہنچے۔ چار بجے کا ووٹ انہیں حل نہیں کرے گا، صرف ٹال دے گا۔"
+   }
   }
  ],
  "related": [
@@ -776,9 +838,9 @@
   "w": 4778,
   "h": 7159,
   "alt": {
-   "hi": "पानी में प्रतिबिंबित सचिवालय की इमारत, जहां केंद्र सरकार के मुख्य दफ़्तर हैं",
-   "en": "The Secretariat building reflected in water, home to key central government offices",
-   "ur": "پانی میں عکس بناتی سیکرٹریٹ عمارت، جہاں مرکزی حکومت کے اہم دفاتر ہیں"
+   "hi": "संसद भवन, नयी दिल्ली, शाम के प्रतिबिंब में",
+   "en": "Parliament House, New Delhi, reflected in water at dusk",
+   "ur": "پارلیمنٹ ہاؤس، نئی دہلی، شام کے عکس میں"
   },
   "label": {
    "hi": "प्रतीकात्मक तस्वीर",
@@ -802,14 +864,29 @@
   "2026-11-28-hemant-bagoriya.json",
   "2026-11-28-irfan.json",
   "2026-11-28-chandra-shekhar-hada.json",
-  "2026-11-28-b.json"
- ],
- "cartoons": [
+  "2026-11-28-b.json",
   "2026-11-30-mansoor-naqvi.json",
   "2026-11-30-chandra-shekhar-hada.json",
   "2026-11-30-chandra-shekhar-hada-b.json",
   "2026-11-30-balraj-kapini.json",
   "2026-11-30-hm.json",
   "2026-11-30-cabukar.json"
+ ],
+ "cartoons": [
+  "2026-12-01",
+  "2026-12-01-satish-acharya-b",
+  "2026-12-01-satish-acharya-c",
+  "2026-12-01-irfan",
+  "2026-12-01-subhani",
+  "2026-12-01-rakesh-ranjan",
+  "2026-12-01-irfan-b",
+  "2026-12-01-sumanta-baruah",
+  "2026-12-01-manjul",
+  "2026-12-01-manjul-b",
+  "2026-12-01-mansoor-naqvi",
+  "2026-12-01-pariplab-chakraborty",
+  "2026-12-01-e-p-unny",
+  "2026-12-01-sajith-kumar",
+  "2026-12-01-kirtish"
  ]
 }

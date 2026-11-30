@@ -99,11 +99,16 @@ module.exports = function (H) {
   function toons() {
     return ((W && W.cartoons) || []).map(k => toonByKey(String(k).replace(/\.json$/, ""))).filter(Boolean);
   }
+  const trToon = (c, lg) => {
+    if (lg === "hi" || !c.key) return c;
+    const f = `data/i18n/${lg}/cartoon-${c.key}.json`;
+    return fs.existsSync(f) ? { ...c, ...JSON.parse(fs.readFileSync(f, "utf8")) } : c;
+  };
   function frame(c, i, lg) {
-    const cfg = artistCfg(c), name = cfg[lg] || cfg.hi;
+    const t = trToon(c, lg), cfg = artistCfg(c), name = cfg[lg] || cfg.hi;
     return `<figure class="pst-f${i === 0 ? " big" : ""}" style="--r:${(((i * 37) % 5) - 2) * 0.4}deg">
-      <a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="${i < 2 ? "eager" : "lazy"}" decoding="async"></a>
-      <figcaption><b>${esc(name)}</b><span>${esc(c.subject || "")}</span></figcaption></figure>`;
+      <a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(t.alt || c.alt)}" loading="${i < 2 ? "eager" : "lazy"}" decoding="async"></a>
+      <figcaption><b>${esc(name)}</b><span>${esc(t.subject || c.subject || "")}</span></figcaption></figure>`;
   }
   function wall(lg = "hi", more = true) {
     if (!W) return "";

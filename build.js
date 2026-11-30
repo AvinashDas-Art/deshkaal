@@ -347,7 +347,13 @@ const CARTOONISTS = {
   "chandra-shekhar-hada": { hi: "हाड़ा का हस्ताक्षर", en: "Hada's Hand", ur: "ہاڑا کا دستخط", artist: "चंद्रशेखर हाड़ा", artist_en: "Chandra Shekhar Hada", artist_ur: "چندر شیکھر ہاڑا" },
   "balraj-kapini": { hi: "कपिनी का कमेंट", en: "Kapini's Comment", ur: "کپنی کا کمنٹ", artist: "बलराज कपिनी", artist_en: "Balraj Kapini", artist_ur: "بلراج کپنی" },
   "hm": { hi: "एच. एम. की लकीर", en: "H.M.'s Line", ur: "ایچ ایم کی لکیر", artist: "एच. एम.", artist_en: "H.M.", artist_ur: "ایچ ایم" },
-  "cabukar": { hi: "काबुकर का कैनवास", en: "Cabukar's Canvas", ur: "کابوکر کا کینوس", artist: "काबुकर", artist_en: "Cabukar", artist_ur: "کابوکر" }
+  "cabukar": { hi: "काबुकर का कैनवास", en: "Cabukar's Canvas", ur: "کابوکر کا کینوس", artist: "काबुकर", artist_en: "Cabukar", artist_ur: "کابوکر" },
+  "sumanta-baruah": { hi: "बरुआ का ब्रश", en: "Baruah's Brush", ur: "بروا کا برش", artist: "सुमंता बरुआ", artist_en: "Sumanta Baruah", artist_ur: "سمنتا بروا" },
+  "manjul": { hi: "मंजुल का तंज़", en: "Manjul's Jest", ur: "منجول کا طنز", artist: "मंजुल", artist_en: "Manjul", artist_ur: "منجول" },
+  "pariplab-chakraborty": { hi: "चक्रवर्ती की क़लम", en: "Chakraborty's Pen", ur: "چکرورتی کا قلم", artist: "परिप्लब चक्रवर्ती", artist_en: "Pariplab Chakraborty", artist_ur: "پریپلب چکرورتی" },
+  "e-p-unny": { hi: "उन्नी का इशारा", en: "Unny's Hint", ur: "اُنّی کا اشارہ", artist: "ई. पी. उन्नी", artist_en: "E. P. Unny", artist_ur: "ای پی اُنّی" },
+  "sajith-kumar": { hi: "सजीत का सवाल", en: "Sajith's Question", ur: "سجیت کا سوال", artist: "सजीत कुमार", artist_en: "Sajith Kumar", artist_ur: "سجیت کمار" },
+  "kirtish": { hi: "कीर्तीश की लकीर", en: "Kirtish's Line", ur: "کیرتیش کی لکیر", artist: "कीर्तीश", artist_en: "Kirtish", artist_ur: "کیرتیش" }
 };
 const TOON = { hi: ["तिरछी नज़र", "का कार्टून", "कार्टून बड़ा देखें"], en: ["Sideways Glance", "'s cartoon", "See it large"], ur: ["ترچھی نظر", " کا کارٹون", "کارٹون بڑا دیکھیں"] };
 const LATEST_DAY = DAYS_HI.map(d => d.date).sort().pop();
