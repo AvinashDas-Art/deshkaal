@@ -1,87 +1,87 @@
 {
  "active": true,
- "until": "2026-12-08",
- "date": "2026-12-01",
+ "until": "2026-12-09",
+ "date": "2026-12-02",
  "h": {
-  "hi": "आज चार बजे की गिनती",
-  "en": "The count at four",
-  "ur": "آج چار بجے کی گنتی"
+  "hi": "363 बनाम 166: लोकसभा ने रास्ता खोला",
+  "en": "363 to 166: the Lok Sabha opens the way",
+  "ur": "363 بمقابلہ 166: لوک سبھا نے راستہ کھولا"
  },
  "dek": {
-  "hi": "आज शाम चार बजे परिसीमन बिल पर वोट है। पास होने के लिए 360 वोट चाहिए, सरकार के पास 353 का हिसाब है और सात वोट कहीं भी जा सकते हैं। यही सात वोट तय करेंगे कि अगले पच्चीस साल नक़्शा कौन खींचेगा।",
-  "en": "The vote on the delimitation bill is at four this evening. 360 votes are needed, the government counts 353, and seven votes can go either way. Those seven will decide who draws the map for the next twenty-five years.",
-  "ur": "آج شام چار بجے حد بندی بل پر ووٹ ہے۔ پاس ہونے کے لیے 360 ووٹ چاہیے، حکومت کے پاس 353 کا حساب ہے اور سات ووٹ کہیں بھی جا سکتے ہیں۔ یہی سات ووٹ طے کریں گے کہ اگلے پچیس سال نقشہ کون کھینچے گا۔"
+  "hi": "लोकसभा ने मंगलवार को परिसीमन से जुड़ा 132वां संविधान संशोधन 363 के मुक़ाबले 166 वोटों से पास कर दिया, दो-तिहाई से दस वोट ज़्यादा। अप्रैल में यही प्रस्ताव 54 वोट से गिरा था। अब बारी राज्यसभा की है, जहां एनडीए के पास अपने दम पर दो-तिहाई बहुमत नहीं है।",
+  "en": "On Tuesday the Lok Sabha passed the 132nd constitutional amendment on delimitation by 363 votes to 166, ten more than two-thirds. In April the same proposal fell 54 votes short. Now it is the Rajya Sabha's turn, where the NDA does not have a two-thirds majority on its own.",
+  "ur": "لوک سبھا نے منگل کو حد بندی سے جڑی 132ویں آئینی ترمیم 363 کے مقابلے 166 ووٹوں سے پاس کر دی، دو تہائی سے دس ووٹ زیادہ۔ اپریل میں یہی تجویز 54 ووٹ سے گری تھی۔ اب باری راجیہ سبھا کی ہے، جہاں این ڈی اے کے پاس اپنے بل پر دو تہائی اکثریت نہیں ہے۔"
  },
  "points": {
   "hi": [
-   "आज चार बजे वोट: 360 चाहिए, 353 का हिसाब",
-   "हर राज्य में 50% सीटें, 2051 तक हिस्सेदारी फ़्रीज़",
-   "आयोग के आदेश अदालत में चुनौती नहीं"
+   "363 हां, 166 ना: दो-तिहाई से दस ज़्यादा",
+   "डीएमके, एनसीपी (शरद पवार) और तृणमूल से टूटे सांसद सरकार के साथ",
+   "अब राज्यसभा, फिर आधे राज्यों की मंज़ूरी"
   ],
   "en": [
-   "Vote at four: 360 needed, 353 counted",
-   "Every state up 50%, shares frozen till 2051",
-   "The commission’s orders cannot be challenged in court"
+   "363 ayes, 166 noes: ten over two-thirds",
+   "DMK, NCP (Sharad Pawar) and Trinamool breakaways back the government",
+   "Next the Rajya Sabha, then half the states"
   ],
   "ur": [
-   "چار بجے ووٹ: 360 چاہیے، 353 کا حساب",
-   "ہر ریاست میں 50% نشستیں، 2051 تک حصہ منجمد",
-   "کمیشن کے احکام عدالت میں چیلنج نہیں"
+   "363 ہاں، 166 نہیں: دو تہائی سے دس زیادہ",
+   "ڈی ایم کے، این سی پی (شرد پوار) اور ترنمول سے ٹوٹے ارکان حکومت کے ساتھ",
+   "اب راجیہ سبھا، پھر آدھی ریاستوں کی منظوری"
   ]
  },
  "stats": [
   {
-   "n": "360",
+   "n": "363",
    "l": {
-    "hi": "पास होने के लिए चाहिए वोट",
-    "en": "Votes needed to pass",
-    "ur": "پاس ہونے کے لیے مطلوب ووٹ"
+    "hi": "पक्ष में वोट",
+    "en": "Votes in favour",
+    "ur": "حق میں ووٹ"
    }
   },
   {
-   "n": "353",
+   "n": "166",
    "l": {
-    "hi": "सरकार के पास का हिसाब",
-    "en": "The government’s count",
-    "ur": "حکومت کا حساب"
+    "hi": "विरोध में वोट",
+    "en": "Votes against",
+    "ur": "مخالفت میں ووٹ"
    }
   },
   {
-   "n": "7",
+   "n": "10",
    "l": {
-    "hi": "फ़ासला, सात वोट",
-    "en": "The gap, seven votes",
-    "ur": "فرق، سات ووٹ"
+    "hi": "दो-तिहाई से ऊपर का फ़ासला",
+    "en": "Margin over two-thirds",
+    "ur": "دو تہائی سے اوپر کا فرق"
    }
   }
  ],
  "body": {
   "hi": [
-   "आज शाम चार बजे लोकसभा में परिसीमन बिल पर वोट है। कल तीन विधेयक पेश हुए, एसआईआर पर हंगामे के बीच कार्यवाही दो बार स्थगित हुई और सोलह घंटे की बहस तय हुई। पास होने के लिए 360 वोट चाहिए; सरकार के पास 353 का हिसाब है।",
-   "कल विशेष सत्र में सरकार 132वां संविधान संशोधन और परिसीमन (दूसरा) विधेयक पेश कर चुकी है। अप्रैल में यही प्रस्ताव 298 के मुक़ाबले 230 वोटों से गिरा था, दो-तिहाई के लिए 54 वोट कम थे। सात महीने में सरकार ने वही प्रस्ताव नये लिफ़ाफ़े में रखा है।",
-   "लोकसभा 543 से 850 होगी, विधानसभाएं 500 से 650। हर राज्य की सीटें 50 फ़ीसदी बढ़ेंगी और 1971 की जनगणना पर टिकी हिस्सेदारी 2051 तक फ़्रीज़ रहेगी। महिलाओं के लिए 33 फ़ीसदी आरक्षण परिसीमन से बंधा है। सुनने में यह दक्षिण के डर का इलाज है।",
-   "पर यह सौदा नहीं, सवाल है: नक़्शा कौन खींचेगा? परिसीमन आयोग केंद्र बनाएगा, उसमें मुख्य चुनाव आयुक्त होंगे, और उसके आदेशों को संविधान के अनुच्छेद 329 के ज़रिए अदालत में चुनौती नहीं दी जा सकेगी। जिस आयोग पर मतदाता सूचियों से नाम काटने के आरोप हैं, उसे सीमाएं खींचने का हक़ देना भरोसा नहीं, जोखिम है।",
-   "सीमाएं 2011 की जनगणना पर खिंचेंगी, जो पंद्रह साल पुरानी है, जबकि 2027 की जनगणना चल रही है। यानी नक़्शा उस आबादी पर बनेगा जो अब नहीं है, और वह 2051 तक चलेगा। जम्मू-कश्मीर और असम में ऐसा हो चुका है।",
-   "देशकाल इसे सिर्फ़ सीटों का फेरबदल नहीं मानता। यह पूरे चुनावी ढांचे को एक बार, एक पीढ़ी के लिए, एक ही हाथ से तय कर देने की कोशिश है। जिस दिन संसद अपनी सीमाएं किसी के भरोसे पर छोड़ देती है, उस दिन लोकतंत्र की रक्षा की ज़िम्मेदारी सिर्फ़ अदालतों और सड़क पर बच जाती है। यही फ़ासिज़्म का दरवाज़ा है: क़ानूनी, शांत और एक-एक क़दम में खुलता हुआ।",
-   "अरुंधती रॉय ने 28 नवंबर को कहा था कि परिसीमन लोकतंत्र की कमर तोड़ देगा और यह हमेशा के लिए फ़ासीवाद स्थापित करने की दीर्घकालिक योजना है। देशकाल इस बात से सहमत है। लोकतंत्र की नयी लकीर वही खींच सकता है जिसे उस लकीर के दोनों तरफ़ खड़े लोगों ने चुना हो, न कि वह, जो पहले जनगणना बदले, फिर मतदाता सूची, और फिर नक़्शा।"
+   "लोकसभा ने 1 दिसंबर की शाम परिसीमन से जुड़ा संविधान (132वां संशोधन) विधेयक 363 के मुक़ाबले 166 वोटों से पास कर दिया। सदन में 530 सदस्य मौजूद थे और एक सदस्य ने किसी तरफ़ वोट नहीं दिया। दो-तिहाई के लिए 353 वोट चाहिए थे; सरकार को दस वोट ज़्यादा मिले। परिसीमन (दूसरा) विधेयक और केंद्रशासित प्रदेशों से जुड़ा विधेयक ध्वनिमत से पास हुए।",
+   "अप्रैल में यही प्रस्ताव 298 के मुक़ाबले 230 वोटों से गिरा था। इस बार फ़र्क़ विपक्ष के बंटने से आया। डीएमके के 22 सांसद, शरद पवार की एनसीपी के 8 सांसद, तृणमूल से अलग हुए 20 सांसदों का गुट और वाईएसआरसीपी के 4 सांसद सरकार के पक्ष में माने जा रहे हैं। तृणमूल सांसद महुआ मोइत्रा ने कहा कि उनकी पार्टी के कीर्ति आज़ाद ने बिल के पक्ष में वोट दिया।",
+   "दस सांसद ग़ैरहाज़िर रहे। कांग्रेस सांसद प्रशांत पडोले हादसे में घायल होकर नागपुर से नहीं पहुंच सके; राहुल गांधी ने आरोप लगाया कि सरकार ने उनका रास्ता रोका, अमित शाह ने इससे इनकार किया। सपा ने कहा कि उसके एक सांसद को ग़ाज़ियाबाद में रोका गया, पुलिस ने इनकार किया। एनसीपी (शरद पवार) के विधायक रोहित पवार ने आरोप लगाया कि उनकी पार्टी के तीन सांसदों को 90 से 130 करोड़ रुपये तक की पेशकश हुई; भाजपा ने आरोपों को ख़ारिज किया।",
+   "विधेयक के मुताबिक़ लोकसभा की अधिकतम संख्या 850 और विधानसभाओं की 650 होगी। हर राज्य की सीटें 50 फ़ीसदी बढ़ेंगी और राज्यों की हिस्सेदारी 2051 तक फ़्रीज़ रहेगी। सीमाएं 2011 की जनगणना पर खिंचेंगी। महिलाओं के लिए 33 फ़ीसदी आरक्षण 2029 के चुनाव से लागू करने की बात है।",
+   "परिसीमन आयोग की अध्यक्षता सुप्रीम कोर्ट के मौजूदा या पूर्व न्यायाधीश करेंगे; मुख्य चुनाव आयुक्त या उनके नामित और संबंधित राज्य के चुनाव आयुक्त इसके सदस्य होंगे। हर राज्य से पांच सांसद और पांच विधायक सहयोगी सदस्य होंगे, पर उन्हें वोट का हक़ नहीं होगा। आयोग ही अनुसूचित जाति और जनजाति की आरक्षित सीटें तय करेगा और महिलाओं की सीटें बारी-बारी से बदलेगा।",
+   "प्रधानमंत्री मोदी ने इसे भारत के लिए बड़ा दिन कहा। अमित शाह ने कहा कि सरकार आयोग के काम में दख़ल नहीं देगी। कांग्रेस के जयराम रमेश ने इसे पार्टियां तोड़कर, पैसे के लालच और धमकी से गढ़ा गया दो-तिहाई बहुमत कहा, और राहुल गांधी ने इसे भारतीय लोकतंत्र की मौत बताया। डीएमके प्रमुख एमके स्टालिन ने कहा कि तमिलनाडु जीत गया है।",
+   "अब विधेयक राज्यसभा में है, जहां बुधवार को इस पर विचार तय है और एनडीए के पास अपने दम पर दो-तिहाई बहुमत नहीं है। वहां से पास होने के बाद संविधान संशोधन को कम से कम आधे राज्यों की विधानसभाओं की मंज़ूरी और फिर राष्ट्रपति की सहमति चाहिए।"
   ],
   "en": [
-   "The vote on the delimitation bill is in the Lok Sabha at four this evening. Three bills were introduced yesterday, proceedings were adjourned twice amid protests over the SIR, and sixteen hours were set for debate. Passing needs 360 votes; the government counts 353.",
-   "From today the government is introducing the 132nd constitutional amendment and the Delimitation (Second) Bill in the special session. In April the same proposal fell by 230 votes to 298, 54 short of two-thirds. In seven months the government has put the same proposal in a new envelope.",
-   "The Lok Sabha will go from 543 to 850, the assemblies from 500 to 650. Every state's seats will rise by 50 per cent, and the share fixed on the 1971 Census will stay frozen until 2051. The 33 per cent reservation for women is tied to delimitation. On the face of it, this is a cure for the southern fear.",
-   "But this is not a bargain; it is a question: who will draw the map? The Centre will constitute the delimitation commission, it will include the Chief Election Commissioner, and its orders cannot be challenged in court under Article 329. Giving the power to draw boundaries to a commission accused of mass deletions from voter rolls is not reassurance but risk.",
-   "Boundaries will be drawn on the 2011 Census, fifteen years old, even as the 2027 Census is under way. The map will be based on a population that no longer exists, and it will last until 2051. This has already happened in Jammu and Kashmir and Assam.",
-   "Deshkaal does not see this as a mere reshuffle of seats. It is an attempt to settle the entire electoral architecture once, for a generation, by one hand. The day Parliament leaves its boundaries to someone's trust, the duty of protecting democracy will survive only in the courts and on the street. That is the door to fascism: legal, quiet, and opening one step at a time.",
-   "On 28 November Arundhati Roy said delimitation would break democracy's back and that it is a long-term plan to establish fascism for ever. Deshkaal agrees. A new line of democracy can only be drawn by those chosen by the people standing on both sides of that line, not by a government that changes the census first, then the voter roll, and then the map."
+   "On the evening of 1 December the Lok Sabha passed the Constitution (132nd Amendment) Bill on delimitation by 363 votes to 166. 530 members were present and one did not vote either way. Two-thirds needed 353 votes; the government got ten more. The Delimitation (Second) Bill and the bill on Union Territories passed by voice vote.",
+   "In April the same proposal fell by 230 votes to 298. This time the difference came from a divided opposition. The DMK's 22 MPs, the 8 MPs of Sharad Pawar's NCP, a group of 20 MPs who broke away from Trinamool and the YSRCP's 4 MPs are believed to have voted for the government. Trinamool MP Mahua Moitra said her party's Kirti Azad voted for the bill.",
+   "Ten MPs were absent. Congress MP Prashant Padole, injured in an accident, could not get from Nagpur; Rahul Gandhi alleged that the government blocked his way, which Amit Shah denied. The SP said one of its MPs was held in Ghaziabad; the police denied it. NCP (Sharad Pawar) MLA Rohit Pawar alleged that three of his party's MPs were offered 90 to 130 crore rupees; the BJP rejected the allegations.",
+   "Under the bill the Lok Sabha's maximum strength will be 850 and assemblies' 650. Every state's seats will rise by 50 per cent and the states' shares will stay frozen until 2051. Boundaries will be drawn on the 2011 Census. The 33 per cent reservation for women is to apply from the 2029 election.",
+   "The Delimitation Commission will be chaired by a sitting or former Supreme Court judge; the Chief Election Commissioner or a nominee and the state's election commissioner will be members. Five MPs and five MLAs from each state will be associate members, without voting rights. The commission will also fix seats reserved for Scheduled Castes and Scheduled Tribes and rotate women's seats.",
+   "Prime Minister Modi called it a big day for India. Amit Shah said the government will not interfere in the commission's work. Congress's Jairam Ramesh called it a two-thirds majority manufactured by splitting parties, financial inducements and threats, and Rahul Gandhi called it the death of Indian democracy. DMK chief MK Stalin said Tamil Nadu has won.",
+   "The bill now goes to the Rajya Sabha, where it is listed for Wednesday and where the NDA does not have a two-thirds majority on its own. After that, the constitutional amendment needs ratification by at least half the state legislatures and then the President's assent."
   ],
   "ur": [
-   "آج شام چار بجے لوک سبھا میں حد بندی بل پر ووٹ ہے۔ کل تین بل پیش ہوئے، ایس آئی آر پر ہنگامے کے باعث کارروائی دو بار ملتوی ہوئی اور سولہ گھنٹے کی بحث طے ہوئی۔ پاس ہونے کے لیے 360 ووٹ چاہیے؛ حکومت کے پاس 353 کا حساب ہے۔",
-   "آج سے خصوصی اجلاس میں حکومت 132ویں آئینی ترمیم اور حد بندی (دوسرا) بل پیش کر رہی ہے۔ اپریل میں یہی تجویز 298 کے مقابلے 230 ووٹوں سے گری تھی، دو تہائی کے لیے 54 ووٹ کم تھے۔ سات ماہ میں حکومت نے وہی تجویز نئے لفافے میں رکھی ہے۔",
-   "لوک سبھا 543 سے 850 ہوگی، اسمبلیاں 500 سے 650۔ ہر ریاست کی نشستیں 50 فیصد بڑھیں گی اور 1971 کی مردم شماری پر منحصر حصہ 2051 تک منجمد رہے گا۔ خواتین کے لیے 33 فیصد تحفظ حد بندی سے بندھا ہے۔ سننے میں یہ جنوبی خوف کا علاج ہے۔",
-   "مگر یہ سودا نہیں، سوال ہے: نقشہ کون کھینچے گا؟ حد بندی کمیشن مرکز بنائے گا، اس میں چیف الیکشن کمشنر ہوں گے، اور اس کے احکام کو آئین کے آرٹیکل 329 کے ذریعے عدالت میں چیلنج نہیں کیا جا سکے گا۔ جس کمیشن پر ووٹر فہرستوں سے نام کاٹنے کے الزام ہیں، اسے حدود کھینچنے کا حق دینا بھروسا نہیں، خطرہ ہے۔",
-   "حدود 2011 کی مردم شماری پر کھینچی جائیں گی، جو پندرہ سال پرانی ہے، جبکہ 2027 کی مردم شماری چل رہی ہے۔ یعنی نقشہ اس آبادی پر بنے گا جو اب نہیں ہے، اور وہ 2051 تک چلے گا۔ جموں و کشمیر اور آسام میں ایسا ہو چکا ہے۔",
-   "دیش کال اسے صرف نشستوں کی ادلا بدلی نہیں مانتا۔ یہ پورے انتخابی ڈھانچے کو ایک بار، ایک نسل کے لیے، ایک ہی ہاتھ سے طے کر دینے کی کوشش ہے۔ جس دن پارلیمنٹ اپنی حدود کسی کے بھروسے پر چھوڑ دے گی، اس دن جمہوریت کی حفاظت کی ذمہ داری صرف عدالتوں اور سڑک پر بچ جائے گی۔ یہی فاشزم کا دروازہ ہے: قانونی، خاموش اور ایک ایک قدم میں کھلتا ہوا۔",
-   "28 نومبر کو اروندھتی رائے نے کہا تھا کہ حد بندی جمہوریت کی کمر توڑ دے گی اور یہ ہمیشہ کے لیے فاشزم قائم کرنے کا طویل مدتی منصوبہ ہے۔ دیش کال اس بات سے متفق ہے۔ جمہوریت کی نئی لکیر وہی کھینچ سکتا ہے جسے اس لکیر کے دونوں طرف کھڑے لوگوں نے چنا ہو، نہ کہ وہ، جو پہلے مردم شماری بدلے، پھر ووٹر فہرست، اور پھر نقشہ۔"
+   "لوک سبھا نے یکم دسمبر کی شام حد بندی سے جڑا آئین (132ویں ترمیم) بل 363 کے مقابلے 166 ووٹوں سے پاس کر دیا۔ ایوان میں 530 ارکان موجود تھے اور ایک رکن نے کسی طرف ووٹ نہیں دیا۔ دو تہائی کے لیے 353 ووٹ چاہیے تھے؛ حکومت کو دس ووٹ زیادہ ملے۔ حد بندی (دوسرا) بل اور مرکز کے زیر انتظام علاقوں سے جڑا بل صوتی ووٹ سے پاس ہوئے۔",
+   "اپریل میں یہی تجویز 298 کے مقابلے 230 ووٹوں سے گری تھی۔ اس بار فرق اپوزیشن کے بٹنے سے آیا۔ ڈی ایم کے کے 22 ارکان، شرد پوار کی این سی پی کے 8 ارکان، ترنمول سے الگ ہوئے 20 ارکان کا گروپ اور وائی ایس آر سی پی کے 4 ارکان حکومت کے حق میں مانے جا رہے ہیں۔ ترنمول رکن مہوا موئترا نے کہا کہ ان کی پارٹی کے کیرتی آزاد نے بل کے حق میں ووٹ دیا۔",
+   "دس ارکان غیر حاضر رہے۔ کانگریس رکن پرشانت پڈولے حادثے میں زخمی ہو کر ناگپور سے نہیں پہنچ سکے؛ راہل گاندھی نے الزام لگایا کہ حکومت نے ان کا راستہ روکا، امت شاہ نے اس سے انکار کیا۔ ایس پی نے کہا کہ اس کے ایک رکن کو غازی آباد میں روکا گیا، پولیس نے انکار کیا۔ این سی پی (شرد پوار) کے رکن اسمبلی روہت پوار نے الزام لگایا کہ ان کی پارٹی کے تین ارکان کو 90 سے 130 کروڑ روپے تک کی پیشکش ہوئی؛ بی جے پی نے الزامات مسترد کیے۔",
+   "بل کے مطابق لوک سبھا کی زیادہ سے زیادہ تعداد 850 اور اسمبلیوں کی 650 ہوگی۔ ہر ریاست کی نشستیں 50 فیصد بڑھیں گی اور ریاستوں کا حصہ 2051 تک منجمد رہے گا۔ حدود 2011 کی مردم شماری پر کھینچی جائیں گی۔ خواتین کے لیے 33 فیصد تحفظ 2029 کے انتخاب سے نافذ کرنے کی بات ہے۔",
+   "حد بندی کمیشن کی صدارت سپریم کورٹ کے موجودہ یا سابق جج کریں گے؛ چیف الیکشن کمشنر یا ان کے نامزد اور متعلقہ ریاست کے الیکشن کمشنر اس کے رکن ہوں گے۔ ہر ریاست سے پانچ ارکان پارلیمنٹ اور پانچ ارکان اسمبلی معاون رکن ہوں گے، مگر انہیں ووٹ کا حق نہیں ہوگا۔ کمیشن ہی درج فہرست ذاتوں اور قبائل کی مخصوص نشستیں طے کرے گا اور خواتین کی نشستیں باری باری بدلے گا۔",
+   "وزیر اعظم مودی نے اسے بھارت کے لیے بڑا دن کہا۔ امت شاہ نے کہا کہ حکومت کمیشن کے کام میں مداخلت نہیں کرے گی۔ کانگریس کے جے رام رمیش نے اسے پارٹیاں توڑ کر، پیسے کے لالچ اور دھمکی سے گھڑی گئی دو تہائی اکثریت کہا، اور راہل گاندھی نے اسے بھارتی جمہوریت کی موت بتایا۔ ڈی ایم کے سربراہ ایم کے اسٹالن نے کہا کہ تمل ناڈو جیت گیا ہے۔",
+   "اب بل راجیہ سبھا میں ہے، جہاں بدھ کو اس پر غور طے ہے اور این ڈی اے کے پاس اپنے بل پر دو تہائی اکثریت نہیں ہے۔ وہاں سے پاس ہونے کے بعد آئینی ترمیم کو کم از کم آدھی ریاستوں کی اسمبلیوں کی منظوری اور پھر صدر کی منظوری چاہیے۔"
   ]
  },
  "questions": {
@@ -108,6 +108,135 @@
   ]
  },
  "editorials": [
+  {
+   "outlet": "एसोसिएटेड प्रेस (KSAT के ज़रिए)",
+   "country": "अमेरिका",
+   "date": "1 दिसंबर 2026",
+   "added": "2026-12-02",
+   "by": "शेख़ सालिक़",
+   "url": "https://www.ksat.com/news/world/2026/12/01/indias-lower-house-passes-landmark-legislation-to-expand-parliament/",
+   "h": {
+    "hi": "बड़ी जीत, दाग़ के आरोप",
+    "en": "A big win, and charges of taint",
+    "ur": "بڑی جیت، داغ کے الزام"
+   },
+   "gist": {
+    "hi": "एपी की रिपोर्ट बताती है कि लोकसभा ने 363 के मुक़ाबले 166 वोटों से संसद को कम से कम आधा बड़ा करने और महिलाओं के लिए एक-तिहाई सीटें आरक्षित करने का रास्ता खोल दिया, जबकि अप्रैल में यही कोशिश नाकाम हुई थी। सरकार ने हर राज्य के लिए बराबर 50 फ़ीसदी बढ़ोतरी की गारंटी जोड़ी और अप्रैल में विरोध करने वाले कुछ दल इस बार साथ आ गये। कांग्रेस के जयराम रमेश ने इसे पार्टियां तोड़कर, पैसे के लालच और धमकी से गढ़ा गया बहुमत कहा, जबकि अमित शाह ने कहा कि सरकार सीमाएं खींचने में दख़ल नहीं देगी। रिपोर्ट याद दिलाती है कि यह सब अगले साल उत्तर प्रदेश के चुनाव और मतदाता सूची से क़रीब 13 करोड़ नाम कटने पर चल रहे विरोध के बीच हो रहा है।",
+    "en": "AP reports that the Lok Sabha voted 363 to 166 to enlarge Parliament by at least half and reserve a third of seats for women, after the same attempt failed in April. The government added a guarantee of a uniform 50 per cent rise for every state, and some parties that opposed the bill in April came on board this time. Congress's Jairam Ramesh called it a majority manufactured by splitting parties, financial inducements and threats, while Amit Shah said the government would not interfere in the redrawing. The report notes that all this comes ahead of next year's Uttar Pradesh election and amid protests over the deletion of about 130 million names from voter lists.",
+    "ur": "اے پی کی رپورٹ بتاتی ہے کہ لوک سبھا نے 363 کے مقابلے 166 ووٹوں سے پارلیمنٹ کو کم از کم آدھا بڑا کرنے اور خواتین کے لیے ایک تہائی نشستیں مخصوص کرنے کا راستہ کھول دیا، جبکہ اپریل میں یہی کوشش ناکام ہوئی تھی۔ حکومت نے ہر ریاست کے لیے یکساں 50 فیصد اضافے کی ضمانت جوڑی اور اپریل میں مخالفت کرنے والی کچھ جماعتیں اس بار ساتھ آ گئیں۔ کانگریس کے جے رام رمیش نے اسے پارٹیاں توڑ کر، پیسے کے لالچ اور دھمکی سے گھڑی گئی اکثریت کہا، جبکہ امت شاہ نے کہا کہ حکومت حد بندی میں مداخلت نہیں کرے گی۔ رپورٹ یاد دلاتی ہے کہ یہ سب اگلے سال اتر پردیش کے انتخاب اور ووٹر فہرستوں سے تقریباً 13 کروڑ نام کٹنے پر جاری احتجاج کے بیچ ہو رہا ہے۔"
+   },
+   "nazar": {
+    "hi": "गिनती पूरी हो गयी, पर यह सवाल खुला है कि अप्रैल में विरोध करने वाले दल सात महीने में किस भरोसे पर बदले। जिस देश में करोड़ों नाम सूची से कटने पर लोग सड़क पर हैं, वहां नक़्शा खींचने वाले हाथ पर भरोसा वादे से नहीं, पारदर्शिता से बनेगा।",
+    "en": "The count is done, but the question remains on what assurance the parties that opposed the bill in April changed their minds in seven months. In a country where people are on the streets over millions of names cut from the rolls, trust in the hand that draws the map will come from transparency, not promises.",
+    "ur": "گنتی پوری ہو گئی، مگر یہ سوال کھلا ہے کہ اپریل میں مخالفت کرنے والی جماعتیں سات مہینے میں کس بھروسے پر بدلیں۔ جس ملک میں کروڑوں نام فہرست سے کٹنے پر لوگ سڑک پر ہیں، وہاں نقشہ کھینچنے والے ہاتھ پر بھروسا وعدے سے نہیں، شفافیت سے بنے گا۔"
+   },
+   "country_en": "United States",
+   "country_ur": "امریکہ",
+   "outlet_en": "Associated Press (via KSAT)",
+   "outlet_ur": "ایسوسی ایٹڈ پریس (KSAT کے ذریعے)",
+   "by_en": "Sheikh Saaliq",
+   "by_ur": "شیخ صالق",
+   "date_en": "1 December 2026",
+   "date_ur": "یکم دسمبر 2026"
+  },
+  {
+   "outlet": "टीआरटी वर्ल्ड",
+   "country": "तुर्की",
+   "date": "1 दिसंबर 2026",
+   "added": "2026-12-02",
+   "by": "टीआरटी वर्ल्ड और एजेंसियां",
+   "url": "https://www.trtworld.com/article/2541418ba90c",
+   "h": {
+    "hi": "नया नक़्शा, पुराना शक",
+    "en": "A new map, an old suspicion",
+    "ur": "نیا نقشہ، پرانا شک"
+   },
+   "gist": {
+    "hi": "टीआरटी वर्ल्ड का यह व्याख्यात्मक लेख बताता है कि परिसीमन आम तौर पर हर क्षेत्र में आबादी बराबर रखने की रूटीन क़वायद है, पर इस बार यह संसद को 543 से क़रीब 816 और उत्तर प्रदेश विधानसभा को 403 से 605 सीटों तक ले जाएगा। सीटों का बंटवारा अब तक 1971 की जनगणना पर टिका है और नया हिसाब 2011 के आंकड़ों पर होगा, क्योंकि ताज़ा जनगणना अभी चल रही है। आलोचकों का डर है कि इससे कुछ अल्पसंख्यक समुदायों का राजनीतिक असर घटेगा और भाजपा की ओर झुकाव वाले शहरी इलाक़ों का वज़न बढ़ेगा। लेख यह भी दर्ज करता है कि पिछले आयोगों को यह काम पूरा करने में तीन से छह साल लगे।",
+    "en": "TRT World's explainer notes that delimitation is usually a routine exercise to keep constituencies roughly equal in population, but this time it would take Parliament from 543 to about 816 seats and the Uttar Pradesh assembly from 403 to 605. Seat allocation still rests on the 1971 Census, and the new count will use 2011 figures because the latest census is still under way. Critics fear the exercise will weaken the political influence of some minority communities and add weight to urban areas that lean towards the BJP. The piece also records that past commissions took three to six years to finish the job.",
+    "ur": "ٹی آر ٹی ورلڈ کا یہ وضاحتی مضمون بتاتا ہے کہ حد بندی عام طور پر ہر حلقے میں آبادی برابر رکھنے کی معمول کی مشق ہے، مگر اس بار یہ پارلیمنٹ کو 543 سے تقریباً 816 اور اتر پردیش اسمبلی کو 403 سے 605 نشستوں تک لے جائے گی۔ نشستوں کی تقسیم اب تک 1971 کی مردم شماری پر ٹکی ہے اور نیا حساب 2011 کے اعداد پر ہوگا، کیونکہ تازہ مردم شماری ابھی جاری ہے۔ ناقدین کو خدشہ ہے کہ اس سے کچھ اقلیتی برادریوں کا سیاسی اثر گھٹے گا اور بی جے پی کی طرف جھکاؤ رکھنے والے شہری علاقوں کا وزن بڑھے گا۔ مضمون یہ بھی درج کرتا ہے کہ پچھلے کمیشنوں کو یہ کام مکمل کرنے میں تین سے چھ سال لگے۔"
+   },
+   "nazar": {
+    "hi": "लेख का सबसे अहम इशारा यह है कि असर सिर्फ़ सीटों की गिनती से नहीं, इससे तय होगा कि रेखाएं कहां खिंचती हैं और किसकी बस्ती बंटती है। अल्पसंख्यक समुदायों के डर का जवाब आयोग के साफ़ और सार्वजनिक पैमानों से ही मिल सकता है।",
+    "en": "The piece's most important pointer is that the effect will be decided not just by the seat count but by where the lines fall and whose neighbourhood is split. The fear of minority communities can be answered only by clear and public criteria from the commission.",
+    "ur": "مضمون کا سب سے اہم اشارہ یہ ہے کہ اثر صرف نشستوں کی گنتی سے نہیں، اس سے طے ہوگا کہ لکیریں کہاں کھنچتی ہیں اور کس کی بستی بٹتی ہے۔ اقلیتی برادریوں کے خدشے کا جواب کمیشن کے صاف اور عوامی پیمانوں سے ہی مل سکتا ہے۔"
+   },
+   "country_en": "Türkiye",
+   "country_ur": "ترکی",
+   "outlet_en": "TRT World",
+   "outlet_ur": "ٹی آر ٹی ورلڈ",
+   "by_en": "TRT World and agencies",
+   "by_ur": "ٹی آر ٹی ورلڈ اور ایجنسیاں",
+   "date_en": "1 December 2026",
+   "date_ur": "یکم دسمبر 2026"
+  },
+  {
+   "outlet": "डॉन (रॉयटर्स)",
+   "country": "पाकिस्तान",
+   "date": "1 दिसंबर 2026",
+   "added": "2026-12-02",
+   "by": "रॉयटर्स",
+   "url": "https://www.dawn.com/news/2048348/indian-parliaments-lower-house-approves-bill-to-expand-legislatures",
+   "h": {
+    "hi": "मोदी की जीत, विपक्ष का आरोप",
+    "en": "Modi's win, the opposition's charge",
+    "ur": "مودی کی جیت، اپوزیشن کا الزام"
+   },
+   "gist": {
+    "hi": "रॉयटर्स की यह ख़बर, जिसे पाकिस्तान के अख़बार डॉन ने छापा, लोकसभा में 363 बनाम 166 के वोट को प्रधानमंत्री मोदी की बड़ी राजनीतिक जीत बताती है, ख़ासकर इसलिए कि अप्रैल में दो-तिहाई न मिलने से उन्हें दुर्लभ हार झेलनी पड़ी थी। ख़बर याद दिलाती है कि राज्यसभा की मंज़ूरी के बिना न सीटें 50 फ़ीसदी बढ़ सकती हैं, न सीमाएं दोबारा खिंच सकती हैं। राहुल गांधी के नेतृत्व में कांग्रेस का आरोप है कि महिला आरक्षण को बहाना बनाकर सरकार अपने फ़ायदे की सीमाएं खींचना चाहती है, जबकि अमित शाह कहते हैं कि सरकार परिसीमन पर असर नहीं डाल सकती।",
+    "en": "This Reuters report, carried by Pakistan's Dawn, calls the 363-166 vote in the Lok Sabha a significant political victory for Prime Minister Modi, especially after the rare defeat he suffered in April for want of a two-thirds majority. It reminds readers that without the upper house's approval neither can seats rise by 50 per cent nor can boundaries be redrawn. Congress, led by Rahul Gandhi, says the government is using women's reservation as an excuse to redraw boundaries to its advantage, while Amit Shah says the government cannot influence delimitation.",
+    "ur": "رائٹرز کی یہ خبر، جسے پاکستان کے اخبار ڈان نے چھاپا، لوک سبھا میں 363 بمقابلہ 166 کے ووٹ کو وزیر اعظم مودی کی بڑی سیاسی جیت بتاتی ہے، خاص طور پر اس لیے کہ اپریل میں دو تہائی نہ ملنے سے انہیں نادر شکست جھیلنی پڑی تھی۔ خبر یاد دلاتی ہے کہ راجیہ سبھا کی منظوری کے بغیر نہ نشستیں 50 فیصد بڑھ سکتی ہیں، نہ حدود دوبارہ کھنچ سکتی ہیں۔ راہل گاندھی کی قیادت میں کانگریس کا الزام ہے کہ خواتین کے تحفظ کو بہانہ بنا کر حکومت اپنے فائدے کی حدود کھینچنا چاہتی ہے، جبکہ امت شاہ کہتے ہیں کہ حکومت حد بندی پر اثر نہیں ڈال سکتی۔"
+   },
+   "nazar": {
+    "hi": "ख़बर जीत को मोदी के नाम लिखती है, पर उसकी असली शर्त अभी बाक़ी है: राज्यसभा। महिलाओं के लिए एक-तिहाई सीटें एक असली मांग है; उसे परिसीमन से बांधने पर उठा सवाल अब ऊपरी सदन में जाएगा।",
+    "en": "The report writes the win in Modi's name, but its real condition is still pending: the Rajya Sabha. A third of seats for women is a real demand; the question raised by tying it to delimitation now goes to the upper house.",
+    "ur": "خبر جیت کو مودی کے نام لکھتی ہے، مگر اس کی اصل شرط ابھی باقی ہے: راجیہ سبھا۔ خواتین کے لیے ایک تہائی نشستیں ایک حقیقی مطالبہ ہے؛ اسے حد بندی سے باندھنے پر اٹھا سوال اب ایوان بالا میں جائے گا۔"
+   },
+   "country_en": "Pakistan",
+   "country_ur": "پاکستان",
+   "outlet_en": "Dawn (Reuters)",
+   "outlet_ur": "ڈان (رائٹرز)",
+   "by_en": "Reuters",
+   "by_ur": "رائٹرز",
+   "date_en": "1 December 2026",
+   "date_ur": "یکم دسمبر 2026"
+  },
+  {
+   "outlet": "द हंस इंडिया",
+   "country": "भारत",
+   "date": "2 दिसंबर 2026",
+   "added": "2026-12-02",
+   "by": "संपादकीय",
+   "url": "https://www.thehansindia.com/editors-desk/historic-feat-as-lok-sabha-passes-delimitation-bill-1147609",
+   "h": {
+    "hi": "बहुमत मिला, साख नहीं",
+    "en": "The numbers won, the norms lost",
+    "ur": "اکثریت ملی، ساکھ نہیں"
+   },
+   "gist": {
+    "hi": "हैदराबाद के अख़बार द हंस इंडिया का संपादकीय, जिसका शीर्षक बिल पास होने को ऐतिहासिक उपलब्धि कहता है, भीतर ज़्यादा कड़वी तस्वीर खींचता है। उसके मुताबिक़ दो दिन की बहस धमकियों, दल-बदल और लालच के आरोपों में डूबी रही और संसदीय राजनीति गिनती, प्रलोभन और मौक़ापरस्ती तक सिमट गयी। अख़बार कांग्रेस को भी नहीं बख़्शता, जिसने तमिलनाडु में टीवीके सरकार में शामिल होकर डीएमके का साथ खो दिया। निष्कर्ष यह है कि भाजपा सिर्फ़ संख्या के बल पर लोकतांत्रिक जीत का दावा नहीं कर सकती, क्योंकि लोकतंत्र बहस की गुणवत्ता और संस्थाओं के सम्मान से भी चलता है।",
+    "en": "The editorial in Hyderabad's The Hans India, whose headline calls the bill's passage a historic feat, paints a far more bitter picture inside. In its view the two-day debate drowned in allegations of threats, defections and inducements, and parliamentary politics shrank to arithmetic, inducement and opportunism. The paper does not spare the Congress either, which lost the DMK's support by joining the TVK government in Tamil Nadu. Its conclusion is that the BJP cannot claim a democratic victory merely on numbers, because democracy also runs on the quality of debate and respect for institutions.",
+    "ur": "حیدرآباد کے اخبار دی ہنس انڈیا کا اداریہ، جس کی سرخی بل پاس ہونے کو تاریخی کارنامہ کہتی ہے، اندر کہیں زیادہ تلخ تصویر کھینچتا ہے۔ اس کے مطابق دو دن کی بحث دھمکیوں، وفاداری بدلنے اور لالچ کے الزامات میں ڈوبی رہی اور پارلیمانی سیاست گنتی، ترغیب اور موقع پرستی تک سمٹ گئی۔ اخبار کانگریس کو بھی نہیں بخشتا، جس نے تمل ناڈو میں ٹی وی کے حکومت میں شامل ہو کر ڈی ایم کے کا ساتھ کھو دیا۔ نتیجہ یہ ہے کہ بی جے پی صرف تعداد کے بل پر جمہوری جیت کا دعویٰ نہیں کر سکتی، کیونکہ جمہوریت بحث کے معیار اور اداروں کے احترام سے بھی چلتی ہے۔"
+   },
+   "nazar": {
+    "hi": "जो अख़बार इसे ऐतिहासिक कहता है, वही मानता है कि यह लोकतंत्र का अच्छा विज्ञापन नहीं: यही इस जीत की असली क़ीमत है। संविधान बदलने वाला बहुमत जितना बड़ा हो, उस पर उठे शक का जवाब उतना ही साफ़ होना चाहिए।",
+    "en": "The same paper that calls it historic admits it is no good advertisement for democracy: that is the real price of this win. The larger the majority that changes the Constitution, the clearer the answer to the doubts raised about it must be.",
+    "ur": "جو اخبار اسے تاریخی کہتا ہے، وہی مانتا ہے کہ یہ جمہوریت کا اچھا اشتہار نہیں: یہی اس جیت کی اصل قیمت ہے۔ آئین بدلنے والی اکثریت جتنی بڑی ہو، اس پر اٹھے شک کا جواب اتنا ہی صاف ہونا چاہیے۔"
+   },
+   "quote": {
+    "hi": "कुल मिलाकर यह पूरा प्रसंग लोकतंत्र का अच्छा विज्ञापन नहीं है।",
+    "en": "Overall, the episode is not a good advertisement for democracy.",
+    "ur": "مجموعی طور پر یہ پورا واقعہ جمہوریت کا اچھا اشتہار نہیں ہے۔"
+   },
+   "country_en": "India",
+   "country_ur": "بھارت",
+   "outlet_en": "The Hans India",
+   "outlet_ur": "دی ہنس انڈیا",
+   "by_en": "Editorial",
+   "by_ur": "اداریہ",
+   "date_en": "2 December 2026",
+   "date_ur": "2 دسمبر 2026"
+  },
   {
    "outlet": "द हिंदू",
    "country": "भारत",
