@@ -104,20 +104,40 @@ module.exports = function (H) {
     const f = `data/i18n/${lg}/cartoon-${c.key}.json`;
     return fs.existsSync(f) ? { ...c, ...JSON.parse(fs.readFileSync(f, "utf8")) } : c;
   };
-  function frame(c, i, lg) {
-    const t = trToon(c, lg), cfg = artistCfg(c), name = cfg[lg] || cfg.hi;
-    return `<figure class="pst-f${i === 0 ? " big" : ""}" style="--r:${(((i * 37) % 5) - 2) * 0.4}deg">
-      <a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(t.alt || c.alt)}" loading="${i < 2 ? "eager" : "lazy"}" decoding="async"></a>
-      <figcaption><b>${esc(name)}</b><span>${esc(t.subject || c.subject || "")}</span></figcaption></figure>`;
+  /* कोलाज-दीवार (3 दिसंबर 2026): तिरछे, एक-दूसरे पर चढ़े काग़ज़-फ़्रेम; हर फ़्रेम पर कार्टूनिस्ट का नाम */
+  const ROT = [-2.2, 1.7, -1.1, 2.3, -0.7, 1.4, -1.9, 0.9, -1.4, 2.0, -0.6, 1.2, -2.0, 1.6, -1.0];
+  const PAPER = ["#F2EFE4", "#F7E9C9", "#E8EEF0", "#F6DDD2", "#EFEBDD"];
+  function frame(c, i, lg, kind) {
+    const t = trToon(c, lg), cfg = artistCfg(c), name = (c.artist_slug && c["artist_" + lg]) || cfg["artist_" + lg] || cfg.artist || cfg.hi;
+    const nm = lg === "hi" ? (c.artist || cfg.artist) : (t.artist || name);
+    const r = ROT[i % ROT.length], x = ((i * 53) % 9) - 4, y = ((i * 29) % 7) - 3;
+    return `<figure class="pst-f${kind ? " " + kind : ""}${i % 2 ? " pin" : ""}" style="--r:${r}deg;--x:${x}px;--y:${y}px;--p:${PAPER[i % PAPER.length]};--z:${(i * 7) % 5}">
+      <a class="pst-a" href="${cartoonURL(c)}" aria-label="${esc(nm)}"><span class="pst-tape a" aria-hidden="true"></span><span class="pst-tape b" aria-hidden="true"></span><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(t.alt || c.alt)}" loading="${i < 3 ? "eager" : "lazy"}" decoding="async"></a>
+      <figcaption><b>${esc(nm)}</b><span>${esc(t.subject || c.subject || "")}</span></figcaption></figure>`;
   }
-  function wall(lg = "hi", more = true) {
+  function wall(lg = "hi", more = true, arch = false) {
     if (!W) return "";
     const t = T[lg], tw = toons();
     if (!tw.length) return "";
+    const nArt = new Set(tw.map(c => c.artist_slug || c.artist)).size;
+    const kick = lg === "en" ? `CARTOONS · ${tw.length} DRAWINGS, ${nArt} CARTOONISTS` : lg === "ur" ? `کارٹون · ${tw.length} کارٹون، ${nArt} کارٹونسٹ` : `कार्टून · ${tw.length} कार्टून, ${nArt} कार्टूनिस्ट`;
+    const top = tw.slice(0, 3), rest = tw.slice(3);
     return `<section class="pst" id="toons"><div class="pst-in">
-      <div class="pst-head"><p class="pst-k">${lg === "en" ? "CARTOONS" : lg === "ur" ? "کارٹون" : "कार्टून"} · ${tw.length}</p><h3>${esc(t.toons)}</h3><p>${esc(t.toonsSub)}</p>${more ? `<a href="${url(lg)}#toons">${esc(t.toonAll)} <i aria-hidden="true">→</i></a>` : ""}</div>
-      <div class="pst-wall">${tw.map((c, i) => frame(c, i, lg)).join("")}${more ? `<a class="pst-more" href="${url(lg)}#toons"><b>${esc(t.toonAll)}</b><span>${esc(t.toonN(tw.length))}</span><i aria-hidden="true">→</i></a>` : ""}</div>
+      <div class="pst-head"><p class="pst-k">${kick}</p><h3>${esc(t.toons)}</h3><p>${esc(t.toonsSub)}</p>${more ? `<a href="${url(lg)}#toons">${esc(t.toonAll)} <i aria-hidden="true">→</i></a>` : ""}</div>
+      <div class="pst-board">
+        <div class="pst-top">${frame(top[0], 0, lg, "pst-L")}<div class="pst-side">${top.slice(1).map((c, j) => frame(c, j + 1, lg, "side")).join("")}</div></div>
+        <div class="pst-cols">${rest.map((c, j) => frame(c, j + 3, lg)).join("")}</div>
+      </div>
+      ${arch ? archive(lg) : ""}
     </div></section>`;
+  }
+  /* पिछले अंकों के कार्टून: दीवार से उतरकर यहां संग्रह में (मालिक का निर्देश, 3 दिसंबर 2026) */
+  function archive(lg) {
+    const off = ((W && W.cartoons_off) || []).map(k => toonByKey(String(k).replace(/\.json$/, ""))).filter(Boolean);
+    if (!off.length) return "";
+    const days = [...new Set(off.map(c => c.date))].sort().reverse();
+    const A = lg === "en" ? ["From the earlier walls", "Cartoons on this bill from earlier issues, day by day. They have come down from the wall, and they stay here."] : lg === "ur" ? ["پچھلی دیواروں سے", "اس بل پر پچھلے شماروں کے کارٹون، دن بہ دن۔ دیوار سے اتر گئے، مگر یہیں محفوظ ہیں۔"] : ["पिछली दीवारों से", "इस बिल पर पिछले अंकों में छपे कार्टून, दिन के हिसाब से। दीवार से उतर गये, पर यहीं सहेजे हैं।"];
+    return `<div class="pst-arch"><div class="pst-arch-h"><h3>${esc(A[0])}</h3><p>${esc(A[1])}</p></div>${days.map(d => `<div class="pst-arch-d"><h4>${esc(fmtDate(d, lg))}</h4><div class="pst-arch-g">${off.filter(c => c.date === d).map(c => { const t = trToon(c, lg), cfg = artistCfg(c), nm = lg === "hi" ? (c.artist || cfg.artist) : (t.artist || c["artist_" + lg] || cfg["artist_" + lg] || c.artist); return `<a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(t.alt || c.alt)}" loading="lazy" decoding="async"><span>${esc(nm)}</span></a>`; }).join("")}</div></div>`).join("")}</div>`;
   }
 
   const card = (e, lg) => `<article class="psp-e">
@@ -159,7 +179,7 @@ module.exports = function (H) {
   ${W.voice ? `<section class="psp-voice"><div class="psp-v-l"><p class="psp-k">${lg === "en" ? "THE VOICE" : lg === "ur" ? "آواز" : "आवाज़"}</p><b>${esc(L(W.voice.name, lg))}</b><span>${esc(L(W.voice.role, lg))}</span><p class="psp-v-when">${esc(L(W.voice.when, lg))}</p></div><div class="psp-v-r"><blockquote>“${esc((W.voice.quote[lg] || W.voice.quote.hi)[0])}”</blockquote>${(W.voice.quote[lg] || W.voice.quote.hi).slice(1).map(q => `<p>${esc(q)}</p>`).join("")}<p class="psp-v-src"><a href="${esc(W.voice.url)}" target="_blank" rel="noopener nofollow">${esc(L(W.voice.source, lg))} ↗</a></p></div></section>` : ""}
   ${qs.length ? `<aside class="psp-qs"><p class="psp-k">${esc(t.q)}</p><ol>${qs.map(q => `<li>${esc(q)}</li>`).join("")}</ol></aside>` : ""}
   ${(days || back) ? `<section class="psp-press" id="press"><div class="psp-sh"><h2>${esc(t.press)}</h2><p>${esc(t.pressSub)}</p></div>${days}${back}</section>` : ""}
-  ${wall(lg, false)}
+  ${wall(lg, false, true)}
   ${(W.related || []).length ? `<nav class="psp-more"><p class="psp-k">${esc(t.more)}</p>${W.related.map(([id, h], i) => `<a href="${P(lg)}/hamsafar/${esc(id)}/"><span>${String(i + 1).padStart(2, "0")}</span><b>${esc(typeof h === "string" ? h : (h[lg] || h.hi || id))}</b></a>`).join("")}</nav>` : ""}
   <p class="psp-back"><a href="${P(lg)}/">${esc(t.back)}</a></p>
 </article>`,
