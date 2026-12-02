@@ -20,7 +20,7 @@ const CATS = ["देश","दुनिया","समाज","अर्थ","�
    नाम न हो, उसका पता /shreni/undefined/ बन जाता था और Google उसे 404 गिनता था
    (25 अक्टूबर 2026 की Search Console शिकायत)। */
 const SLUG = {"देश":"desh","दुनिया":"duniya","समाज":"samaj","अर्थ":"arth","पर्यावरण":"paryavaran","स्त्री":"stri","संस्कृति":"sanskriti","साहित्य":"sahitya","राजनीति":"rajniti","लोकतंत्र":"loktantra"};
-/* श्रेणी का पन्ना सिर्फ़ तब, जब उसका साफ़ पता हो — वरना लिंक घर पर ले जाए, टूटा पता न बने */
+/* श्रेणी का पन्ना सिर्फ़ तब, जब उसका साफ़ पता हो, वरना लिंक घर पर ले जाए, टूटा पता न बने */
 const catSlug = c => SLUG[c] || null;
 const catURL = c => catSlug(c) ? `${PRE}/shreni/${SLUG[c]}/` : `${PRE}/`;
 
@@ -83,7 +83,7 @@ const HAS = Object.fromEntries(LANGS.map(l => [l, new Set(daysFor(l).flatMap(d =
 let days = DAYS_HI, all = days.flatMap(d => d.items), today = days[0];
 
 /* जिन श्रेणियों के पन्ने बनेंगे: आठ नेविगेशन वालियां + अंकों में आने वाली बाक़ी सब
-   (जैसे राजनीति, लोकतंत्र) — जिनका SLUG तय है। जिसका नहीं, उसकी चेतावनी छपेगी। */
+   (जैसे राजनीति, लोकतंत्र), जिनका SLUG तय है। जिसका नहीं, उसकी चेतावनी छपेगी। */
 const DATA_CATS = [...new Set(DAYS_HI.flatMap(d => d.items.map(a => a.cat)))];
 const SITE_CATS = [...new Set([...CATS, ...DATA_CATS])].filter(c => SLUG[c]);
 const NO_SLUG_CATS = DATA_CATS.filter(c => !SLUG[c]);
@@ -353,7 +353,14 @@ const CARTOONISTS = {
   "pariplab-chakraborty": { hi: "चक्रवर्ती की क़लम", en: "Chakraborty's Pen", ur: "چکرورتی کا قلم", artist: "परिप्लब चक्रवर्ती", artist_en: "Pariplab Chakraborty", artist_ur: "پریپلب چکرورتی" },
   "e-p-unny": { hi: "उन्नी का इशारा", en: "Unny's Hint", ur: "اُنّی کا اشارہ", artist: "ई. पी. उन्नी", artist_en: "E. P. Unny", artist_ur: "ای پی اُنّی" },
   "sajith-kumar": { hi: "सजीत का सवाल", en: "Sajith's Question", ur: "سجیت کا سوال", artist: "सजीत कुमार", artist_en: "Sajith Kumar", artist_ur: "سجیت کمار" },
-  "kirtish": { hi: "कीर्तीश की लकीर", en: "Kirtish's Line", ur: "کیرتیش کی لکیر", artist: "कीर्तीश", artist_en: "Kirtish", artist_ur: "کیرتیش" }
+  "kirtish": { hi: "कीर्तीश की लकीर", en: "Kirtish's Line", ur: "کیرتیش کی لکیر", artist: "कीर्तीश", artist_en: "Kirtish", artist_ur: "کیرتیش" },
+  "mika-aziz": { hi: "मीका की मुहर", en: "Mika's Stamp", ur: "میکا کی مہر", artist: "मीका अज़ीज़", artist_en: "Mika Aziz", artist_ur: "میکا عزیز" },
+  "emmar-balachandran": { hi: "बालचंद्रन की बात", en: "Balachandran's Word", ur: "بالاچندرن کی بات", artist: "एम्मार बालचंद्रन", artist_en: "Emmar Balachandran", artist_ur: "ایمار بالاچندرن" },
+  "prasannan-anickad": { hi: "अनिक्काड की झलक", en: "Anickad's Glimpse", ur: "انیکاڈ کی جھلک", artist: "प्रसन्नन अनिक्काड", artist_en: "Prasannan Anickad", artist_ur: "پرسنن انیکاڈ" },
+  "santosh-gaikwad": { hi: "गायकवाड़ की गुगली", en: "Gaikwad's Googly", ur: "گایکواڑ کی گوگلی", artist: "संतोष गायकवाड़", artist_en: "Santosh Gaikwad", artist_ur: "سنتوش گایکواڑ" },
+  "sunil-raj": { hi: "सुनील की सुई", en: "Sunil's Needle", ur: "سنیل کی سوئی", artist: "सुनील राज", artist_en: "Sunil Raj", artist_ur: "سنیل راج" },
+  "vr-ragesh": { hi: "रागेश का राग", en: "Ragesh's Raag", ur: "راگیش کا راگ", artist: "वी. आर. रागेश", artist_en: "V. R. Ragesh", artist_ur: "وی آر راگیش" },
+  "tanmay-tyagi": { hi: "त्यागी की लकीर", en: "Tyagi's Line", ur: "تیاگی کی لکیر", artist: "तन्मय त्यागी", artist_en: "Tanmaya Tyagi", artist_ur: "تنمے تیاگی" }
 };
 const TOON = { hi: ["तिरछी नज़र", "का कार्टून", "कार्टून बड़ा देखें"], en: ["Sideways Glance", "'s cartoon", "See it large"], ur: ["ترچھی نظر", " کا کارٹون", "کارٹون بڑا دیکھیں"] };
 const LATEST_DAY = DAYS_HI.map(d => d.date).sort().pop();
@@ -396,7 +403,25 @@ function cartoonPage(c0) {
   return layout({ title: `${cfg[LG]}: ${K.of(c.artist)}, ${dayLabel(c.date)}`, desc: c.alt, url, body, image: c.img, published: c.date, alt: languageURLs(url.replace(PRE, ""), available), noindex: !available.includes(LG) });
 }
 
-function artistPage(slug) { const cfg = CARTOONISTS[slug], list = PUB_TOONS.filter(c => artistSlug(c) === slug).sort((a, b) => b.date.localeCompare(a.date)), cards = list.map(c0 => { const c = toonL(c0); return `<a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"><span>${dayLabel(c.date)}</span></a>`; }).join(""); return layout({ title: cfg[LG], desc: `${cfg[LG]} · ${cfg.artist || cfg.artist_en}`, url: artistURL(slug), body: `<section class="toon-page artist-page"><a class="back" href="${PRE}/">${T.back}</a><p class="kicker" style="margin-top:22px">${LG === "en" ? "CARTOONIST" : LG === "ur" ? "کارٹونسٹ" : "कार्टूनिस्ट"}</p><h1>${esc(cfg[LG])}</h1><p class="artist-intro">${esc(cfg.artist || cfg.artist_en)}</p><div class="toon-grid">${cards}</div></section>`, alt: { hi: `/cartoon/${slug}/`, en: `/en/cartoon/${slug}/`, ur: `/ur/cartoon/${slug}/` } }); }
+/* कार्टूनिस्ट का विशेष पन्ना: data/cartoonists/<slug>.json हो तो परिचय, तस्वीर और नया ले-आउट (तन्मय त्यागी से शुरू) */
+const cxProfile = slug => { const f = path.join("data/cartoonists", slug + ".json"); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null; };
+function artistProfilePage(slug, P) {
+  const cfg = CARTOONISTS[slug], X = P[LG] || P.hi, list = PUB_TOONS.filter(c => artistSlug(c) === slug).sort((a, b) => b.date.localeCompare(a.date)).map(toonL), latest = list[0], rest = list.slice(1);
+  const grid = rest.length ? `<h3 class="cx-h3">${esc(X.arch_h)}</h3><div class="toon-grid">${rest.map(c => `<a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"><span>${dayLabel(c.date)}</span></a>`).join("")}</div>` : "";
+  const feat = latest ? `<section class="cx-latest"><div class="cx-latest-head"><p class="kicker">${esc(X.latest_k)}</p><h2>${esc(X.latest_h)}</h2></div>
+    <figure class="toon-board big"><a class="toon-frame" href="${cartoonURL(latest)}"><span class="toon-tape l"></span><span class="toon-tape r"></span><img src="${latest.img}" width="${latest.w}" height="${latest.h}" alt="${esc(latest.alt)}"></a><figcaption><span class="toon-sig">${esc(latest.artist)}</span><span>${dayLabel(latest.date)}</span></figcaption></figure></section>` : "";
+  const body = `<section class="toon-page artist-page cx"><a class="back" href="${PRE}/">${T.back}</a>
+    <div class="cx-hero"><figure class="cx-portrait"><span class="cx-sun" aria-hidden="true"></span><span class="toon-tape l" aria-hidden="true"></span><span class="toon-tape r" aria-hidden="true"></span><img src="${P.photo}" width="${P.w}" height="${P.h}" alt="${esc(X.alt)}"><figcaption class="toon-sig">${esc(cfg.artist_en)}</figcaption><span class="cx-stamp"><b>${esc(P.year)}</b><small>${esc(X.stamp)}</small></span></figure>
+      <div class="cx-id"><p class="kicker">${esc(X.kicker)}</p><h1 class="cx-name"><span>${esc(X.name[0])}</span> <em>${esc(X.name[1])}</em></h1><svg class="cx-squiggle" viewBox="0 0 320 16" aria-hidden="true"><path d="M3 9 C 40 1, 60 15, 100 8 S 160 1, 200 9 S 270 15, 317 5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><p class="cx-tag">${esc(X.tag)}</p><p class="cx-lede">${esc(X.lede)}</p>${X.paras.map(p => `<p class="cx-p">${esc(p)}</p>`).join("")}</div></div>
+    <section class="cx-pubs"><p class="kicker">${esc(X.pubs_k)}</p><h2>${esc(X.pubs_h)}</h2><ul>${X.pubs.map(n => `<li>${esc(n)}</li>`).join("")}</ul></section>
+    <section class="cx-line"><div class="cx-line-n" aria-hidden="true"><b>${esc(X.line_n)}</b><span>${esc(X.line_cap)}</span></div><div class="cx-line-t"><p class="kicker">${esc(X.line_k)}</p><h2>${esc(X.line_h)}</h2><p>${esc(X.line)}</p><p class="cx-line-who"><b>${esc(X.line_who)}</b><span>${esc(X.line_role)}</span></p></div></section>
+    ${feat}
+    <aside class="cx-reg"><div><h3>${esc(X.reg_h)}</h3><p>${esc(X.reg_p)}</p>${X.mail ? `<p class="cx-mail"><a href="mailto:${esc(X.mail)}">${esc(X.mail)}</a></p>` : ""}</div></aside>
+    ${grid}</section>`;
+  const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: cfg.artist_en, alternateName: cfg.artist, jobTitle: "Editorial cartoonist and illustrator", image: SITE + P.photo, url: SITE + artistURL(slug), worksFor: { "@type": "Organization", name: "Deshkaal", url: SITE } }).replace(/</g, "\\u003c")}</script>`;
+  return layout({ title: cfg[LG], desc: X.seo, url: artistURL(slug), image: P.photo, extraHead: ld, body, alt: { hi: `/cartoon/${slug}/`, en: `/en/cartoon/${slug}/`, ur: `/ur/cartoon/${slug}/` } });
+}
+function artistPage(slug) { const PRF = cxProfile(slug); if (PRF) return artistProfilePage(slug, PRF); const cfg = CARTOONISTS[slug], list = PUB_TOONS.filter(c => artistSlug(c) === slug).sort((a, b) => b.date.localeCompare(a.date)), cards = list.map(c0 => { const c = toonL(c0); return `<a href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"><span>${dayLabel(c.date)}</span></a>`; }).join(""); return layout({ title: cfg[LG], desc: `${cfg[LG]} · ${cfg.artist || cfg.artist_en}`, url: artistURL(slug), body: `<section class="toon-page artist-page"><a class="back" href="${PRE}/">${T.back}</a><p class="kicker" style="margin-top:22px">${LG === "en" ? "CARTOONIST" : LG === "ur" ? "کارٹونسٹ" : "कार्टूनिस्ट"}</p><h1>${esc(cfg[LG])}</h1><p class="artist-intro">${esc(cfg.artist || cfg.artist_en)}</p><div class="toon-grid">${cards}</div></section>`, alt: { hi: `/cartoon/${slug}/`, en: `/en/cartoon/${slug}/`, ur: `/ur/cartoon/${slug}/` } }); }
 
 /* परिसीमन विशेष: एक फ़ाइल (data/parisiman.json) से विशेष आमुख और पूरा पन्ना */
 const PS = require("./src/parisiman.js")({ layout: (...a) => layout(...a), esc, dayLabel, SITE,
@@ -645,7 +670,7 @@ function homePage() {
   const kRow = a => `<article><a href="${href(a)}"><p class="kicker">${cn(a.cat)} · ${esc(a.pub)}</p><h4>${esc(a.h)}</h4><p class="dek">${esc(a.dek)}</p></a><p class="src">${esc(a.by)} · ${esc(a.date)} · ${saveBtn(a)}</p></article>`;
   const NT = fs.existsSync("data/notice.json") ? JSON.parse(fs.readFileSync("data/notice.json", "utf8")) : null;
   const notice = NT && NT.date === IST_TODAY && NT[LG] ? `<aside class="notice" data-date="${NT.date}"><span class="nt-k">${LG === "en" ? "A note" : LG === "ur" ? "ایک گزارش" : "एक गुज़ारिश"}</span><p>${esc(NT[LG])}</p></aside>` : "";
-  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${PS.front(LG)}${PS.toonWall(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
+  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${NI.ribbon(LG)}${PS.front(LG)}${PS.toonWall(LG)}${NI.band(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
   ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${humDekhengeBlock()}${VJ.promo(LG)}
   ${VOICES(LG, today, PRE)}${M ? liveTeaser() + morchaBand(M) + "</section>" : liveTeaser()}
   ${rajaji.length ? `<section class="rajaji">${head("rajaji")}${rajaji[0].photo ? `<article class="rj-lead"><a href="${href(rajaji[0])}">${art(rajaji[0])}<div class="in"><p class="kicker">${esc(rajaji[0].pub)} · ${esc(rajaji[0].date)}</p><h3>${esc(rajaji[0].h)}</h3><p class="dek">${esc(rajaji[0].dek)}</p></div></a></article>` : ""}<div class="clist">${(rajaji[0].photo ? rajaji.slice(1) : rajaji).map(kRow).join("")}</div></section>` : ""}
@@ -678,7 +703,7 @@ function catPage(c) {
   const u = l => `${l === "hi" ? "" : "/" + l}/shreni/${SLUG[c]}/`;
   return layout({ title: cn(c), desc: T.catDesc(cn(c)), url: u(LG), body, catOn: c, alt: { hi: u("hi"), en: u("en"), ur: u("ur") } });
 }
-/* कड़ी वहीं जाए जहां पन्ना है — बिना पते वाली श्रेणी पर /shreni/undefined/ न बने */
+/* कड़ी वहीं जाए जहां पन्ना है, बिना पते वाली श्रेणी पर /shreni/undefined/ न बने */
 const catKicker = c => catSlug(c) ? `<a href="${catURL(c)}">${cn(c)}</a>` : cn(c);
 const shareBlock = a => { const u = encodeURIComponent(SITE + href(a)), t = encodeURIComponent(a.h);
   return `<div class="share" data-url="${SITE}${href(a)}" data-title="${esc(a.h)}"><span class="share-l">${T.share}</span>
@@ -790,6 +815,7 @@ const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), esc, d
 /* विशेष भी अंक के साथ ही छपता है, कार्टूनों की तरह: रात में अगली तारीख़ की फ़ाइल
    जुड़ जाए तो भी वह अंतिम अंक के बनने तक साइट पर नहीं आती (मालिक का निर्देश, 18 नवंबर 2026)। */
 const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
+const NI = require("./src/newissue.js")({ esc, IST_TODAY });
 const VJ = require("./src/vijnipti.js")({ layout: (...a) => layout(...a), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY, supportEnd });
 const VOICES = require("./src/voices.js")({ esc, href });
 const PG = {
@@ -915,7 +941,7 @@ function akhbarPage(day, issueNo, allDays) {
 <nav class="np-past" aria-label="पिछले अख़बार"><h3>पिछले अख़बार</h3>${past}</nav>
 <script>
 (function(){var r=document.documentElement,S={g:function(k){try{return localStorage.getItem(k)}catch(e){return null}},s:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-var M=[["auto","अपने आप"],["day","दिन"],["sepia","सीपिया"],["night","रात"]],Z=[.8,.88,.94,1,1.08,1.16,1.25,1.35];
+var M=[["auto","अपने आप"],["day","दिन"],["sepia","सीपिया"],["night","रात"]],Z=[.8.88.94,1,1.08,1.16,1.25,1.35];
 var m=S.g("dk-mode")||"auto",z=+(S.g("dk-zoom")||3);if(!(z>=0&&z<Z.length))z=3;
 function am(){var t=m==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"night":"day"):m;r.dataset.np=t;document.getElementById("np-m").textContent="रंग: "+M.filter(function(x){return x[0]===m})[0][1]}
 function az(){var w=document.querySelector(".np-wrap");w.style.zoom=Z[z]===1?"":Z[z];document.getElementById("np-b").disabled=z===Z.length-1;document.getElementById("np-s").disabled=z===0}
@@ -964,7 +990,7 @@ for (const l of ["en", "ur"]) {
   const P = l + "/";
   out(P + "niti/index.html", policyPage()); out(P + "nijta/index.html", privacyPage()); out(P + "judiye/index.html", joinPage()); out(P + "bhejiye/index.html", HS.invitePage(LG));
   PUB_TOONS.forEach(c => out(`${cartoonURL(c).slice(1)}/index.html`, cartoonPage(c)));
-  /* कार्टूनिस्ट के पन्ने हर भाषा में — होमपेज की "पूरा पन्ना" कड़ी /en/cartoon/<slug>/ पर जाती है,
+  /* कार्टूनिस्ट के पन्ने हर भाषा में, होमपेज की "पूरा पन्ना" कड़ी /en/cartoon/<slug>/ पर जाती है,
      और वह पन्ना सिर्फ़ हिंदी में बन रहा था, इसलिए अंग्रेज़ी-उर्दू में 404 मिलता था। */
   LIVE_ARTISTS.forEach(slug => out(`${P}cartoon/${slug}/index.html`, artistPage(slug)));
   if (LIVE_ARCHIVE) {

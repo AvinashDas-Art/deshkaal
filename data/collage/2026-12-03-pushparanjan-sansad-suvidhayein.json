@@ -1,0 +1,17 @@
+{
+ "out": "public/media/hamsafar/2026-12-03-pushparanjan-sansad-suvidhayein-1.jpg",
+ "size": [1200, 840],
+ "seed": 311,
+ "bg": [26, 46, 104],
+ "dark": [12, 18, 40],
+ "halftone": [40, 56, 90],
+ "motif": "city",
+ "manual": true,
+ "strips": [
+  {"t": "दो हज़ार से ज़्यादा सदस्य", "x": 58, "y": 54, "r": -4, "style": "ink", "px": 40, "front": true},
+  {"t": "नए सांसद, नया ख़र्च", "x": 60, "y": 250, "r": 3, "style": "paper", "px": 44, "front": true},
+  {"t": "दिल्ली में ज़मीन की तलाश", "x": 690, "y": 96, "r": -5, "style": "paper", "px": 34, "front": true},
+  {"t": "एक इमारत में एक सौ अस्सी सांसद", "x": 110, "y": 690, "r": 2, "style": "red", "px": 33, "front": true}
+ ],
+ "stamp": {"t": "कितना ख़र्च?", "x": 780, "y": 610, "r": -8, "px": 64}
+}

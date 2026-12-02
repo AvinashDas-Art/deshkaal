@@ -1,0 +1,161 @@
+{
+ "active": true,
+ "date": "2026-12-03",
+ "day": "03",
+ "month": {
+  "hi": "दिसंबर",
+  "en": "December",
+  "ur": "دسمبر"
+ },
+ "ribbon": {
+  "hi": "नया अंक · नया देशकाल",
+  "en": "New issue · a new Deshkaal",
+  "ur": "نیا شمارہ · نیا دیشکال"
+ },
+ "ribbonGo": {
+  "hi": "इस अंक में क्या नया है",
+  "en": "What is new today",
+  "ur": "اس شمارے میں کیا نیا ہے"
+ },
+ "kicker": {
+  "hi": "तीन दिसंबर का अंक",
+  "en": "The issue of 3 December",
+  "ur": "تین دسمبر کا شمارہ"
+ },
+ "h": {
+  "hi": "आज देशकाल में सब कुछ नया है",
+  "en": "Everything in Deshkaal is new today",
+  "ur": "آج دیشکال میں سب کچھ نیا ہے"
+ },
+ "sub": {
+  "hi": "नये कार्टूनिस्ट, नयी दीवार, नये हमसफ़र। परिसीमन की बहस के बीच हमने पूरा अंक नये सिरे से सजाया है। पिछले अंकों का सारा काम आर्काइव में महफ़ूज़ है।",
+  "en": "A new cartoonist, a new wall, new fellow travellers. In the middle of the delimitation debate we have laid out the whole issue afresh. Everything from earlier issues is safe in the archive.",
+  "ur": "نیا کارٹونسٹ، نئی دیوار، نئے ہم سفر۔ حد بندی کی بحث کے بیچ ہم نے پورا شمارہ نئے سرے سے سجایا ہے۔ پچھلے شماروں کا سارا کام آرکائیو میں محفوظ ہے۔"
+ },
+ "foot": {
+  "hi": "पुराने अंक: ऊपर 'आर्काइव' में",
+  "en": "Earlier issues: see 'Archive' above",
+  "ur": "پرانے شمارے: اوپر 'آرکائیو' میں"
+ },
+ "tiles": [
+  {
+   "href": "/parisiman/",
+   "i18n": true,
+   "k": {
+    "hi": "परिसीमन विशेष",
+    "en": "Delimitation special",
+    "ur": "حد بندی خصوصی"
+   },
+   "h": {
+    "hi": "पंद्रह कार्टून, एक दीवार",
+    "en": "Fifteen cartoons, one wall",
+    "ur": "پندرہ کارٹون، ایک دیوار"
+   },
+   "p": {
+    "hi": "परिसीमन पर देश भर की कूचियां, हर फ़्रेम पर कार्टूनिस्ट का नाम।",
+    "en": "Brushes from across the country on delimitation, each frame with its cartoonist's name.",
+    "ur": "حد بندی پر ملک بھر کے برش، ہر فریم پر کارٹونسٹ کا نام۔"
+   }
+  },
+  {
+   "href": "/cartoon/tanmay-tyagi/",
+   "i18n": true,
+   "img": "/media/cartoonist/tanmay-tyagi.jpg",
+   "k": {
+    "hi": "नये कार्टूनिस्ट",
+    "en": "A new cartoonist",
+    "ur": "نئے کارٹونسٹ"
+   },
+   "h": {
+    "hi": "तन्मय त्यागी अब देशकाल में",
+    "en": "Tanmaya Tyagi joins Deshkaal",
+    "ur": "تنمے تیاگی اب دیشکال میں"
+   },
+   "p": {
+    "hi": "1989 में देश के सबसे युवा कार्टूनिस्ट कहलाये तन्मय की लकीरें, उनके अपने पन्ने पर।",
+    "en": "Recognised as India's youngest cartoonist in 1989, his lines now have a page of their own.",
+    "ur": "1989 میں ملک کے سب سے کم عمر کارٹونسٹ کہلائے تنمے کی لکیریں اب اپنے صفحے پر۔"
+   }
+  },
+  {
+   "href": "/vishesh/devdutt-ram-kabhi-ghode-par-nahin/",
+   "i18n": true,
+   "img": "/media/vishesh/devdutt-ram-kabhi-ghode-par-nahin.jpg",
+   "k": {
+    "hi": "विशेष हमसफ़र",
+    "en": "Special Hamsafar",
+    "ur": "خصوصی ہم سفر"
+   },
+   "h": {
+    "hi": "राम कभी घोड़े पर सवार नहीं हुए",
+    "en": "Ram never rode horses",
+    "ur": "رام کبھی گھوڑے پر سوار نہیں ہوئے"
+   },
+   "p": {
+    "hi": "देवदत्त पटनायक का पूरा लेख: जो घोड़ा बाहर से आया, वह मिथक में सदा से कैसे बैठ गया?",
+    "en": "Devdutt Pattanaik's full essay: how did a horse that came from outside become ever-present in myth?",
+    "ur": "دیودت پٹنائک کا پورا مضمون: جو گھوڑا باہر سے آیا، وہ دیومالا میں ہمیشہ سے کیسے بیٹھ گیا؟"
+   }
+  },
+  {
+   "href": "/hamsafar/2026-12-03-srinivas-parisiman-niyat/",
+   "i18n": true,
+   "img": "/media/hamsafar/2026-12-03-srinivas-parisiman-niyat-1.jpg",
+   "w": 1200,
+   "h": {
+    "hi": "सवाल संवैधानिकता का नहीं, नीयत का है",
+    "en": "The question is not legality but intent",
+    "ur": "سوال آئینی ہونے کا نہیں، نیت کا ہے"
+   },
+   "k": {
+    "hi": "हमसफ़र · श्रीनिवास",
+    "en": "Hamsafar · Srinivas",
+    "ur": "ہم سفر · سری نواس"
+   },
+   "p": {
+    "hi": "परिसीमन पर एक वरिष्ठ पत्रकार की खरी टिप्पणी।",
+    "en": "A senior journalist's straight talk on delimitation.",
+    "ur": "حد بندی پر ایک سینئر صحافی کی کھری بات۔"
+   }
+  },
+  {
+   "href": "/hamsafar/2026-12-03-pushparanjan-sansad-suvidhayein/",
+   "i18n": true,
+   "img": "/media/hamsafar/2026-12-03-pushparanjan-sansad-suvidhayein-1.jpg",
+   "k": {
+    "hi": "हमसफ़र · पुष्परंजन",
+    "en": "Hamsafar · Pushparanjan",
+    "ur": "ہم سفر · پشپ رنجن"
+   },
+   "h": {
+    "hi": "सांसद बढ़ेंगे, सुविधाओं का हिसाब कहां है?",
+    "en": "More MPs, but where is the account of their perks?",
+    "ur": "ارکان بڑھیں گے، سہولتوں کا حساب کہاں ہے؟"
+   },
+   "p": {
+    "hi": "चीन और ब्रिटेन की संसदों के आईने में।",
+    "en": "Seen in the mirror of the Chinese and British parliaments.",
+    "ur": "چین اور برطانیہ کی پارلیمانوں کے آئینے میں۔"
+   }
+  },
+  {
+   "href": "/hamsafar/",
+   "i18n": true,
+   "k": {
+    "hi": "हमसफ़र · रिपोर्ट और पोस्टर",
+    "en": "Hamsafar · report and posters",
+    "ur": "ہم سفر · رپورٹ اور پوسٹر"
+   },
+   "h": {
+    "hi": "मुंबई की गोष्ठी और पंकज दीक्षित के पोस्टर",
+    "en": "A Mumbai literary evening and Pankaj Dixit's posters",
+    "ur": "ممبئی کی ادبی نشست اور پنکج دیکشت کے پوسٹر"
+   },
+   "p": {
+    "hi": "स्वर संगम की रिपोर्ट और नौ पोस्टर, नये हमसफ़र के साथ।",
+    "en": "A report from Swar Sangam and nine posters, with our new fellow travellers.",
+    "ur": "سُر سنگم کی رپورٹ اور نو پوسٹر، نئے ہم سفروں کے ساتھ۔"
+   }
+  }
+ ]
+}
