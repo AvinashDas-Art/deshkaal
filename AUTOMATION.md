@@ -2,6 +2,11 @@
 
 This file is the instruction set for the daily scheduled run that publishes Deshkaal. The run reads it at the start, every day.
 
+## तैयार अंक: 3 दिसंबर 2026 (मालिक का आदेश, 2 दिसंबर; सिर्फ़ उसी दिन के लिए)
+मालिक ने तीन दिसंबर के अंक का बहुत सारा काम पहले से तैयार करके GitHub की ब्रांच **`issue-3-dec`** में रखा है (main में नहीं, ताकि लाइव न हो)। वह सुबह की रूटीन के साथ, एक ही पुश में लाइव होगा।
+- **रोज़ का अंक (04:32 की रूटीन):** `git pull` के ठीक बाद, कुछ और करने से पहले, जांचें कि आज की IST तारीख़ `2026-12-03` है और `git ls-remote --heads origin issue-3-dec` में ब्रांच है। हो तो `git fetch origin issue-3-dec && git merge --no-ff origin/issue-3-dec -m "अंक: तीन दिसंबर का तैयार काम"`। टकराव हो तो दोनों तरफ़ की चीज़ें रखें (`data/parisiman.json` में ब्रांच के `cartoons`, `cartoons_off`, `photo` रखें और अपने `editorials` जोड़ें)। अभी पुश न करें: आपका सामान्य पुश (चरण 8) दोनों को साथ ले जाएगा। फिर मर्ज में आयी फ़ाइल **`STAGED-NOTES.md`** पढ़ें और उसके निर्देश मानें (उसमें बताया है कि क्या तैयार है, क्या आपको करना है, और छप जाने के बाद लेखकों को कौन सी चिट्ठियां भेजनी हैं)। तैयार देवदत्त पटनायक का लेख आज का विशेष माना जाए (चरण 1b की "पहले से सेट है क्या" पंक्ति), और आज के कार्टून मालिक के भेजे माने जाएं (उन्हीं की फ़ाइलें चलेंगी)।
+- **हमसफ़र डेस्क (04:40 की रूटीन):** ब्रांच को मर्ज न करें, वह रोज़ के अंक का काम है। पर जान लें कि ब्रांच में तैयार टुकड़े (श्रीनिवास, पुष्परंजन, पंकज दीक्षित के पोस्टर, स्वर संगम फ़ाउंडेशन की मुंबई गोष्ठी की रिपोर्ट) उनके मेल-थ्रेड पर `देशकाल/रचना/छपी` लेबल लगा होने से पहले से गिने गये हैं: इन्हें दोबारा न छापें, भले मेल इनबॉक्स में दिखे। नाम या शीर्षक से `data/hamsafar/` (और ब्रांच `origin/issue-3-dec` की `data/hamsafar/`) में पहले मिलान करें।
+
 ## Schedule
 Every day, finish by 06:00 IST. Sunday runs additionally write the weekly special (see below).
 **Everything new with the morning edition (owner's rule, 11 November 2026):** the issue, the six ज़मीन के मोर्चे items, the cartoons, the Devdutt Pattanaik piece and the हमसफ़र desk all happen in the one morning window; nothing is left for later in the day.
