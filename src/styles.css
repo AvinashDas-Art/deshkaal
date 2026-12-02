@@ -2412,8 +2412,8 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 .cx-line-n span{display:inline-block;margin-top:6px;font-family:var(--f-paint);font-size:22px;color:var(--lal);transform:rotate(-4deg)}
 .cx-line-t p{font-size:19px;line-height:1.9;margin:0 0 16px;max-width:640px}
 .cx-line-who{display:flex;flex-direction:column;gap:2px;border-inline-start:5px solid var(--lal);padding-inline-start:16px}
-.cx-line-who b{font-family:var(--f-paint);font-weight:400;font-size:24px}
-.cx-line-who span{font-family:var(--f-ui);font-size:15px;color:var(--ink-2)}
+.cx-line-who b{font-family:var(--f-ui);font-weight:600;font-size:16px}
+.cx-line-who span{font-family:var(--f-ui);font-size:13px;color:var(--ink-2)}
 .cx-latest{margin:0 0 var(--s7,56px)}
 .cx-latest-head h2{margin-bottom:28px}
 .cx-latest .toon-board{max-width:980px;margin-inline:auto}
@@ -2423,3 +2423,5 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 .cx-h3{font-family:var(--f-paint);font-weight:400;font-size:36px;margin:0 0 16px}
 html[lang="ur"] .cx-name,html[lang="ur"] .cx-tag,html[lang="ur"] .cx-pubs li{line-height:1.5}
 @media (max-width:860px){.cx-hero{grid-template-columns:1fr;gap:36px;padding:24px 0}.cx-portrait{max-width:340px}.cx-stamp{inset-inline-end:-2px;width:112px;bottom:56px}.cx-stamp b{font-size:32px}.cx-line{grid-template-columns:1fr;gap:12px}.cx-line-n b{font-size:130px}.cx-reg{padding:28px 22px}}
+
+.cx-reg .cx-mail{margin-top:14px;font-size:17px}.cx-reg .cx-mail a{color:#fff;text-decoration:underline;text-underline-offset:3px;word-break:break-all}

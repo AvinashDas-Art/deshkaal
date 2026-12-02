@@ -416,7 +416,7 @@ function artistProfilePage(slug, P) {
     <section class="cx-pubs"><p class="kicker">${esc(X.pubs_k)}</p><h2>${esc(X.pubs_h)}</h2><ul>${X.pubs.map(n => `<li>${esc(n)}</li>`).join("")}</ul></section>
     <section class="cx-line"><div class="cx-line-n" aria-hidden="true"><b>${esc(X.line_n)}</b><span>${esc(X.line_cap)}</span></div><div class="cx-line-t"><p class="kicker">${esc(X.line_k)}</p><h2>${esc(X.line_h)}</h2><p>${esc(X.line)}</p><p class="cx-line-who"><b>${esc(X.line_who)}</b><span>${esc(X.line_role)}</span></p></div></section>
     ${feat}
-    <aside class="cx-reg"><div><h3>${esc(X.reg_h)}</h3><p>${esc(X.reg_p)}</p></div></aside>
+    <aside class="cx-reg"><div><h3>${esc(X.reg_h)}</h3><p>${esc(X.reg_p)}</p>${X.mail ? `<p class="cx-mail"><a href="mailto:${esc(X.mail)}">${esc(X.mail)}</a></p>` : ""}</div></aside>
     ${grid}</section>`;
   const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: cfg.artist_en, alternateName: cfg.artist, jobTitle: "Editorial cartoonist and illustrator", image: SITE + P.photo, url: SITE + artistURL(slug), worksFor: { "@type": "Organization", name: "Deshkaal", url: SITE } }).replace(/</g, "\\u003c")}</script>`;
   return layout({ title: cfg[LG], desc: X.seo, url: artistURL(slug), image: P.photo, extraHead: ld, body, alt: { hi: `/cartoon/${slug}/`, en: `/en/cartoon/${slug}/`, ur: `/ur/cartoon/${slug}/` } });
