@@ -11,8 +11,9 @@ function load() {
   if (!fs.existsSync(f)) return null;
   const d = JSON.parse(fs.readFileSync(f, "utf8"));
   if (!d || d.active === false) return null;
-  /* until के बाद विशेष ख़ुद हट जाए (IST); बहस चलती रहे तो रोज़ की दौड़ until आगे खिसकाती है */
-  if (d.until && istToday() > d.until) return null;
+  /* until के बाद विशेष ख़ुद हट जाए (IST); बहस चलती रहे तो रोज़ की दौड़ until आगे खिसकाती है।
+     बंद (closed) विशेष का पन्ना संग्रह की तरह until के बाद भी बना रहता है। */
+  if (d.until && istToday() > d.until && !d.closed) return null;
   return d;
 }
 
