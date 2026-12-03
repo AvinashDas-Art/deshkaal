@@ -65,9 +65,11 @@ module.exports = function (H) {
   }
   const dayName = (iso, lg) => { const t = istToday(); return iso === t ? T[lg].today : iso === addDays(t, -1) ? T[lg].yday : fmtDate(iso, lg); };
 
-  /* --- होमपेज का विशेष आमुख (सबसे ऊपर) --- */
+  /* --- होमपेज का विशेष आमुख (सबसे ऊपर) ---
+     बिल दोनों सदनों से पारित (4 दिसंबर 2026): मालिक का निर्देश, अब आमुख और दीवार होमपेज से हटें।
+     पन्ना /parisiman/ संग्रह की तरह बना रहता है, ऊपर बंद होने की सूचना के साथ। */
   function front(lg = "hi") {
-    if (!W) return "";
+    if (!W || W.closed) return "";
     const t = T[lg], d = { h: L(W.h, lg), dek: L(W.dek, lg) }, pts = (W.points && (W.points[lg] || W.points.hi)) || [];
     const stats = (W.stats || []).map(s => `<div class="psf-s"><b>${esc(typeof s.n === "string" ? s.n : L(s.n, lg))}</b><span>${esc(L(s.l, lg))}</span></div>`).join("");
     const ph = W.photo;
@@ -116,7 +118,7 @@ module.exports = function (H) {
       <figcaption><b>${esc(nm)}</b><span>${esc(t.subject || c.subject || "")}</span></figcaption></figure>`;
   }
   function wall(lg = "hi", more = true, arch = false) {
-    if (!W) return "";
+    if (!W || (W.closed && !arch)) return "";
     const t = T[lg], tw = toons();
     if (!tw.length) return "";
     const nArt = new Set(tw.map(c => c.artist_slug || c.artist)).size;
@@ -173,6 +175,7 @@ module.exports = function (H) {
     <p class="psp-dek">${esc(dek)}</p>
     <div class="psp-rule" aria-hidden="true"></div>
   </header>
+  ${W.closed && W.final ? `<aside class="psp-closed"><b>${lg === "en" ? "This special is closed" : lg === "ur" ? "یہ خصوصی ختم ہو چکا ہے" : "यह विशेष बंद हो चुका है"}</b><p>${esc(L(W.final, lg))}</p></aside>` : ""}
   <div class="psp-stats">${stats}</div>
   ${ph ? `<figure class="psp-photo"><img src="${esc(ph.src)}" width="${ph.w}" height="${ph.h}" alt="${esc(L(ph.alt, lg))}" loading="lazy" decoding="async"><figcaption><span>${esc(L(ph.label, lg) || t.symbolic)}</span> · ${esc(L(ph.credit, lg))}</figcaption></figure>` : ""}
   <div class="psp-txt">${body.map(p => /^## /.test(p) ? `<h2>${esc(p.slice(3))}</h2>` : `<p>${esc(p)}</p>`).join("")}</div>
@@ -186,5 +189,5 @@ module.exports = function (H) {
     });
   }
 
-  return { front, toonWall: wall, page, active: !!W, url };
+  return { front, toonWall: wall, page, active: !!W, frontOn: !!(W && !W.closed), url };
 };

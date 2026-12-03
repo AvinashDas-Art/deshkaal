@@ -1,57 +1,63 @@
 {
  "active": true,
+ "closed": true,
  "until": "2026-12-10",
  "date": "2026-12-03",
+ "final": {
+  "hi": "राज्यसभा ने गुरुवार, 3 दिसंबर को 177 के मुक़ाबले 65 वोटों से बिल पारित कर दिया। 132वां संविधान संशोधन अब दोनों सदनों से पारित है; आधे राज्यों की मंज़ूरी बाक़ी है। यह विशेष यहीं समाप्त होता है। नीचे पूरी बहस, दुनिया की टिप्पणियां और कार्टूनों का रिकॉर्ड है।",
+  "en": "The Rajya Sabha passed the bill on Thursday, 3 December, by 177 votes to 65. The 132nd constitutional amendment has now cleared both Houses; ratification by half the states remains. This special ends here. Below is the full record of the debate, the world's commentary and the cartoons.",
+  "ur": "راجیہ سبھا نے جمعرات 3 دسمبر کو 177 کے مقابلے 65 ووٹوں سے بل منظور کر لیا۔ 132ویں آئینی ترمیم اب دونوں ایوانوں سے منظور ہو چکی ہے؛ آدھی ریاستوں کی توثیق باقی ہے۔ یہ خصوصی یہیں ختم ہوتا ہے۔ نیچے پوری بحث، دنیا کے تبصرے اور کارٹونوں کا ریکارڈ ہے۔"
+ },
  "h": {
-  "hi": "363 बनाम 166: लोकसभा ने रास्ता खोला",
-  "en": "363 to 166: the Lok Sabha opens the way",
-  "ur": "363 بمقابلہ 166: لوک سبھا نے راستہ کھولا"
+  "hi": "132वां संशोधन: दोनों सदनों से पारित",
+  "en": "The 132nd amendment: passed by both Houses",
+  "ur": "132ویں ترمیم: دونوں ایوانوں سے منظور"
  },
  "dek": {
-  "hi": "लोकसभा ने मंगलवार को परिसीमन से जुड़ा 132वां संविधान संशोधन 363 के मुक़ाबले 166 वोटों से पास कर दिया, दो-तिहाई से दस वोट ज़्यादा। अप्रैल में यही प्रस्ताव 54 वोट से गिरा था। अब बारी राज्यसभा की है, जहां एनडीए के पास अपने दम पर दो-तिहाई बहुमत नहीं है।",
-  "en": "On Tuesday the Lok Sabha passed the 132nd constitutional amendment on delimitation by 363 votes to 166, ten more than two-thirds. In April the same proposal fell 54 votes short. Now it is the Rajya Sabha's turn, where the NDA does not have a two-thirds majority on its own.",
-  "ur": "لوک سبھا نے منگل کو حد بندی سے جڑی 132ویں آئینی ترمیم 363 کے مقابلے 166 ووٹوں سے پاس کر دی، دو تہائی سے دس ووٹ زیادہ۔ اپریل میں یہی تجویز 54 ووٹ سے گری تھی۔ اب باری راجیہ سبھا کی ہے، جہاں این ڈی اے کے پاس اپنے بل پر دو تہائی اکثریت نہیں ہے۔"
+  "hi": "लोकसभा के बाद राज्यसभा ने भी परिसीमन से जुड़ा 132वां संविधान संशोधन 177 के मुक़ाबले 65 वोटों से पारित कर दिया। अप्रैल में यही प्रस्ताव 54 वोट से गिरा था। अब आधे राज्यों की मंज़ूरी बाक़ी है।",
+  "en": "After the Lok Sabha, the Rajya Sabha too passed the 132nd constitutional amendment on delimitation, by 177 votes to 65. In April the same proposal fell 54 votes short. Ratification by half the states now remains.",
+  "ur": "لوک سبھا کے بعد راجیہ سبھا نے بھی حد بندی سے جڑی 132ویں آئینی ترمیم 177 کے مقابلے 65 ووٹوں سے منظور کر لی۔ اپریل میں یہی تجویز 54 ووٹ سے گری تھی۔ اب آدھی ریاستوں کی توثیق باقی ہے۔"
  },
  "points": {
   "hi": [
-   "363 हां, 166 ना: दो-तिहाई से दस ज़्यादा",
+   "लोकसभा 363-166, राज्यसभा 177-65: दोनों सदनों से पारित",
    "डीएमके, एनसीपी (शरद पवार) और तृणमूल से टूटे सांसद सरकार के साथ",
-   "अब राज्यसभा, फिर आधे राज्यों की मंज़ूरी"
+   "अब आधे राज्यों की मंज़ूरी; राहुल गांधी ने पैसे और दबाव से वोट जुटाने का आरोप लगाया"
   ],
   "en": [
-   "363 ayes, 166 noes: ten over two-thirds",
+   "Lok Sabha 363-166, Rajya Sabha 177-65: passed by both Houses",
    "DMK, NCP (Sharad Pawar) and Trinamool breakaways back the government",
-   "Next the Rajya Sabha, then half the states"
+   "Ratification by half the states now; Rahul Gandhi alleges votes were won with money and pressure"
   ],
   "ur": [
-   "363 ہاں، 166 نہیں: دو تہائی سے دس زیادہ",
+   "لوک سبھا 363-166، راجیہ سبھا 177-65: دونوں ایوانوں سے منظور",
    "ڈی ایم کے، این سی پی (شرد پوار) اور ترنمول سے ٹوٹے ارکان حکومت کے ساتھ",
-   "اب راجیہ سبھا، پھر آدھی ریاستوں کی منظوری"
+   "اب آدھی ریاستوں کی توثیق؛ راہل گاندھی نے پیسے اور دباؤ سے ووٹ حاصل کرنے کا الزام لگایا"
   ]
  },
  "stats": [
   {
-   "n": "363",
+   "n": "363-166",
    "l": {
-    "hi": "पक्ष में वोट",
-    "en": "Votes in favour",
-    "ur": "حق میں ووٹ"
+    "hi": "लोकसभा में पक्ष-विपक्ष",
+    "en": "Lok Sabha: ayes and noes",
+    "ur": "لوک سبھا میں حق و مخالفت"
    }
   },
   {
-   "n": "166",
+   "n": "177-65",
    "l": {
-    "hi": "विरोध में वोट",
-    "en": "Votes against",
-    "ur": "مخالفت میں ووٹ"
+    "hi": "राज्यसभा में पक्ष-विपक्ष",
+    "en": "Rajya Sabha: ayes and noes",
+    "ur": "راجیہ سبھا میں حق و مخالفت"
    }
   },
   {
-   "n": "10",
+   "n": "132",
    "l": {
-    "hi": "दो-तिहाई से ऊपर का फ़ासला",
-    "en": "Margin over two-thirds",
-    "ur": "دو تہائی سے اوپر کا فرق"
+    "hi": "संविधान संशोधन, दोनों सदनों से पारित",
+    "en": "constitutional amendment, passed by both Houses",
+    "ur": "آئینی ترمیم، دونوں ایوانوں سے منظور"
    }
   }
  ],
@@ -63,7 +69,7 @@
    "विधेयक के मुताबिक़ लोकसभा की अधिकतम संख्या 850 और विधानसभाओं की 650 होगी। हर राज्य की सीटें 50 फ़ीसदी बढ़ेंगी और राज्यों की हिस्सेदारी 2051 तक फ़्रीज़ रहेगी। सीमाएं 2011 की जनगणना पर खिंचेंगी। महिलाओं के लिए 33 फ़ीसदी आरक्षण 2029 के चुनाव से लागू करने की बात है।",
    "परिसीमन आयोग की अध्यक्षता सुप्रीम कोर्ट के मौजूदा या पूर्व न्यायाधीश करेंगे; मुख्य चुनाव आयुक्त या उनके नामित और संबंधित राज्य के चुनाव आयुक्त इसके सदस्य होंगे। हर राज्य से पांच सांसद और पांच विधायक सहयोगी सदस्य होंगे, पर उन्हें वोट का हक़ नहीं होगा। आयोग ही अनुसूचित जाति और जनजाति की आरक्षित सीटें तय करेगा और महिलाओं की सीटें बारी-बारी से बदलेगा।",
    "प्रधानमंत्री मोदी ने इसे भारत के लिए बड़ा दिन कहा। अमित शाह ने कहा कि सरकार आयोग के काम में दख़ल नहीं देगी। कांग्रेस के जयराम रमेश ने इसे पार्टियां तोड़कर, पैसे के लालच और धमकी से गढ़ा गया दो-तिहाई बहुमत कहा, और राहुल गांधी ने इसे भारतीय लोकतंत्र की मौत बताया। डीएमके प्रमुख एमके स्टालिन ने कहा कि तमिलनाडु जीत गया है।",
-   "अब विधेयक राज्यसभा में है, जहां बुधवार को इस पर विचार तय है और एनडीए के पास अपने दम पर दो-तिहाई बहुमत नहीं है। वहां से पास होने के बाद संविधान संशोधन को कम से कम आधे राज्यों की विधानसभाओं की मंज़ूरी और फिर राष्ट्रपति की सहमति चाहिए।"
+   "विधेयक 3 दिसंबर को राज्यसभा से 177 के मुक़ाबले 65 वोटों से पारित हो गया। अब संविधान संशोधन को कम से कम आधे राज्यों की विधानसभाओं की मंज़ूरी और फिर राष्ट्रपति की सहमति चाहिए।"
   ],
   "en": [
    "On the evening of 1 December the Lok Sabha passed the Constitution (132nd Amendment) Bill on delimitation by 363 votes to 166. 530 members were present and one did not vote either way. Two-thirds needed 353 votes; the government got ten more. The Delimitation (Second) Bill and the bill on Union Territories passed by voice vote.",
@@ -72,7 +78,7 @@
    "Under the bill the Lok Sabha's maximum strength will be 850 and assemblies' 650. Every state's seats will rise by 50 per cent and the states' shares will stay frozen until 2051. Boundaries will be drawn on the 2011 Census. The 33 per cent reservation for women is to apply from the 2029 election.",
    "The Delimitation Commission will be chaired by a sitting or former Supreme Court judge; the Chief Election Commissioner or a nominee and the state's election commissioner will be members. Five MPs and five MLAs from each state will be associate members, without voting rights. The commission will also fix seats reserved for Scheduled Castes and Scheduled Tribes and rotate women's seats.",
    "Prime Minister Modi called it a big day for India. Amit Shah said the government will not interfere in the commission's work. Congress's Jairam Ramesh called it a two-thirds majority manufactured by splitting parties, financial inducements and threats, and Rahul Gandhi called it the death of Indian democracy. DMK chief MK Stalin said Tamil Nadu has won.",
-   "The bill now goes to the Rajya Sabha, where it is listed for Wednesday and where the NDA does not have a two-thirds majority on its own. After that, the constitutional amendment needs ratification by at least half the state legislatures and then the President's assent."
+   "The bill passed the Rajya Sabha on 3 December by 177 votes to 65. The constitutional amendment now needs ratification by at least half the state legislatures and then the President's assent."
   ],
   "ur": [
    "لوک سبھا نے یکم دسمبر کی شام حد بندی سے جڑا آئین (132ویں ترمیم) بل 363 کے مقابلے 166 ووٹوں سے پاس کر دیا۔ ایوان میں 530 ارکان موجود تھے اور ایک رکن نے کسی طرف ووٹ نہیں دیا۔ دو تہائی کے لیے 353 ووٹ چاہیے تھے؛ حکومت کو دس ووٹ زیادہ ملے۔ حد بندی (دوسرا) بل اور مرکز کے زیر انتظام علاقوں سے جڑا بل صوتی ووٹ سے پاس ہوئے۔",
@@ -81,7 +87,7 @@
    "بل کے مطابق لوک سبھا کی زیادہ سے زیادہ تعداد 850 اور اسمبلیوں کی 650 ہوگی۔ ہر ریاست کی نشستیں 50 فیصد بڑھیں گی اور ریاستوں کا حصہ 2051 تک منجمد رہے گا۔ حدود 2011 کی مردم شماری پر کھینچی جائیں گی۔ خواتین کے لیے 33 فیصد تحفظ 2029 کے انتخاب سے نافذ کرنے کی بات ہے۔",
    "حد بندی کمیشن کی صدارت سپریم کورٹ کے موجودہ یا سابق جج کریں گے؛ چیف الیکشن کمشنر یا ان کے نامزد اور متعلقہ ریاست کے الیکشن کمشنر اس کے رکن ہوں گے۔ ہر ریاست سے پانچ ارکان پارلیمنٹ اور پانچ ارکان اسمبلی معاون رکن ہوں گے، مگر انہیں ووٹ کا حق نہیں ہوگا۔ کمیشن ہی درج فہرست ذاتوں اور قبائل کی مخصوص نشستیں طے کرے گا اور خواتین کی نشستیں باری باری بدلے گا۔",
    "وزیر اعظم مودی نے اسے بھارت کے لیے بڑا دن کہا۔ امت شاہ نے کہا کہ حکومت کمیشن کے کام میں مداخلت نہیں کرے گی۔ کانگریس کے جے رام رمیش نے اسے پارٹیاں توڑ کر، پیسے کے لالچ اور دھمکی سے گھڑی گئی دو تہائی اکثریت کہا، اور راہل گاندھی نے اسے بھارتی جمہوریت کی موت بتایا۔ ڈی ایم کے سربراہ ایم کے اسٹالن نے کہا کہ تمل ناڈو جیت گیا ہے۔",
-   "اب بل راجیہ سبھا میں ہے، جہاں بدھ کو اس پر غور طے ہے اور این ڈی اے کے پاس اپنے بل پر دو تہائی اکثریت نہیں ہے۔ وہاں سے پاس ہونے کے بعد آئینی ترمیم کو کم از کم آدھی ریاستوں کی اسمبلیوں کی منظوری اور پھر صدر کی منظوری چاہیے۔"
+   "بل 3 دسمبر کو راجیہ سبھا سے 177 کے مقابلے 65 ووٹوں سے منظور ہو گیا۔ اب آئینی ترمیم کو کم از کم آدھی ریاستوں کی اسمبلیوں کی منظوری اور پھر صدر کی منظوری چاہیے۔"
   ]
  },
  "questions": {
