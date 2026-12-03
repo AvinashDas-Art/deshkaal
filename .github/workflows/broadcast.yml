@@ -2,7 +2,7 @@ name: देशकाल रोज़ का प्रसारण
 on:
   push:
     branches: [main]
-    paths: ["data/days/**"]
+    paths: ["data/days/**", ".github/broadcast-now"]
   workflow_dispatch:
     inputs:
       only:
@@ -10,22 +10,43 @@ on:
         required: false
         default: ""
 
+permissions:
+  contents: write
+
+concurrency: { group: broadcast, cancel-in-progress: false }
+
 jobs:
   broadcast:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
-      - name: क्या नया अंक आया है? (पुराने अंक में सुधार पर दोबारा नहीं भेजना)
+        with: { fetch-depth: 0 }
+      - name: क्या नया अंक आया है? (सुधार पर दोबारा नहीं; मर्ज में भी अंक न छूटे)
         id: check
         run: |
-          if [ -f .github/hold-broadcast ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then echo "new=no" >> "$GITHUB_OUTPUT"; elif [ "${{ github.event_name }}" = "workflow_dispatch" ] || git diff --name-only --diff-filter=A HEAD~1 HEAD -- data/days | grep -q .; then echo "new=yes" >> "$GITHUB_OUTPUT"; else echo "new=no" >> "$GITHUB_OUTPUT"; fi
+          new=no
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            new=yes
+          elif [ -f .github/hold-broadcast ]; then
+            new=no
+          elif [ -f .github/broadcast-now ]; then
+            # एक-बार का मार्कर: जान-बूझकर आज का अंक दोबारा भेजना
+            new=yes
+          else
+            # पहले सिर्फ़ HEAD~1 देखा जाता था. 3 दिसंबर को अंक मर्ज कमिट में जुड़ा था,
+            # इसलिए वह दिखा ही नहीं और प्रसारण चुपचाप छूट गया. अब पुश की पूरी रेंज देखी जाती है.
+            BASE="${{ github.event.before }}"
+            if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then BASE=HEAD~1; fi
+            if git diff --name-only --diff-filter=A "$BASE" HEAD -- data/days | grep -q .; then new=yes; fi
+          fi
+          echo "new=$new" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         if: steps.check.outputs.new == 'yes'
         with: { node-version: 20 }
       - name: साइट के अपडेट होने का इंतज़ार
         if: steps.check.outputs.new == 'yes'
-        run: if [ "${{ github.event_name }}" != "workflow_dispatch" ]; then sleep 300; fi
+        run: |
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ ! -f .github/broadcast-now ]; then sleep 300; fi
       - name: Telegram, न्यूज़लेटर और WhatsApp मसौदा
         if: steps.check.outputs.new == 'yes'
         run: node scripts/broadcast.js
@@ -34,3 +55,13 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ONLY: ${{ github.event.inputs.only }}
+      - name: एक-बार का मार्कर हटाना (ताकि अगले सुधार पर दोबारा न जाए)
+        if: always() && github.event_name == 'push' && steps.check.outputs.new == 'yes'
+        run: |
+          [ -f .github/broadcast-now ] || exit 0
+          git config user.name "deshkaal-bot"
+          git config user.email "patra@deshkaal.xyz"
+          git rm -q .github/broadcast-now
+          git commit -q -m "प्रसारण: एक-बार का मार्कर हटाया"
+          git pull --rebase -q origin main || true
+          git push origin HEAD:main
