@@ -1109,11 +1109,13 @@ html[dir="rtl"] .hw-head.has-pic{padding-right:0;padding-left:250px}
 html[dir="rtl"] .hw-pic{right:auto;left:0;transform:rotate(-2.5deg)}
 html[dir="rtl"] .hw-pic .hs-stamp{left:auto;right:-34px}
 html[dir="rtl"] .hw-head .hs-stamp{right:auto;left:0}
+/* उर्दू में टिकट बायें चला जाता है, इसलिए सिर की जगह भी बायीं ओर छोड़ो (वरना लंबा शीर्षक टिकट के नीचे चला जाता है) */
+html[dir="rtl"] .hw-head{padding-right:0;padding-left:150px}
 html[dir="rtl"] .hw-pic .hs-stamp{left:auto;right:-34px}
 html[dir="rtl"] .hw-fig figcaption{padding-left:0;padding-right:var(--s2);border-left:0;border-right:3px solid var(--lal)}
 html[lang="ur"] .hw-body{line-height:2.2}
 html[lang="ur"] .hw-pull{line-height:1.9}
-@media (max-width:760px){html[dir="rtl"] .hw-head.has-pic{padding-left:0}html[dir="rtl"] .hw-pic{float:left;margin:0 var(--s3) var(--s2) 0}html[dir="rtl"] .hw-pic .hs-stamp{right:-24px}}
+@media (max-width:760px){html[dir="rtl"] .hw-head{padding-left:0}html[dir="rtl"] .hw-head.has-pic{padding-left:0}html[dir="rtl"] .hw-pic{float:left;margin:0 var(--s3) var(--s2) 0}html[dir="rtl"] .hw-pic .hs-stamp{right:-24px}}
 .hw-fig img{max-height:84vh;width:auto;max-width:100%;margin-inline:auto}
 
 /* सबसे ऊपर: तैरता बटन और फ़ुटर का मस्टहेड */
