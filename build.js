@@ -674,7 +674,7 @@ function homePage() {
   const NT = fs.existsSync("data/notice.json") ? JSON.parse(fs.readFileSync("data/notice.json", "utf8")) : null;
   const notice = NT && NT.date === IST_TODAY && NT[LG] ? `<aside class="notice" data-date="${NT.date}"><span class="nt-k">${LG === "en" ? "A note" : LG === "ur" ? "ایک گزارش" : "एक गुज़ारिश"}</span><p>${esc(NT[LG])}</p></aside>` : "";
   const body = `${notice}<div class="lastread" id="lastread" hidden></div>${NI.ribbon(LG)}${PS.front(LG)}${PS.toonWall(LG)}${NI.band(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
-  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${humDekhengeBlock()}${VJ.promo(LG)}
+  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${humDekhengeBlock()}
   ${VOICES(LG, today, PRE)}${M ? liveTeaser() + morchaBand(M) + "</section>" : liveTeaser()}
   ${rajaji.length ? `<section class="rajaji">${head("rajaji")}${rajaji[0].photo ? `<article class="rj-lead"><a href="${href(rajaji[0])}">${art(rajaji[0])}<div class="in"><p class="kicker">${esc(rajaji[0].pub)} · ${esc(rajaji[0].date)}</p><h3>${esc(rajaji[0].h)}</h3><p class="dek">${esc(rajaji[0].dek)}</p></div></a></article>` : ""}<div class="clist">${(rajaji[0].photo ? rajaji.slice(1) : rajaji).map(kRow).join("")}</div></section>` : ""}
   ${janBand(jan, head)}
@@ -768,11 +768,19 @@ function archivePage() {
     const meta = [by, src, dayLabel(w.date)].filter(Boolean).join(" · ");
     return `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${PRE}/vishesh/${w.id}/"><h4>${esc(h)}</h4><span class="src" style="display:block;margin-top:4px">${esc(meta)}</span></a></div>`;
   }).join("");
+  const VJL = { hi: "विज्ञप्ति", en: "Press releases", ur: "اعلانات" }[LG];
+  const vjRows = (VJ.ALL || []).map(w => {
+    const h = (w.h && (w.h[LG] || w.h.hi)) || w.id;
+    const dl = (w.dateLabel && (w.dateLabel[LG] || w.dateLabel.hi)) || dayLabel(w.date);
+    const by = (w.by && (w.by[LG] || w.by.hi)) || "";
+    return `<div class="arow" data-cat="विज्ञप्ति"><span class="k">${VJL}</span><a href="${PRE}/vijnipti/${w.id}/"><h4>${esc(h)}</h4><span class="src" style="display:block;margin-top:4px">${esc([by, dl].filter(Boolean).join(" · "))}</span></a></div>`;
+  }).join("");
   const body = `<section class="page2"><h2>${T.archive}</h2><p style="color:var(--ink-2);margin:0">${T.archIntro}</p>
     <div class="sub" style="margin-top:20px"><input class="search" id="aq" type="search" placeholder="${T.archSearch}" aria-label="${T.archSearch}"></div>
     <div class="chips">${["सब", ...CATS].map(c => `<button class="chip" data-ac="${c}" aria-pressed="${c === "सब"}">${c === "सब" ? T.all : cn(c)}</button>`).join("")}</div>
     <p class="src" id="acount"></p>
     ${vhRows ? `<div class="aday" id="vishesh-arch"><h4>${AR}</h4>${vhRows}</div>` : ""}
+    ${vjRows ? `<div class="aday" id="vijnipti-arch"><h4>${VJL}</h4>${vjRows}</div>` : ""}
     ${days.map(d => `<div class="aday"><h4>${dayLabel(d.date)} · ${T.count(d.items.length)}</h4>${d.items.map(a => `<div class="arow" data-cat="${a.cat}"><span class="k">${cn(a.cat)}</span><a href="${href(a)}"><h4>${esc(a.h)}</h4><span class="src" style="display:block;margin-top:4px">${esc(a.by)} · ${esc(a.pub)} · ${esc(a.date)}</span></a></div>`).join("")}</div>`).join("")}
     ${LIVE_ARCHIVE ? `<div class="lv-note"><p class="lv-ak">${(LA[LG] || LA.hi).k}</p><a href="${PRE}/live/">${esc((LA[LG] || LA.hi).t)} →</a></div>` : ""}
   </section>`;
