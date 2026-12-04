@@ -72,7 +72,7 @@ module.exports = function (H) {
     const points = t.homePoints || w.homePoints || [];
     const related = w.homeLinks || [];
 
-    const bandImg = w.bandPhoto || w.photo, img = bandImg ? `<img src="${esc(bandImg)}"${w.bandPos ? ` style="object-position:${esc(w.bandPos)}"` : ""} alt="${esc(t.bandAlt || w.bandAlt || t.photoAlt || w.photoAlt || t.h)}" width="320" height="400" loading="lazy" onerror="this.hidden=true;this.parentNode.classList.add(&quot;vh-art-missing&quot;)" />` : "";
+    const bandImg = w.bandPhoto || t.photo || w.photo, img = bandImg ? `<img src="${esc(bandImg)}"${w.bandPos ? ` style="object-position:${esc(w.bandPos)}"` : ""} alt="${esc(t.bandAlt || w.bandAlt || t.photoAlt || w.photoAlt || t.h)}" width="320" height="400" loading="lazy" onerror="this.hidden=true;this.parentNode.classList.add(&quot;vh-art-missing&quot;)" />` : "";
     return `<section class="vh-band" data-id="${esc(w.id)}">
   <div class="vh-wrap">
     <div class="vh-top">
@@ -129,7 +129,8 @@ module.exports = function (H) {
     const translationNote = t.translationNote || (pageSrc === "The Hindu" ? X.tr : "");
 
     const alt = { hi: url(w, "hi"), en: url(w, "en"), ur: url(w, "ur") };
-    const img = w.photo ? `<figure class="vh-cover${w.cover === "portrait" ? " vh-cover-portrait" : ""}"><img src="${esc(w.photo)}" alt="${esc(t.photoAlt || w.photoAlt || t.h)}" width="${w.photoW || 1200}" height="${w.photoH || 840}" onerror="this.hidden=true;this.parentNode.classList.add(&quot;vh-art-missing&quot;)">${(t.photoCap || w.photoCap) ? `<figcaption>${esc(t.photoCap || w.photoCap)}</figcaption>` : ""}</figure>` : "";
+    /* हर भाषा का अपना कवर: en/ur में `photo` दिया हो तो वही (कॉमिक स्केच के अनुवाद वाले संस्करण के लिए) */
+    const img = (t.photo || w.photo) ? `<figure class="vh-cover${w.cover === "portrait" ? " vh-cover-portrait" : ""}"><img src="${esc(t.photo || w.photo)}" alt="${esc(t.photoAlt || w.photoAlt || t.h)}" width="${t.photoW || w.photoW || 1200}" height="${t.photoH || w.photoH || 840}" onerror="this.hidden=true;this.parentNode.classList.add(&quot;vh-art-missing&quot;)">${(t.photoCap || w.photoCap) ? `<figcaption>${esc(t.photoCap || w.photoCap)}</figcaption>` : ""}</figure>` : "";
     /* पाठ में "[[img:N]]" वाली अकेली पंक्ति = N-वीं तस्वीर ठीक वहीं (तीनों भाषाओं में एक ही जगह) */
     const figs = (w.images || []).map((im, k) => ({ ...im, ...((t.images || [])[k] || {}) }));
     const fig = im => `<figure class="vh-fig"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || "")}"${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy">${im.cap ? `<figcaption>${esc(im.cap)}</figcaption>` : ""}</figure>`;
