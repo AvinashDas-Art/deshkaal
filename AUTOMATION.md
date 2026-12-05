@@ -27,6 +27,7 @@ This file is the instruction set for the daily scheduled run that publishes Desh
 - यह भी एक दिन का निर्देश है; 7 दिसंबर से पुराना रोज़ का चयन लौट आएगा।
 
 ## Schedule
+**अधूरा अंक (partial edition, 6 दिसंबर 2026 से):** कभी-कभी अंक की फ़ाइल जल्दी छप जाती है, सिर्फ़ एक-दो चीज़ों के साथ (जैसे सुबह की फ़िल्म)। ऐसी फ़ाइल को अधूरा मानिए: अगर `data/days/<आज>.json` में **10 से कम लेख** हैं, तो रन पूरा अंक बनाकर उसी फ़ाइल को बदल देगा; पहले से तैयार सामग्री (दोनों कार्टून, देवदत्त का विशेष, हमसफ़र की रचना, `data/picks/` वाला वीडियो) जस की तस रहेगी और दोबारा नहीं बनेगी। `check_deshkaal.py` भी 10 से कम लेखों वाले पन्ने को "अंक मौजूद" नहीं गिनता, इसलिए दैनिक चेक रन को रोकता नहीं।
 Every day, finish by 06:00 IST. Sunday runs additionally write the weekly special (see below).
 **Everything new with the morning edition (owner's rule, 11 November 2026):** the issue, the six ज़मीन के मोर्चे items, the cartoons, the Devdutt Pattanaik piece and the हमसफ़र desk all happen in the one morning window; nothing is left for later in the day.
 **ई-पेपर बंद (11 November 2026):** the PDF e-paper is discontinued. `SHOW_PAPER` in build.js is false, `akhbar.yml` no longer runs on push. Do not build or push PDFs; old issues stay at /akhbar/<date>/ for the archive.
