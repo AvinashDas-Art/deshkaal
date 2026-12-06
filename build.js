@@ -360,7 +360,9 @@ const CARTOONISTS = {
   "santosh-gaikwad": { hi: "गायकवाड़ की गुगली", en: "Gaikwad's Googly", ur: "گایکواڑ کی گوگلی", artist: "संतोष गायकवाड़", artist_en: "Santosh Gaikwad", artist_ur: "سنتوش گایکواڑ" },
   "sunil-raj": { hi: "सुनील की सुई", en: "Sunil's Needle", ur: "سنیل کی سوئی", artist: "सुनील राज", artist_en: "Sunil Raj", artist_ur: "سنیل راج" },
   "vr-ragesh": { hi: "रागेश का राग", en: "Ragesh's Raag", ur: "راگیش کا راگ", artist: "वी. आर. रागेश", artist_en: "V. R. Ragesh", artist_ur: "وی آر راگیش" },
-  "tanmay-tyagi": { hi: "मोहब्बत की दुकान", en: "Mohabbat Ki Dukaan", ur: "محبت کی دکان", artist: "तन्मय त्यागी", artist_en: "Tanmaya Tyagi", artist_ur: "تنمے تیاگی" }
+  "tanmay-tyagi": { hi: "मोहब्बत की दुकान", en: "Mohabbat Ki Dukaan", ur: "محبت کی دکان", artist: "तन्मय त्यागी", artist_en: "Tanmaya Tyagi", artist_ur: "تنمے تیاگی" },
+  "bhuvanan": { hi: "भुवनन की लकीर", en: "Bhuvanan's Line", ur: "بھونن کی لکیر", artist: "भुवनन", artist_en: "Bhuvanan", artist_ur: "بھونن" },
+  "pradeep": { hi: "प्रदीप का तंज़", en: "Pradeep's Jest", ur: "پردیپ کا طنز", artist: "प्रदीप", artist_en: "Pradeep", artist_ur: "پردیپ" }
 };
 const TOON = { hi: ["तिरछी नज़र", "का कार्टून", "कार्टून बड़ा देखें"], en: ["Sideways Glance", "'s cartoon", "See it large"], ur: ["ترچھی نظر", " کا کارٹون", "کارٹون بڑا دیکھیں"] };
 const LATEST_DAY = DAYS_HI.map(d => d.date).sort().pop();

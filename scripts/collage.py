@@ -472,7 +472,165 @@ def motif_moon(canvas, rnd, size):
     canvas.alpha_composite(stroke)
 
 
-MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon}
+# ---------- नया मोटिफ़: साम्राज्य की सीढ़ी, जहाज़, बही-खाता और नारियल ----------
+# (देवदत्त पटनायक के उस लेख के लिए जिसमें भारतीय व्यापारी ब्रिटिश साम्राज्य के बीच की कड़ी बने)
+
+def paper_poly(canvas, rnd, pts, fill, amp=2.4, step=12, off=(8, 12), blur=8, alpha=140):
+    """तिरछे किनारों वाला काग़ज़ का टुकड़ा; परछाईं के साथ canvas पर चिपकाता है."""
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    x0, y0 = min(xs) - 8, min(ys) - 8
+    W, H = max(xs) - min(xs) + 16, max(ys) - min(ys) + 16
+    lay = Image.new("RGBA", (v(W), v(H)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    jag = []
+    n = len(pts)
+    for i in range(n):
+        a, b = pts[i], pts[(i + 1) % n]
+        seg = math.hypot(b[0] - a[0], b[1] - a[1])
+        k = max(1, int(seg / step))
+        for j in range(k):
+            t = j / k
+            jag.append((v(a[0] + (b[0] - a[0]) * t - x0 + rnd.uniform(-amp, amp)),
+                        v(a[1] + (b[1] - a[1]) * t - y0 + rnd.uniform(-amp, amp))))
+    d.polygon(jag, fill=fill + (255,))
+    for _ in range(max(4, int(W * H / 700))):
+        px_, py_ = rnd.randrange(lay.width), rnd.randrange(lay.height)
+        if lay.getpixel((px_, py_))[3]:
+            c = rnd.randint(-14, 8)
+            d.point((px_, py_), fill=tuple(max(0, min(255, k + c)) for k in fill) + (255,))
+    shadow_paste(canvas, lay, (x0, y0), blur=blur, off=off, alpha=alpha)
+    return lay
+
+
+def coconut(canvas, rnd, cx, cy, R):
+    """आधा नारियल: मोटा भूरा रेशेदार छिलका, भीतर सफ़ेद गूदा (लेख की उपमा: बाहर भूरा, भीतर सफ़ेद)."""
+    pad = v(10)
+    size = v(2 * R) + 2 * pad
+    lay = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    c = v(R) + pad
+    d.ellipse((pad, pad, pad + v(2 * R), pad + v(2 * R)), fill=(84, 52, 28, 255))
+    # रेशे: छिलके की सतह पर छोटी-छोटी लकीरें
+    for _ in range(520):
+        a = rnd.uniform(0, 2 * math.pi)
+        r0 = rnd.uniform(R * 0.60, R * 0.985)
+        r1 = min(R * 1.02, r0 + rnd.uniform(3, 13))
+        d.line((c + v(r0 * math.cos(a)), c + v(r0 * math.sin(a)),
+                c + v(r1 * math.cos(a)), c + v(r1 * math.sin(a))),
+               fill=(112 + rnd.randint(-22, 22), 74 + rnd.randint(-16, 16), 40, 210), width=max(1, v(1.3)))
+    # गूदा: हल्का बेढंगा किनारा
+    pts = []
+    for k in range(150):
+        a = k / 150 * 2 * math.pi
+        rr = R * (0.63 + rnd.uniform(-0.012, 0.012))
+        pts.append((c + v(rr * math.cos(a)), c + v(rr * math.sin(a))))
+    d.polygon(pts, fill=(249, 243, 228, 255))
+    for k, rr in enumerate((0.52, 0.40, 0.28)):
+        d.arc((c - v(R * rr), c - v(R * rr), c + v(R * rr), c + v(R * rr)), 212 + k * 9, 340,
+              fill=(234, 224, 200, 190), width=v(3))
+    d.arc((c - v(R * 0.60), c - v(R * 0.60), c + v(R * 0.60), c + v(R * 0.60)), 118, 208,
+          fill=(255, 252, 244, 255), width=v(8))
+    # छिलके और गूदे के बीच की परछाईं
+    d.arc((c - v(R * 0.635), c - v(R * 0.635), c + v(R * 0.635), c + v(R * 0.635)), 0, 360,
+          fill=(196, 176, 144, 150), width=v(3))
+    shadow_paste(canvas, lay, (cx - R - pad / S, cy - R - pad / S), blur=9, off=(8, 12), alpha=150)
+
+
+def ship(canvas, rnd, x, y, scale=1.0):
+    """काग़ज़ी जहाज़: काला पेंदा, मस्तूल पर दो तिरछे पाल, छोटा लाल झंडा."""
+    hull = [(x, y), (x + 330 * scale, y), (x + 278 * scale, y + 68 * scale), (x + 56 * scale, y + 68 * scale)]
+    paper_poly(canvas, rnd, hull, (24, 24, 30), amp=1.4, off=(7, 10), blur=7)
+    paper_poly(canvas, rnd, [(x + 22 * scale, y + 9 * scale), (x + 308 * scale, y + 9 * scale),
+                             (x + 300 * scale, y + 21 * scale), (x + 30 * scale, y + 21 * scale)],
+               (96, 58, 30), amp=1.0, off=(3, 5), blur=4, alpha=100)
+    paper_poly(canvas, rnd, [(x + 152 * scale, y + 4 * scale), (x + 152 * scale, y - 430 * scale),
+                             (x + 168 * scale, y - 430 * scale), (x + 168 * scale, y + 4 * scale)],
+               (56, 40, 26), amp=0.6, off=(4, 6), blur=4, alpha=130)
+    paper_poly(canvas, rnd, [(x + 176 * scale, y - 372 * scale), (x + 176 * scale, y - 44 * scale),
+                             (x + 344 * scale, y - 44 * scale)],
+               (240, 232, 210), amp=1.8, off=(7, 10), blur=7)
+    paper_poly(canvas, rnd, [(x + 176 * scale, y - 404 * scale), (x + 176 * scale, y - 268 * scale),
+                             (x + 286 * scale, y - 268 * scale)],
+               (232, 222, 196), amp=1.6, off=(6, 9), blur=6)
+    paper_poly(canvas, rnd, [(x + 142 * scale, y - 300 * scale), (x + 142 * scale, y - 60 * scale),
+                             (x + 30 * scale, y - 60 * scale)],
+               (226, 214, 186), amp=1.6, off=(5, 8), blur=6)
+    paper_poly(canvas, rnd, [(x + 168 * scale, y - 430 * scale), (x + 246 * scale, y - 412 * scale),
+                             (x + 168 * scale, y - 384 * scale)], (214, 58, 40), amp=0.7, off=(3, 4), blur=3, alpha=110)
+
+
+def ledger_layer(w, h, rnd):
+    """खुले बही-खाते की एक परत (दो पन्ने, नीली लकीरें, बीच की सिलाई)."""
+    pad = 16
+    lay = Image.new("RGBA", (v(w + 2 * pad), v(h + 2 * pad)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    for side in (0, 1):
+        x = v(pad + side * w / 2)
+        pts = [(x, v(pad)), (x + v(w / 2), v(pad)), (x + v(w / 2), v(pad + h)), (x, v(pad + h))]
+        d.polygon([(px + v(rnd.uniform(-1.6, 1.6)), py + v(rnd.uniform(-1.6, 1.6))) for px, py in pts],
+                  fill=(241, 234, 216, 255))
+        for i in range(1, 8):
+            yy = v(pad + h * (0.13 + i * 0.098))
+            d.line((x + v(9), yy, x + v(w / 2 - 9), yy), fill=(176, 190, 212, 235), width=v(1.5))
+        for i in range(1, 6):
+            yy = v(pad + h * (0.19 + i * 0.125))
+            xa = x + v(12)
+            while xa < x + v(w / 2 - 16):
+                ln = v(rnd.uniform(9, 22))
+                d.line((xa, yy, min(xa + ln, x + v(w / 2 - 16)), yy), fill=(104, 100, 104, 190), width=v(2))
+                xa += ln + v(rnd.uniform(7, 16))
+    d.rectangle((v(pad + w / 2 - 3), v(pad), v(pad + w / 2 + 3), v(pad + h)), fill=(208, 196, 174, 255))
+    return lay
+
+
+def ladder_scene(canvas, rnd, bx, by, height, wide, deg):
+    """तीन पायदानों की सीढ़ी, बीच के पायदान पर बही-खाता और सिक्कों की ढेरी — एक ही परत में, फिर घुमाकर चिपकाते हैं."""
+    pad = 70
+    lay = Image.new("RGBA", (v(wide + 2 * pad + 260), v(height + 2 * pad)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    ox, oy = v(pad), v(pad)
+    rail = 20
+    for rx in (0, wide - rail):
+        x0 = ox + v(rx)
+        d.rectangle((x0, oy, x0 + v(rail), oy + v(height)), fill=(236, 226, 202, 255))
+        for _ in range(max(6, int(rail * height / 40))):
+            d.point((x0 + rnd.randrange(v(rail)), oy + rnd.randrange(v(height))),
+                    fill=tuple(max(0, min(255, k + rnd.randint(-16, 8))) for k in (236, 226, 202)) + (255,))
+        d.rectangle((x0, oy, x0 + v(5), oy + v(height)), fill=(210, 196, 166, 255))
+    for fy in (0.14, 0.50, 0.86):
+        yy = oy + v(height * fy)
+        d.rectangle((ox - v(6), yy, ox + v(wide) + v(6), yy + v(17)), fill=(228, 216, 188, 255))
+        d.rectangle((ox - v(6), yy + v(17), ox + v(wide) + v(6), yy + v(23)), fill=(96, 82, 62, 110))
+    # बीच के पायदान पर बही-खाता (पायदान को थोड़ा ढकता हुआ)
+    mid = oy + v(height * 0.50)
+    ll = rotated(ledger_layer(260, 150, rnd), -5)
+    lay.alpha_composite(ll, (int(ox + v(wide / 2) - ll.width / 2), int(mid - ll.height * 0.62)))
+    # पायदान के दायें सिरे पर सिक्कों की ढेरी
+    sx = ox + v(wide) + v(66)
+    for i in range(6):
+        coin = coin_layer(46, 15, 11)
+        lay.alpha_composite(coin, (int(sx - coin.width / 2 + rnd.uniform(-2, 2)), int(mid - (i + 1) * v(11) - v(15))))
+    for (fx, fy, fd) in [(86, 64, -18), (128, 30, 12)]:
+        coin = rotated(coin_layer(30, 10, 8), fd)
+        lay.alpha_composite(coin, (int(ox + v(wide) + v(fx)), int(mid - v(fy))))
+    lay = rotated(lay, deg)
+    shadow_paste(canvas, lay, (bx - lay.width / S / 2, by - lay.height / S * 0.86), blur=10, off=(9, 13), alpha=155)
+
+
+def motif_ship_ladder(canvas, rnd, size):
+    W, H = size
+    sun_disc(canvas, rnd, W * 0.585, H * 0.355, H * 0.275)
+    # समुद्र (काग़ज़ की लहर)
+    paper_poly(canvas, rnd, [(0, H * 0.775), (W * 0.28, H * 0.752), (W * 0.58, H * 0.788),
+                             (W * 0.82, H * 0.762), (W, H * 0.782), (W, H), (0, H)],
+               (16, 29, 56), amp=2.2, step=16, off=(0, -5), blur=6, alpha=115)
+    ship(canvas, rnd, W * 0.04, H * 0.775, scale=0.60)
+    ladder_scene(canvas, rnd, W * 0.515, H * 0.965, H * 0.585, 180, -9)
+    coconut(canvas, rnd, W * 0.885, H * 0.845, 82)
+
+
+MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder}
 
 
 def build(spec):
@@ -528,7 +686,7 @@ def build(spec):
         a = lay.split()[3]
         mk = Image.new("L", lay.size, 255)
         md = ImageDraw.Draw(mk)
-        for _ in range(520):
+        for _ in range(int(st.get("wear", 520))):
             x, y = rnd.randrange(lay.width), rnd.randrange(lay.height)
             r = rnd.randint(1, v(3.2))
             md.ellipse((x - r, y - r, x + r, y + r), fill=0)

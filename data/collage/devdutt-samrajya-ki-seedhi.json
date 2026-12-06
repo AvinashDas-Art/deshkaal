@@ -1,0 +1,61 @@
+{
+ "out": "public/media/vishesh/devdutt-samrajya-ki-seedhi.jpg",
+ "size": [
+  1200,
+  840
+ ],
+ "seed": 76,
+ "bg": [
+  26,
+  46,
+  104
+ ],
+ "dark": [
+  8,
+  14,
+  34
+ ],
+ "halftone": [
+  16,
+  30,
+  70
+ ],
+ "motif": "ship-ladder",
+ "strips": [
+  {
+   "t": "साम्राज्य की सीढ़ी पर",
+   "x": 40,
+   "y": 34,
+   "r": -4,
+   "style": "ink",
+   "px": 38,
+   "front": true
+  },
+  {
+   "t": "चेट्टियार का क़र्ज़",
+   "x": 48,
+   "y": 128,
+   "r": 3,
+   "style": "paper",
+   "px": 28,
+   "front": true
+  },
+  {
+   "t": "हम भी औज़ार थे",
+   "x": 700,
+   "y": 604,
+   "r": -3,
+   "style": "red",
+   "px": 30,
+   "front": true
+  }
+ ],
+ "stamp": {
+  "t": "बीच की कड़ी",
+  "x": 48,
+  "y": 246,
+  "r": -7,
+  "px": 52,
+  "wear": 250
+ }
+}
