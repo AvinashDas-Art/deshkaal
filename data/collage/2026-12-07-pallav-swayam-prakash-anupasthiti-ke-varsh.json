@@ -1,0 +1,62 @@
+{
+  "out": "public/media/hamsafar/2026-12-07-pallav-swayam-prakash-anupasthiti-ke-varsh-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 224,
+  "bg": [
+    26,
+    46,
+    104
+  ],
+  "dark": [
+    6,
+    11,
+    27
+  ],
+  "halftone": [
+    18,
+    33,
+    74
+  ],
+  "motif": "books",
+  "strips": [
+    {
+      "t": "स्वयं प्रकाश: अनुपस्थिति के वर्ष",
+      "x": 66,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "मुझे तो कोई आदमी ख़राब लगता ही नहीं",
+      "x": 630,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "साधारण में अटूट विश्वास",
+      "x": 66,
+      "y": 560,
+      "r": -3,
+      "style": "red",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "अपने लेखकों से प्यार अभी बचा हुआ है",
+      "x": 462,
+      "y": 690,
+      "r": -2,
+      "style": "paper",
+      "px": 28,
+      "front": true
+    }
+  ]
+}
