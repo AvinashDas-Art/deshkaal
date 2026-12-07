@@ -387,7 +387,7 @@ const toonBand = c0 => { const c = toonL(c0), K = TC[LG], cfg = artistCfg(c); re
 const toonDuoBand = () => { /* 4 दिसंबर 2026 से: तन्मय त्यागी की 'मोहब्बत की दुकान' पहली, सतीश आचार्य दूसरे */ const rank = c => artistSlug(c) === "tanmay-tyagi" ? 0 : artistSlug(c) === "satish-acharya" ? 2 : 1; const today = PUB_TOONS.filter(c => c.date === LATEST_DAY).sort((a, b) => (b.slot ? 1 : 0) - (a.slot ? 1 : 0) || rank(a) - rank(b)); let cards = today.slice(0, 2); if (cards.length < 2) { const have = new Set(cards.map(artistSlug)); DUO_SLUGS.forEach(slug => { if (cards.length < 2 && !have.has(slug)) { const c = latestArtist(slug); if (c) { cards.push(c); have.add(slug); } } }); } cards = cards.slice(0, 2).sort((a, b) => rank(a) - rank(b)); if (!cards.length) return "";
   /* एक ही कार्टूनिस्ट के दो कार्टून: एक छतरी, एक शीर्षक */
   if (cards.length >= 2 && artistSlug(cards[0]) === artistSlug(cards[1]) && cards[0].duo) { const cfg = artistCfg(cards[0]), D = cards[0].duo, H = D.h[LG] || D.h.hi, DD = D.dek[LG] || D.dek.hi;
-    const items = cards.map(c0 => { const c = toonL(c0); return `<article class="toon-one-item"><a class="toon-card-img" href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"></a><p class="toon-one-cap"><b>${esc(c.subject || "")}</b><a href="${cartoonURL(c)}">${TC[LG].read}</a></p></article>`; }).join("");
+    const items = cards.map(c0 => { const c = toonL(c0); return `<article class="toon-one-item"><a class="toon-card-img" href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"></a><p class="toon-one-cap"><b>${esc(c.subject || "")}</b><a href="${cartoonURL(c)}">${c.chutki ? TC[LG].read : TOON[LG][2]}</a></p></article>`; }).join("");
     return `<section class="toon-duo toon-one"><div class="toon-duo-head"><div><p class="kicker">${esc(cfg[LG])}</p><h3>${esc(H)}</h3></div><p>${esc(DD)}</p></div><div class="toon-duo-grid">${items}</div></section>`; }
   const tyagiLead = artistSlug(cards[0]) === "tanmay-tyagi";
   const TITLE = tyagiLead ? (LG === "en" ? "Mohabbat Ki Dukaan" : LG === "ur" ? "محبت کی دکان" : "मोहब्बत की दुकान") : (LG === "en" ? "Two lines, two views" : LG === "ur" ? "دو لکیریں، دو نظریے" : "रेखाओं की दो आवाज़ें");
@@ -396,16 +396,32 @@ const toonDuoBand = () => { /* 4 दिसंबर 2026 से: तन्मय
 
 function cartoonPage(c0) {
   const c = toonL(c0), K = TC[LG], cfg = artistCfg(c), others = PUB_TOONS.filter(x => x !== c0 && artistSlug(x) === artistSlug(c0)).slice(0, 8).map(toonL), url = cartoonURL(c), u = encodeURIComponent(`${SITE}${url}`), t = encodeURIComponent(`${cfg[LG]}: ${K.of(c.artist)}`);
-  const body = `<section class="toon-page"><a class="back" href="${PRE}/">${T.back}</a>
-    <p class="kicker" style="margin-top:22px">${esc(cfg[LG])} · ${dayLabel(c.date)}</p><h1>${esc(K.of(c.artist))}</h1>
-    <figure class="toon-board big"><a class="toon-frame" href="${c.img}" target="_blank" rel="noopener"><span class="toon-tape l"></span><span class="toon-tape r"></span><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}"></a><figcaption><span class="toon-sig">${esc(c.artist)}</span><span>${esc(c.subject || "")}</span></figcaption></figure>
+  const companion = c.companion && others.find(o => o.key === c.companion);
+  const title = companion ? c.subject : K.of(c.artist);
+  const companionLabel = { hi: "साथ का कार्टून", en: "The companion cartoon", ur: "ساتھ کا کارٹون" }[LG];
+  const companionLink = companion ? `<a class="toon-companion" href="${cartoonURL(companion)}"><img src="${companion.img}" width="${companion.w}" height="${companion.h}" alt="" loading="lazy"><span><small>${companionLabel}</small><strong>${esc(companion.subject)}</strong></span></a>` : "";
+  const pairStyle = companion ? `<style>
+    .toon-paired { padding-inline: clamp(12px, 4vw, 48px); }
+    .toon-paired h1 { font-size: clamp(34px, 6vw, 68px); line-height: 1.12; }
+    .toon-paired .toon-board.big { margin-inline: 0; }
+    .toon-paired .toon-frame img { display: block; width: 100%; height: auto; max-height: none; object-fit: contain; }
+    .toon-companion { display: flex; align-items: center; gap: clamp(12px, 3vw, 26px); margin-block: 26px; padding-block: 14px; color: inherit; border-block: 1px solid currentColor; }
+    .toon-companion img { width: clamp(84px, 22vw, 180px); height: auto; }
+    .toon-companion small, .toon-companion strong { display: block; }
+    .toon-companion small { margin-block-end: 5px; color: var(--geru); }
+    .toon-companion strong { font-size: clamp(18px, 3vw, 30px); }
+    </style>` : "";
+  const body = `<section class="toon-page${companion ? " toon-paired" : ""}"><a class="back" href="${PRE}/">${T.back}</a>
+    <p class="kicker" style="margin-top:22px">${esc(cfg[LG])} · ${dayLabel(c.date)}</p><h1>${esc(title)}</h1>
+    <figure class="toon-board big"><a class="toon-frame" href="${c.img}" target="_blank" rel="noopener"><span class="toon-tape l"></span><span class="toon-tape r"></span><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}"></a><figcaption><span class="toon-sig">${esc(c.artist)}</span><span>${esc(companion ? dayLabel(c.date) : c.subject || "")}</span></figcaption></figure>
+    ${companionLink}
     <div class="share" data-url="${SITE}${url}" data-title="${cfg[LG]}"><span class="share-l">${T.share}</span><a class="sh" href="https://wa.me/?text=${t}%0A${u}" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://t.me/share/url?url=${u}&text=${t}" target="_blank" rel="noopener">Telegram</a><a class="sh" href="https://twitter.com/intent/tweet?text=${t}&url=${u}" target="_blank" rel="noopener">X</a><a class="sh" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a></div>
     ${c.chutki ? `<aside class="toon-chutki"><div class="tc-side"><span class="tc-k">${K.k}</span><h3>${K.between}</h3><svg class="tc-squiggle" viewBox="0 0 160 14" aria-hidden="true"><path d="M2 8 C 22 1, 32 13, 52 7 S 82 1, 102 8 S 132 13, 158 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><p class="tc-note">${esc(K.on(c.artist))}</p></div><div class="tc-text">${c.chutki.map(p => `<p>${esc(p)}</p>`).join("")}</div></aside>` : ""}
     ${c.srcUrl || c.credit ? `<p class="toon-credit">${esc(c.credit || (LG === "en" ? "Courtesy: " : LG === "ur" ? "بشکریہ: " : "साभार: ") + c.artist)}${c.srcUrl ? ` · <a href="${esc(c.srcUrl)}" target="_blank" rel="noopener nofollow">${LG === "en" ? "Source" : LG === "ur" ? "ماخذ" : "मूल स्रोत"} ↗</a>` : ""}</p>` : ""}
     <p class="fine">${esc(c.srcUrl ? (LG === "en" ? `All rights to the cartoon rest with ${c.artist}. Republished on Deshkaal with credit, for comment and criticism; it will be taken down on request.` : LG === "ur" ? `کارٹون کے سارے حقوق ${c.artist} کے ہیں۔ دیش کال پر بشکریہ، تبصرے اور تنقید کے لیے؛ درخواست پر ہٹا دیا جائے گا۔` : `कार्टून के सारे अधिकार ${c.artist} के हैं। देशकाल पर साभार, टिप्पणी और आलोचना के लिए; कहने पर हटा दिया जाएगा।`) : K.fine(c.artist))}</p>
-    ${others.length ? `<h3 class="toon-more">${K.more}</h3><div class="toon-grid">${others.map(o => `<a href="${cartoonURL(o)}"><img src="${o.img}" alt="${esc(o.alt)}" loading="lazy"><span>${dayLabel(o.date)}</span></a>`).join("")}</div>` : ""}</section>`;
+    ${others.some(o => o !== companion) ? `<h3 class="toon-more">${K.more}</h3><div class="toon-grid">${others.filter(o => o !== companion).map(o => `<a href="${cartoonURL(o)}"><img src="${o.img}" alt="${esc(o.alt)}" loading="lazy"><span>${dayLabel(o.date)}</span></a>`).join("")}</div>` : ""}</section>`;
   const available = LANGS.filter(l => l === "hi" || fs.existsSync(path.join("data/i18n", l, "cartoon-" + c.key + ".json")));
-  return layout({ title: `${cfg[LG]}: ${K.of(c.artist)}, ${dayLabel(c.date)}`, desc: c.alt, url, body, image: c.img, published: c.date, alt: languageURLs(url.replace(PRE, ""), available), noindex: !available.includes(LG) });
+  return layout({ title: `${cfg[LG]}: ${title}, ${dayLabel(c.date)}`, desc: c.alt, url, body, extraHead: pairStyle, image: c.img, published: c.date, alt: languageURLs(url.replace(PRE, ""), available), noindex: !available.includes(LG) });
 }
 
 /* कार्टूनिस्ट का विशेष पन्ना: data/cartoonists/<slug>.json हो तो परिचय, तस्वीर और नया ले-आउट (तन्मय त्यागी से शुरू) */
