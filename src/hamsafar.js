@@ -545,7 +545,8 @@ module.exports = function (H) {
       const verse = w.poems && w.poems.length
         ? w.poems.map((p, i) => `<section class="hw-poem" aria-labelledby="poem-${i + 1}"><h2 id="poem-${i + 1}">${i + 1}. ${esc(p.h)}</h2>${p.stanzas.map(s => `<p>${esc(s)}</p>`).join("")}</section>`).join("")
         : `<div class="hw-poem">${body.map(s => `<p>${esc(s)}</p>`).join("")}</div>`;
-      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${verse}`;
+      const firstPublished = w.first_published ? `<p class="fine">${esc(w.first_published)}</p>` : "";
+      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${verse}${firstPublished}`;
     } else {
       /* पाठ में "[[img:N]]" वाली अकेली पंक्ति = N-वीं तस्वीर ठीक वहीं; पाठ में [शब्द](https://...) = कड़ी */
       const inl = body.some(p => /^\[\[img:\d+\]\]$/.test(p)), used = new Set(body.map(p => (p.match(/^\[\[img:(\d+)\]\]$/) || [])[1]).filter(Boolean).map(Number));
