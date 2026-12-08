@@ -114,9 +114,9 @@ function layout({ title, desc, url, body, tab = "", catOn = "", extraHead = "", 
   return `<!doctype html>
 <html lang="${LG}"${LG === "ur" ? ' dir="rtl"' : ""}>
 <head>
-  <meta name="google-adsense-account" content="ca-pub-2318826122398822">
+  <meta name="google-adsense-account" content="ca-pub-9435995432087598">
 <meta charset="utf-8">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2318826122398822" crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9435995432087598" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
