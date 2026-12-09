@@ -60,6 +60,7 @@ CHAR_RULES = [
 SKIP_KEYS = {"url", "src", "img", "photo", "yt", "ia", "id", "page", "poster", "code", "handle", "net", "kind", "sec", "cat",
              "day", "date", "lang", "motif", "seed", "updated", "since", "key", "file", "image", "link", "href", "u"}
 NAME_KEYS = {"by", "pub", "artist", "artist_en", "credit", "src_name", "who"}
+SKIP_TREES = {"original"}   # मूल-भाषा का उद्धृत पाठ
 
 def fix_text(s, names=False, log=None, where=""):
     rules = CHAR_RULES if names else CHAR_RULES + WORD_RULES + NUKTA_RULES
@@ -83,7 +84,8 @@ def walk(v, key="", log=None, where=""):
     if isinstance(v, list):
         return [walk(x, key, log, where) for x in v]
     if isinstance(v, dict):
-        return {k: walk(x, k, log, where) for k, x in v.items()}
+        # मूल भाषा का पाठ (जैसे मराठी कविता) जस का तस रहे: शैली-सुधार सिर्फ़ हिंदी पर
+        return {k: (x if k in SKIP_TREES else walk(x, k, log, where)) for k, x in v.items()}
     return v
 
 DEFAULT = ["data/days/*.json", "data/i18n/*/*.json", "data/hamsafar/*.json", "data/cartoons/*.json", "data/live/*.json",

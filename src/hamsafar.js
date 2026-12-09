@@ -15,7 +15,7 @@ function load() {
     for (const k of Object.keys(w)) if (BANNED_KEYS.includes(k.toLowerCase())) throw new Error(`hamsafar/${f}: "${k}" फ़ील्ड पब्लिक रिपॉज़िटरी में नहीं रखी जा सकती`);
     const txt = JSON.stringify(w).replace(new RegExp(MAIL.replace(".", "\\."), "g"), "");
     if (EMAIL_RE.test(txt)) throw new Error(`hamsafar/${f}: इसमें कोई ईमेल पता है, हटाइए`);
-    const prose = [w.h, w.dek, w.by, w.place, w.bio, w.pull, w.note, ...(w.body || []), ...(w.images || []).map(i => (i.cap || "") + " " + (i.alt || ""))].join(" ");
+    const prose = [w.h, w.dek, w.by, w.place, w.bio, w.pull, w.note, ...(w.body || []), ...((w.original || {}).body || []), ...(w.images || []).map(i => (i.cap || "") + " " + (i.alt || ""))].join(" ");
     if (PHONE_RE.test(prose)) throw new Error(`hamsafar/${f}: इसमें फ़ोन नंबर जैसा कुछ है, हटाइए`);
     if (!w.id || !w.date || !w.h || !w.by || !KIND[w.kind]) throw new Error(`hamsafar/${f}: id, date, h, by और सही kind ज़रूरी हैं`);
     return w;
@@ -41,17 +41,17 @@ module.exports = function (H) {
       fine: by => `इस रचना के सारे अधिकार ${by} के पास हैं।`, invK: "आप भी हमसफ़र बनिए", invB: "अपनी रचना देशकाल को भेजिए →", more: "हमसफ़र में और",
       bandSub: "लेखकों-पत्रकारों की रचनाएं, कार्टून और तस्वीरें", all: "सारी रचनाएं →", send: "अपनी रचना भेजिए", galK: "लेखकों-पत्रकारों की रचनाएं",
       galI: "हमसफ़र में लेखकों-पत्रकारों की रचनाएं, उनकी अनुमति के साथ।", first: "पहली रचना आपकी हो सकती है।",
-      galT: "हमसफ़र: लेखकों-पत्रकारों की रचनाएं", galD: "लेखकों-पत्रकारों की रचनाएं, कार्टून और तस्वीरें, उनकी अनुमति के साथ।", also: "यह रचना इन भाषाओं में भी:", orig: "", origEn: "", origUr: "", desc: (w, k) => `${w.by} की ${k}, हमसफ़र में` },
+      galT: "हमसफ़र: लेखकों-पत्रकारों की रचनाएं", galD: "लेखकों-पत्रकारों की रचनाएं, कार्टून और तस्वीरें, उनकी अनुमति के साथ।", also: "यह रचना इन भाषाओं में भी:", orig: "", origEn: "", origUr: "", origMr: "मूल मराठी में", biOrig: "मूल मराठी", biTrans: "हिंदी अनुवाद", desc: (w, k) => `${w.by} की ${k}, हमसफ़र में` },
     en: { sec: "Hamsafar", kind: { lekh: "Essay", tipanni: "Comment", reportaj: "Report", kahani: "Story", kavita: "Poem", cartoon: "Cartoon", photo: "Photographs", sansmaran: "Memoir", diary: "Diary" }, back: "← Hamsafar", ed: "Editor's note", author: "The writer", seriesK: "This debate, in parts", seriesNow: "You are here", seriesRead: "Read →", share: "Share", native: "Share", copy: "Copy link",
       fine: by => `All rights to this work remain with ${by}.`, invK: "Walk with us", invB: "Send your own work to Deshkaal →", more: "More from Hamsafar",
       bandSub: "Writers' and journalists' work, cartoons and photographs", all: "All pieces →", send: "Send your work", galK: "Writers and journalists",
       galI: "Hamsafar means fellow traveller. Work by writers and journalists, published with their permission.", first: "The first piece could be yours.",
-      galT: "Hamsafar: writers' and journalists' work", galD: "Essays, poems, stories, cartoons and photographs, published with their creators' permission.", also: "Read this piece in:", orig: "Original in Hindi", origEn: "Original in English", origUr: "Original in Urdu", desc: (w, k) => `${k} by ${w.by}, in Hamsafar` },
+      galT: "Hamsafar: writers' and journalists' work", galD: "Essays, poems, stories, cartoons and photographs, published with their creators' permission.", also: "Read this piece in:", orig: "Original in Hindi", origEn: "Original in English", origUr: "Original in Urdu", origMr: "Original in Marathi", biOrig: "Marathi original", biTrans: "Hindi translation", desc: (w, k) => `${k} by ${w.by}, in Hamsafar` },
     ur: { sec: "ہم سفر", kind: { lekh: "مضمون", tipanni: "تبصرہ", reportaj: "رپورتاژ", kahani: "کہانی", kavita: "نظم", cartoon: "کارٹون", photo: "تصویریں", sansmaran: "یادداشت", diary: "ڈائری" }, back: "→ ہم سفر", ed: "مدیر کی بات", author: "قلم کار", seriesK: "اس بحث کے حصے", seriesNow: "یہ حصہ", seriesRead: "پڑھیں ←", share: "آگے بھیجیے", native: "شیئر کریں", copy: "لنک کاپی",
       fine: by => `اس تحریر کے تمام حقوق ${by} کے پاس ہیں۔`, invK: "آپ بھی ہم سفر بنیے", invB: "اپنی تحریر دیش کال کو بھیجیے ←", more: "ہم سفر میں اور",
       bandSub: "لکھنے والوں اور صحافیوں کی تحریریں، کارٹون اور تصویریں", all: "ساری تحریریں ←", send: "اپنی تحریر بھیجیے", galK: "لکھنے والوں اور صحافیوں کی تحریریں",
       galI: "ہم سفر میں لکھنے والوں اور صحافیوں کی تحریریں، ان کی اجازت کے ساتھ۔", first: "پہلی تحریر آپ کی ہو سکتی ہے۔",
-      galT: "ہم سفر: لکھنے والوں اور صحافیوں کی تحریریں", galD: "لکھنے والوں اور صحافیوں کی تحریریں، کارٹون اور تصویریں، ان کی اجازت کے ساتھ۔", also: "یہ تحریر ان زبانوں میں بھی:", orig: "اصل ہندی میں", origEn: "اصل انگریزی میں", origUr: "اصل اردو میں", desc: (w, k) => `${w.by} کی ${k}، ہم سفر میں` }
+      galT: "ہم سفر: لکھنے والوں اور صحافیوں کی تحریریں", galD: "لکھنے والوں اور صحافیوں کی تحریریں، کارٹون اور تصویریں، ان کی اجازت کے ساتھ۔", also: "یہ تحریر ان زبانوں میں بھی:", orig: "اصل ہندی میں", origEn: "اصل انگریزی میں", origUr: "اصل اردو میں", origMr: "اصل مراٹھی میں", biOrig: "مراٹھی اصل", biTrans: "ہندی ترجمہ", desc: (w, k) => `${w.by} کی ${k}، ہم سفر میں` }
   };
   const LN = { hi: "हिंदी", en: "English", ur: "اردو" };
   const deva = n => String(n);   /* अंक हमेशा 1, 2, 3 (मालिक का नियम) */
@@ -546,7 +546,20 @@ module.exports = function (H) {
         ? w.poems.map((p, i) => `<section class="hw-poem" aria-labelledby="poem-${i + 1}"><h2 id="poem-${i + 1}">${i + 1}. ${esc(p.h)}</h2>${p.stanzas.map(s => `<p>${esc(s)}</p>`).join("")}</section>`).join("")
         : `<div class="hw-poem">${body.map(s => `<p>${esc(s)}</p>`).join("")}</div>`;
       const firstPublished = w.first_published ? `<p class="fine">${esc(w.first_published)}</p>` : "";
-      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${verse}${firstPublished}`;
+      /* मूल मराठी + हिंदी अनुवाद: सिर्फ़ हिंदी पन्ने पर, आमने-सामने दो कॉलम (w.original) */
+      const orig = w.original || {};
+      let bi = "";
+      if (lg === "hi" && (orig.body || []).length) {
+        const row = (a, b, i) => `<div class="hw-bi-row"><div class="hw-bi-cell hw-bi-src" lang="mr" style="--i:${i}"><p>${esc(a)}</p></div><div class="hw-bi-cell hw-bi-tgt" lang="hi" style="--i:${i}"><p>${esc(b)}</p></div></div>`;
+        bi = `<section class="hw-bi" aria-label="${esc(X.biOrig)} / ${esc(X.biTrans)}">
+          <div class="hw-bi-row hw-bi-top">
+            <div class="hw-bi-cell hw-bi-src"><p class="hw-bi-k">${X.biOrig}</p><h2 class="hw-bi-h" lang="mr">${esc(orig.h || "")}</h2></div>
+            <div class="hw-bi-cell hw-bi-tgt"><p class="hw-bi-k">${X.biTrans}</p><h2 class="hw-bi-h" lang="hi">${esc(w.h)}</h2></div>
+          </div>
+          ${body.map((s, i) => row((orig.body || [])[i] || "", s, i)).join("")}
+        </section>`;
+      }
+      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${bi || verse}${firstPublished}`;
     } else {
       /* पाठ में "[[img:N]]" वाली अकेली पंक्ति = N-वीं तस्वीर ठीक वहीं; पाठ में [शब्द](https://...) = कड़ी */
       const inl = body.some(p => /^\[\[img:\d+\]\]$/.test(p)), used = new Set(body.map(p => (p.match(/^\[\[img:(\d+)\]\]$/) || [])[1]).filter(Boolean).map(Number));
@@ -578,7 +591,7 @@ module.exports = function (H) {
       <a class="back" href="${P(lg)}/hamsafar/">${X.back}</a>
       <header class="hw-head${pic ? " has-pic" : ""}">
         ${pic ? `<figure class="hw-pic"><img src="${esc(w.photo)}" alt="${esc(w.by)}"><figcaption>${esc(w.by)}</figcaption>${stamp(w, false, lg)}</figure>` : stamp(w, true, lg)}
-        <p class="hs-k">${X.sec} ${deva(w.no)} · ${X.kind[w.kind]}${w.cat && lg === "hi" ? " · " + esc(w.cat) : ""}${lg !== "hi" ? " · " + (w.lang === "en" ? X.origEn : w.lang === "ur" ? X.origUr : X.orig) : ""}</p>
+        <p class="hs-k">${X.sec} ${deva(w.no)} · ${X.kind[w.kind]}${w.cat && lg === "hi" ? " · " + esc(w.cat) : ""}${lg !== "hi" ? " · " + (w.lang === "en" ? X.origEn : w.lang === "ur" ? X.origUr : w.lang === "mr" ? X.origMr : X.orig) : ""}</p>
         <h1>${esc(w.h)}</h1>${w.dek ? `<p class="hw-dek">${esc(w.dek)}</p>` : ""}
         <p class="hw-by">${av(w)}<span><b>${esc(w.by)}</b><small>${w.place ? esc(w.place) + " · " : ""}${dayLabel(w.date)}${lg === "en" ? " · " + mins(w) + " min read" : lg === "ur" ? " · " + mins(w) + " منٹ" : " · पढ़ें " + mins(w) + " मिनट"}</small></span></p>
         ${langs.length > 1 ? `<p class="hw-langs"><span>${X.also}</span>${langs.filter(l => l !== lg).map(l => `<a href="${url(w0, l)}" lang="${l}"${l === "ur" ? ' dir="rtl"' : ""}>${LN[l]}</a>`).join("")}</p>` : ""}

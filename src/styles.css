@@ -1051,6 +1051,29 @@ html[dir="rtl"] .hs-art{box-shadow:-22px 22px 0 var(--lal);margin:10px 0 22px 22
 .hw-end{display:block;width:14px;height:14px;border-radius:50%;background:var(--lal);margin:var(--s3) auto 0}
 .hw-poem{margin:var(--s6) auto var(--s4);max-width:30em;font-family:var(--f-body);font-size:calc(var(--read) + 3px);line-height:1.95;text-align:center}
 .hw-poem p{white-space:pre-line;margin:0 0 1.5em}
+/* दो भाषाएं, आमने-सामने: हिंदी पन्ने पर बाएं मूल मराठी, दाएं हिंदी अनुवाद */
+.hw-bi{position:relative;width:min(1120px,calc(100vw - 40px));margin:var(--s6) auto var(--s4);margin-inline:calc(50% - min(560px,50vw - 20px));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(36px,5vw,76px);font-family:var(--f-body);font-size:calc(var(--read) + 1px);line-height:1.95;text-align:left}
+.hw-bi::before{content:"";position:absolute;inset-block:0;left:50%;width:1px;background:var(--rule);pointer-events:none}
+.hw-bi-row{display:contents}
+.hw-bi-cell{min-width:0;padding-top:var(--s4)}
+.hw-bi-top .hw-bi-cell{padding:0 0 var(--s3);border-bottom:2px solid var(--ink)}
+.hw-bi-k{font-family:var(--f-ui);font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--geru);margin:0 0 7px}
+.hw-bi-h{font-family:var(--f-head);font-weight:600;font-size:clamp(22px,2.2vw,30px);line-height:1.25;margin:0;color:var(--ink)}
+.hw-bi-cell p{white-space:pre-line;margin:0 0 1.7em}
+.hw-bi-cell p:last-child{margin-bottom:0}
+.hw-bi-src p{color:var(--ink-2)}
+.hw-bi-tgt p{color:var(--ink)}
+@media (max-width:860px){
+ .hw-bi{grid-template-columns:minmax(0,1fr);width:auto;margin-inline:0;font-size:calc(var(--read) + 2px);line-height:1.9}
+ .hw-bi::before{display:none}
+ .hw-bi-cell{padding-top:0}
+ .hw-bi-top .hw-bi-cell{padding:0;border-bottom:0}
+ .hw-bi-top .hw-bi-src{order:0;padding-bottom:var(--s3);border-bottom:2px solid var(--ink)}
+ .hw-bi-top .hw-bi-tgt{order:1000;margin-top:var(--s6);padding-top:var(--s4);padding-bottom:var(--s3);border-top:1px dashed var(--rule);border-bottom:2px solid var(--ink)}
+ .hw-bi-row:not(.hw-bi-top) .hw-bi-cell{padding-top:var(--s3)}
+ .hw-bi-row:not(.hw-bi-top) .hw-bi-src{order:calc(var(--i) + 1)}
+ .hw-bi-row:not(.hw-bi-top) .hw-bi-tgt{order:calc(var(--i) + 1001)}
+}
 .hw-essay .hw-fig{margin-block:var(--s6)}
 .hw-essay .hw-fig figcaption{max-width:740px;margin-inline:auto}
 .hw-toon{margin-top:var(--s5)}
