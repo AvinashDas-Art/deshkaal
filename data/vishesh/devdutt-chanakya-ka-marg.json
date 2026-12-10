@@ -165,7 +165,9 @@
   "photoAlt": "A palace courtyard in golden evening light. On the left, blue-skinned Krishna sits on a carved stone seat - peacock-feather crown, flower garlands, yellow dhoti, a flute in one hand and the other raised. On the right stands Chanakya in saffron, rudraksha beads and a tilak, arms folded and a faint smile. Behind them are carved pillars, arches, a palace and potted plants.",
   "photoCap": "Illustration: from the author",
   "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
-  "tr": "The original English text, supplied by the author."
+  "tr": "The original English text, supplied by the author.",
+  "src": "Facebook",
+  "srcUrl": "https://www.facebook.com/devduttmyth"
  },
  "ur": {
   "h": "گولڈ میڈل کا چانکیہ راستہ",
@@ -196,6 +198,16 @@
   "photoAlt": "سنہری شام کی روشنی میں ایک پرانے محل کا آنگن۔ بائیں نقش و نگار والے پتھر کے تخت پر نیلے رنگ کے کرشن بیٹھے ہیں - مور پنکھ کا تاج، پھولوں کا ہار، پیلی دھوتی، ایک ہاتھ میں بانسری اور دوسرا اٹھا ہوا۔ دائیں گیروا لباس، رودراکش کا ہار اور تلک والے چانکیہ کھڑے ہیں، ہاتھ بندھے اور چہرے پر ہلکی مسکراہٹ۔ پیچھے نقش و نگار والے ستون، محرابیں، محل اور گملوں میں سبز پودے ہیں۔",
   "photoCap": "تصویر: مصنف کی جانب سے",
   "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
-  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+  "tr": "اردو ترجمہ: دیش کال ڈیسک",
+  "src": "فیس بک",
+  "srcUrl": "https://www.facebook.com/devduttmyth"
+ },
+ "src": "फ़ेसबुक",
+ "srcUrl": "https://www.facebook.com/devduttmyth",
+ "translationNote": "हिंदी पाठ लेखक की ओर से",
+ "firstPub": {
+  "hi": "यह लेख देवदत्त पटनायक ने अपने फ़ेसबुक पेज पर लिखा है।",
+  "en": "This article was written by Devdutt Pattanaik on his Facebook page.",
+  "ur": "یہ مضمون دیودت پٹنایک نے اپنے فیس بک صفحے پر لکھا ہے۔"
  }
 }
