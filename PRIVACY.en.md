@@ -9,6 +9,7 @@ You do not need an account to read Deshkaal (deshkaal.xyz). We show no advertisi
 - After you sign in, one cookie (dk_sid) stays in your browser, which tells us that you are signed in. It is our only cookie.
 - To count readers we keep no cookie or personal information. Your browser holds just a mark saying you have visited before, so that you are not counted again. On the server only the total number for each day is stored, with no detail about any person.
 - Colour, letter size and the article you last read stay in your own browser and do not come to us.
+- When you post in the Chaupal below a piece: the name, town (if given) and words you post, which are shown publicly. We do not keep your IP address, only a one-way hash of it, to stop spam and repeated "agree" clicks. To have your note removed, write to sampark@deshkaal.xyz.
 
 ## Where this information lives
 

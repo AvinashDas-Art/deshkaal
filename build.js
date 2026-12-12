@@ -219,7 +219,7 @@ ${["/", "/en/", "/ur/"].includes(url) ? `<script type="application/ld+json">${JS
 </html>`;
 }
 
-const AV = require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/akhbar.css"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8);
+const AV = require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/akhbar.css", "src/charcha-client.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8);
 const SHOW_PAPER = false; // ईपेपर बंद (मालिक का फ़ैसला, 11 नवंबर 2026): पुराने अंक /akhbar/<date>/ पर बने रहते हैं, लिंक और नयी PDF नहीं
 const SR = {
   hi: { ph: "कोई ख़बर, लेखक, जगह या मुद्दा खोजिए", t: "खोज", close: "बंद करें", hint: "जैसे: मज़दूर, बिहार, PARI, ग़ज़ा, किसान" },
@@ -735,6 +735,9 @@ const shareBlock = a => { const u = encodeURIComponent(SITE + href(a)), t = enco
     <a class="sh" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a>
     <a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=${u}" target="_blank" rel="noopener">LinkedIn</a>
     <button class="sh sh-copy" type="button">${T.copy}</button></div>`; };
+/* चौपाल: हर लेख के नीचे पाठकों की राय (src/charcha.js, functions/api/charcha.js) */
+const CHARCHA = require("./src/charcha.js");
+const charcha = (thread, prompt = "") => CHARCHA({ thread, lg: LG, prompt, v: AV });
 function articlePage(a) {
   const others = all.filter(x => x.id !== a.id && x.cat === a.cat).concat(today.items.filter(x => x.id !== a.id && x.cat !== a.cat)).slice(0, 6);
   const data = { id: a.id, h: a.h, dek: a.dek, body: a.body };
@@ -756,6 +759,7 @@ function articlePage(a) {
     ${a.visesh ? "" : `<p class="fine">${esc(T.fine(a.pub))}</p>`}
     ${shareBlock(a)}
     ${supportEnd()}
+    ${charcha("lekh:" + a.id, a.sawal || "")}
     <div class="more"><h6>${T.next}</h6>${others.map(o => `<a href="${href(o)}">${esc(o.h)}</a>`).join("")}</div>
   </article>
   <script type="application/json" id="article-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
@@ -840,12 +844,12 @@ function mdPage(file, title, desc, url, h2) {
   const available = LANGS.filter(l => l === "hi" || fs.existsSync(file.replace(".md", "." + l + ".md")));
   return layout({ title, desc, url: PRE + url, body: `<section class="page2 policy"><h2>${h2}</h2>${html}</section>`, alt: languageURLs(url, available), noindex: !available.includes(LG) });
 }
-const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY });
+const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY });
 /* विशेष भी अंक के साथ ही छपता है, कार्टूनों की तरह: रात में अगली तारीख़ की फ़ाइल
    जुड़ जाए तो भी वह अंतिम अंक के बनने तक साइट पर नहीं आती (मालिक का निर्देश, 18 नवंबर 2026)। */
-const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
+const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
 const NI = require("./src/newissue.js")({ esc, IST_TODAY });
-const VJ = require("./src/vijnipti.js")({ layout: (...a) => layout(...a), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY, supportEnd });
+const VJ = require("./src/vijnipti.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY, supportEnd });
 const VOICES = require("./src/voices.js")({ esc, href });
 const PG = {
   hi: { pol: ["संपादकीय नीति", "देशकाल किन टिप्पणियों को चुनता है और क्यों।", "हमारी संपादकीय नीति"], pri: ["निजता नीति", "देशकाल आपकी कौन सी जानकारी रखता है, कहां और कैसे हटवाएं।", "निजता नीति"] },
@@ -1047,6 +1051,7 @@ out("indexnow-urls.txt", require("./src/seo.js").pagesIn("dist", SITE).filter(p 
 out("styles.css", fs.readFileSync("src/styles.css", "utf8"));
 out("art.js", fs.readFileSync("src/art.js", "utf8"));
 out("client.js", fs.readFileSync("src/client.js", "utf8"));
+out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
 (function copyDir(from, to) {
   for (const f of fs.readdirSync(from)) {
     const src = path.join(from, f), dst = path.join(to, f);
