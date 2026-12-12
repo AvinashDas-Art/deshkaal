@@ -4,7 +4,7 @@
 
 | फ़ोटोग्राफ़र | फ़ोल्डर | तस्वीरें |
 |---|---|---|
-| शैलेश मिश्र | `library/shailesh-mishra/` | 130 |
+| शैलेश मिश्र | `library/shailesh-mishra/` | 149 |
 | सत्य प्रकाश | `library/satya-prakash/` | 3 |
 
 पूरी सूची और क्रेडिट: `data/photographers.json` (file, width, height, date)।
