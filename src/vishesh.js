@@ -178,6 +178,7 @@ module.exports = function (H) {
 
     ${supportEnd ? supportEnd() : ""}
     ${share(w, lg)}
+    ${H.charcha ? H.charcha("vh:" + w.id, t.sawal || w.sawal || "", lg) : ""}
     ${Object.keys(alt).filter(l => l !== lg && l !== "hi" || (l === "hi" && lg !== "hi")).length ? `<p class="vh-also">${X.also} ${Object.keys(alt).filter(l => l !== lg).map(l => `<a href="${alt[l]}" lang="${l}">${LN[l]}</a>`).join(" · ")}</p>` : ""}
     <p class="vh-back"><a href="${P(lg)}/">${X.back}</a></p>
   </div>

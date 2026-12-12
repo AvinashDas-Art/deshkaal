@@ -186,6 +186,7 @@ module.exports = function (H) {
   <p class="vjp-note">${esc(txt(w.note, lg))}</p>
   ${supportEnd ? supportEnd() : ""}
   ${share(w, lg)}
+  ${H.charcha ? H.charcha("vj:" + w.id, "", lg) : ""}
   <p class="vjp-also">${X.also} ${Object.keys(alt).filter(l => l !== lg).map(l => `<a href="${alt[l]}" lang="${l}">${LN[l]}</a>`).join(" · ")}</p>
   <p class="vjp-back"><a href="${P(lg)}/">${X.back}</a></p>
 </article>`;
