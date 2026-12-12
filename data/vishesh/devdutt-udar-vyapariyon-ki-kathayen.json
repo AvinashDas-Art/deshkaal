@@ -1,0 +1,213 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-udar-vyapariyon-ki-kathayen",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-13",
+ "pub": "2026-12-13T05:30:00+05:30",
+ "active": true,
+ "h": "संस्कृति के अध्ययन में क्यों भुला दी गयीं उदार व्यापारियों की कथाएं?",
+ "dek": "इतिहास की किताबें राजाओं के युद्धों और संन्यासियों के त्याग से भरी हैं, पर जिनके जहाज़ों पर धर्म, अनाज और मसाले एक साथ समंदर पार गये, वे हाशिये पर रह गये। देवदत्त पटनायक बुद्ध को भोजन कराने वाले दो व्यापारियों से लेकर अकाल में अनाज लुटाने वाले जगडू शाह और दो बूंद आंसुओं का क़र्ज़ मानने वाले सवाचंद तक, उन कथाओं को लौटा लाते हैं जिन्हें हमने भुला दिया।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-udar-vyapariyon-ki-kathayen.jpg",
+ "photoW": 512,
+ "photoH": 384,
+ "photoAlt": "साफ़ नीले आसमान के नीचे पालीताना का संगमरमर का जैन मंदिर: बीच में गुंबद वाला खुला मंडप, बारीक नक़्क़ाशी वाले खंभे और मेहराबें, पीछे ऊंचे शिखर।",
+ "photoCap": "पालीताना का जैन मंदिर, जिसे ‘सवा-सोमजी टूक’ के नाम से भी जाना जाता है। कहते हैं, इन संगमरमरी मेहराबों की नींव पत्थर पर नहीं, एक फ़र्ज़ी प्रतिज्ञापत्र पर गिरी दो बूंद आंसुओं पर रखी गयी थी। फ़ोटो: साभार दैनिक भास्कर।",
+ "note": "देवदत्त पटनायक का यह लेख एक सीधी शिकायत से शुरू होता है: हिंदू ग्रंथों ने खेती और ज़मीन के लगान को ऊंचा दर्जा दिया, व्यापार को नहीं; जबकि बौद्ध और जैन परंपराओं ने व्यापारी को अपनी कथाओं का नायक बनाया। वे दिखाते हैं कि बौद्ध धर्म रेशम और मसालों के रास्तों के साथ क्यों फैला, और गुजरात के जैन व्यापारी समंदर से डरते हुए भी पश्चिम एशिया तक कैसे पहुंचे। फिर आती हैं तीन कहानियां: अकाल में मुफ़्त अनाज बांटने और मसजिदें तक बनवाने वाले जगडू शाह, हरसिद्धि माता को पहाड़ से नीचे उतारने की उनकी क़ीमत, और सोमचंद-सवाचंद की वह अद्भुत कहानी जिसमें एक आदमी क़र्ज़ लौटाना चाहता है और दूसरा आंसुओं का मोल चुकाना। आज जब ‘व्यापारी’ शब्द मुनाफ़ाख़ोरी और सत्ता से सांठगांठ का पर्याय बनता जा रहा है, यह लेख याद दिलाता है कि हमारी परंपरा में ऐसे सेठ भी थे जिनकी पूंजी का पैमाना उनकी उदारता थी। पढ़िए, और सोचिए कि हमने इतिहास में किसे याद रखना चुना।",
+ "pull": "सोमचंद अपना क़र्ज़ चुकाना चाहता था, जबकि सवाचंद उन दो बूंद आंसुओं की क़ीमत अदा करना चाहता था।",
+ "body": [
+  "भारत प्राचीन काल से ही दक्षिण-पूर्वी और पश्चिमी एशिया के देशों के साथ व्यापार करता रहा है। इसके बावजूद हिंदू ग्रंथों में व्यापार की तुलना में कृषि को अधिक महत्व दिया गया। नतीजतन, भूमि से मिलने वाले कर को व्यापारिक मार्गों से मिलने वाले कर की तुलना में अधिक मूल्यवान माना गया। इसके विपरीत, बौद्ध और जैन धर्म में व्यापारियों को विशेष महत्व दिया गया है। यही वजह है कि बौद्ध जातक कथाओं और जैन चरितों में व्यापारियों से जुड़ी अनेक कथाएं मिलती हैं।",
+  "बौद्ध आख्यानों के अनुसार, सिद्धार्थ गौतम के बुद्धत्व प्राप्त करने के बाद दो व्यापारियों ने उन्हें भोजन कराया था। उन्होंने बुद्ध से कहा कि उनके लिए सांसारिक जीवन त्यागकर भिक्षु बनना संभव नहीं है। इस पर बुद्ध ने उन्हें गृहस्थ जीवन जीते हुए उपासक बनने का सुझाव दिया। उन्होंने उन व्यापारियों को अपने दो केश दिये और उनसे कहा कि वे स्तूप बनवाकर उनमें इन केशों को सुरक्षित रखें। आगे चलकर यह मान्यता प्रचलित हुई कि भिक्षुओं और बौद्ध विहारों को सहयोग देने से समृद्धि प्राप्त हो सकती है। यह भी एक कारण था कि बौद्ध धर्म प्रमुख व्यापारिक मार्गों के साथ तेज़ी से फैला। इनमें मध्य एशिया के स्थल मार्गों से गुज़रने वाला रेशम मार्ग और मसालों के व्यापार के लिए प्रसिद्ध दक्षिण-पूर्वी एशिया के समुद्री मार्ग शामिल थे।",
+  "जहां बौद्ध व्यापारी समुद्री रास्तों से दक्षिण-पूर्वी एशिया तक पहुंचे, वहीं जैन व्यापारियों ने पश्चिमी समुद्रतट, विशेषकर गुजरात के व्यापार पर अपनी पकड़ मज़बूत की। हालांकि, धार्मिक आचार-विचार प्रभावित होने की आशंका के चलते वे पश्चिमी एशिया तक समुद्री यात्रा करने से परहेज़ करते थे। इसके बावजूद, कई जैन व्यापारियों ने अपने जहाज़ों के ज़रिये पश्चिमी एशिया के साथ व्यापार किया।",
+  "13वीं सदी में सर्वानंद सूरी ने जगडू शाह नाम के एक महान व्यापारी की प्रशंसा में ‘जगडूचरित’ नामक ग्रंथ की रचना की। जगडू शाह ने न केवल जैन मंदिर बनवाये, बल्कि हिंदू मंदिर और मस्जिदों का भी निर्माण करवाया। उनके गोदामों में अनाज के विशाल भंडार रहते थे। एक बार अकाल पड़ा तो उन्होंने यह अनाज आसपास के राज्यों में मुफ़्त बांट दिया। उन्होंने दिल्ली के सुल्तानों की मदद भी की थी।",
+  "एक कथा के अनुसार, जगडू शाह को पता चला कि गुजरात के समुद्रतट पर जहाज़ लगातार डूब रहे हैं। इसकी वजह यह बतायी गयी कि पहाड़ पर स्थित अपने मंदिर से हरसिद्धि माता क्रोधभरी नज़रों से समुद्र की ओर देखती थीं। जगडू शाह ने माता से पहाड़ से नीचे आने की विनती की। माता ने एक शर्त रख दी कि उनके हर क़दम पर एक महिष की बलि दी जाएगी। हालांकि जगडू शाह जैन थे, लेकिन उन्होंने दूसरे व्यापारियों के हित में महिषबलि देने का निर्णय लिया। उनके इस त्याग से देवी इतनी प्रभावित हुईं कि उन्होंने अपने मंदिर में जगडू शाह की मूर्ति बनवाने की घोषणा की। इसका उद्देश्य लोगों को यह याद दिलाना था कि कभी एक ऐसा निस्वार्थ व्यापारी भी हुआ करता था, जो सबके हित के बारे में सोचता था।",
+  "17वीं सदी में सोमचंद और सवाचंद नाम के दो अत्यंत सफल व्यापारी हुए, जो जहाज़ों के ज़रिये पश्चिम एशिया के साथ व्यापार करते थे। दोनों एक-दूसरे को व्यक्तिगत रूप से नहीं जानते थे, लेकिन उन्होंने एक-दूसरे के बारे में सुन ज़रूर रखा था। एक बार बारिश के मौसम में सोमचंद का अपने जहाज़ों से संपर्क टूट गया। उसे अपना क़र्ज़ चुकाने के लिए अपनी जायदाद तक बेचनी पड़ी। उस क्षेत्र के राजा ने भी सोमचंद को एक लाख रुपये का क़र्ज़ दिया था। जब राजा ने उससे रक़म लौटाने को कहा तो सोमचंद ने हताश होकर उन्हें सवाचंद के नाम का एक फ़र्ज़ी प्रतिज्ञापत्र दे दिया। राजा ने जब वह प्रतिज्ञापत्र सवाचंद को दिखाया तो वह हैरान रह गया। तभी उसकी नज़र उस पर गिरे आंसुओं की दो बूंदों पर पड़ी। वह समझ गया कि सोमचंद ने मजबूरी में ऐसा क़दम उठाया होगा। इसलिए उसने बिना कोई सवाल किये राजा को एक लाख रुपये दे दिये।",
+  "बारिश का मौसम बीतने के बाद सोमचंद के जहाज़ सुरक्षित लौट आये और उसे काफ़ी मुनाफ़ा हुआ। इसके बाद वह सवाचंद को एक लाख रुपये लौटाने पहुंचा, जो उसने राजा को दिये थे। लेकिन सवाचंद ने यह कहते हुए रक़म लेने से इनकार कर दिया कि उन दोनों के बीच कोई व्यापारिक लेन-देन हुआ ही नहीं था। बल्कि उलटा उसने यह कहा कि प्रतिज्ञापत्र पर आंसुओं की दो बूंदें गिरी हुई थीं। इसलिए उन आंसुओं की क़ीमत के रूप में वह स्वयं सोमचंद का दो लाख रुपये का ऋणी है।",
+  "सोमचंद अपना क़र्ज़ चुकाना चाहता था, जबकि सवाचंद उन दो बूंद आंसुओं की क़ीमत अदा करना चाहता था। दोनों का पक्ष जब जैन धर्म की परिषद के सामने पहुंचा तो वह उन दोनों की उदारता और ईमानदारी से बहुत प्रभावित हुई। परिषद ने दोनों को पालीताना में जैन मंदिर बनवाने के लिए कहा। आज ये मंदिर ‘सवा-सोमजी टूक’ के नाम से जाने जाते हैं।",
+  "इन वृत्तांतों से स्पष्ट होता है कि इतिहास और संस्कृति के अध्ययन में हम अक्सर राजाओं और भिक्षुओं की कहानियों पर अधिक ध्यान देते हैं। लेकिन उन व्यापारियों की उदारता, परोपकार और सामाजिक योगदान की कहानियां लगभग भुला दी गयी हैं, जिन्होंने धन कमाने के साथ-साथ उसे समाज हित में ख़र्च करने की मिसाल भी क़ायम की।"
+ ],
+ "sawal": "आज के बड़े सेठों के बही-खाते में आंसुओं की कोई क़ीमत दर्ज होती है?",
+ "homePoints": [
+  "बौद्ध और जैन कथाओं के नायक व्यापारी हैं, हिंदू ग्रंथों में खेती को ऊंचा दर्जा मिला।",
+  "जगडू शाह ने अकाल में अनाज मुफ़्त बांटा और मंदिरों के साथ मसजिदें भी बनवायीं।",
+  "दो बूंद आंसुओं के मोल से बना पालीताना का ‘सवा-सोमजी टूक’।"
+ ],
+ "src": "दैनिक भास्कर, रसरंग",
+ "srcDate": "6 दिसंबर 2026",
+ "srcUrl": "https://www.bhaskar.com/g/magazine/rasrang/news/ancient-india-trade-history-buddhism-jainism-merchant-culture-139897574.html",
+ "translationNote": "हिंदी पाठ: दैनिक भास्कर",
+ "firstPub": {
+  "hi": "यह लेख पहली बार दैनिक भास्कर की रविवारीय पत्रिका ‘रसरंग’ में देवदत्त पटनायक के स्तंभ ‘मायथोलॉजी’ में 6 दिसंबर 2026 को छपा। इसका अंग्रेज़ी रूप ‘Forgotten Ballads of Indian Merchants’ नाम से 1 अप्रैल 2023 को द इकोनॉमिक टाइम्स में छपा था।",
+  "en": "This article first appeared in Hindi in Devdutt Pattanaik's ‘Mythology’ column in Rasrang, the Sunday magazine of Dainik Bhaskar, on 6 December 2026. Its English version, ‘Forgotten Ballads of Indian Merchants’, was published in The Economic Times on 1 April 2023.",
+  "ur": "یہ مضمون پہلی بار دینک بھاسکر کے اتوار کے رسالے ’رس رنگ‘ میں دیودت پٹنایک کے کالم ’مائتھولوجی‘ میں 6 دسمبر 2026 کو چھپا۔ اس کی انگریزی شکل ’Forgotten Ballads of Indian Merchants‘ کے نام سے 1 اپریل 2023 کو دی اکنامک ٹائمز میں چھپی تھی۔"
+ },
+ "en": {
+  "h": "Why have the tales of generous merchants been forgotten in the study of culture?",
+  "dek": "History books are full of the wars of kings and the renunciation of monks, but the people on whose ships religion, grain and spices crossed the sea together were left in the margins. From the two merchants who fed the Buddha to Jagadu Shah, who gave away grain in a famine, to Savachand, who counted two tear drops as a debt, Devdutt Pattanaik brings back the stories we forgot.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "Devdutt Pattanaik begins with a plain complaint: Hindu scriptures raised farming and land revenue above trade, while Buddhist and Jain traditions made the merchant the hero of their stories. He shows why Buddhism spread along the silk and spice routes, and how Gujarat's Jain merchants reached West Asia despite their fear of the sea. Then come three stories: Jagadu Shah, who gave away grain in a famine and even built mosques; the price he paid to bring the goddess Harsiddhi down from her hill; and the wonderful tale of Somchand and Savachand, in which one man wants to repay a loan and the other wants to pay for tears. At a time when ‘merchant’ is fast becoming a byword for profiteering and collusion with power, this piece recalls that our tradition also had seths whose wealth was measured by their generosity. Read it, and ask whom we have chosen to remember in our history.",
+  "pull": "Somchand wanted to repay a loan, while Savachand wanted to pay the price of two tear drops.",
+  "body": [
+   "India was famous for trading with Southeast Asia and the Middle East since ancient times. However, Hindu scriptures shunned mercantile economy and focussed on agricultural economy. Value was placed on land tax, not on toll tax. By contrast, Buddhism and Jainism greatly value merchants. This is why Buddhist Jatakas and Jain charitras tell many stories of traders.",
+   "As per Buddhist lore, soon after he attained Buddhahood, Siddhartha Gautama was fed by two merchants. They said they could not be bhikkus (monks), so the Buddha encouraged them to become upasakas (lay worshippers) and build a stupa containing his relics. He gave them his hair. Over time, many saw Buddhism as prosperity theology: if you help Buddhist monks and build their monasteries, you get fortune. Thus we find Buddhism spreading along major trade routes, over the land Silk Routes in Central Asia and over the sea Spice Routes in Southeast Asia.",
+   "While Buddhists travelled to Southeast Asia on ships, Jains dominated trade along the Western coast, especially Gujarat. They avoided sea travel to the Middle East for fear of ritual contamination. Yet many Jain merchants owned or financed ships travelling from India to the Middle East.",
+   "In the 13th century, a ballad was written by Sarvananda Suri, the Jagaducharita, praising Jagadu-seth, a great merchant. He helped build not just Jain temples but also Hindu temples and even mosques. His granaries were full; during a famine he freely distributed grain to neighbouring kingdoms. He even helped the Delhi Sultans.",
+   "In one story, he heard that ships were sinking on the coast of Gujarat as the goddess Harsiddhi would look upon them angrily from her temple atop a coastal mountain. He requested the goddess to come down to the base of the mountain. The goddess agreed, on the condition that for every step she took a buffalo was sacrificed. Even though the merchant was Jain, for the benefit of his fellow merchants, he decided to sacrifice the buffaloes. This so impressed the goddess that she declared that an image of him should be carved in her temple, so that people would remember the generosity of a merchant who thought not just of his own profit, but of everyone's.",
+   "In the 17th century, Somchand and Savachand were successful businessmen whose ships traded with the Middle East. The two merchants did not know each other, but had heard of each other by reputation. During one monsoon, Somchand's ships disappeared, and he was forced to sell his personal property to repay his creditors. The local king, too, demanded the one lakh rupees he had loaned. A desperate Somchand gave a false promissory note, asking the king to collect the money from Savachand. When the king showed him the note, Savachand was surprised. Then he saw two drops of tears on it and understood this was an act of desperation. So, without asking any question, he gave the king the money.",
+   "After the rainy season, Somchand's ships returned safely, and he made a huge profit. He went to Savachand to return the one lakh rupees that Savachand had given the king. Savachand said there had been no transaction between them, and refused. In fact, he argued, there were two tear drops on the promissory note, and as the price of those tears it was he who owed Somchand two lakh rupees.",
+   "Somchand wanted to repay a loan, while Savachand wanted to pay the price of two tear drops. When the case came before the Jain Council, it was deeply impressed by the generosity and honesty of the two merchants, and asked them to build Jain temples in Palitana. They stand to this day by the name of Sava-Somji Tunk.",
+   "These accounts show that the study of history and culture is too spellbound by tales of kings and monks. The stories of the generosity, charity and social contribution of merchants, who set an example not only of earning wealth but of spending it for the good of society, have been all but forgotten."
+  ],
+  "sawal": "Do the ledgers of today's big seths have a column for the price of tears?",
+  "homePoints": [
+   "Merchants are the heroes of Buddhist and Jain stories; Hindu texts ranked farming higher.",
+   "Jagadu Shah gave away grain in a famine and built mosques along with temples.",
+   "Palitana's Sava-Somji Tunk, built on the price of two tear drops."
+  ],
+  "photoAlt": "A marble Jain temple in Palitana under a clear blue sky: an open domed pavilion in the middle, finely carved pillars and arches, tall spires behind.",
+  "photoCap": "The Jain temple in Palitana, also known as Sava-Somji Tunk. Its marble arches, the story goes, were founded not on stone but on two tear drops that fell on a forged promissory note. Photo: courtesy Dainik Bhaskar.",
+  "src": "Dainik Bhaskar, Rasrang",
+  "srcDate": "6 December 2026",
+  "translationNote": "English text: Devdutt Pattanaik (The Economic Times, 2023), matched to the Hindi version",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own (The Economic Times, 2023), matched to the Hindi version."
+ },
+ "ur": {
+  "h": "تہذیب کے مطالعے میں فیاض تاجروں کی کہانیاں کیوں بھلا دی گئیں؟",
+  "dek": "تاریخ کی کتابیں راجاؤں کی جنگوں اور سنیاسیوں کے تیاگ سے بھری ہیں، مگر جن کے جہازوں پر مذہب، اناج اور مسالے ایک ساتھ سمندر پار گئے، وہ حاشیے پر رہ گئے۔ بدھ کو کھانا کھلانے والے دو تاجروں سے لے کر قحط میں اناج لٹانے والے جگڈو شاہ اور آنسوؤں کے دو قطروں کو قرض ماننے والے سوا چند تک، دیودت پٹنایک ان کہانیوں کو لوٹا لاتے ہیں جنہیں ہم نے بھلا دیا۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "دیودت پٹنایک کا یہ مضمون ایک سیدھی شکایت سے شروع ہوتا ہے: ہندو گرنتھوں نے کھیتی اور زمین کے لگان کو تجارت سے اونچا درجہ دیا، جبکہ بودھ اور جین روایتوں نے تاجر کو اپنی کہانیوں کا ہیرو بنایا۔ وہ دکھاتے ہیں کہ بودھ دھرم ریشم اور مسالوں کے راستوں کے ساتھ کیوں پھیلا، اور گجرات کے جین تاجر سمندر سے ڈرتے ہوئے بھی مغربی ایشیا تک کیسے پہنچے۔ پھر آتی ہیں تین کہانیاں: قحط میں مفت اناج بانٹنے اور مسجدیں تک بنوانے والے جگڈو شاہ، ہرسدھی ماتا کو پہاڑ سے نیچے اتارنے کی ان کی قیمت، اور سوم چند اور سوا چند کی وہ انوکھی کہانی جس میں ایک آدمی قرض لوٹانا چاہتا ہے اور دوسرا آنسوؤں کا مول چکانا۔ آج جب ’تاجر‘ کا لفظ منافع خوری اور اقتدار سے سانٹھ گانٹھ کا دوسرا نام بنتا جا رہا ہے، یہ مضمون یاد دلاتا ہے کہ ہماری روایت میں ایسے سیٹھ بھی تھے جن کی دولت کا پیمانہ ان کی فیاضی تھی۔ پڑھیے، اور سوچیے کہ ہم نے تاریخ میں کسے یاد رکھنا چنا۔",
+  "pull": "سوم چند اپنا قرض چکانا چاہتا تھا، جبکہ سوا چند ان دو قطرہ آنسوؤں کی قیمت ادا کرنا چاہتا تھا۔",
+  "body": [
+   "ہندوستان قدیم زمانے سے ہی جنوب مشرقی اور مغربی ایشیا کے ملکوں کے ساتھ تجارت کرتا رہا ہے۔ اس کے باوجود ہندو گرنتھوں میں تجارت کے مقابلے میں کھیتی کو زیادہ اہمیت دی گئی۔ نتیجتاً زمین سے ملنے والے محصول کو تجارتی راستوں سے ملنے والے محصول کے مقابلے میں زیادہ قیمتی مانا گیا۔ اس کے برعکس بودھ اور جین دھرم میں تاجروں کو خاص اہمیت دی گئی ہے۔ یہی وجہ ہے کہ بودھ جاتک کہانیوں اور جین چرتوں میں تاجروں سے جڑی بہت سی کہانیاں ملتی ہیں۔",
+   "بودھ روایتوں کے مطابق سدھارتھ گوتم کے بدھ بننے کے بعد دو تاجروں نے انہیں کھانا کھلایا تھا۔ انہوں نے بدھ سے کہا کہ ان کے لیے دنیا چھوڑ کر بھکشو بننا ممکن نہیں۔ اس پر بدھ نے انہیں گھر گرہستی میں رہتے ہوئے اپاسک بننے کا مشورہ دیا۔ انہوں نے ان تاجروں کو اپنے دو بال دیے اور کہا کہ وہ اسٹوپ بنوا کر ان بالوں کو اس میں محفوظ رکھیں۔ آگے چل کر یہ مانا جانے لگا کہ بھکشوؤں اور بودھ وہاروں کی مدد کرنے سے خوش حالی ملتی ہے۔ یہ بھی ایک وجہ تھی کہ بودھ دھرم بڑے تجارتی راستوں کے ساتھ تیزی سے پھیلا۔ ان میں وسط ایشیا کے خشکی کے راستوں سے گزرنے والی شاہراہِ ریشم اور مسالوں کی تجارت کے لیے مشہور جنوب مشرقی ایشیا کے سمندری راستے شامل تھے۔",
+   "جہاں بودھ تاجر سمندری راستوں سے جنوب مشرقی ایشیا تک پہنچے، وہیں جین تاجروں نے مغربی ساحل، خاص طور پر گجرات کی تجارت پر اپنی گرفت مضبوط کی۔ البتہ مذہبی آداب متاثر ہونے کے اندیشے سے وہ مغربی ایشیا تک سمندری سفر سے پرہیز کرتے تھے۔ اس کے باوجود کئی جین تاجروں نے اپنے جہازوں کے ذریعے مغربی ایشیا سے تجارت کی۔",
+   "تیرہویں صدی میں سروانند سوری نے جگڈو شاہ نام کے ایک عظیم تاجر کی تعریف میں ’جگڈو چرت‘ نام کی کتاب لکھی۔ جگڈو شاہ نے نہ صرف جین مندر بنوائے بلکہ ہندو مندر اور مسجدیں بھی تعمیر کروائیں۔ ان کے گوداموں میں اناج کے بڑے ذخیرے رہتے تھے۔ ایک بار قحط پڑا تو انہوں نے یہ اناج آس پاس کی ریاستوں میں مفت بانٹ دیا۔ انہوں نے دہلی کے سلطانوں کی بھی مدد کی تھی۔",
+   "ایک کہانی کے مطابق جگڈو شاہ کو پتا چلا کہ گجرات کے ساحل پر جہاز لگاتار ڈوب رہے ہیں۔ اس کی وجہ یہ بتائی گئی کہ پہاڑ پر واقع اپنے مندر سے ہرسدھی ماتا غصے بھری نظروں سے سمندر کی طرف دیکھتی تھیں۔ جگڈو شاہ نے ماتا سے پہاڑ سے نیچے آنے کی درخواست کی۔ ماتا نے شرط رکھی کہ ان کے ہر قدم پر ایک بھینسے کی بلی دی جائے گی۔ جگڈو شاہ جین تھے، مگر انہوں نے دوسرے تاجروں کی بھلائی کے لیے بلی دینے کا فیصلہ کیا۔ ان کی اس قربانی سے دیوی اتنی متاثر ہوئیں کہ انہوں نے اپنے مندر میں جگڈو شاہ کی مورتی بنوانے کا اعلان کیا، تاکہ لوگوں کو یاد رہے کہ کبھی ایک ایسا بے غرض تاجر بھی ہوا کرتا تھا جو سب کی بھلائی کے بارے میں سوچتا تھا۔",
+   "سترہویں صدی میں سوم چند اور سوا چند نام کے دو بہت کامیاب تاجر ہوئے، جو جہازوں کے ذریعے مغربی ایشیا سے تجارت کرتے تھے۔ دونوں ایک دوسرے کو ذاتی طور پر نہیں جانتے تھے، مگر ایک دوسرے کے بارے میں سن ضرور رکھا تھا۔ ایک بار برسات کے موسم میں سوم چند کا اپنے جہازوں سے رابطہ ٹوٹ گیا۔ اسے اپنا قرض چکانے کے لیے اپنی جائیداد تک بیچنی پڑی۔ علاقے کے راجا نے بھی سوم چند کو ایک لاکھ روپے کا قرض دیا تھا۔ جب راجا نے رقم واپس مانگی تو سوم چند نے مایوس ہو کر انہیں سوا چند کے نام کا ایک جعلی رقعہ دے دیا۔ راجا نے جب وہ رقعہ سوا چند کو دکھایا تو وہ حیران رہ گیا۔ تبھی اس کی نظر اس پر گرے آنسوؤں کے دو قطروں پر پڑی۔ وہ سمجھ گیا کہ سوم چند نے مجبوری میں ایسا قدم اٹھایا ہوگا۔ اس لیے اس نے بغیر کوئی سوال کیے راجا کو ایک لاکھ روپے دے دیے۔",
+   "برسات کا موسم گزرنے کے بعد سوم چند کے جہاز صحیح سلامت لوٹ آئے اور اسے خوب منافع ہوا۔ اس کے بعد وہ سوا چند کو وہ ایک لاکھ روپے لوٹانے پہنچا جو اس نے راجا کو دیے تھے۔ مگر سوا چند نے یہ کہہ کر رقم لینے سے انکار کر دیا کہ ان دونوں کے بیچ کوئی تجارتی لین دین ہوا ہی نہیں تھا۔ بلکہ الٹا اس نے کہا کہ رقعے پر آنسوؤں کے دو قطرے گرے ہوئے تھے، اس لیے ان آنسوؤں کی قیمت کے طور پر وہ خود سوم چند کا دو لاکھ روپے کا مقروض ہے۔",
+   "سوم چند اپنا قرض چکانا چاہتا تھا، جبکہ سوا چند ان دو قطرہ آنسوؤں کی قیمت ادا کرنا چاہتا تھا۔ دونوں کا معاملہ جب جین دھرم کی پریشد کے سامنے پہنچا تو وہ دونوں کی فیاضی اور ایمانداری سے بہت متاثر ہوئی۔ پریشد نے دونوں سے پالیتانا میں جین مندر بنوانے کو کہا۔ آج یہ مندر ’سوا-سومجی ٹونک‘ کے نام سے جانے جاتے ہیں۔",
+   "ان واقعات سے صاف ہوتا ہے کہ تاریخ اور تہذیب کے مطالعے میں ہم اکثر راجاؤں اور بھکشوؤں کی کہانیوں پر زیادہ دھیان دیتے ہیں۔ مگر ان تاجروں کی فیاضی، خیرات اور سماجی خدمت کی کہانیاں تقریباً بھلا دی گئی ہیں، جنہوں نے دولت کمانے کے ساتھ ساتھ اسے سماج کی بھلائی میں خرچ کرنے کی مثال بھی قائم کی۔"
+  ],
+  "sawal": "کیا آج کے بڑے سیٹھوں کے بہی کھاتوں میں آنسوؤں کی کوئی قیمت درج ہوتی ہے؟",
+  "homePoints": [
+   "بودھ اور جین کہانیوں کے ہیرو تاجر ہیں، ہندو گرنتھوں میں کھیتی کو اونچا درجہ ملا۔",
+   "جگڈو شاہ نے قحط میں اناج مفت بانٹا اور مندروں کے ساتھ مسجدیں بھی بنوائیں۔",
+   "آنسوؤں کے دو قطروں کے مول سے بنا پالیتانا کا ’سوا-سومجی ٹونک‘۔"
+  ],
+  "photoAlt": "صاف نیلے آسمان کے نیچے پالیتانا کا سنگِ مرمر کا جین مندر: بیچ میں گنبد والا کھلا منڈپ، باریک نقاشی والے ستون اور محرابیں، پیچھے اونچے شکھر۔",
+  "photoCap": "پالیتانا کا جین مندر، جسے ’سوا-سومجی ٹونک‘ کے نام سے بھی جانا جاتا ہے۔ کہتے ہیں، ان سنگِ مرمر کی محرابوں کی بنیاد پتھر پر نہیں، ایک جعلی رقعے پر گرے آنسوؤں کے دو قطروں پر رکھی گئی تھی۔ فوٹو: بشکریہ دینک بھاسکر۔",
+  "src": "دینک بھاسکر، رس رنگ",
+  "srcDate": "6 دسمبر 2026",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}

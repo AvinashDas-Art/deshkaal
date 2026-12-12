@@ -1,0 +1,63 @@
+{
+ "out": "public/media/hamsafar/2026-12-13-srinivas-rizwan-mustafa-aag-babula-1.jpg",
+ "size": [
+  1200,
+  840
+ ],
+ "seed": 781,
+ "bg": [
+  138,
+  84,
+  22
+ ],
+ "dark": [
+  35,
+  21,
+  5
+ ],
+ "halftone": [
+  99,
+  60,
+  15
+ ],
+ "motif": "books",
+ "strips": [
+  {
+   "t": "ढुलमुल होना उदारता नहीं है",
+   "x": 66,
+   "y": 48,
+   "r": -4,
+   "style": "ink",
+   "px": 44,
+   "front": true
+  },
+  {
+   "t": "उसने सम्मान लौटाकर अपनी आवाज़ दर्ज की",
+   "x": 595,
+   "y": 190,
+   "r": 3,
+   "style": "paper",
+   "px": 30,
+   "front": true
+  },
+  {
+   "t": "भारत में ‘सम्मान वापसी’ की यह पहली बड़ी मिसाल है",
+   "x": 66,
+   "y": 560,
+   "r": -3,
+   "style": "red",
+   "px": 30,
+   "front": true
+  },
+  {
+   "t": "आपको नहीं आना, मत आइए",
+   "x": 737,
+   "y": 690,
+   "r": -2,
+   "style": "paper",
+   "px": 30,
+   "front": true
+  }
+ ],
+ "manual": true
+}
