@@ -1,0 +1,62 @@
+{
+  "out": "public/media/hamsafar/2026-12-14-kumar-prashant-parisiman-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 1214,
+  "bg": [
+    30,
+    52,
+    104
+  ],
+  "dark": [
+    8,
+    14,
+    34
+  ],
+  "halftone": [
+    22,
+    40,
+    84
+  ],
+  "motif": "ballot-scissors",
+  "strips": [
+    {
+      "t": "परिसीमन ज़रूरी है",
+      "x": 60,
+      "y": 44,
+      "r": -4,
+      "style": "red",
+      "px": 46,
+      "front": true
+    },
+    {
+      "t": "संसदीय राजनीति की सीमा कहां है?",
+      "x": 500,
+      "y": 56,
+      "r": 3,
+      "style": "paper",
+      "px": 32,
+      "front": true
+    },
+    {
+      "t": "सड़कें किसी की मुट्ठी में नहीं होतीं",
+      "x": 610,
+      "y": 610,
+      "r": -3,
+      "style": "ink",
+      "px": 32,
+      "front": true
+    },
+    {
+      "t": "फ़ियरलेस रेसिस्टेंस",
+      "x": 70,
+      "y": 640,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    }
+  ]
+}

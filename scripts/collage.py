@@ -6,7 +6,7 @@
    "bg": [176, 28, 24], "motif": "pen-chain",
    "strips": [{"t": "भारत में रोक", "x": 90, "y": 120, "r": -6, "style": "paper|ink|red", "px": 44}],
    "stamp": {"t": "राष्ट्रविरोधी?", "x": 760, "y": 640, "r": -9, "px": 78}}
-motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
+motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
   नये मोटिफ़ MOTIFS{} में जोड़ें.
 सारी तस्वीरें ख़ुद कोड से खिंचती हैं: कोई असली व्यक्ति, लोगो या किसी का कार्टून इसमें नहीं आता.
 """
@@ -630,7 +630,58 @@ def motif_ship_ladder(canvas, rnd, size):
     coconut(canvas, rnd, W * 0.885, H * 0.845, 82)
 
 
-MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder}
+# ---------- मतपेटी और कैंची: परिसीमन की कटी-फटी लकीर (14 दिसंबर 2026) ----------
+
+def ring_layer(R, thick, col):
+    lay = Image.new("RGBA", (v(2 * R + 8), v(2 * R + 8)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    d.ellipse((v(4), v(4), v(2 * R + 4), v(2 * R + 4)), fill=col + (255,))
+    d.ellipse((v(4 + thick), v(4 + thick), v(2 * R + 4 - thick), v(2 * R + 4 - thick)), fill=(0, 0, 0, 0))
+    return lay
+
+
+def motif_ballot_scissors(canvas, rnd, size):
+    W, H = size
+    sun_disc(canvas, rnd, W * 0.70, H * 0.36, H * 0.30)
+    # नीचे सड़क: काली पट्टी, बीच में सफ़ेद टुकड़े
+    paper_poly(canvas, rnd, [(-20, H - 150), (W + 20, H - 196), (W + 20, H + 20), (-20, H + 20)], (28, 28, 34), amp=3)
+    for k in range(9):
+        x = 40 + k * 140
+        y = H - 92 - (x / W) * 44
+        paper_poly(canvas, rnd, [(x, y), (x + 74, y - 3), (x + 74, y + 10), (x, y + 13)], (236, 228, 206), amp=1.2, step=10, off=(2, 3), blur=3, alpha=90)
+    # मतपेटी
+    bx, by, bw, bh = W * 0.30, H * 0.36, 380, 300
+    paper_poly(canvas, rnd, [(bx, by), (bx + bw, by), (bx + bw + 8, by + bh), (bx - 6, by + bh)], (232, 220, 190), amp=2.6)
+    paper_poly(canvas, rnd, [(bx - 22, by - 44), (bx + bw + 22, by - 44), (bx + bw + 10, by + 8), (bx - 12, by + 8)], (206, 186, 150), amp=2.2)
+    paper_poly(canvas, rnd, [(bx + 120, by - 26), (bx + 262, by - 26), (bx + 262, by - 12), (bx + 120, by - 12)], (22, 22, 28), amp=1, off=(1, 2), blur=2, alpha=60)
+    # आधी डाली हुई पर्ची, उस पर निशान
+    paper_poly(canvas, rnd, [(bx + 140, by - 150), (bx + 246, by - 158), (bx + 252, by - 20), (bx + 146, by - 16)], (250, 246, 236), amp=1.6, off=(5, 7))
+    lay = Image.new("RGBA", (v(80), v(60)), (0, 0, 0, 0))
+    ImageDraw.Draw(lay).line([(v(8), v(30)), (v(28), v(50)), (v(72), v(8))], fill=(176, 28, 24, 255), width=v(9), joint="curve")
+    shadow_paste(canvas, lay, (bx + 158, by - 130), blur=1, off=(1, 1), alpha=30)
+    # परिसीमन की कटी लकीर: पेटी के आर-पार टेढ़ी-मेढ़ी बिंदीदार रेखा
+    pts = [(60, H * 0.70), (W * 0.22, H * 0.58), (W * 0.36, H * 0.66), (W * 0.48, H * 0.50), (W * 0.60, H * 0.62), (W * 0.74, H * 0.44), (W * 0.92, H * 0.52)]
+    d = ImageDraw.Draw(canvas)
+    for i in range(len(pts) - 1):
+        (x0, y0), (x1, y1) = pts[i], pts[i + 1]
+        L = math.hypot(x1 - x0, y1 - y0)
+        n = int(L / 26)
+        for j in range(n):
+            t0, t1 = j / n, (j + 0.55) / n
+            d.line((v(x0 + (x1 - x0) * t0), v(y0 + (y1 - y0) * t0), v(x0 + (x1 - x0) * t1), v(y0 + (y1 - y0) * t1)), fill=(250, 244, 228, 255), width=v(7))
+    # कैंची: लकीर के सिरे पर, खुली हुई
+    cx, cy = W * 0.80, H * 0.47
+    blade = (196, 200, 206)
+    paper_poly(canvas, rnd, [(cx - 30, cy - 6), (cx + 190, cy - 92), (cx + 200, cy - 78), (cx - 20, cy + 14)], blade, amp=1.4, off=(7, 10))
+    paper_poly(canvas, rnd, [(cx - 30, cy + 6), (cx + 196, cy + 70), (cx + 190, cy + 86), (cx - 36, cy + 24)], (170, 176, 184), amp=1.4, off=(7, 10))
+    for (rx, ry) in [(cx - 108, cy - 64), (cx - 110, cy + 22)]:
+        shadow_paste(canvas, ring_layer(44, 17, (24, 24, 30)), (rx, ry), blur=6, off=(6, 9), alpha=130)
+    paper_poly(canvas, rnd, [(cx - 70, cy - 30), (cx - 26, cy - 8), (cx - 30, cy + 8), (cx - 74, cy - 14)], (24, 24, 30), amp=1, off=(4, 6))
+    paper_poly(canvas, rnd, [(cx - 72, cy + 34), (cx - 30, cy + 10), (cx - 26, cy + 26), (cx - 68, cy + 48)], (24, 24, 30), amp=1, off=(4, 6))
+    shadow_paste(canvas, ring_layer(9, 9, (120, 124, 132)), (cx - 38, cy - 9), blur=2, off=(2, 3), alpha=90)
+
+
+MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors}
 
 
 def build(spec):

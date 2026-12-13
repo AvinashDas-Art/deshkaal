@@ -531,7 +531,8 @@ module.exports = function (H) {
   function workPage(w0, lg = "hi") {
     const w = loc(w0, lg), X = TX[lg], langs = ["hi", "en", "ur"].filter(l => l === "hi" || w0[l]);
     const imgs = w.images || [], body = w.body || [];
-    const paraHtml = p => /^\d+\.\s/.test(p) ? `<p class="hw-num"><b>${esc(p.slice(0, p.indexOf(".") + 1))}</b> ${linkify(p.slice(p.indexOf(".") + 1).trim())}</p>` : `<p>${linkify(p)}</p>`;
+    /* "[[em]] " से शुरू अनुच्छेद = लेखक का तिरछे अक्षरों वाला अनुच्छेद */
+    const paraHtml = p => p.startsWith("[[em]] ") ? `<p class="hw-em"><em>${linkify(p.slice(7))}</em></p>` : /^\d+\.\s/.test(p) ? `<p class="hw-num"><b>${esc(p.slice(0, p.indexOf(".") + 1))}</b> ${linkify(p.slice(p.indexOf(".") + 1).trim())}</p>` : `<p>${linkify(p)}</p>`;
     const linkify = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
     const fig = (im, cls = "") => `<figure class="hw-fig ${cls}"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy">${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`;
     let main = "";
@@ -567,13 +568,16 @@ module.exports = function (H) {
       const isSub = p => /^## /.test(p);
       const mark = p => p === "*" ? `<p class="hw-sep" aria-hidden="true">*</p>` : `<p class="hw-part">${esc(p)}</p>`;
       const sub = p => `<h2 class="hw-sub">${esc(p.slice(3))}</h2>`;
+      /* "[[kavita:शीर्षक]]\nपंक्ति\nपंक्ति" = रपट/लेख के भीतर उद्धृत कविता: तिरछे अक्षरों में, अलग पट्टी पर */
+      const isVerse = p => /^\[\[kavita:[^\]]*\]\]\n/.test(p);
+      const verse = p => { const m = p.match(/^\[\[kavita:([^\]]*)\]\]\n([\s\S]*)$/); return `<figure class="hw-verse">${m[1] ? `<figcaption><span aria-hidden="true">❝</span> ${esc(m[1])}</figcaption>` : ""}<blockquote><p>${esc(m[2].trim()).split("\n").map(l => `<span class="hw-vl"><em>${l}</em></span>`).join("")}</p></blockquote></figure>`; };
       const link = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
       /* "[[video]]" वाली अकेली पंक्ति = बीच में यूट्यूब वीडियो (video: {id, label, cap}) */
       const hasVid = body.includes("[[video]]");
       const videoFig = () => { const v = w.video || {}; if (!v.id) return ""; return `<figure class="hw-video"><div class="hw-vframe"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.label || w.h)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>${v.cap ? `<figcaption>${esc(v.cap)}</figcaption>` : ""}</figure>`; };
       if (inl) {
         const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
-        const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
+        const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
         main = `${imgs[0] && !used.has(0) && !hasVid ? fig(imgs[0], "hw-cover") : ""}<div class="hw-body hw-inl">${paras}<span class="hw-end" aria-hidden="true"></span></div>`;
       } else {
       const nT = body.filter(p => !isMark(p) && !isSub(p) && p !== "[[video]]").length;
@@ -581,7 +585,7 @@ module.exports = function (H) {
       let ti = Math.max(0, Math.round(tx.length * 0.4) - 1);
       if (isMark(body[(tx[ti] || { i: -1 }).i + 1] || "")) ti = Math.max(0, ti - 1);
       const at = ti + 1; let k = 0;
-      const paras = body.map(p => { if (p === "[[video]]") return videoFig(); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); k++; return `${paraHtml(esc(p))}${w.pull && k === at && nT > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}${imgs[1] && k === Math.min(nT - 2, at + 1) ? fig(imgs[1]) : ""}`; }).join("");
+      const paras = body.map(p => { if (p === "[[video]]") return videoFig(); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === at && nT > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}${imgs[1] && k === Math.min(nT - 2, at + 1) ? fig(imgs[1]) : ""}`; }).join("");
       main = `${imgs[0] && !hasVid ? fig(imgs[0], "hw-cover") : ""}<div class="hw-body">${paras}<span class="hw-end" aria-hidden="true"></span></div>${imgs.slice(2).map(im => fig(im)).join("")}`;
       }
     }

@@ -1051,6 +1051,21 @@ html[dir="rtl"] .hs-art{box-shadow:-22px 22px 0 var(--lal);margin:10px 0 22px 22
 .hw-end{display:block;width:14px;height:14px;border-radius:50%;background:var(--lal);margin:var(--s3) auto 0}
 .hw-poem{margin:var(--s6) auto var(--s4);max-width:30em;font-family:var(--f-body);font-size:calc(var(--read) + 3px);line-height:1.95;text-align:center}
 .hw-poem p{white-space:pre-line;margin:0 0 1.5em}
+/* रपट के भीतर उद्धृत कविता */
+.hw-body .hw-verse{position:relative;margin:var(--s5) auto;max-width:31em;padding:var(--s4) var(--s5) var(--s4) calc(var(--s5) + 6px);background:var(--haldi-soft);border-inline-start:5px solid var(--geru);border-radius:2px 14px 14px 2px;box-shadow:0 1px 0 var(--rule)}
+.hw-body .hw-verse figcaption{margin:0 0 var(--s3);font-family:var(--f-poster);font-size:clamp(26px,3vw,32px);line-height:1;color:var(--geru);letter-spacing:.02em}
+.hw-body .hw-verse figcaption span{font-family:var(--f-head);color:var(--lal)}
+.hw-body .hw-verse blockquote{margin:0}
+.hw-body .hw-verse p{margin:0;font-size:calc(var(--read) + 1px);line-height:1.95}
+.hw-body .hw-verse em{font-style:italic}
+.hw-body .hw-verse .hw-vl{display:block;padding-inline-start:1.2em;text-indent:-1.2em}
+html[lang="ur"] .hw-body .hw-verse{border-radius:14px 2px 2px 14px}
+html[lang="ur"] .hw-body .hw-verse p{line-height:2.2}
+html[lang="ur"] .hw-body .hw-verse em{font-style:normal}
+.hw-body .hw-em{padding-inline-start:var(--s2);border-inline-start:3px solid var(--haldi)}
+.hw-body .hw-em em{font-style:italic}
+html[lang="ur"] .hw-body .hw-em em{font-style:normal}
+@media (max-width:600px){.hw-body .hw-verse{padding:var(--s3) var(--s3) var(--s3) calc(var(--s3) + 4px)}}
 /* दो भाषाएं, आमने-सामने: हिंदी पन्ने पर बाएं मूल मराठी, दाएं हिंदी अनुवाद */
 .hw-bi{position:relative;width:min(1120px,calc(100vw - 40px));margin:var(--s6) auto var(--s4);margin-inline:calc(50% - min(560px,50vw - 20px));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(36px,5vw,76px);font-family:var(--f-body);font-size:calc(var(--read) + 1px);line-height:1.95;text-align:left}
 .hw-bi::before{content:"";position:absolute;inset-block:0;left:50%;width:1px;background:var(--rule);pointer-events:none}

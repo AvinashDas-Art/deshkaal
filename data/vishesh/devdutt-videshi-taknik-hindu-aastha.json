@@ -1,0 +1,216 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-videshi-taknik-hindu-aastha",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-14",
+ "pub": "2026-12-14T05:30:00+05:30",
+ "active": true,
+ "h": "विदेशी तकनीक ने हिंदू आस्था को कैसे गढ़ा",
+ "dek": "रथ, काठी, सिक्का, छेनी, लोहे की रकाब, तोप और अब स्मार्टफ़ोन: देवदत्त पटनायक साढ़े चार हज़ार साल की यात्रा में दिखाते हैं कि बाहर से आयी हर तकनीक ने भारत के भीतर की कथाओं, देवताओं और रस्मों को नया आकार दिया। आस्था अपने को सनातन और अछूता मानती है, पर उसकी देह पर घोड़ों के खुर, व्यापारियों के सिक्के और कारीगरों की छेनी के निशान साफ़ पढ़े जा सकते हैं।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-videshi-taknik-hindu-aastha.jpg",
+ "photoW": 1200,
+ "photoH": 850,
+ "photoAlt": "हरी दीवार पर सुनहरे, नक़्क़ाशीदार फ़्रेमों में पुराने सिक्कों और मुहरों की बड़ी तस्वीरें टंगी हैं: एक पर हल लिये आकृति, दूसरी पर चक्र लिये आकृति, यूनानी अक्षरों के साथ। सामने भूरे कोट और गले में गहरे रंग का मफ़लर पहने एक आदमी पीठ किये उन्हें देख रहा है।",
+ "photoCap": "पुराने सिक्कों की दीवार के सामने एक दर्शक। बीच के फ़्रेमों में हिंद-यूनानी राजा अगाथोक्लीज़ के सिक्कों की छवियां हैं: हल लिये बलराम और चक्र लिये वासुदेव-कृष्ण। चित्र: साभार द न्यू इंडियन एक्सप्रेस।",
+ "note": "देवदत्त पटनायक इस लेख की शुरुआत इतिहास और मिथक के फ़र्क़ से करते हैं: इतिहास वह है जिसे बाहर वाला भी जांच सके, मिथक वह आस्था है जिसे भीतर वाले कहानी, प्रतीक और रस्म बनाकर आगे बढ़ाते हैं। फिर वे एक ऐसा सवाल उठाते हैं जिस पर इतिहासकार कम ही ठहरते हैं: बाहर से आयी तकनीकों ने भीतर की आस्था को कितना बदला? हड़प्पा में घोड़ा नहीं था, आर्य उसे रथ के साथ लाये; घुड़सवारी ने साम्राज्य बनाये, सिक्कों ने कर्म और मोक्ष के विचार को क़र्ज़ और क़र्ज़-मुक्ति की भाषा दी, और छेनी ने शिव और शक्ति को पत्थर में जोड़ा। लोहे की रकाब ने उत्तर भारत की सत्ता बदली, तोप ने मंदिरों को दीवारबंद नगर बना दिया, और छापेख़ाने के दौर में घरेलू रस्मों वाला धर्म किताबों का धर्म बन गया। आज जब आस्था को अछूती और अनादि बताने का आग्रह सबसे तेज़ है, यह लेख याद दिलाता है कि हर दौर की आस्था अपने दौर के औज़ारों से गढ़ी गयी है। और आख़िरी पंक्ति हमारे अपने समय पर उंगली रखती है: प्रमाण जांचना जितना आसान हुआ है, स्मृति गढ़ना भी उतना ही, एक व्हाट्सऐप फ़ॉरवर्ड से।",
+ "pull": "प्रमाण अब आसानी से जांचे जा सकते हैं, जो इतिहास के लिए अच्छा है। लेकिन स्मृति भी अब आसानी से गढ़ी जा सकती है, एक साधारण व्हाट्सऐप फ़ॉरवर्ड से।",
+ "body": [
+  "इतिहास उन प्रमाणों पर आधारित होता है जिन्हें बाहरी लोग सत्यापित कर सकते हैं। पौराणिक कथा (मिथक) वह आस्था है जो भीतरी लोगों द्वारा कथाओं, प्रतीकों और अनुष्ठानों के रूप में आगे बढ़ायी जाती है। भारत के बाहर से आयी तकनीक ने भारत के भीतर के कई रीति-रिवाजों और आख्यानों को आकार दिया। बहुत कम इतिहासकार इस ओर ध्यान दिलाते हैं।",
+  "4,500 वर्ष पुराने कांस्य युग के हड़प्पा नगरों में, जहां चूड़ियां और मनके बनाये जाते थे, घोड़े नहीं थे। घोड़ों को यूरेशिया में केवल 4000 वर्ष पहले पालतू बनाया गया। लगभग 3,500 वर्ष पहले स्तेपी के पशुपालकों ने उन्हें ज्ञात संसार के हर कोने में पहुंचाया। आर्य, जिनमें अधिकतर पुरुष थे, अपने घोड़ों के साथ हिंदू कुश के ख़ैबर और बोलन दर्रों से भारत आये। ये आरंभिक घोड़े सवारी के लायक़ नहीं थे; वे रथ खींचते थे। रथों ने मवेशी, भूमि और स्त्रियों को हथियाने में मदद की। घोड़ा भारतीय मानसून में प्रजनन नहीं कर पाता था, इसलिए सदियों तक उसे आयात करना पड़ा। आने वाले घोड़ा-विक्रेताओं ने स्थानीय स्त्रियों से विवाह किया, शायद लौह-गलाने वाले समुदायों की स्त्रियों से। उनकी संतानों ने वेद रचे। ऋग्वेद में प्रवासी पिताओं और देशज माताओं की स्मृतियां भरी पड़ी हैं।",
+  "लगभग 3,000 वर्ष पहले इन आर्यों ने अग्नि और लोहे का उपयोग करके गंगा घाटी पर नियंत्रण कर लिया। उनका अक्सर पूर्व के हाथी-सवार स्थानीय लोगों, नागों, से टकराव होता था। जंगल साफ़ किये गये, धान रोपा गया, और अधिशेष अन्न ने गांवों को नगरों में और सरदारियों को 2,500 वर्ष पहले महाजनपदों में बदल दिया। पशुपालक किसान बन गये। वैदिक गद्य में, जो अनुष्ठान-निर्देश और व्याख्याएं देता था, इंद्र अब सर्वशक्तिमान नहीं रहे। उन्हें वर्चस्व के लिए असुरों से लड़ना पड़ा। और देव तथा असुर दोनों सौतेले भाई थे, प्रजापति की संतानें, जो विरासत के लिए लड़ रहे थे।",
+  "फिर लगभग 2,500 वर्ष पहले रथों की जगह घुड़सवारी आयी। यवन, शक, पह्लव और कुषाण मध्य एशिया से आये, और वे काठी पर बैठकर लड़ते थे। अब राज्य तेज़ी से जीते और विशाल दूरियों तक संभाले जा सकते थे। जहाज़ भी पश्चिम की ओर चले। काली मिर्च रोम गयी, रोमन सोना तमिल प्रदेश आया। संन्यासी जमाख़ोरी के विरुद्ध चेताते थे। धनी व्यापारी पुण्य कमाने के लिए व्यापार-मार्गों के किनारे बौद्ध और जैन विहारों का ख़र्च उठाते थे। वैदिक यज्ञ की लोकप्रियता घट गयी।",
+  "सिक्कों से एक और बदलाव आया, व्यापार का आधार और फैल गया। सिक्के भारत, चीन और यूनान में लगभग एक साथ ढाले गये। क़रीब 2,200 वर्ष पहले हिंद-यूनानी राजा अगाथोक्लीज़ ने ऐसे सिक्के जारी किये जिन पर हल लिये बलराम और चक्र लिये वासुदेव-कृष्ण थे। कुषाण सिक्कों पर शिव अपने बैल के साथ दिखते हैं। सिक्के ढालने का तरीक़ा यूनानी था, देवता स्थानीय थे। सिक्कों के साथ क़र्ज़ और क़र्ज़ से मुक्ति के विचार आये: कर्म और मोक्ष। इस दौर के अंत तक रामायण और महाभारत लगभग उस रूप तक पहुंच चुके थे जिसमें वे आज हमारे पास हैं। राजाओं और योद्धाओं के इन महाकाव्यों ने संन्यासी की जीवन-शैली को चुनौती दी और गृहस्थ को महिमा दी। और जाति के ऊंच-नीच को भी।",
+  "लगभग 1,500 वर्ष पहले ध्यान पश्चिम में रोम से हटकर पूर्व में जावा की ओर गया। नाविकों ने मानसूनी हवाओं के सहारे बंगाल की खाड़ी पार की, और दक्षिण भारतीय व्यापारी और ब्राह्मण संस्कृत, शिव, विष्णु और बुद्ध को दक्षिण-पूर्व एशिया तक ले गये। वहां के स्थानीय सरदारों ने राजत्व के भारतीय विचार अपनाये और विष्णु जैसे करिश्माई राजाओं के इर्द-गिर्द उभरते मंडल-राज्य बनाये। भारत में पत्थर के मंदिर ने जगह ले ली: एलोरा में चट्टान काटकर गढ़ा गया, मामल्लपुरम और पट्टदकल में तराशे गये पत्थरों से बना। छेनी मुख्य कथावाचक बन गयी। और उसने दिव्यता को एक दांपत्य जोड़े के रूप में देखा: शक्ति के साथ शिव।",
+  "लगभग 800 वर्ष पहले तुर्क और अफ़ग़ान लोहे की रकाब लाये। भारत में पहले से अंगूठे की रकाब थी, यानी पैर के अंगूठे के लिए एक फंदा। लोहे की रकाब और अधिक मज़बूत काठी ने भारी हथियारबंद सवार को बिना गिरे खड़े होने, मुड़ने और वार करने में सक्षम बनाया। ग़ज़नवी, ग़ोरी और दिल्ली सल्तनत की घुड़सेना ने इसका उपयोग उत्तर जीतने में किया, और अलाउद्दीन ख़िलजी ने दक्षिण में घुसने में। मुस्लिम शासकों ने एक सर्वशक्तिमान ईश्वर के विचार को लोकप्रिय बनाया। महाकाव्य मरे नहीं। उन्होंने भाषा बदली। कंबन ने बारहवीं शताब्दी में रामायण को तमिल में दोबारा कहा, कृत्तिवास ने पंद्रहवीं में बांग्ला में। राम पृथ्वी पर ईश्वर थे। कृष्ण पृथ्वी पर ईश्वर थे। भक्ति प्रेम से कम और निष्ठा से अधिक जुड़ने लगी।",
+  "लगभग 500 वर्ष पहले मुग़ल तोपें और बंदूक़ें (तोड़ेदार बंदूक़ें) लाये। क़िलों की दीवारें मोटी हो गयीं, कोणदार बुर्ज और बंदूक़-झरोखे बने। दक्षिण में श्रीरंगम और चिदंबरम ऊंचे होते गोपुरमों वाले दीवारबंद मंदिर-नगरों में बदल गये। फिर 300 वर्ष पहले यूरोपीय फ़्लिंटलॉक बंदूक़ों ने भारतीय पैदल सैनिकों को मुग़ल घुड़सवारों को हराने में सक्षम बनाया। औद्योगीकरण ने सौदागरों और व्यापारियों को लुटेरों में बदल दिया।",
+  "धर्म एक नयी श्रेणी थी। हिंदू धर्म, जो जन्म और जाति से तय होने वाली एक नस्लीय पहचान था, अब पुस्तकों के माध्यम से व्यक्त किया जाना था। घरेलू अनुष्ठानों को मूर्तिपूजक माना गया। गीता हिंदू धर्म का पवित्र ग्रंथ बन गयी, भले ही उसमें एक भी देवी का उल्लेख नहीं है। हिंदू राजा अब किसी समूह के स्थान की गारंटी नहीं देते थे, इसलिए समूह ने अपनी उत्पत्ति-कथा स्वयं लिखी। हम पाते हैं कि अग्रवाल और माहेश्वरी समुदाय अपने जाति-पुराण, यानी जाति की उत्पत्ति की कथाएं, लिख रहे हैं, जिनमें बताया गया है कि वे कभी योद्धा थे जिन्होंने तलवार छोड़कर तराज़ू (तुला) थाम ली।",
+  "अब हमारे पास फ़ोन और कंप्यूटर हैं। मठों और पुस्तकालयों की पांडुलिपियां स्कैन की जा रही हैं। उत्खननों का मानचित्रण ड्रोन से हो रहा है। प्राचीन डीएनए ने इस बहस को फिर खोल दिया है कि कौन कहां से आया, उन पहले घोड़ों तक। प्रमाण अब आसानी से जांचे जा सकते हैं, जो इतिहास के लिए अच्छा है। लेकिन स्मृति भी अब आसानी से गढ़ी जा सकती है, एक साधारण व्हाट्सऐप फ़ॉरवर्ड से।"
+ ],
+ "sawal": "जिस आस्था पर घोड़े, सिक्के और छेनी के निशान हैं, उसे आज ‘शुद्ध’ और ‘अछूता’ साबित करने की ज़िद किसके काम आती है?",
+ "homePoints": [
+  "हड़प्पा में घोड़ा नहीं था: आर्य उसे रथ के साथ लाये, और ऋग्वेद में प्रवासी पिताओं और देशज माताओं की स्मृतियां हैं।",
+  "सिक्कों ने कर्म और मोक्ष को क़र्ज़ और क़र्ज़-मुक्ति की भाषा दी, छेनी ने शिव और शक्ति को पत्थर में जोड़ा।",
+  "प्रमाण जांचना आसान हुआ है, पर स्मृति गढ़ना भी: एक व्हाट्सऐप फ़ॉरवर्ड से।"
+ ],
+ "src": "द न्यू इंडियन एक्सप्रेस",
+ "srcDate": "13 दिसंबर 2026",
+ "srcUrl": "https://www.newindianexpress.com/magazine/2026/Dec/13/making-her-story-count",
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "firstPub": {
+  "hi": "यह लेख पहली बार अंग्रेज़ी में ‘How Foreign Technology Shaped Hindu Faith’ नाम से द न्यू इंडियन एक्सप्रेस की रविवारीय पत्रिका में देवदत्त पटनायक के स्तंभ ‘रिसरेक्टिंग फ़ेथ’ में 13 दिसंबर 2026 को छपा।",
+  "en": "This article first appeared as ‘How Foreign Technology Shaped Hindu Faith’ in Devdutt Pattanaik's ‘Resurrecting Faith’ column in the Sunday magazine of The New Indian Express on 13 December 2026.",
+  "ur": "یہ مضمون پہلی بار انگریزی میں ’How Foreign Technology Shaped Hindu Faith‘ کے نام سے دی نیو انڈین ایکسپریس کے اتوار کے رسالے میں دیودت پٹنایک کے کالم ’ریسریکٹنگ فیتھ‘ میں 13 دسمبر 2026 کو چھپا۔"
+ },
+ "en": {
+  "h": "How Foreign Technology Shaped Hindu Faith",
+  "dek": "The chariot, the saddle, the coin, the chisel, the iron stirrup, the cannon and now the smartphone: across four and a half thousand years, Devdutt Pattanaik shows how every technology that came from outside gave new shape to the stories, gods and rituals within India. Faith likes to think of itself as eternal and untouched, yet the marks of horses' hooves, merchants' coins and the craftsman's chisel can be read clearly on its body.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "Devdutt Pattanaik opens this piece with the difference between history and myth: history is what an outsider can verify, myth is the belief insiders pass on as story, symbol and ritual. Then he raises a question historians rarely stop at: how much did technologies from outside change the faith inside? Harappa had no horse; the Arya brought it with the chariot. Riding built empires, coins gave karma and moksha the language of debt and freedom from debt, and the chisel joined Shiva and Shakti in stone. The iron stirrup changed power in the north, the cannon turned temples into walled towns, and in the age of the printing press a religion of household rites became a religion of books. At a time when the urge to call faith untouched and timeless is at its loudest, this piece reminds us that the faith of every age was shaped by the tools of that age. And its last line points at our own time: evidence is now easy to check, and memory just as easy to manufacture, with a WhatsApp forward.",
+  "pull": "Evidence is now easy to check, which helps history. But memory is also easy to manufacture, using a simple WhatsApp forward.",
+  "body": [
+   "History is based on evidence that can be verified by outsiders. Mythology is belief transmitted by insiders in the form of stories, symbols and rituals. Technology that came from outside India shaped many customs and narratives inside India. Few historians point it out.",
+   "Horses did not exist in the 4500-year-old Bronze Age Harappan cities where bangles and beads were manufactured. Horses were domesticated only 4000 years ago in Eurasia. Around 3,500 years ago, it was introduced to every corner of the known world by Steppe pastoralists. The Arya, mostly men, came to India with their horses via the Khyber and Bolan passes of the Hindu Kush. These early horses could not be ridden; they pulled chariots. Chariots helped capture cattle, land, and women. The horse could not breed in the Indian monsoon, so it had to be imported, for centuries. Incoming horse-sellers married local women, perhaps from iron-smelting communities. Their children composed the Veda. The Rig Veda is full of memories of immigrant fathers and native mothers.",
+   "Around 3000 years ago, fire and iron was used by these Arya to take control of the Ganga river basin. They often clashed with elephant-riding locals from the east, the Naga. Forests were cleared, rice was planted, and surplus food turned villages into towns and chiefdoms into mahajanapadas, 2500 years ago. Herders became farmers. In Vedic prose, that provided ritual instructions and explanations, Indra was no longer all powerful. He had to fight Asuras for supremacy. And both Devas and Asuras were half-brothers, children of Prajapati, fighting over inheritance.",
+   "Then came riding, around 2,500 years ago, replacing chariots. Yavanas, Sakas, Pahlavas and Kushans came from Central Asia, and they fought from the saddle. Kingdoms could now be won quickly and held across huge distances. Ships sailed west too. Pepper went to Rome, Roman gold came to Tamil country. Hermits warned against hoarding. Wealthy merchants paid for Buddhist and Jain monasteries along the trade routes to earn merit. The Vedic ritual lost its popularity.",
+   "Coins brought another shift, expanding the mercantile base. They were minted simultaneously in India, China and Greece. About 2,200 years ago, the Indo-Greek king Agathocles issued coins showing Balarama with his plough and Vasudeva-Krishna with his wheel. Kushan coins show Shiva beside his bull. The minting method was Greek. The gods were local. With coins came ideas of debt, and freedom from debt. Karma and Moksha. By the end of this period the Ramayana and Mahabharata had reached roughly the forms that survive today. These epics of kings and warriors challenged the hermit lifestyle and valorised the householder. And the caste hierarchy.",
+   "Roughly 1,500 years ago, attention turned from Rome in the west to Java in the east. Sailors used the monsoon winds to cross the Bay of Bengal, and South Indian merchants and Brahmins carried Sanskrit, Shiva, Vishnu and the Buddha to Southeast Asia. Local chiefs borrowed Indian ideas of kingship and built mandala states emerging from charismatic Vishnu-like kings. In India, the stone temple took over, carved out of rock at Ellora, built from cut stone at Mamallapuram and Pattadakal. The chisel became the main storyteller. And it visualised divinity as a conjugal pair: Shiva with Shakti.",
+   "Around 800 years ago, Turks and Afghans brought the iron stirrup. India already had the toe-stirrup, a loop for the big toe. The iron stirrup, with a sturdier saddle, let a heavily armed rider stand, turn and strike without falling. Ghaznavid, Ghurid and Delhi Sultanate cavalry used it to take the north, and Alauddin Khalji used it to penetrate south. The Muslim rulers popularised the idea of one all-powerful god. The epics did not die. They changed language. Kamban retold the Ramayana in Tamil in the twelfth century, Krittivas in Bengali in the fifteenth. Ram was God-on-earth. Krishna was God-on-earth. Bhakti became less about love and more about loyalty.",
+   "Around 500 years ago, Mughals brought cannons and matchlocks. Forts got thicker walls, angled bastions and gun ports. In the south, Srirangam and Chidambaram grew into walled temple towns with ever taller gopurams. Then 300 years ago, European flintlock muskets enabled Indian footsoldiers to defeat Mughal cavalrymen. Industrialisation turned merchants and traders into plunderers.",
+   "Religion was a new category. Hinduism, an ethnic identity established through birth and caste, now had to be articulated through books. Household rites were seen as pagan. Gita became Hinduism's holy book, even if it does not mention a single goddess. Hindu kings no longer guaranteed a group's place, so the group wrote its own origin story. We find Agarwal and Maheshwari communities writing their own jati-purana, caste origin stories, stating how they were once warriors who gave up the sword (talwar) for the pan-balance (tula, tarazu).",
+   "Now we have the phone and the computer. Manuscripts in mathas and libraries are being scanned. Excavations are mapped by drones. Ancient DNA has reopened the argument about who came from where, back to those first horses. Evidence is now easy to check, which helps history. But memory is also easy to manufacture, using a simple WhatsApp forward."
+  ],
+  "sawal": "When a faith carries the marks of the horse, the coin and the chisel, whom does the insistence on proving it ‘pure’ and ‘untouched’ serve today?",
+  "homePoints": [
+   "Harappa had no horse: the Arya brought it with the chariot, and the Rig Veda holds memories of immigrant fathers and native mothers.",
+   "Coins gave karma and moksha the language of debt and release; the chisel joined Shiva and Shakti in stone.",
+   "Evidence is easier to check now, and memory easier to manufacture: with a WhatsApp forward."
+  ],
+  "photoAlt": "On a green wall hang large pictures of ancient coins and seals in ornate gilded frames: one figure holds a plough, another a wheel, with Greek letters around them. A man in a brown coat and a dark scarf stands with his back to us, looking at them.",
+  "photoCap": "A viewer before a wall of ancient coins. The middle frames carry images from coins of the Indo-Greek king Agathocles: Balarama with his plough and Vasudeva-Krishna with his wheel. Illustration: courtesy The New Indian Express.",
+  "src": "The New Indian Express",
+  "srcDate": "13 December 2026",
+  "translationNote": "English text: Devdutt Pattanaik (The New Indian Express, 13 December 2026)",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own, as published in The New Indian Express."
+ },
+ "ur": {
+  "h": "بیرونی ٹیکنالوجی نے ہندو عقیدے کو کیسے ڈھالا",
+  "dek": "رتھ، زین، سکہ، چھینی، لوہے کی رکاب، توپ اور اب اسمارٹ فون: دیودت پٹنایک ساڑھے چار ہزار سال کے سفر میں دکھاتے ہیں کہ باہر سے آئی ہر ٹیکنالوجی نے ہندوستان کے اندر کی کہانیوں، دیوتاؤں اور رسموں کو نئی شکل دی۔ عقیدہ خود کو ازلی اور اچھوتا سمجھتا ہے، مگر اس کے بدن پر گھوڑوں کے کھروں، تاجروں کے سکوں اور کاریگروں کی چھینی کے نشان صاف پڑھے جا سکتے ہیں۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "دیودت پٹنایک اس مضمون کی شروعات تاریخ اور اسطورہ کے فرق سے کرتے ہیں: تاریخ وہ ہے جسے باہر والا بھی جانچ سکے، اسطورہ وہ عقیدہ ہے جسے اندر والے کہانی، علامت اور رسم بنا کر آگے بڑھاتے ہیں۔ پھر وہ ایک ایسا سوال اٹھاتے ہیں جس پر مؤرخ کم ہی ٹھہرتے ہیں: باہر سے آئی ٹیکنالوجی نے اندر کے عقیدے کو کتنا بدلا؟ ہڑپہ میں گھوڑا نہیں تھا، آریہ اسے رتھ کے ساتھ لائے؛ گھڑ سواری نے سلطنتیں بنائیں، سکوں نے کرم اور موکش کے تصور کو قرض اور قرض سے نجات کی زبان دی، اور چھینی نے شیو اور شکتی کو پتھر میں جوڑا۔ لوہے کی رکاب نے شمالی ہندوستان کا اقتدار بدلا، توپ نے مندروں کو فصیل بند شہر بنا دیا، اور چھاپے خانے کے دور میں گھریلو رسموں والا دھرم کتابوں کا دھرم بن گیا۔ آج جب عقیدے کو اچھوتا اور ازلی بتانے کا اصرار سب سے تیز ہے، یہ مضمون یاد دلاتا ہے کہ ہر دور کا عقیدہ اپنے دور کے اوزاروں سے گھڑا گیا ہے۔ اور آخری سطر ہمارے اپنے وقت پر انگلی رکھتی ہے: ثبوت جانچنا جتنا آسان ہوا ہے، یاد گھڑنا بھی اتنا ہی، ایک واٹس ایپ فارورڈ سے۔",
+  "pull": "ثبوت اب آسانی سے جانچے جا سکتے ہیں، جو تاریخ کے لیے اچھا ہے۔ لیکن یاد بھی اب آسانی سے گھڑی جا سکتی ہے، ایک معمولی واٹس ایپ فارورڈ سے۔",
+  "body": [
+   "تاریخ ان ثبوتوں پر قائم ہوتی ہے جن کی تصدیق باہر کے لوگ کر سکیں۔ اسطورہ (مِتھ) وہ عقیدہ ہے جسے اندر کے لوگ کہانیوں، علامتوں اور رسموں کی صورت میں آگے بڑھاتے ہیں۔ ہندوستان کے باہر سے آئی ٹیکنالوجی نے ہندوستان کے اندر کے کئی رسم و رواج اور قصوں کو شکل دی۔ بہت کم مؤرخ اس طرف توجہ دلاتے ہیں۔",
+   "4,500 سال پرانے کانسی کے دور کے ہڑپائی شہروں میں، جہاں چوڑیاں اور منکے بنائے جاتے تھے، گھوڑے نہیں تھے۔ گھوڑوں کو یوریشیا میں صرف 4000 سال پہلے پالتو بنایا گیا۔ تقریباً 3,500 سال پہلے اسٹیپ کے گلہ بانوں نے انہیں معلوم دنیا کے ہر کونے تک پہنچایا۔ آریہ، جن میں زیادہ تر مرد تھے، اپنے گھوڑوں کے ساتھ ہندو کش کے خیبر اور بولان کے دروں سے ہندوستان آئے۔ یہ ابتدائی گھوڑے سواری کے لائق نہیں تھے؛ وہ رتھ کھینچتے تھے۔ رتھوں نے مویشی، زمین اور عورتیں ہتھیانے میں مدد کی۔ گھوڑا ہندوستانی مانسون میں افزائش نہیں کر پاتا تھا، اس لیے صدیوں تک اسے درآمد کرنا پڑا۔ آنے والے گھوڑوں کے سوداگروں نے مقامی عورتوں سے شادیاں کیں، شاید لوہا پگھلانے والی برادریوں کی عورتوں سے۔ ان کی اولاد نے وید لکھے۔ رگ وید مہاجر باپوں اور مقامی ماؤں کی یادوں سے بھرا پڑا ہے۔",
+   "تقریباً 3,000 سال پہلے ان آریوں نے آگ اور لوہے کے سہارے گنگا کی وادی پر قبضہ کر لیا۔ ان کا اکثر مشرق کے ہاتھی سوار مقامی لوگوں، ناگوں، سے ٹکراؤ ہوتا تھا۔ جنگل صاف کیے گئے، دھان بویا گیا، اور فاضل اناج نے 2,500 سال پہلے گاؤں کو شہروں میں اور سرداریوں کو مہاجن پدوں میں بدل دیا۔ چرواہے کسان بن گئے۔ ویدک نثر میں، جو رسموں کی ہدایات اور تشریحیں دیتی تھی، اِندر اب قادرِ مطلق نہیں رہے۔ انہیں برتری کے لیے اسوروں سے لڑنا پڑا۔ اور دیو اور اسور دونوں سوتیلے بھائی تھے، پرجاپتی کی اولاد، جو وراثت کے لیے لڑ رہے تھے۔",
+   "پھر تقریباً 2,500 سال پہلے رتھوں کی جگہ گھڑ سواری آئی۔ یون، شک، پہلو اور کشان وسطی ایشیا سے آئے، اور وہ زین پر بیٹھ کر لڑتے تھے۔ اب سلطنتیں تیزی سے جیتی اور بڑی دوریوں تک سنبھالی جا سکتی تھیں۔ جہاز بھی مغرب کی طرف چلے۔ کالی مرچ روم گئی، رومی سونا تمل دیس آیا۔ سنیاسی ذخیرہ اندوزی سے خبردار کرتے تھے۔ دولت مند تاجر ثواب کمانے کے لیے تجارتی راستوں کے کنارے بدھ اور جین خانقاہوں کا خرچ اٹھاتے تھے۔ ویدک یگیہ کی مقبولیت گھٹ گئی۔",
+   "سکوں سے ایک اور تبدیلی آئی، تجارت کی بنیاد اور پھیل گئی۔ سکے ہندوستان، چین اور یونان میں تقریباً ایک ساتھ ڈھالے گئے۔ کوئی 2,200 سال پہلے ہند یونانی راجا اگاتھوکلیز نے ایسے سکے جاری کیے جن پر ہل لیے بلرام اور چکر لیے واسودیو کرشن تھے۔ کشان سکوں پر شیو اپنے بیل کے ساتھ دکھائی دیتے ہیں۔ سکے ڈھالنے کا طریقہ یونانی تھا، دیوتا مقامی تھے۔ سکوں کے ساتھ قرض اور قرض سے نجات کے تصورات آئے: کرم اور موکش۔ اس دور کے آخر تک رامائن اور مہابھارت تقریباً اسی شکل تک پہنچ چکے تھے جس میں وہ آج ہمارے پاس ہیں۔ راجاؤں اور سورماؤں کے ان رزمیوں نے سنیاسی کی طرزِ زندگی کو چیلنج کیا اور گھر گرہستی والے کو عظمت دی۔ اور ذات کی اونچ نیچ کو بھی۔",
+   "تقریباً 1,500 سال پہلے توجہ مغرب میں روم سے ہٹ کر مشرق میں جاوا کی طرف گئی۔ ملاحوں نے مانسونی ہواؤں کے سہارے خلیجِ بنگال پار کی، اور جنوبی ہند کے تاجر اور برہمن سنسکرت، شیو، وشنو اور بدھ کو جنوب مشرقی ایشیا تک لے گئے۔ وہاں کے مقامی سرداروں نے راج کے ہندوستانی تصورات اپنائے اور وشنو جیسے کرشمائی راجاؤں کے گرد ابھرتی منڈل ریاستیں بنائیں۔ ہندوستان میں پتھر کے مندر نے جگہ لے لی: ایلورا میں چٹان کاٹ کر تراشا گیا، مامل پورم اور پٹدکل میں تراشے ہوئے پتھروں سے بنا۔ چھینی سب سے بڑی داستان گو بن گئی۔ اور اس نے الوہیت کو ایک میاں بیوی کے جوڑے کی صورت میں دیکھا: شکتی کے ساتھ شیو۔",
+   "تقریباً 800 سال پہلے ترک اور افغان لوہے کی رکاب لائے۔ ہندوستان میں پہلے سے انگوٹھے کی رکاب تھی، یعنی پاؤں کے انگوٹھے کے لیے ایک پھندا۔ لوہے کی رکاب اور زیادہ مضبوط زین نے بھاری ہتھیاروں سے لیس سوار کو گرے بغیر کھڑا ہونے، مڑنے اور وار کرنے کے قابل بنایا۔ غزنوی، غوری اور دہلی سلطنت کے گھڑ سوار دستوں نے اس کا استعمال شمال کو جیتنے میں کیا، اور علاء الدین خلجی نے جنوب میں گھسنے میں۔ مسلم حکمرانوں نے ایک قادرِ مطلق خدا کے تصور کو مقبول بنایا۔ رزمیے مرے نہیں۔ انہوں نے زبان بدلی۔ کمبن نے بارہویں صدی میں رامائن کو تمل میں دوبارہ کہا، کرتی واس نے پندرہویں صدی میں بنگلہ میں۔ رام زمین پر بھگوان تھے۔ کرشن زمین پر بھگوان تھے۔ بھکتی محبت سے کم اور وفاداری سے زیادہ جڑنے لگی۔",
+   "تقریباً 500 سال پہلے مغل توپیں اور توڑے دار بندوقیں لائے۔ قلعوں کی دیواریں موٹی ہو گئیں، زاویہ دار برج اور بندوق کے جھروکے بنے۔ جنوب میں سری رنگم اور چدمبرم اونچے ہوتے گوپورموں والے فصیل بند مندر شہروں میں بدل گئے۔ پھر 300 سال پہلے یورپی فلنٹ لاک بندوقوں نے ہندوستانی پیدل سپاہیوں کو مغل گھڑ سواروں کو ہرانے کے قابل بنایا۔ صنعت کاری نے سوداگروں اور تاجروں کو لٹیروں میں بدل دیا۔",
+   "مذہب ایک نیا زمرہ تھا۔ ہندو دھرم، جو پیدائش اور ذات سے طے ہونے والی ایک نسلی شناخت تھا، اب کتابوں کے ذریعے بیان کیا جانا تھا۔ گھریلو رسموں کو بت پرستی سمجھا گیا۔ گیتا ہندو دھرم کی مقدس کتاب بن گئی، حالانکہ اس میں ایک بھی دیوی کا ذکر نہیں ہے۔ ہندو راجا اب کسی گروہ کی جگہ کی ضمانت نہیں دیتے تھے، اس لیے گروہ نے اپنی ابتدا کی کہانی خود لکھی۔ ہم دیکھتے ہیں کہ اگروال اور ماہیشوری برادریاں اپنے جاتی پران، یعنی ذات کی ابتدا کی کہانیاں، لکھ رہی ہیں، جن میں بتایا گیا ہے کہ وہ کبھی سورما تھے جنہوں نے تلوار چھوڑ کر ترازو (تُلا) تھام لیا۔",
+   "اب ہمارے پاس فون اور کمپیوٹر ہیں۔ مٹھوں اور کتب خانوں کے مخطوطے اسکین کیے جا رہے ہیں۔ کھدائیوں کا نقشہ ڈرون سے بن رہا ہے۔ قدیم ڈی این اے نے یہ بحث پھر کھول دی ہے کہ کون کہاں سے آیا، ان پہلے گھوڑوں تک۔ ثبوت اب آسانی سے جانچے جا سکتے ہیں، جو تاریخ کے لیے اچھا ہے۔ لیکن یاد بھی اب آسانی سے گھڑی جا سکتی ہے، ایک معمولی واٹس ایپ فارورڈ سے۔"
+  ],
+  "sawal": "جس عقیدے پر گھوڑے، سکے اور چھینی کے نشان ہیں، اسے آج ’خالص‘ اور ’اچھوتا‘ ثابت کرنے کی ضد کس کے کام آتی ہے؟",
+  "homePoints": [
+   "ہڑپہ میں گھوڑا نہیں تھا: آریہ اسے رتھ کے ساتھ لائے، اور رگ وید میں مہاجر باپوں اور مقامی ماؤں کی یادیں ہیں۔",
+   "سکوں نے کرم اور موکش کو قرض اور قرض سے نجات کی زبان دی، چھینی نے شیو اور شکتی کو پتھر میں جوڑا۔",
+   "ثبوت جانچنا آسان ہوا ہے، مگر یاد گھڑنا بھی: ایک واٹس ایپ فارورڈ سے۔"
+  ],
+  "photoAlt": "سبز دیوار پر سنہرے، نقش دار فریموں میں پرانے سکوں اور مہروں کی بڑی تصویریں ٹنگی ہیں: ایک پر ہل لیے ہوئے شکل، دوسری پر چکر لیے ہوئے شکل، یونانی حروف کے ساتھ۔ سامنے بھورا کوٹ اور گلے میں گہرے رنگ کا مفلر پہنے ایک آدمی پیٹھ کیے انہیں دیکھ رہا ہے۔",
+  "photoCap": "پرانے سکوں کی دیوار کے سامنے ایک ناظر۔ بیچ کے فریموں میں ہند یونانی راجا اگاتھوکلیز کے سکوں کی تصویریں ہیں: ہل لیے بلرام اور چکر لیے واسودیو کرشن۔ تصویر: بشکریہ دی نیو انڈین ایکسپریس۔",
+  "src": "دی نیو انڈین ایکسپریس",
+  "srcDate": "13 دسمبر 2026",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}
