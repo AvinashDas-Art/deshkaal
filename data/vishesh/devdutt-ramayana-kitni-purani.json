@@ -1,0 +1,222 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-ramayana-kitni-purani",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-15",
+ "pub": "2026-12-15T06:00:00+05:30",
+ "active": true,
+ "h": "रामायण कितनी पुरानी है: कथा, ग्रंथ और मिथक की तीन उम्रें",
+ "dek": "विद्वान रामायण को दो हज़ार साल पुराना ग्रंथ मानते हैं, जो शायद तीन हज़ार साल पुरानी कथा सुनाता है, जबकि सोशल मीडिया उसे सात हज़ार साल पुराना बताता है। देवदत्त पटनायक पुरातत्व, सिक्कों, घोड़ों और जन्मकुंडली की गवाही से दिखाते हैं कि कथा, ग्रंथ और मिथक की उम्र अलग-अलग होती है।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-ramayana-kitni-purani.jpg",
+ "photoW": 800,
+ "photoH": 536,
+ "photoAlt": "हम्पी के हेमकूट पर्वत पर चट्टान में तराशा हुआ दृश्य: बीच में हनुमान, दायें राम, लक्ष्मण और सीता, बायें वानर।",
+ "photoCap": "हम्पी (कर्नाटक) के हेमकूट पर्वत पर चट्टान में उत्कीर्ण रामायण का दृश्य: बीच में हनुमान, दायें राम, लक्ष्मण और सीता, बायें वानर। चित्र: आईस्टॉक",
+ "note": "देवदत्त पटनायक उस बहस में उतरते हैं जो हर कुछ दिनों में सोशल मीडिया पर लौट आती है: रामायण सात हज़ार साल पुरानी है या दो हज़ार? वे पहले तीन चीज़ों को अलग करते हैं: कथा, ग्रंथ और उपलब्ध पांडुलिपि। फिर वाल्मीकि रामायण के क्रिटिकल एडिशन से उस संसार की परतें खोलते हैं जो कथा में मिलता है: किलेबंद नगर, अभिलेख वाले आभूषण, घोड़े, रथ और विदेशी व्यापारी। सुग्रीव जिन देशों की ओर वानरों को भेजता है, वे इतिहास की काल-रेखा में सिकंदर और स्कीथियनों के साथ दिखते हैं। हनुमान की अंगूठी में लिखने की जानकारी है, और हनुमान के सामने आने वाली लक्ष्मी की छवियां भरहुत-सांची के बौद्ध स्मारकों से मेल खाती हैं। लेखक का निष्कर्ष यह है कि कथा की जड़ें गंगा के मैदानों के कृषक और वनवासी संघर्षों तक पीछे जा सकती हैं, पर ग्रंथ आज जिस रूप में मिलता है, वह बहुत बाद का है। सात हज़ार साल का दावा उस जन्मकुंडली से आता है, जिसे राशिचक्र और ज्योतिष के बिना लिखा ही नहीं जा सकता था, और वह ज्ञान भारत आया रोम से, कोई दो हज़ार साल पहले।",
+ "pull": "कथा की आयु आवश्यक रूप से उसके ग्रंथ की आयु नहीं होती। ग्रंथ की आयु आवश्यक रूप से उसकी उपलब्ध पांडुलिपियों की आयु नहीं होती।",
+ "body": [
+  "विद्वानों के अनुसार रामायण एक 2,000 वर्ष पुराना ग्रंथ है, जो एक ऐसी कथा सुनाता है जो शायद 3,000 वर्ष पुरानी है। लेकिन सोशल मीडिया के अनुसार रामायण 7,000 वर्ष पुरानी है। तो वास्तव में रामायण कितनी पुरानी है?",
+  "कथाएं उन ग्रंथों से कहीं पुरानी हो सकती हैं जिनमें वे दर्ज की गयी हैं। पुरातत्व हमें इस अंतर को समझने में मदद करता है। जब हम बड़ौदा के ओरिएंटल इंस्टिट्यूट के विद्वानों द्वारा तैयार वाल्मीकि रामायण का क्रिटिकल एडिशन पढ़ते हैं, तो हमें एक अत्यंत परिष्कृत भौतिक संसार मिलता है। किलेबंद नगर, भव्य महल, अंतरराष्ट्रीय व्यापारी, घोड़े, ऊंट, रथ, रेशमी वस्त्र और अभिलेख-अंकित आभूषण। इन सबका अपना इतिहास है।",
+  "जब सुग्रीव सीता की खोज में वानरों को उत्तर की ओर भेजता है, तो वह उन्हें यवनों, शकों, बाह्लिकों और चीनों के बसे प्रदेशों में जाने को कहता है। इनकी पहचान यूनानियों, स्कीथियनों, बैक्ट्रियनों और चीनियों से की जाती है। उत्तर-पश्चिमी भारत से यूनानी संपर्क फ़ारसी साम्राज्य के दौरान ऐतिहासिक रूप से दिखाई देने लगता है और 326 ईसा पूर्व में सिकंदर के आक्रमण के बाद गहरा हो जाता है। स्कीथियनों ने भारत में लगभग 100 ईसा पूर्व राज्य स्थापित किए।",
+  "जब लक्ष्मण चित्रकूट की ओर आती भरत की सेना को देखते हैं, तो उन्हें घोड़ों पर सवार लोग दिखते हैं। हाल के आनुवंशिक अध्ययन बताते हैं कि घोड़ों पर आधारित व्यापक गतिशीलता यूरेशिया में लगभग 2200 ईसा पूर्व उभरी। तीलियों वाले पहियों के साथ घोड़े से खींचे जाने वाले सबसे प्राचीन सुनिश्चित रथ रूस की सिंताश्ता संस्कृति से मिलते हैं, लगभग 4,000 वर्ष पहले। रथसवारों के बाद घुड़सवार आए, लगभग 2,500 वर्ष पहले। इसलिए बुद्ध और सिकंदर, दोनों घुड़सवारी से जुड़े हैं। राम या कृष्ण नहीं।",
+  "जब हनुमान लंका जाते हैं, तो राम उन्हें अपने नाम की अंगूठी देते हैं। यह महत्वपूर्ण है। इससे लेखन की जानकारी और आभूषणों पर व्यक्तिगत नाम अंकित करने की प्रथा का पता चलता है। भारत में पढ़े जा सकने वाले अभिलेखों के पुख़्ता प्रमाण मौर्य काल में, लगभग 2,300 वर्ष पहले, प्रचुर हो जाते हैं।",
+  "जब हनुमान रावण के महल में प्रवेश करते हैं, तो उन्हें हाथियों और कमलों से जुड़ी लक्ष्मी की छवियां दिखती हैं। ऐसी ही छवियां भरहुत और सांची के बौद्ध स्मारकों की वेदिकाओं और तोरणद्वारों पर मिलती हैं, लगभग 2,100 वर्ष पुरानी।",
+  "अयोध्या को एक समृद्ध नगर बताया गया है जहां बाज़ार, व्यापारी, किलेबंद द्वार और सुव्यवस्थित गलियां हैं। गंगा के मैदानों में तुलनीय नगरीकरण के पुरातात्विक प्रमाण मुख्यतः पहली सहस्राब्दी ईसा पूर्व के हैं। यही वह संसार है जो 16 महाजनपदों, बौद्ध धर्म, जैन धर्म और अंततः मौर्य साम्राज्य को जन्म देता है।",
+  "तो क्या इसका अर्थ है कि राम की कथा केवल 2,000 वर्ष पुरानी है? ज़रूरी नहीं।",
+  "कथा की उत्पत्ति कई शताब्दियां पहले हुई हो सकती है, जब कृषक समुदाय गंगा के मैदानों में फैल रहे थे, राज्य उभर रहे थे और बस्तियां वन-क्षेत्रों में विस्तार कर रही थीं। वनवासी समुदायों और कृषक समुदायों के बीच संघर्षों की स्मृतियों ने कथा के कुछ तत्वों को प्रेरित किया हो सकता है।",
+  "पीढ़ी दर पीढ़ी, कथावाचक कथा में वे चीज़ें जोड़ते जाते हैं जो उनके श्रोताओं को परिचित हों: नयी राजनीतिक संस्थाएं, विदेशी समुदाय, तकनीकें, धार्मिक प्रथाएं और फ़ैशन। कथा फैलती और बदलती है। राम, जिन्हें आरंभ में एक असाधारण राजकुमार के रूप में सराहा गया था, धीरे-धीरे विष्णु से जोड़े जाने लगते हैं।",
+  "मिथक इसी तरह काम करता है। कथा की आयु आवश्यक रूप से उसके ग्रंथ की आयु नहीं होती। ग्रंथ की आयु आवश्यक रूप से उसकी उपलब्ध पांडुलिपियों की आयु नहीं होती। इन तीनों को आपस में गड्डमड्ड करने से अद्भुत ऐतिहासिक दावे जन्म लेते हैं।",
+  "7,000 वर्ष पुराने होने का दावा वाल्मीकि रामायण के पहले अध्याय में उल्लिखित राम की जन्मकुंडली से आता है। लेकिन जन्मकुंडली, राशिचक्र के संदर्भों सहित, भारत में रोम से केवल 2,000 वर्ष पहले आई। वैदिक काल (1500 ईसा पूर्व से 500 ईसा पूर्व) में जन्मकुंडलियां नहीं थीं। ज्योतिष-शास्त्र मूलतः समय-गणना के बारे में था, भविष्य-कथन के बारे में नहीं।"
+ ],
+ "sawal": "सात हज़ार साल का दावा कथा का है या जन्मकुंडली का?",
+ "homePoints": [
+  "रामायण का ग्रंथ कोई दो हज़ार साल पुराना है, कथा तीन हज़ार साल तक पीछे जा सकती है; सात हज़ार साल का दावा सोशल मीडिया का है।",
+  "राम की अंगूठी, हनुमान के सामने लक्ष्मी की छवियां और सुग्रीव की उत्तर-दिशा में यवन-शक-चीन: ये लेखन, मूर्तिकला और विदेशी संपर्क के बाद के दौर दिखाते हैं।",
+  "जन्मकुंडली और राशिचक्र भारत आए रोम से कोई दो हज़ार साल पहले; वैदिक काल में कुंडलियां नहीं थीं।"
+ ],
+ "src": "द ट्रिब्यून",
+ "srcDate": "13 दिसंबर 2026",
+ "srcUrl": "https://www.tribuneindia.com/news/reflections/universe-how-old-is-the-ramayana-actually/",
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "firstPub": {
+  "hi": "यह लेख पहली बार अंग्रेज़ी में ‘How old is the Ramayana, actually?’ नाम से द ट्रिब्यून के ‘यूनिवर्स’ स्तंभ में 13 दिसंबर 2026 को छपा।",
+  "en": "This article first appeared as ‘How old is the Ramayana, actually?’ in Devdutt Pattanaik's ‘Universe’ column in The Tribune on 13 December 2026.",
+  "ur": "یہ مضمون پہلی بار انگریزی میں ’How old is the Ramayana, actually?‘ کے نام سے دی ٹریبیون کے ’یونیورس‘ کالم میں 13 دسمبر 2026 کو چھپا۔"
+ },
+ "en": {
+  "h": "How old is the Ramayana? The story, the book and the myth have three ages",
+  "dek": "Scholars hold the Ramayana to be a 2,000-year-old text telling what may be a 3,000-year-old story, while social media calls it 7,000 years old. From archaeology, coins, horses and horoscopes, Devdutt Pattanaik shows that the age of a story, of its text and of its myth are three different things.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "Devdutt Pattanaik enters the debate that returns to social media every few days: is the Ramayana 7,000 years old or 2,000? He first separates three things: the story, the text and the surviving manuscript. Then, through the Critical Edition of the Valmiki Ramayana, he peels back the layers of the world the story contains: fortified cities, inscribed jewellery, horses, chariots and foreign merchants. The lands Sugriva sends his monkeys to show up on the timeline with Alexander and the Scythians. Hanuman's ring carries the knowledge of writing, and the images of Lakshmi he meets match the Buddhist monuments at Bharhut and Sanchi. The author's conclusion is that the story's roots may go back to conflicts between farming and forest communities in the Gangetic plains, but the text as we have it is much later. The 7,000-year claim comes from a horoscope that could not have been written without the zodiac and astrology, and that knowledge reached India from Rome only two thousand years ago.",
+  "pull": "The age of a story is not necessarily the age of its text. The age of its text is not necessarily the age of its surviving manuscripts.",
+  "body": [
+   "As per scholars, Ramayana is a 2,000-year-old text telling what may be a 3,000-year-old story. As per social media, however, Ramayana is 7,000 years old. So how old is the Ramayana, actually?",
+   "Stories can be much older than the texts in which they are recorded. Archaeology helps us appreciate this distinction. When we read the Critical Edition of the Valmiki Ramayana, prepared by scholars at the Oriental Institute of Baroda, we encounter a remarkably sophisticated material world. There are fortified cities, elaborate palaces, international merchants, horses, camels, chariots, silk garments and inscribed jewellery. All these have histories.",
+   "When Sugriva sends monkeys northwards in search of Sita, he tells them to visit lands inhabited by Yavanas, Shakas, Bahlikas and Chinas. These are identified with Greeks, Scythians, Bactrians and Chinese. Greek contact with northwestern India becomes historically visible during the Persian Empire and intensifies following Alexander's invasion in 326 BC. Scythians established kingdoms in India around 100 BC.",
+   "When Lakshmana sees Bharata's army approaching Chitrakuta, he notices men riding horses. Recent genetic studies indicate that widespread horse-based mobility emerged around 2200 BC in Eurasia. The earliest securely identified horse-drawn chariots with spoked wheels come from the Sintashta culture of Russia, approximately 4,000 years ago. Horse riders came after chariot riders, roughly 2,500 years ago. So both Buddha and Alexander are associated with horse-riding. Not Rama or Krishna.",
+   "When Hanuman travels to Lanka, Rama gives him a finger ring bearing his name. This is significant. It reveals familiarity with writing and the practice of inscribing personal names on jewellery. Secure evidence of readable inscriptions in India became abundant during the Mauryan period, approximately 2,300 years ago.",
+   "When Hanuman enters Ravana's palace, he encounters imagery of Lakshmi associated with elephants and lotuses. Similar imagery is found on the railings and gateways of Buddhist monuments at Bharhut and Sanchi, approximately 2,100 years ago.",
+   "Ayodhya is described as a prosperous city with markets, merchants, fortified gates and organised streets. Archaeological evidence of comparable urbanisation in the Gangetic plains belongs primarily to the first millennium BC. This is the world that produces the 16 Mahajanapadas, Buddhism, Jainism and eventually the Mauryan Empire.",
+   "Does this mean that the story of Rama is only 2,000 years old? Not necessarily.",
+   "The story may have originated centuries earlier, when agricultural communities spread across the Gangetic plains, kingdoms emerged and settlements expanded into forest territories. Memories of conflicts between forest communities and agricultural communities may have inspired some elements of the narrative.",
+   "Over generations, storytellers introduce into the story things familiar to their audiences: new political institutions, foreign communities, technologies, religious practices and fashions. The story expands and changes. Rama, initially celebrated as an extraordinary prince, increasingly becomes identified with Vishnu.",
+   "This is how mythology works. The age of a story is not necessarily the age of its text. The age of its text is not necessarily the age of its surviving manuscripts. Confusing these three things leads to fantastic historical claims.",
+   "The claim of being 7,000 years old comes from Rama's horoscope mentioned in Chapter 1 of the Valmiki Ramayana. But the horoscope, including references to the zodiac, came to India from Rome only 2,000 years ago. There were no horoscopes in Vedic times (1500 BC to 500 BC). Jyotisha-shastra originally was about timekeeping, not fortune telling."
+  ],
+  "sawal": "Is the 7,000-year claim about the story or a horoscope?",
+  "homePoints": [
+   "The Ramayana's text is about 2,000 years old and the story may go back 3,000 years; the 7,000-year claim belongs to social media.",
+   "Rama's ring, the images of Lakshmi before Hanuman and Sugriva's mission towards Yavanas, Shakas and Chinas: all of these point to later ages of writing, sculpture and foreign contact.",
+   "Horoscopes and the zodiac came to India from Rome only 2,000 years ago; there were no horoscopes in Vedic times."
+  ],
+  "photoAlt": "A rock relief on Hemakuta Hill in Hampi, Karnataka: Hanuman in the centre, Rama, Lakshmana and Sita to the right, and vanaras to the left.",
+  "photoCap": "A Ramayana scene carved in rock on Hemakuta Hill, Hampi (Karnataka): Hanuman in the centre, Rama, Lakshmana and Sita to the right, and vanaras to the left. Image: iStock",
+  "src": "The Tribune",
+  "srcDate": "13 December 2026",
+  "translationNote": "English text: Devdutt Pattanaik (The Tribune, 13 December 2026)",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own, as published in The Tribune."
+ },
+ "ur": {
+  "h": "رامائن کتنی پرانی ہے: کہانی، کتاب اور اسطورے کی تین عمریں",
+  "dek": "منصفوں کے مطابق رامائن دو ہزار سال پرانی کتاب ہے جو شاید تین ہزار سال پرانی کہانی سناتی ہے، جبکہ سوشل میڈیا اسے سات ہزار سال پرانی بتاتا ہے۔ دیودت پٹنایک آثارِ قدیمہ، سکوں، گھوڑوں اور زائچوں کی گواہی سے دکھاتے ہیں کہ کہانی، کتاب اور اسطورے کی عمریں الگ الگ ہوتی ہیں۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "دیودت پٹنایک اس بحث میں اترتے ہیں جو ہر کچھ دنوں میں سوشل میڈیا پر لوٹ آتی ہے: رامائن سات ہزار سال پرانی ہے یا دو ہزار؟ وہ پہلے تین چیزوں کو الگ کرتے ہیں: کہانی، کتاب اور دستیاب قلمی نسخہ۔ پھر والمیکی رامائن کے کریٹیکل ایڈیشن سے اس دنیا کی تہیں کھولتے ہیں جو کہانی میں ملتی ہے: فصیل بند شہر، تحریر کندہ زیورات، گھوڑے، رتھ اور غیر ملکی تاجر۔ سُگریو جن ملکوں کی طرف وانروں کو بھیجتا ہے، وہ تاریخ کی لکیر میں سکندر اور سکیتھیوں کے ساتھ دکھائی دیتے ہیں۔ ہنومان کی انگوٹھی میں لکھنے کی جانکاری ہے، اور ہنومان کے سامنے آنے والی لکشمی کی تصویریں بھرہت اور سانچی کے بدھ ستوپوں سے ملتی ہیں۔ مصنف کا نتیجہ یہ ہے کہ کہانی کی جڑیں گنگا کے میدانوں کے کاشتکاروں اور جنگل والوں کے ٹکراؤ تک پیچھے جا سکتی ہیں، مگر کتاب جس شکل میں آج ملتی ہے وہ بہت بعد کی ہے۔ سات ہزار سال کا دعویٰ اس زائچے سے آتا ہے، جسے برج اور جوتش کے بغیر لکھا ہی نہیں جا سکتا تھا، اور وہ علم ہندوستان آیا روم سے، کوئی دو ہزار سال پہلے۔",
+  "pull": "کہانی کی عمر لازماً اس کی کتاب کی عمر نہیں ہوتی۔ کتاب کی عمر لازماً اس کے دستیاب قلمی نسخوں کی عمر نہیں ہوتی۔",
+  "body": [
+   "منصفوں کے مطابق رامائن دو ہزار سال پرانی کتاب ہے جو شاید تین ہزار سال پرانی کہانی سناتی ہے۔ لیکن سوشل میڈیا کے مطابق رامائن سات ہزار سال پرانی ہے۔ تو واقعی رامائن کتنی پرانی ہے؟",
+   "کہانیاں ان کتابوں سے کہیں پرانی ہو سکتی ہیں جن میں وہ درج ہیں۔ آثارِ قدیمہ ہمیں اس فرق کو سمجھنے میں مدد دیتا ہے۔ جب ہم بروڈا کے اورینٹل انسٹی ٹیوٹ کے منصفوں کے تیار کردہ والمیکی رامائن کے کریٹیکل ایڈیشن کو پڑھتے ہیں تو ہمیں ایک حد سے زیادہ نفیس مادی دنیا ملتی ہے۔ فصیل بند شہر، شاندار محلات، بین الاقوامی تاجر، گھوڑے، اونٹ، رتھ، ریشمی کپڑے اور تحریر کندہ زیورات۔ ان سب کی اپنی تاریخ ہے۔",
+   "جب سُگریو سیتا کی تلاش میں وانروں کو شمال کی طرف بھیجتا ہے تو وہ انہیں یوناں، شک، باہلیک اور چین کے آباد علاقوں میں جانے کو کہتا ہے۔ ان کی پہچان یونانیوں، سکیتھیوں، باختریوں اور چینیوں سے کی جاتی ہے۔ شمال مغربی ہندوستان سے یونانی رابطہ فارسی سلطنت کے دور میں تاریخی طور پر نظر آنے لگتا ہے اور 326 ق م میں سکندر کے حملے کے بعد گہرا ہو جاتا ہے۔ سکیتھیوں نے ہندوستان میں تقریباً 100 ق م میں ریاستیں قائم کیں۔",
+   "جب لکشمن چترکوٹ کی طرف آتی بھرت کی فوج کو دیکھتے ہیں تو انہیں گھوڑوں پر سوار لوگ نظر آتے ہیں۔ حالیہ جینیاتی مطالعات بتاتے ہیں کہ گھوڑوں پر مبنی وسیع نقل و حرکت یوریشیا میں تقریباً 2200 ق م میں ابھری۔ تیلیوں والے پہیوں کے ساتھ گھوڑوں سے کھینچے جانے والے قدیم ترین یقینی رتھ روس کی سنتاشتا تہذیب سے ملتے ہیں، تقریباً 4,000 سال پہلے۔ رتھ سواروں کے بعد گھڑ سوار آئے، تقریباً 2,500 سال پہلے۔ اس لیے بدھ اور سکندر، دونوں گھڑ سواری سے جڑے ہیں۔ رام یا کرشن نہیں۔",
+   "جب ہنومان لنکا جاتے ہیں تو رام انہیں اپنے نام کی انگوٹھی دیتے ہیں۔ یہ اہم ہے۔ اس سے لکھنے کی جانکاری اور زیورات پر ذاتی نام کندہ کرنے کے رواج کا پتہ چلتا ہے۔ ہندوستان میں پڑھے جا سکنے والے تحریری کتبوں کے پختہ ثبوت موریہ دور میں، تقریباً 2,300 سال پہلے، بہت زیادہ ملتے ہیں۔",
+   "جب ہنومان روَن کے محل میں داخل ہوتے ہیں تو انہیں ہاتھیوں اور کنولوں سے جڑی لکشمی کی تصویریں نظر آتی ہیں۔ ایسی ہی تصویریں بھرہت اور سانچی کے بدھ ستوپوں کی ویدیکاؤں اور تورن دروازوں پر ملتی ہیں، تقریباً 2,100 سال پرانی۔",
+   "ایودھیا کو ایک خوشحال شہر بتایا گیا ہے جہاں بازار، تاجر، فصیل بند دروازے اور سلیقے سے بنی گلیاں ہیں۔ گنگا کے میدانوں میں اس جیسی شہری آبادی کے آثارِ قدیمہ کے ثبوت عموماً پہلی صدی قبل مسیح کے ہیں۔ یہی وہ دنیا ہے جو 16 مہاجن پدوں، بدھ مت، جین مت اور آخر کار موریہ سلطنت کو جنم دیتی ہے۔",
+   "تو کیا اس کا مطلب یہ ہے کہ رام کی کہانی صرف دو ہزار سال پرانی ہے؟ ضروری نہیں۔",
+   "کہانی کی شروعات کئی صدیاں پہلے ہو سکتی ہے، جب کاشتکار برادریاں گنگا کے میدانوں میں پھیل رہی تھیں، ریاستیں ابھر رہی تھیں اور بستیاں جنگلوں کے علاقوں میں پھیل رہی تھیں۔ جنگل میں رہنے والی برادریوں اور کاشتکار برادریوں کے درمیان ٹکراؤ کی یادیں کہانی کے کچھ عناصر کو جنم دے سکتی ہیں۔",
+   "نسل در نسل، کہانی سنانے والے کہانی میں وہ چیزیں جوڑتے جاتے ہیں جو ان کے سامعین کو مانوس ہوں: نئی سیاسی تنظیمیں، غیر ملکی برادریاں، تکنیکیں، مذہبی رسمیں اور فیشن۔ کہانی پھیلتی اور بدلتی ہے۔ رام، جنہیں شروع میں ایک غیر معمولی شہزادے کے طور پر سراہا گیا تھا، آہستہ آہستہ وشنو سے جوڑے جانے لگتے ہیں۔",
+   "اسطورہ اسی طرح کام کرتا ہے۔ کہانی کی عمر لازماً اس کی کتاب کی عمر نہیں ہوتی۔ کتاب کی عمر لازماً اس کے دستیاب قلمی نسخوں کی عمر نہیں ہوتی۔ ان تینوں کو آپس میں ملا دینے سے عجیب تاریخی دعوے جنم لیتے ہیں۔",
+   "سات ہزار سال پرانے ہونے کا دعویٰ والمیکی رامائن کے پہلے باب میں درج رام کے زائچے سے آتا ہے۔ لیکن زائچہ، برج کے حوالوں سمیت، ہندوستان میں روم سے صرف دو ہزار سال پہلے آیا۔ ویدک دور (1500 ق م سے 500 ق م) میں زائچے نہیں تھے۔ جوتش شاستر اصل میں وقت کی گنتی کے بارے میں تھا، مستقبل کے بتانے کے بارے میں نہیں۔"
+  ],
+  "sawal": "سات ہزار سال کا دعویٰ کہانی کا ہے یا زائچے کا؟",
+  "homePoints": [
+   "رامائن کی کتاب تقریباً دو ہزار سال پرانی ہے، کہانی تین ہزار سال تک پیچھے جا سکتی ہے؛ سات ہزار سال کا دعویٰ سوشل میڈیا کا ہے۔",
+   "رام کی انگوٹھی، ہنومان کے سامنے لکشمی کی تصویریں اور سُگریو کی شمال کی طرف وانروں کی روانگی: یہ لکھنے، مجسمہ سازی اور غیر ملکی رابطے کے بعد کے دور دکھاتے ہیں۔",
+   "زائچہ اور برج ہندوستان میں روم سے صرف دو ہزار سال پہلے آئے؛ ویدک دور میں زائچے نہیں تھے۔"
+  ],
+  "photoAlt": "ہمپی کے ہیماکوٹ پہاڑ پر چٹان میں تراشی ہوئی تصویر: بیچ میں ہنومان، دائیں رام، لکشمن اور سیتا، بائیں وانر۔",
+  "photoCap": "ہمپی (کرناٹک) کے ہیماکوٹ پہاڑ پر چٹان میں کندہ رامائن کا منظر: بیچ میں ہنومان، دائیں رام، لکشمن اور سیتا، بائیں وانر۔ تصویر: آئی اسٹاک",
+  "src": "دی ٹریبیون",
+  "srcDate": "13 دسمبر 2026",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}
