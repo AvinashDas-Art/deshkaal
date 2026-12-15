@@ -1,0 +1,63 @@
+{
+  "out": "public/media/hamsafar/2026-12-15-pushparanjan-gadi-eisenkot-netanyahu-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 53,
+  "bg": [
+    88,
+    30,
+    72
+  ],
+  "dark": [
+    22,
+    7,
+    18
+  ],
+  "halftone": [
+    63,
+    21,
+    51
+  ],
+  "motif": "coin-stairs",
+  "strips": [
+    {
+      "t": "नेतन्याहू को निपटाने की चुनौती बनी रहेगी",
+      "x": 66,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "बीबी और मोदी की बहुचर्चित दोस्ती",
+      "x": 802,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "दोनों एक दूसरे से अनजान नहीं हैं",
+      "x": 66,
+      "y": 560,
+      "r": -3,
+      "style": "red",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "एक गांठ तो ज़रूर है",
+      "x": 815,
+      "y": 690,
+      "r": -2,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    }
+  ],
+  "manual": true
+}
