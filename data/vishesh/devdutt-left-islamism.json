@@ -1,0 +1,195 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-left-islamism",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-16",
+ "pub": "2026-12-16T06:00:00+05:30",
+ "active": true,
+ "h": "वामपंथ इस्लामवाद के साथ क्यों मार्च करता है: पांच कारण",
+ "dek": "धर्म-विरोधी सिद्धांत मानने वाला वामपंथ हिजाब और नमाज़ के साथ मार्च क्यों निकालता है? देवदत्त पटनायक पांच कारण गिनाते हैं, और ईरान को चेतावनी की तरह सामने रखते हैं।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-left-islamism.jpg",
+ "photoW": 1200,
+ "photoH": 800,
+ "photoAlt": "नीले बालों वाली, चश्मा और नथ पहनने वाली एक महिला, गले में कीफ़िये जैसा काला-सफ़ेद दुपट्टा और बांह पर महिला-प्रतीक का टैटू; वह बात करते हुए दायें खड़ी हिजाब पहने महिला की ओर हाथ बढ़ा रही है। दायें वाली महिला ठुड्डी पर हाथ रखकर मुस्कुरा रही है। पीछे उठा हुआ मुक्का और फ़िलिस्तीनी झंडे वाले पोस्टर।",
+ "photoCap": "चित्र: लेखक की ओर से",
+ "note": "वामपंथ को आम तौर पर धर्म-विरोधी माना जाता है, फिर भी पश्चिम में उसके कई कार्यकर्ता कट्टर मुस्लिम संगठनों के साथ मार्च करते हैं। देवदत्त पटनायक इस अंतर्विरोध को पांच कारणों में खोलते हैं: दुश्मन का दुश्मन दोस्त; पीड़ित बनाम शक्तिशाली की सरल श्रेणियां; साम्राज्यवाद का अपराधबोध; धर्म को ग़रीबी का ग़ुस्सा मानने वाली मार्क्सवादी समझ; और भीड़ की राजनीति। वे ईरान की मिसाल देते हैं, जहां 1979 में वामपंथियों और कम्युनिस्टों ने खुमैनी का साथ दिया, और चार साल बाद ही उनकी पार्टी पर प्रतिबंध लग गया। लेख आख़िर में उन वामपंथियों की दलील भी रखता है जो फ़िलिस्तीनी नागरिकों के समर्थन को इस्लामवाद का समर्थन नहीं, मानवाधिकार बताते हैं, पर ईरान को चेतावनी कहता है। यह लेख इसलिए पढ़ने लायक़ है कि यह एक मुश्किल सवाल को सरल नारों में नहीं, कारणों में तोड़ता है।",
+ "pull": "वामपंथियों ने ही धार्मिक नेताओं को सत्ता में आने में मदद की थी, और जब वे सत्ता में आ गये, तो उन्होंने वामपंथियों को ही अपना निशाना बना लिया।",
+ "body": [
+  "वामपंथी कार्यकर्ता कट्टरपंथी मुसलमानों के साथ मार्च निकालते हैं। नीले बालों वाली लड़कियां हिजाब पहनने वाली लड़कियों का समर्थन करती हैं। नास्तिक लड़के नमाज़ पढ़ने वाले लड़कों का समर्थन करते हैं। क्यों? इसका कोई तार्किक अर्थ नहीं निकलता। वामपंथी सिद्धांत तो धर्म-विरोधी होते हैं, है ना? क्या धर्म तर्कसंगतता के ख़िलाफ़ नहीं होता? तो फिर ऐसा क्यों है? इसके पांच मुख्य कारण हैं।",
+  "पहला कारण बहुत सीधा है: ‘मेरे दुश्मन का दुश्मन मेरा दोस्त होता है।’ अगर अमेरिका और बड़ी कंपनियां ‘खलनायक’ हैं, तो उनसे लड़ने वाला कोई भी व्यक्ति ‘सहयोगी’ जैसा लगने लगता है। 1979 में, पश्चिमी देशों के कुछ वामपंथियों ने ईरान की ‘इस्लामिक क्रांति’ का स्वागत किया, क्योंकि उन्हें लगा कि यह पश्चिमी साम्राज्य के ख़िलाफ़ एक बड़ा प्रहार है। यहां तक कि ईरान के कम्युनिस्टों ने भी खुमैनी का समर्थन किया था। लेकिन चार साल बाद ही, खुमैनी ने उनकी पार्टी पर प्रतिबंध लगा दिया और उनके नेताओं को या तो जेल में डाल दिया या मरवा दिया।",
+  "दूसरा कारण यह है कि वामपंथी लोग समाज को दो समूहों में बांटते हैं: एक ‘शक्तिशाली’ और दूसरे ‘पीड़ित’। पश्चिमी देशों में मुसलमान अक्सर ग़रीब होते हैं और उनके साथ बुरा बर्ताव किया जाता है, इसलिए उन्हें ‘पीड़ित’ समूह में रखा जाता है। ऐसे में, कट्टरपंथी इस्लामी समूह आम मुसलमानों की आड़ ले लेते हैं, और फिर इन समूहों की आलोचना करना ऐसा लगने लगता है मानो किसी अल्पसंख्यक समुदाय को परेशान किया जा रहा हो।",
+  "तीसरा कारण ‘साम्राज्यवादी अतीत’ को लेकर महसूस होने वाला अपराधबोध (गिल्ट) है। एडवर्ड सईद की 1978 में आई किताब ‘ओरिएंटलिज़्म’ ने दिखाया कि इस्लाम के बारे में पश्चिमी देशों का लेखन अक्सर औपनिवेशिक ताक़तों के हितों को साधने का काम करता था। बाद में, लोगों ने इस विचार को इतना बढ़ा-चढ़ाकर पेश किया कि इस्लामी विचारों की किसी भी आलोचना को ‘पूर्वग्रह’ करार दिया जाने लगा।",
+  "चौथा कारण ख़ुद मार्क्स के विचारों से जुड़ा है। मार्क्स धर्म को एक स्वतंत्र और वास्तविक शक्ति मानने के बजाय, उसे ‘दुख और बदहाली’ की निशानी मानते थे। इसलिए, कई मार्क्सवादियों ने मान लिया कि ‘इस्लामवाद’ असल में ग़रीबी के कारण उपजा ग़ुस्सा है, और जैसे ही लोगों को रोज़गार मिलेगा, यह अपने आप ख़त्म हो जाएगा। लेकिन ऐसा नहीं हुआ।",
+  "पांचवां कारण सीधे तौर पर ‘संख्या’ से जुड़ा है। वामपंथियों को भीड़ की ज़रूरत होती है, और मस्जिदों के ज़रिए वे लोगों को इकट्ठा कर सकते हैं। उदाहरण के लिए, 2003 में ब्रिटेन में समाजवादी और मुस्लिम समूहों ने इराक युद्ध के ख़िलाफ़ मिलकर मार्च निकाला था, और अगले ही साल उन्होंने मिलकर एक नयी पार्टी भी बना ली।",
+  "वामपंथियों का एक धड़ा इन बातों को नहीं मानता। उनका कहना है कि फ़िलिस्तीनी नागरिकों के पक्ष में खड़े होना ‘मानवाधिकारों’ की बात है, न कि कट्टरपंथी इस्लामवादियों का समर्थन करना। लेकिन ईरान का उदाहरण एक चेतावनी है। वामपंथियों ने ही धार्मिक नेताओं को सत्ता में आने में मदद की थी, और जब वे सत्ता में आ गये, तो उन्होंने वामपंथियों को ही अपना निशाना बना लिया।"
+ ],
+ "sawal": "अगर वामपंथ धर्म के खिलाफ़ है, तो वह हिजाब और नमाज़ के साथ मार्च क्यों करता है?",
+ "homePoints": [
+  "दुश्मन का दुश्मन दोस्त, शक्तिशाली और पीड़ित की सीधी श्रेणियां, साम्राज्य का अपराधबोध, मार्क्स की धर्म-समझ और भीड़ की ज़रूरत: देवदत्त पटनायक वामपंथ के इस्लामवाद से जुड़े रहने के पांच कारण गिनाते हैं।",
+  "1979 में ईरान में वामपंथियों और कम्युनिस्टों ने खुमैनी का समर्थन किया; चार साल बाद उनकी पार्टी पर प्रतिबंध लगा और नेताओं को जेल में डाला गया या मार दिया गया।",
+  "लेख उन वामपंथियों की दलील भी रखता है जो फ़िलिस्तीनी नागरिकों के समर्थन को मानवाधिकार बताते हैं, इस्लामवाद का समर्थन नहीं; उसके बावजूद ईरान को चेतावनी कहता है।"
+ ],
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "en": {
+  "h": "Why the left marches with Islamism: five reasons",
+  "dek": "Why does a left that calls itself anti-religion march with the hijab and the namaz? Devdutt Pattanaik gives five reasons, and holds up Iran as a warning.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "The left is usually thought to be anti-religion, yet in the West many of its activists march with hardline Muslim groups. Devdutt Pattanaik unpacks this contradiction in five reasons: the enemy of my enemy; the neat division of people into the powerful and the victims; guilt about empire; the Marxist reading of religion as mere anger at poverty; and the politics of crowds. He holds up Iran, where the left and the communists backed Khomeini in 1979, only for their party to be banned four years later. The piece also records the argument of those on the left who say standing with Palestinian civilians is a matter of human rights, not support for Islamism, and still calls Iran the warning. It is worth reading because it breaks a difficult question into reasons rather than slogans.",
+  "pull": "The left helped the clerics win, and once the clerics were in power they turned on the left.",
+  "body": [
+   "Left-wing activists march with Muslim orthodoxy. Blue-haired girls support hijabi girls. Atheist boys support namazi boys. Why? It makes no logical sense. Left-wing theories are anti-religion, are they not? Isn't religion against rationality? Then why? There are five main reasons.",
+   "The first is simple: the enemy of my enemy is my friend. If America and big business are the bad guys, then anyone who fights them looks like an ally. In 1979, some on the Western left cheered Iran's Islamic Revolution as a blow against Western empire. Iran's own communists backed Khomeini as well. Four years later he had banned their party and jailed or killed its leaders.",
+   "The second is that the left sorts people into two groups, the powerful and the victims. Muslims in Western countries are often poor and treated badly, so they go in the victim group. Hardline Islamist groups then hide behind ordinary Muslims, and criticising those groups starts to sound like bullying a minority.",
+   "The third is guilt about empire. Edward Said's 1978 book 'Orientalism' showed that Western writing about Islam often served colonial power. Later, people stretched that idea until almost any criticism of Islamist ideas got called prejudice.",
+   "The fourth comes from Marx himself. He saw religion as a sign of misery rather than a real force of its own. So many Marxists assumed Islamism was just anger about poverty and would fade once people had jobs. It didn't fade.",
+   "The fifth is plain numbers. The left needs crowds, and mosques can bring them out. In Britain, socialists and Muslim groups marched together against the Iraq war in 2003 and set up a new party together the next year.",
+   "Some on the left reject all of this. They say standing up for Palestinian civilians is about human rights, not support for Islamists. But Iran is the warning. The left helped the clerics win, and once the clerics were in power they turned on the left."
+  ],
+  "sawal": "If the left is against religion, why does it march with the hijab and the namaz?",
+  "homePoints": [
+   "The enemy of my enemy as a friend, the neat split between the powerful and the victims, guilt about empire, Marx's reading of religion, and the need for crowds: Devdutt Pattanaik lists five reasons the left keeps aligning with Islamism.",
+   "In Iran in 1979 the left and the communists backed Khomeini; four years later their party was banned and its leaders jailed or killed.",
+   "The piece also records the left's defence that standing with Palestinian civilians is about human rights, not Islamism, and still calls Iran the warning."
+  ],
+  "photoAlt": "A woman with blue hair, glasses and a nose ring, a black-and-white keffiyeh-like scarf around her neck and a female-symbol tattoo on her arm, gestures as she talks to a woman in a black hijab at the right. The woman on the right rests her chin on her hand and smiles. Behind them, posters with a raised fist and a Palestinian flag.",
+  "photoCap": "Image: from the author",
+  "translationNote": "English text: Devdutt Pattanaik",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own."
+ },
+ "ur": {
+  "h": "بائیں بازو اسلام پسندی کے ساتھ کیوں مارچ کرتا ہے: پانچ وجوہات",
+  "dek": "جو بائیں بازو خود کو مذہب کا مخالف کہتا ہے، وہ حجاب اور نماز کے ساتھ مارچ کیوں کرتا ہے؟ دیودت پٹنایک پانچ وجوہات گناتے ہیں، اور ایران کو ایک انتباہ کے طور پر سامنے رکھتے ہیں۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "بائیں بازو کو عام طور پر مذہب کا مخالف سمجھا جاتا ہے، پھر بھی مغرب میں اس کے کئی کارکن کٹر مسلم گروہوں کے ساتھ مارچ کرتے ہیں۔ دیودت پٹنایک اس تضاد کو پانچ وجوہات میں کھولتے ہیں: دشمن کا دشمن دوست؛ طاقتور بنام مظلوم کی سیدھی تقسیم؛ سامراج کا جرم؛ مذہب کو غریبوں کا غصہ سمجھنے والی مارکس کی بات؛ اور بھیڑ کی سیاست۔ وہ ایران کی مثال دیتے ہیں، جہاں 1979 میں بائیں بازو اور کمیونسٹوں نے خمینی کا ساتھ دیا، اور صرف چار سال بعد ان کی پارٹی پر پابندی لگ گئی۔ تحریر آخر میں ان بائیں بازو والوں کی دلیل بھی رکھتی ہے جو فلسطینی شہریوں کی حمایت کو اسلام پسندی کی حمایت نہیں، انسانی حقوق کہتے ہیں، مگر ایران کو انتباہ کہتی ہے۔ یہ مضمون اس لیے پڑھنے کے لائق ہے کہ یہ ایک مشکل سوال کو نعروں میں نہیں، وجوہات میں توڑتا ہے۔",
+  "pull": "بائیں بازو نے ہی مذہبی رہنماؤں کو اقتدار میں آنے میں مدد دی تھی، اور جب وہ اقتدار میں آ گئے تو انہوں نے بائیں بازو کو ہی اپنا نشانہ بنا لیا۔",
+  "body": [
+   "بائیں بازو کے کارکن کٹر مسلم قدامت پسندی کے ساتھ مارچ کرتے ہیں۔ نیلے بالوں والی لڑکیاں حجاب پہننے والی لڑکیوں کی حمایت کرتی ہیں۔ ملحد لڑکے نماز پڑھنے والے لڑکوں کی حمایت کرتے ہیں۔ کیوں؟ اس کا کوئی منطقی مطلب نہیں نکلتا۔ بائیں بازو کے نظریے تو مذہب کے خلاف ہوتے ہیں، ہیں نہ؟ کیا مذہب عقل کے خلاف نہیں ہوتا؟ تو پھر ایسا کیوں ہے؟ اس کی پانچ بڑی وجوہات ہیں۔",
+   "پہلی وجہ بہت سیدھی ہے: “میرے دشمن کا دشمن میرا دوست ہوتا ہے۔” اگر امریکہ اور بڑی کمپنیاں “برے” ہیں، تو ان سے لڑنے والا کوئی بھی شخص “ساتھی” جیسا لگنے لگتا ہے۔ 1979 میں، مغربی دنیا کے کچھ بائیں بازو والوں نے ایران کے “اسلامی انقلاب” کا خیرمقدم کیا، کیونکہ انہیں لگا کہ یہ مغربی سامراج کے خلاف ایک بڑا حملہ ہے۔ یہاں تک کہ ایران کے کمیونسٹوں نے بھی خمینی کی حمایت کی تھی۔ لیکن صرف چار سال بعد، خمینی نے ان کی پارٹی پر پابندی لگا دی اور ان کے رہنماؤں کو یا تو جیل میں ڈال دیا یا مار ڈلوایا۔",
+   "دوسری وجہ یہ ہے کہ بائیں بازو کے لوگ سماج کو دو گروہوں میں بانٹتے ہیں: ایک “طاقتور” اور دوسرے “مظلوم”۔ مغربی ممالک میں مسلمان اکثر غریب ہوتے ہیں اور ان کے ساتھ برا سلوک کیا جاتا ہے، اس لیے انہیں “مظلوم” گروہ میں رکھا جاتا ہے۔ ایسے میں، کٹر اسلامی گروہ عام مسلمانوں کی آڑ لے لیتے ہیں، اور پھر ان گروہوں کی تنقید کرنا ایسا لگنے لگتا ہے جیسے کسی اقلیتی برادری کو پریشان کیا جا رہا ہو۔",
+   "تیسری وجہ “سامراجی ماضی” سے جڑا ہوا جرم کا احساس ہے۔ ایڈورڈ سعید کی 1978 میں آنے والی کتاب “اورینٹلزم” نے دکھایا کہ اسلام کے بارے میں مغربی لکھائی اکثر نوآبادیاتی طاقتوں کے مفادات کا کام کرتی تھی۔ بعد میں، لوگوں نے اس خیال کو اتنا بڑھا چڑھا کر پیش کیا کہ اسلامی خیالات کی کسی بھی تنقید کو “تعصب” قرار دیا جانے لگا۔",
+   "چوتھی وجہ خود مارکس کے خیالات سے جڑی ہے۔ مارکس مذہب کو ایک آزاد اور حقیقی طاقت ماننے کے بجائے اسے “دکھ اور بدحالی” کی نشانی مانتے تھے۔ اس لیے، کئی مارکسیوں نے مان لیا کہ “اسلام پسندی” اصل میں غربت کی وجہ سے پیدا ہونے والا غصہ ہے، اور جیسے ہی لوگوں کو روزگار ملے گا، یہ اپنے آپ ختم ہو جائے گی۔ لیکن ایسا نہیں ہوا۔",
+   "پانچویں وجہ سیدھی سی “تعداد” سے جڑی ہے۔ بائیں بازو کو بھی بھیڑ کی ضرورت ہوتی ہے، اور مسجدوں کے ذریعے وہ لوگوں کو جمع کر سکتے ہیں۔ مثال کے طور پر، 2003 میں برطانیہ میں سوشلسٹ اور مسلم گروہوں نے عراق کی جنگ کے خلاف مل کر مارچ کیا تھا، اور اگلے ہی سال انہوں نے مل کر ایک نئی پارٹی بھی بنا لی۔",
+   "بائیں بازو کا ایک دھڑا ان باتوں کو نہیں مانتا۔ ان کا کہنا ہے کہ فلسطینی شہریوں کے حق میں کھڑا ہونا “انسانی حقوق” کی بات ہے، نہ کہ کٹر اسلام پسندوں کی حمایت کرنا۔ لیکن ایران کی مثال ایک انتباہ ہے۔ بائیں بازو نے ہی مذہبی رہنماؤں کو اقتدار میں آنے میں مدد دی تھی، اور جب وہ اقتدار میں آ گئے تو انہوں نے بائیں بازو کو ہی اپنا نشانہ بنا لیا۔"
+  ],
+  "sawal": "اگر بائیں بازو مذہب کے خلاف ہے تو وہ حجاب اور نماز کے ساتھ مارچ کیوں کرتا ہے؟",
+  "homePoints": [
+   "دشمن کا دشمن دوست، طاقتور اور مظلوم کی سیدھی تقسیم، سامراجی ماضی کا جرم، مارکس کی مذہب کی سمجھ اور بھیڑ کی ضرورت: دیودت پٹنایک بائیں بازو کے اسلام پسندی سے جڑے رہنے کی پانچ وجوہات گناتے ہیں۔",
+   "1979 میں ایران میں بائیں بازو اور کمیونسٹوں نے خمینی کی حمایت کی؛ چار سال بعد ان کی پارٹی پر پابندی لگی اور رہنماؤں کو جیل میں ڈالا گیا یا مار دیا گیا۔",
+   "تحریر بائیں بازو کی اس دلیل کو بھی درج کرتی ہے کہ فلسطینی شہریوں کے ساتھ کھڑا ہونا انسانی حقوق کی بات ہے، اسلام پسندی کی حمایت نہیں، اور پھر بھی ایران کو انتباہ کہتی ہے۔"
+  ],
+  "photoAlt": "نیلے بالوں والی، چشمہ اور ناک کی نتھ پہنے ایک عورت، گلے میں کیفیے جیسا کالا سفید دوپٹہ اور بازو پر عورت کی علامت کا ٹیٹو؛ وہ بات کرتے ہوئے دائیں کھڑی حجاب پہنے عورت کی طرف ہاتھ بڑھا رہی ہے۔ دائیں والی عورت ٹھوڑی پر ہاتھ رکھے مسکرا رہی ہے۔ پیچھے اٹھی ہوئی مٹھی اور فلسطینی پرچم والے پوسٹر۔",
+  "photoCap": "تصویر: مصنف کی طرف سے",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}
