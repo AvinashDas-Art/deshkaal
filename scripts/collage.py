@@ -6,7 +6,7 @@
    "bg": [176, 28, 24], "motif": "pen-chain",
    "strips": [{"t": "भारत में रोक", "x": 90, "y": 120, "r": -6, "style": "paper|ink|red", "px": 44}],
    "stamp": {"t": "राष्ट्रविरोधी?", "x": 760, "y": 640, "r": -9, "px": 78}}
-motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
+motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
   नये मोटिफ़ MOTIFS{} में जोड़ें.
 सारी तस्वीरें ख़ुद कोड से खिंचती हैं: कोई असली व्यक्ति, लोगो या किसी का कार्टून इसमें नहीं आता.
 """
@@ -681,7 +681,81 @@ def motif_ballot_scissors(canvas, rnd, size):
     shadow_paste(canvas, ring_layer(9, 9, (120, 124, 132)), (cx - 38, cy - 9), blur=2, off=(2, 3), alpha=90)
 
 
-MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors}
+def _branch_poly(x0, y0, ang, L, w0, w1):
+    """तने या डाल का पतला होता चौपहला टुकड़ा: (x0,y0) से ang दिशा में L लंबा."""
+    a = math.radians(ang)
+    x1, y1 = x0 + L * math.cos(a), y0 - L * math.sin(a)
+    nx, ny = math.sin(a), math.cos(a)
+    return [(x0 - nx * w0 / 2, y0 - ny * w0 / 2), (x1 - nx * w1 / 2, y1 - ny * w1 / 2), (x1 + nx * w1 / 2, y1 + ny * w1 / 2), (x0 + nx * w0 / 2, y0 + ny * w0 / 2)], (x1, y1)
+
+
+def motif_bare_tree(canvas, rnd, size):
+    """ठूंठ होता पेड़: नुचे फूल, झड़े पत्ते, पर ज़मीन के नीचे पाताल तक फैली जड़ें."""
+    W, H = size
+    sun_disc(canvas, rnd, W * 0.66, H * 0.34, H * 0.28)
+    gy = H * 0.70
+    # ज़मीन के नीचे की परत, जिसमें जड़ें उतरती हैं
+    paper_poly(canvas, rnd, [(-20, gy), (W + 20, gy - 10), (W + 20, H + 20), (-20, H + 20)], (52, 30, 20), amp=3)
+    tx = W * 0.46
+    bark = (26, 22, 24)
+    for ang, L, w0, w1 in [(-70, 150, 30, 8), (-110, 140, 28, 8), (-30, 200, 22, 5), (-150, 190, 22, 5), (-88, 120, 18, 5), (-55, 110, 14, 4), (-125, 120, 14, 4)]:
+        pts, _ = _branch_poly(tx, gy + 6, ang, L, w0, w1)
+        paper_poly(canvas, rnd, pts, (150, 104, 64), amp=1.2, step=10, off=(3, 5), blur=4, alpha=90)
+    trunk, top = _branch_poly(tx, gy + 8, 90, 330, 70, 34)
+    paper_poly(canvas, rnd, trunk, bark, amp=1.8, off=(8, 12))
+    def grow(x, y, ang, L, w, depth):
+        if depth == 0 or L < 26:
+            return
+        pts, end = _branch_poly(x, y, ang, L, w, max(3, w * 0.55))
+        paper_poly(canvas, rnd, pts, bark, amp=1.1, step=10, off=(5, 8), blur=5, alpha=110)
+        for da in (-28 - rnd.uniform(0, 10), 24 + rnd.uniform(0, 12)):
+            grow(end[0], end[1], ang + da, L * rnd.uniform(0.62, 0.74), w * 0.62, depth - 1)
+    for ang, L in [(132, 150), (100, 130), (68, 120), (44, 150)]:
+        grow(top[0], top[1] + 20, ang, L, 26, 4)
+    # ज़मीन पर गिरे पत्ते और नुची पंखुड़ियां
+    cols = [(222, 160, 40), (196, 120, 36), (238, 226, 200), (176, 40, 36)]
+    for i in range(16):
+        lx, ly = rnd.uniform(W * 0.06, W * 0.94), gy - rnd.uniform(2, 22)
+        r, a = rnd.uniform(10, 18), rnd.uniform(0, math.pi)
+        pts = [(lx + r * math.cos(a), ly + r * 0.5 * math.sin(a)), (lx + r * 0.3 * math.cos(a + 1.57), ly - r * 0.4), (lx - r * math.cos(a), ly - r * 0.5 * math.sin(a)), (lx - r * 0.3 * math.cos(a + 1.57), ly + r * 0.3)]
+        paper_poly(canvas, rnd, pts, cols[i % len(cols)], amp=0.8, step=8, off=(2, 3), blur=2, alpha=80)
+    for i in range(5):
+        lx, ly = tx + rnd.uniform(-260, 300), H * 0.16 + rnd.uniform(0, H * 0.4)
+        r = rnd.uniform(9, 14)
+        paper_poly(canvas, rnd, [(lx, ly - r), (lx + r, ly), (lx, ly + r * 0.7), (lx - r, ly)], cols[i % 2], amp=0.8, step=8, off=(3, 5), blur=3, alpha=90)
+
+
+def motif_desert_steps(canvas, rnd, size):
+    """रेगिस्तान के टीले पर पांवों के निशान, और हर निशान के पास बसंत के छोटे फूल."""
+    W, H = size
+    sun_disc(canvas, rnd, W * 0.70, H * 0.32, H * 0.26, col=(246, 214, 150), ht=(232, 190, 120))
+    for k, (col, y0, amp) in enumerate([((214, 160, 96), 0.52, 40), ((196, 132, 70), 0.64, 30), ((168, 104, 52), 0.78, 22)]):
+        pts = [(-20, H + 20)]
+        for i in range(0, 13):
+            x = -20 + i * (W + 40) / 12
+            pts.append((x, H * y0 + amp * math.sin(i * 0.9 + k * 1.7)))
+        pts.append((W + 20, H + 20))
+        paper_poly(canvas, rnd, pts, col, amp=2.4, step=14, off=(0, -6), blur=10, alpha=90)
+    flowers = [(222, 92, 120), (250, 214, 110), (238, 226, 200)]
+    for i in range(7):
+        t = i / 6
+        x = W * 0.16 + t * W * 0.64
+        y = H * 0.92 - t * H * 0.32 + (14 if i % 2 else -14)
+        ang = -0.55
+        for dx in (0, 1):
+            cx, cy = x + dx * 26, y - dx * 10
+            r = 13 - t * 4
+            heel = [(cx + r * 0.9 * math.cos(a), cy + r * 1.4 * math.sin(a)) for a in [j * math.pi / 6 for j in range(12)]]
+            paper_poly(canvas, rnd, heel, (92, 52, 28), amp=0.6, step=6, off=(1, 2), blur=2, alpha=60)
+        fx, fy = x + 40, y - 26
+        for j in range(5):
+            a = j * 2 * math.pi / 5
+            px, py = fx + 9 * math.cos(a), fy + 9 * math.sin(a)
+            paper_poly(canvas, rnd, [(px - 6, py), (px, py - 6), (px + 6, py), (px, py + 6)], flowers[i % 3], amp=0.4, step=6, off=(1, 2), blur=2, alpha=70)
+        paper_poly(canvas, rnd, [(fx - 3, fy - 3), (fx + 3, fy - 3), (fx + 3, fy + 3), (fx - 3, fy + 3)], (176, 40, 36), amp=0.2, step=6, off=(0, 1), blur=1, alpha=40)
+
+
+MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps}
 
 
 def build(spec):

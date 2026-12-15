@@ -29,3 +29,9 @@
 # Restore the old truncated URL reported by Google Search Console.
 /hamsafar/2026-10-20-dilip- /hamsafar/2026-10-20-dilip-khan-chumban-ki-padtal/ 301
 /hamsafar/2026-10-20-dilip-/ /hamsafar/2026-10-20-dilip-khan-chumban-ki-padtal/ 301
+
+# 15 दिसंबर 2026: राकेश शर्मा की 'अश्आर की भाषा' 14 दिसंबर को छप चुकी थी, 15 को ग़लती से दोबारा छपी।
+# दोहराव हटाया गया; पुराना पता 14 दिसंबर वाले मूल पन्ने पर भेजें।
+/hamsafar/2026-12-15-rakesh-sharma-ashaar-ki-bhasha/ /hamsafar/2026-12-14-rakesh-sharma-ashaar-ki-bhasha/ 301
+/en/hamsafar/2026-12-15-rakesh-sharma-ashaar-ki-bhasha/ /en/hamsafar/2026-12-14-rakesh-sharma-ashaar-ki-bhasha/ 301
+/ur/hamsafar/2026-12-15-rakesh-sharma-ashaar-ki-bhasha/ /ur/hamsafar/2026-12-14-rakesh-sharma-ashaar-ki-bhasha/ 301

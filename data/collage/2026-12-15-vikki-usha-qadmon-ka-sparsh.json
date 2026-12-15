@@ -1,0 +1,63 @@
+{
+  "out": "public/media/hamsafar/2026-12-15-vikki-usha-qadmon-ka-sparsh-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 715,
+  "manual": true,
+  "bg": [
+    138,
+    84,
+    22
+  ],
+  "dark": [
+    56,
+    30,
+    6
+  ],
+  "halftone": [
+    112,
+    66,
+    16
+  ],
+  "motif": "desert-steps",
+  "strips": [
+    {
+      "t": "क़दमों का स्पर्श",
+      "x": 60,
+      "y": 46,
+      "r": -3,
+      "style": "ink",
+      "px": 50,
+      "front": true
+    },
+    {
+      "t": "तुम्हारे क़दमों की बसंतनुमा गर्माहट",
+      "x": 560,
+      "y": 150,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "जैसे वह भूल जाया करती थी",
+      "x": 70,
+      "y": 250,
+      "r": -2,
+      "style": "red",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "रेगिस्तान की तपिश पानी को सोख लेती है",
+      "x": 540,
+      "y": 720,
+      "r": -2,
+      "style": "paper",
+      "px": 28,
+      "front": true
+    }
+  ]
+}
