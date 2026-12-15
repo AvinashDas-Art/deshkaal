@@ -58,7 +58,10 @@
    {
     "src": "/media/rally/rahul-rally.jpg",
     "alt": "Rahul Gandhi on stage",
-    "cap": "Rahul Gandhi. Archive photograph courtesy of the editor of Deshkaal."
+    "cap": "Rahul Gandhi. Archive photograph courtesy of the editor of Deshkaal.",
+    "w": 640,
+    "h": 800,
+    "landscape": true
    }
   ]
  },
@@ -91,7 +94,10 @@
    {
     "src": "/media/rally/rahul-rally.jpg",
     "alt": "اسٹیج پر راہل گاندھی",
-    "cap": "راہل گاندھی۔ فائل تصویر بشکریہ مدیر دیش کال۔"
+    "cap": "راہل گاندھی۔ فائل تصویر بشکریہ مدیر دیش کال۔",
+    "w": 640,
+    "h": 800,
+    "landscape": true
    }
   ]
  },
@@ -99,7 +105,10 @@
   {
    "src": "/media/rally/rahul-rally.jpg",
    "alt": "मंच पर राहुल गांधी",
-   "cap": "राहुल गांधी। फ़ाइल तस्वीर - देशकाल संपादक के सौजन्य से।"
+   "cap": "राहुल गांधी। फ़ाइल तस्वीर - देशकाल संपादक के सौजन्य से।",
+   "w": 640,
+   "h": 800,
+   "landscape": true
   }
  ]
 }
