@@ -532,7 +532,10 @@ module.exports = function (H) {
     const w = loc(w0, lg), X = TX[lg], langs = ["hi", "en", "ur"].filter(l => l === "hi" || w0[l]);
     const imgs = w.images || [], body = w.body || [];
     /* "[[em]] " से शुरू अनुच्छेद = लेखक का तिरछे अक्षरों वाला अनुच्छेद */
-    const paraHtml = p => p.startsWith("[[em]] ") ? `<p class="hw-em"><em>${linkify(p.slice(7))}</em></p>` : /^\d+\.\s/.test(p) ? `<p class="hw-num"><b>${esc(p.slice(0, p.indexOf(".") + 1))}</b> ${linkify(p.slice(p.indexOf(".") + 1).trim())}</p>` : `<p>${linkify(p)}</p>`;
+    /* w.fn = true: पाठ में "[3]" जैसे संदर्भ-अंक नीचे की संदर्भ-सूची से जुड़ते हैं; "[3] ..." से शुरू अनुच्छेद = संदर्भ */
+    const fnRef = t => w.fn ? t.replace(/\[(\d{1,2})\]/g, (m, n) => `<sup class="hw-fn"><a href="#sandarbh-${n}">[${n}]</a></sup>`) : t;
+    const paraHtml0 = p => p.startsWith("[[em]] ") ? `<p class="hw-em"><em>${linkify(p.slice(7))}</em></p>` : /^\d+\.\s/.test(p) ? `<p class="hw-num"><b>${esc(p.slice(0, p.indexOf(".") + 1))}</b> ${linkify(p.slice(p.indexOf(".") + 1).trim())}</p>` : `<p>${linkify(p)}</p>`;
+    const paraHtml = p => { const r = w.fn ? p.match(/^\[(\d{1,2})\] /) : null; return r ? `<p class="hw-ref" id="sandarbh-${r[1]}"><b>[${r[1]}]</b> ${linkify(p.slice(r[0].length))}</p>` : fnRef(paraHtml0(p)); };
     const linkify = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
     const fig = (im, cls = "") => `<figure class="hw-fig ${cls}"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.landscape === true ? ' style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 47%"' : ""}${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy">${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`;
     let main = "";
@@ -563,7 +566,11 @@ module.exports = function (H) {
       main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${bi || verse}${firstPublished}`;
     } else {
       /* पाठ में "[[img:N]]" वाली अकेली पंक्ति = N-वीं तस्वीर ठीक वहीं; पाठ में [शब्द](https://...) = कड़ी */
-      const inl = body.some(p => /^\[\[img:\d+\]\]$/.test(p)), used = new Set(body.map(p => (p.match(/^\[\[img:(\d+)\]\]$/) || [])[1]).filter(Boolean).map(Number));
+      /* "[[imgs:2-4]]" वाली अकेली पंक्ति = तस्वीर 2 से 4 तक की साक्ष्य-पट्टी (छोटे चित्र, क्लिक पर पूरा चित्र) */
+      const galRe = /^\[\[imgs:(\d+)-(\d+)\]\]$/;
+      const inl = body.some(p => /^\[\[img:\d+\]\]$/.test(p) || galRe.test(p)), used = new Set(body.map(p => (p.match(/^\[\[img:(\d+)\]\]$/) || [])[1]).filter(Boolean).map(Number));
+      body.forEach(p => { const g = p.match(galRe); if (g) for (let n = +g[1]; n <= +g[2]; n++) used.add(n); });
+      const gal = p => { const g = p.match(galRe); const set = imgs.slice(+g[1], +g[2] + 1); return `<div class="hw-gal${set.length === 1 ? " hw-gal-1" : ""}">${set.map(im => `<figure><a href="${esc(im.src)}" target="_blank" rel="noopener"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy"></a>${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`).join("")}</div>`; };
       const isMark = p => p === "*" || /^\d+\.$/.test(p);
       const isSub = p => /^## /.test(p);
       const mark = p => p === "*" ? `<p class="hw-sep" aria-hidden="true">*</p>` : `<p class="hw-part">${esc(p)}</p>`;
@@ -585,8 +592,8 @@ module.exports = function (H) {
         return `<figure class="hw-video"><div class="hw-vframe">${inner}</div>${v.cap ? `<figcaption>${mdLink(v.cap, lg)}</figcaption>` : ""}</figure>`;
       };
       if (inl) {
-        const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
-        const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
+        const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !galRe.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
+        const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (galRe.test(p)) return gal(p); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
         main = `${imgs[0] && !used.has(0) && !hasVid ? fig(imgs[0], "hw-cover") : ""}<div class="hw-body hw-inl">${paras}<span class="hw-end" aria-hidden="true"></span></div>`;
       } else {
       const nT = body.filter(p => !isMark(p) && !isSub(p) && p !== "[[video]]").length;

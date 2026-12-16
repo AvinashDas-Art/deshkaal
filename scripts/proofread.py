@@ -34,7 +34,8 @@ BAD_DASH = re.compile(r"[—–]")
 CHANDRABINDU = re.compile("ँ")
 ZERO_WIDTH = re.compile("[\u200b-\u200f\u202a-\u202e\ufeff]")
 TAB = re.compile(r"\t")
-MD_IMG = re.compile(r"^\[\[img:\d+\]\]$")
+MD_IMG = re.compile(r"^\[\[img:\d+\]\]$|^\[\[imgs:\d+-\d+\]\]$")  # एक तस्वीर, या साक्ष्य-पट्टी
+MD_LINK = re.compile(r"\[([^\]]+)\]\((?:https?://|/)[^)\s]+\)")  # [शब्द](कड़ी): पन्ने पर कड़ी बनती है, कच्चा पता नहीं
 SUBHEAD = re.compile(r"^#{2,3} ")
 PARA_NUM = re.compile(r"^\d+\.$")
 
@@ -82,7 +83,7 @@ def check_hindi_text(rep, f, where, text, level="error"):
         rep.add("error", f, where, "दोहरा विराम (।। / !! / ??)")
     for m in HINDI_DOT.finditer(text):
         rep.add("error", f, where, f"हिंदी वाक्य के आख़िर में अंग्रेज़ी फुल स्टॉप: «{text[max(0,m.start()-14):m.end()+1]}»")
-    for m in DOMAIN.finditer(text):
+    for m in DOMAIN.finditer(MD_LINK.sub(r"\1", text)):
         rep.add("error", f, where, f"पाठ में कच्चा वेब-पता: «{m.group(0)}» (फ़ॉरवर्ड का कूड़ा?)")
     for m in REPEAT_WORD.finditer(text):
         rep.add("error", f, where, f"शब्द दो बार: «{m.group(0)}»")
@@ -100,7 +101,10 @@ def check_para_end(rep, f, where, p):
     if not t:
         rep.add("error", f, where, "ख़ाली अनुच्छेद")
         return
-    if not re.search(r"[।!?…]($|[”’\"')\]]$)", t):
+    t = re.sub(r"\s\[\d{1,2}\]$", "", t)          # आख़िर का संदर्भ-अंक "[3]" (w.fn वाले लेख)
+    if not re.search(f"[{DEV}]", t):                # पूरा अनुच्छेद अंग्रेज़ी में उद्धृत (जैसे लेखक का भेजा पत्र)
+        return
+    if not re.search(r"([।!?…]|:)($|[”’\"')\]]$)", t):  # ":" पर ख़त्म = आगे उद्धरण
         rep.add("error", f, where, f"अनुच्छेद विराम पर ख़त्म नहीं होता: «…{t[-30:]}»")
     if len(t) > 900:
         rep.add("warn", f, where, f"बहुत लंबा अनुच्छेद ({len(t)} अक्षर) — तोड़िए")
