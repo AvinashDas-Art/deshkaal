@@ -3,7 +3,7 @@
 This file is the instruction set for the daily scheduled run that publishes Deshkaal. The run reads it at the start, every day.
 
 ## मोहल्ला लाइव की तख़्ती (मालिक का आदेश, 16 दिसंबर 2026; स्थायी)
-- होमपेज पर सबसे ऊपर, मास्टहेड के ठीक नीचे, मोहल्ला लाइव (https://mohallalive.pages.dev) के आर्काइव की बड़ी पट्टी रहती है: `src/mohalla.js`, सामग्री और चालू/बंद `data/mohalla-live.json` में। तीनों भाषाओं में अपने आप बनती है।
+- होमपेज पर सबसे नीचे, हमसफ़र के ठीक बाद (मालिक ने 16 दिसंबर को ऊपर से नीचे करवाया), मोहल्ला लाइव (https://mohallalive.pages.dev) के आर्काइव की बड़ी पट्टी रहती है: `src/mohalla.js`, सामग्री और चालू/बंद `data/mohalla-live.json` में। तीनों भाषाओं में अपने आप बनती है।
 - रोज़ के अंक में इसे न हटाइए, न बदलिए। मालिक कहें तभी `active` को `false` कीजिए (या `until` में आख़िरी तारीख़ डालिए)।
 
 ## 16 दिसंबर 2026 का सुबह का अंक (पहले से तैयार, दोबारा मत बनाइए)
