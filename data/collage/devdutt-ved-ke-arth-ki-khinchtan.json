@@ -1,0 +1,15 @@
+{
+  "out": "public/media/vishesh/devdutt-ved-ke-arth-ki-khinchtan.jpg",
+  "size": [1200, 840],
+  "seed": 23,
+  "bg": [38, 62, 110],
+  "dark": [16, 28, 56], "halftone": [70, 100, 160],
+  "motif": "books",
+  "strips": [
+    {"t": "ऋग्वेद 5.29.8", "x": 50, "y": 70, "r": -6, "style": "ink", "px": 46},
+    {"t": "तीन सौ भैंसे", "x": 40, "y": 180, "r": 4, "style": "paper", "px": 36, "front": true},
+    {"t": "या तीन सौ भैंसों की ऊर्जा?", "x": 700, "y": 70, "r": -4, "style": "paper", "px": 32, "front": true},
+    {"t": "सुरा और मांस कहां गये?", "x": 60, "y": 690, "r": 3, "style": "red", "px": 36, "front": true}
+  ],
+  "stamp": {"t": "अनुवाद या बदलाव?", "x": 640, "y": 600, "r": -8, "px": 48}
+}

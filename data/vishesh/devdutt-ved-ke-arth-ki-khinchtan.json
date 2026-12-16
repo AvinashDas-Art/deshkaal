@@ -1,0 +1,213 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-ved-ke-arth-ki-khinchtan",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-17",
+ "pub": "2026-12-17T06:00:00+05:30",
+ "active": true,
+ "h": "तीन सौ भैंसे या तीन सौ भैंसों की ऊर्जा: संस्कृत के ‘विशेषज्ञ’ वेद के अर्थ कैसे मोड़ते रहे",
+ "dek": "ऋग्वेद में इंद्र तीन सौ भैंसे खाते हैं, रामायण में सीता गंगा को सुरा और मांस चढ़ाने की मन्नत मानती हैं। देवदत्त पटनायक दिखाते हैं कि अनुवादकों ने अपने दौर की ज़रूरत के हिसाब से इन्हें कैसे ऊर्जा, बादल और गोदान में बदल दिया।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-ved-ke-arth-ki-khinchtan.jpg",
+ "photoW": 1200,
+ "photoH": 840,
+ "photoAlt": "काग़ज़-कटाई शैली का कोलाज: नीली पृष्ठभूमि पर किताबों की ढेरी, उसके पीछे काग़ज़ का गोल चांद, और काग़ज़ की पट्टियों पर लिखा \"ऋग्वेद 5.29.8\", \"तीन सौ भैंसे\", \"या तीन सौ भैंसों की ऊर्जा?\", \"सुरा और मांस कहां गये?\", साथ में ठप्पा \"अनुवाद या बदलाव?\"।",
+ "photoCap": "कोलाज: देशकाल",
+ "note": "ऋग्वेद की एक ऋचा में इंद्र तीन सौ भैंसे खाते हैं और सोम की तीन झीलें पी जाते हैं। देवदत्त पटनायक इसी एक ऋचा को तीन तरह के अनुवादकों के सामने रखकर दिखाते हैं कि वेद का अर्थ अक्सर वह होता है जो अनुवादक के दौर को चाहिए। सायण और बिबेक देबरॉय शब्द को ज्यों का त्यों पढ़ते हैं, जबकि 1977 के आर्य समाजी अनुवाद में भैंसे ‘ऊर्जा की इकाई’ बन जाते हैं। फिर वे वाल्मीकि रामायण की उस मन्नत तक जाते हैं जिसमें सीता गंगा को सुरा और मांस चढ़ाने का वादा करती हैं, और जिसे रमेश चंद्र दत्त के 1899 के अनुवाद में गोदान में बदल दिया गया। लेख की सबसे दिलचस्प बात यह है कि वह बंटवारे को औपनिवेशिक और आधुनिक में नहीं बांटता: पी वी काणे अंग्रेज़ी राज में लिखते हुए भी नहीं झिझके। असल सवाल यह है कि अनुवादक पाठ से किस चीज़ का बचाव करवाना चाहता है। आज जब हर बहस में किसी प्राचीन ग्रंथ की दुहाई दी जाती है, यह लेख याद दिलाता है कि हवाला देने से पहले पूछ लें, अनुवाद किसका है और किसलिए।",
+ "pull": "वेद का एक ही अर्थ नहीं है। उसका अर्थ वही होता है जो अनुवादक को, उसके संरक्षक को और उसके राजनीतिक दौर को चाहिए।",
+ "body": [
+  "ऋग्वेद भारत का सबसे पुराना बचा हुआ धार्मिक ग्रंथ है। यह 1500 से 1000 ईसा पूर्व के बीच ऐसी पुरानी संस्कृत में रचा गया कि जब तक यास्क ने निरुक्त लिखा, तब तक उसके शब्दों को समझने के लिए शब्दकोश की ज़रूरत पड़ने लगी थी। यास्क तो एक संशयी, कौत्स, की बात भी दर्ज करते हैं, जिसका कहना था कि मंत्रों का कोई अर्थ है ही नहीं। फिर भी तब से आज तक वेद का हवाला दिया जाता रहा है, उसका अनुवाद होता रहा है और उसे प्रमाण की तरह लहराया जाता रहा है। कर्मकांड के लिए। दर्शन के लिए। राष्ट्रवाद के लिए। समाज-सुधार के लिए। एक ही ऋचा तीन अनुवादकों के सामने रख दीजिए, तो एक असहज बात साफ़ हो जाती है। वेद का एक ही अर्थ नहीं है। उसका अर्थ वही होता है जो अनुवादक को, उसके संरक्षक को और उसके राजनीतिक दौर को चाहिए।",
+  "ऋग्वेद 5.29.8 को लीजिए। इंद्र नाग वृत्र से लड़ने की तैयारी कर रहे हैं। शब्द ज़्यादा गुंजाइश नहीं छोड़ते: त्री शता महिषाणाम् (तीन सौ भैंसे) / अघः (उसने खाया) / त्री सरांसि (तीन झीलें) / अपाः (उसने पिया)। इससे ठीक पहले की ऋचा (5.29.7) हर शक दूर कर देती है, क्योंकि वहां अग्नि अपने मित्र इंद्र के लिए 300 भैंसे पकाते हैं। पहले पका हुआ मांस, फिर खाया हुआ मांस। सायण, विजयनगर दरबार के चौदहवीं सदी के भाष्यकार, जिनका भाष्य आज भी पारंपरिक पाठ का मानक है, को इसमें कोई दिक़्क़त नहीं दिखी। उनकी व्याख्या में मघवा वृत्र को मारने से पहले ताक़त जुटाने के लिए 300 भैंसों का मांस खा जाते हैं और सोम की तीन झीलें पी जाते हैं। बिबेक देबरॉय अपने अनुवाद में सीधी अंग्रेज़ी में यही बात कहते हैं।",
+  "फिर आते हैं स्वामी सत्य प्रकाश सरस्वती और सत्यकाम विद्यालंकार, जो 1977 में आर्य समाज के भीतर से अनुवाद कर रहे थे। उनके हाथों में इंद्र 300 भैंसों की ऊर्जा ग्रहण करते हैं। महिष को खींचकर महत् (महान या शक्तिशाली) तक ले जाया जाता है। भैंसा जानवर नहीं रहता, विशेषण बन जाता है, प्राण-शक्ति की एक इकाई। सोम की झीलें बादल या मौसम के तंत्र बन जाती हैं। एक युद्ध-देवता की ख़ून से सनी दावत ब्रह्मांडीय ऊर्जा के एक साफ़-सुथरे लेन-देन में बदल जाती है। किसी का ख़ून नहीं बहता।",
+  "यह अनुवाद का चोला पहने हुए बदलाव है, और इसके पीछे की मंशा राजनीतिक है। दयानंद सरस्वती ने 1875 में आर्य समाज की नींव इस दावे पर रखी कि वेद एक ईश्वर, तर्क और शाकाहारी भोजन की शिक्षा देते हैं। उनके हिसाब से पशु-बलि बाद में आयी विकृति थी। इसलिए मांस का ज़िक्र करने वाली हर ऋचा को घसीटकर उसकी धातु तक ले जाना था और उसे प्रयोग के बजाय व्युत्पत्ति से पढ़ना था। काफ़ी गहरा खोदिए, तो कोई भी जानवर घुलकर विशेषण बन जाता है। कोई भी दावत रूपक बन जाती है। वेद से ऐसा कुछ भी न कहलवाया गया जिससे उन्नीसवीं सदी के किसी सुधार-प्रेमी हिंदू को शर्म आये।",
+  "वाल्मीकि रामायण के साथ भी यही बर्ताव हुआ। वनवास के रास्ते में गंगा पार करते हुए सीता नदी से वादा करती हैं कि लौटने पर वे उसे सुरा के हज़ार घड़े और मांस के साथ पका भात चढ़ाएंगी: सुराघटसहस्रेण मांसभूतौदनेन च। इन समासों में कुछ भी अस्पष्ट नहीं है। पी वी काणे इनका अनुवाद ज्यों का त्यों करते हैं। आईआईटी कानपुर की टीम भी यही करती है। देबरॉय भी।",
+  "रमेश चंद्र दत्त, जो 1899 में उन विक्टोरियाई पाठकों के लिए लिख रहे थे जो चाहते थे कि भारतीय महाकाव्य रविवार के प्रवचन जैसे पढ़े जाएं, दोनों को हटा देते हैं। उनकी जगह सीता ब्राह्मणों को दान में एक लाख बेदाग़ गायें देने का वादा करती हैं। मदिरा ग़ायब। मांस ग़ायब। एक क्षत्रिय स्त्री की नदी-देवी से की गयी मन्नत अब पुरोहितों को दिया गया दान बन जाती है। औपनिवेशिक दौर को ज़रूरत थी कि हिंदू सभ्यता शाकाहारी, संयमी और नैतिक रूप से श्रेष्ठ दिखे, और पाठ को काट-छांटकर उसी नाप का कर दिया गया।",
+  "इसे तीन युगों की एक सुथरी कहानी की तरह सुनाने का मन करता है। सायण के पास छिपाने को कुछ नहीं था, क्योंकि वे जिस कर्मकांडी संसार की सेवा में थे, वह पशु-बलि को धर्म मानता था, इसलिए शाब्दिक अर्थ पर टिके रहने में उनका कुछ नहीं जाता था। औपनिवेशिक अनुवादकों को अपनी साख बचानी थी, पहले पश्चिम की नज़रों में और फिर उस भारतीय मध्य वर्ग की नज़रों में जिसने पश्चिमी फ़ैसलों को ज्यों का त्यों निगल लिया था। आधुनिक अनुवादक, इस बेचैनी से आज़ाद होकर, सीधे पाठ पर लौट आये। पर काणे इस कहानी को बिगाड़ देते हैं। वे 1880 में पैदा हुए, अपने धर्मशास्त्र के इतिहास का ज़्यादातर हिस्सा अंग्रेज़ी राज में लिखा, और मांस या मदिरा पर ज़रा नहीं झिझके। बंटवारे की रेखा कभी औपनिवेशिक बनाम उत्तर-औपनिवेशिक नहीं थी। रेखा यह थी कि अनुवादक को पाठ से किसी चीज़ का बचाव करवाना था या नहीं। काणे, जो विधिवेत्ता थे, जानना चाहते थे कि क़ानून क्या रहा था। दयानंद तय करना चाहते थे कि हिंदू धर्म को क्या बनना चाहिए।",
+  "इसलिए वेद धर्मग्रंथ की तरह कम और विवादित ज़मीन की तरह ज़्यादा बर्ताव करता है। हर कोई उस पर मालिकाना हक़ जताता है। उसके प्रमाण की दुहाई लगातार दी जाती है, और उसकी विषय-वस्तु पर हमेशा मोल-भाव चलता रहता है। जो शाब्दिक अर्थ वाला भैंसे और मदिरा को बनाये रखता है, वह एक चुनाव कर रहा है। जो रूपकवादी उन्हें ऊर्जा और बादल बना देता है, वह दूसरा चुनाव कर रहा है। अजीब बात है कि वह विक्टोरियाई, जो उन्हें सीधे मिटा देता है, इन सब में सबसे ईमानदार है। उसकी चुप्पी मान लेती है कि पाठ वह नहीं कहता जो उसके दौर को उससे कहलवाना था।",
+  "वेद का अर्थ वही होता है जो दौर की मांग हो। हमेशा से यही होता आया है।"
+ ],
+ "sawal": "किसी प्राचीन ग्रंथ का हवाला देने से पहले क्या हम पूछते हैं कि अनुवाद किसका है?",
+ "homePoints": [
+  "ऋग्वेद 5.29.8 में इंद्र तीन सौ भैंसे खाते हैं; सायण और देबरॉय यही पढ़ते हैं, 1977 का आर्य समाजी अनुवाद इसे ‘तीन सौ भैंसों की ऊर्जा’ बना देता है।",
+  "सीता की गंगा से मन्नत में सुरा और मांस है; रमेश चंद्र दत्त के 1899 के अनुवाद में यह ब्राह्मणों को एक लाख गायों का दान बन जाती है।",
+  "बंटवारा औपनिवेशिक बनाम आधुनिक का नहीं, इस बात का है कि अनुवादक पाठ से किस चीज़ का बचाव करवाना चाहता है।"
+ ],
+ "src": "डेक्कन हेराल्ड",
+ "srcDate": "18 नवंबर 2026",
+ "srcUrl": "https://www.deccanherald.com/opinion/how-sanskrit-experts-keep-twisting-vedic-meanings-4222353",
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "firstPub": {
+  "hi": "यह लेख पहली बार अंग्रेज़ी में ‘How Sanskrit ‘experts’ keep twisting Vedic meanings’ नाम से डेक्कन हेराल्ड में 18 नवंबर 2026 को छपा, और 13 दिसंबर 2026 को लेखक की वेबसाइट devdutt.com पर।",
+  "en": "This article first appeared as ‘How Sanskrit ‘experts’ keep twisting Vedic meanings’ in Deccan Herald on 18 November 2026, and on the author's website devdutt.com on 13 December 2026.",
+  "ur": "یہ مضمون پہلی بار انگریزی میں ’How Sanskrit ‘experts’ keep twisting Vedic meanings‘ کے نام سے ڈیکن ہیرالڈ میں 18 نومبر 2026 کو چھپا، اور 13 دسمبر 2026 کو مصنف کی ویب سائٹ devdutt.com پر۔"
+ },
+ "en": {
+  "h": "How Sanskrit ‘Experts’ Keep Twisting Vedic Meanings",
+  "dek": "In the Rigveda Indra eats three hundred buffaloes; in the Ramayana Sita vows sura and meat to the Ganga. Devdutt Pattanaik shows how translators turned these into energy, clouds and gifts of cows, as their age required.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "In one verse of the Rigveda, Indra eats three hundred buffaloes and drinks three lakes of Soma. Devdutt Pattanaik puts this single verse before three kinds of translators to show that the Veda often means what the translator's age needs it to mean. Sayana and Bibek Debroy read the words as they stand, while in the 1977 Arya Samaj translation the buffaloes become 'units of energy'. He then turns to the Valmiki Ramayana, where Sita vows sura and meat to the Ganga, a vow that Romesh Chunder Dutt's 1899 translation turned into a gift of cows. What makes the piece interesting is that it refuses to divide the story into colonial and modern: P V Kane, writing under the Raj, did not flinch. The real question is what the translator needs the text to defend. At a time when every debate invokes some ancient text, the piece is a reminder to ask, before quoting, whose translation it is and to what end.",
+  "pull": "The Veda does not mean one thing. It means what the translator, his patron, and his political moment need it to mean.",
+  "body": [
+   "The Rigveda is the oldest surviving religious text of India, composed between 1500 and 1000 BCE in a Sanskrit so archaic that by the time Yaska wrote the Nirukta, its words already needed a glossary. Yaska even records a sceptic, Kautsa, who argued that the mantras had no meaning at all. Yet the Veda has been cited, translated, and waved about as authority ever since. For ritual. For philosophy. For nationalism. For social reform. Put one verse in front of three translators and something uncomfortable becomes clear. The Veda does not mean one thing. It means what the translator, his patron, and his political moment need it to mean.",
+   "Take Rigveda 5.29.8. Indra is preparing to fight the serpent Vritra. The vocabulary leaves little room: Tri shata mahishanam (three hundred buffaloes) / Aghah (he ate) / Tri saramsi (three lakes) / Apah (he drank). The verse just before it (5.29.7) settles any doubt, because there Agni cooks the 300 buffaloes for his friend Indra. Cooked meat, then eaten meat. Sayana, the 14th-century commentator at the Vijayanagara court whose bhashya is still the standard traditional reading, saw no problem. In his gloss, Maghavan devours the flesh of 300 buffaloes and drinks three lakes of Soma to build strength before killing Vritra. Bibek Debroy, in his translation, says the same thing in plain English.",
+   "Then come Swami Satya Prakash Sarasvati and Satyakam Vidyalankar, translating in 1977 from inside the Arya Samaj. In their hands, Indra consumes the energy of 300 buffaloes. Mahisha is traced back to mahat (great or powerful). The buffalo stops being an animal and becomes an adjective, a unit of vital force. The lakes of Soma become clouds or weather systems. A war god’s gory feast turns into a clean transaction in cosmic energy. Nobody bleeds.",
+   "This is a replacement dressed up as translation, and the motive is political. Dayananda Sarasvati founded the Arya Samaj in 1875 on the claim that the Vedas taught one God, reason, and a vegetarian diet. Animal sacrifice, in his telling, was a later corruption. So, every verse that mentioned meat had to be dragged back to its root and read by etymology instead of usage. Dig deep enough and any animal dissolves into an adjective. Any feast becomes a metaphor. The Veda was made to say nothing that would embarrass a reform-minded Hindu of the 19th century.",
+   "The Valmiki Ramayana got the same treatment. Crossing the Ganga on her way to exile, Sita promises the river a thousand pots of sura and rice cooked with meat when she returns: sura-ghata-sahasrena mamsa-bhuta-odanena. Nothing in those compounds is ambiguous. P V Kane renders them as they stand. So does the IIT Kanpur team. So does Debroy.",
+   "Romesh Chunder Dutt, writing in 1899 for Victorian readers who wanted Indian epics to read like Sunday sermons, drops both. In their place, Sita offers a hundred thousand spotless cows as charity to Brahmins. The wine is gone. The meat is gone. A Kshatriya woman’s vow to a river goddess is now a donation to priests. The colonial moment needed Hindu civilisation to look vegetarian, sober, and morally superior, and the text was trimmed to fit.",
+   "It is tempting to tell this as a tidy story of three ages. Sayana had nothing to hide, because the ritual world he served accepted animal sacrifice as dharma, so literalism cost him nothing. The colonial translators had a reputation to protect, first in Western eyes and then in the eyes of an Indian middle class that had swallowed Western judgements whole. The moderns, free of that anxiety, went back to the plain text. Kane spoils the story. He was born in 1880, wrote most of his History of Dharmasastra under the Raj, and did not flinch at meat or wine. The dividing line was never colonial versus post-colonial. It was whether the translator needed the text to defend something. Kane, a jurist, wanted to know what the law had been. Dayananda wanted to decide what Hinduism should become.",
+   "So, the Veda behaves less like scripture and more like disputed land. Everyone claims the title. Its authority is invoked constantly, and its content is always up for negotiation. The literalist who keeps the buffalo and the wine is making a choice. The allegorist who turns them into energy and clouds is making another. Oddly, the Victorian who simply deletes them is the most honest of the lot. His silence admits that the text does not say what his age needed it to say.",
+   "The Veda means what the moment demands. It always has."
+  ],
+  "sawal": "Before we quote an ancient text, do we ask whose translation it is?",
+  "homePoints": [
+   "In Rigveda 5.29.8 Indra eats three hundred buffaloes; Sayana and Debroy read it so, while the 1977 Arya Samaj translation makes it the energy of 300 buffaloes.",
+   "Sita’s vow to the Ganga has sura and meat; in Romesh Chunder Dutt’s 1899 translation it becomes a hundred thousand cows for Brahmins.",
+   "The dividing line is not colonial versus modern, but whether the translator needs the text to defend something."
+  ],
+  "photoAlt": "A paper-cut collage: a stack of books against a blue background with a paper moon behind, and torn paper strips reading, in Hindi, \"Rigveda 5.29.8\", \"three hundred buffaloes\", \"or the energy of three hundred buffaloes?\", \"where did the sura and meat go?\", with a stamp: \"translation or alteration?\".",
+  "photoCap": "Collage: Deshkaal",
+  "src": "Deccan Herald",
+  "srcDate": "18 November 2026",
+  "translationNote": "English text: Devdutt Pattanaik (Deccan Herald, 18 November 2026)",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own, as published in Deccan Herald and on devdutt.com."
+ },
+ "ur": {
+  "h": "تین سو بھینسے یا تین سو بھینسوں کی توانائی: سنسکرت کے ’ماہرین‘ وید کے معنی کیسے موڑتے رہے",
+  "dek": "رگ وید میں اندر تین سو بھینسے کھاتے ہیں، رامائن میں سیتا گنگا کو سُرا اور گوشت چڑھانے کی منت مانتی ہیں۔ دیودت پٹنایک دکھاتے ہیں کہ مترجموں نے اپنے دور کی ضرورت کے حساب سے انہیں کیسے توانائی، بادل اور گائے کے دان میں بدل دیا۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "رگ وید کے ایک منتر میں اندر تین سو بھینسے کھاتے ہیں اور سوم کی تین جھیلیں پی جاتے ہیں۔ دیودت پٹنایک اسی ایک منتر کو تین طرح کے مترجموں کے سامنے رکھ کر دکھاتے ہیں کہ وید کا معنی اکثر وہ ہوتا ہے جو مترجم کے دور کو چاہیے۔ سائن اور بیبیک دیبرائے لفظ کو جوں کا توں پڑھتے ہیں، جبکہ 1977 کے آریہ سماجی ترجمے میں بھینسے ’توانائی کی اکائی‘ بن جاتے ہیں۔ پھر وہ والمیکی رامائن کی اس منت تک جاتے ہیں جس میں سیتا گنگا کو سُرا اور گوشت چڑھانے کا وعدہ کرتی ہیں، اور جسے رومیش چندر دت کے 1899 کے ترجمے میں گائے کے دان میں بدل دیا گیا۔ مضمون کی سب سے دلچسپ بات یہ ہے کہ وہ کہانی کو نوآبادیاتی اور جدید میں نہیں بانٹتا: پی وی کانے انگریزی راج میں لکھتے ہوئے بھی نہیں جھجکے۔ اصل سوال یہ ہے کہ مترجم متن سے کس چیز کا دفاع کروانا چاہتا ہے۔ آج جب ہر بحث میں کسی قدیم کتاب کی دہائی دی جاتی ہے، یہ مضمون یاد دلاتا ہے کہ حوالہ دینے سے پہلے پوچھ لیں، ترجمہ کس کا ہے اور کس لیے۔",
+  "pull": "وید کا ایک ہی معنی نہیں ہے۔ اس کا معنی وہی ہوتا ہے جو مترجم کو، اس کے سرپرست کو اور اس کے سیاسی دور کو چاہیے۔",
+  "body": [
+   "رگ وید ہندوستان کی سب سے پرانی بچی ہوئی مذہبی کتاب ہے۔ یہ 1500 سے 1000 قبل مسیح کے بیچ ایسی قدیم سنسکرت میں لکھی گئی کہ جب تک یاسک نے نرکت لکھی، تب تک اس کے لفظوں کو سمجھنے کے لیے لغت کی ضرورت پڑنے لگی تھی۔ یاسک تو ایک شکی، کوتس، کی بات بھی درج کرتے ہیں، جس کا کہنا تھا کہ منتروں کا کوئی معنی ہے ہی نہیں۔ پھر بھی تب سے آج تک وید کا حوالہ دیا جاتا رہا ہے، اس کا ترجمہ ہوتا رہا ہے اور اسے سند کی طرح لہرایا جاتا رہا ہے۔ رسم و رواج کے لیے۔ فلسفے کے لیے۔ قوم پرستی کے لیے۔ سماجی اصلاح کے لیے۔ ایک ہی منتر تین مترجموں کے سامنے رکھ دیجیے تو ایک بےچین کرنے والی بات صاف ہو جاتی ہے۔ وید کا ایک ہی معنی نہیں ہے۔ اس کا معنی وہی ہوتا ہے جو مترجم کو، اس کے سرپرست کو اور اس کے سیاسی دور کو چاہیے۔",
+   "رگ وید 5.29.8 کو لیجیے۔ اندر ناگ ورتر سے لڑنے کی تیاری کر رہے ہیں۔ الفاظ زیادہ گنجائش نہیں چھوڑتے: تری شتا مہیشانام (تین سو بھینسے) / اگھہ (اس نے کھایا) / تری سرانسی (تین جھیلیں) / اپاہ (اس نے پیا)۔ اس سے ٹھیک پہلے کا منتر (5.29.7) ہر شک دور کر دیتا ہے، کیونکہ وہاں اگنی اپنے دوست اندر کے لیے 300 بھینسے پکاتے ہیں۔ پہلے پکا ہوا گوشت، پھر کھایا ہوا گوشت۔ سائن، وجے نگر دربار کے چودھویں صدی کے شارح، جن کی شرح آج بھی روایتی قرأت کا معیار ہے، کو اس میں کوئی دقت نظر نہیں آئی۔ ان کی تشریح میں مگھوا ورتر کو مارنے سے پہلے طاقت جٹانے کے لیے 300 بھینسوں کا گوشت کھا جاتے ہیں اور سوم کی تین جھیلیں پی جاتے ہیں۔ بیبیک دیبرائے اپنے ترجمے میں سیدھی انگریزی میں یہی بات کہتے ہیں۔",
+   "پھر آتے ہیں سوامی ستیہ پرکاش سرسوتی اور ستیہ کام ودیالنکار، جو 1977 میں آریہ سماج کے اندر سے ترجمہ کر رہے تھے۔ ان کے ہاتھوں میں اندر 300 بھینسوں کی توانائی حاصل کرتے ہیں۔ مہیش کو کھینچ کر مہت (عظیم یا طاقتور) تک لے جایا جاتا ہے۔ بھینسا جانور نہیں رہتا، صفت بن جاتا ہے، جان کی طاقت کی ایک اکائی۔ سوم کی جھیلیں بادل یا موسم کے نظام بن جاتی ہیں۔ ایک جنگی دیوتا کی خون میں لتھڑی دعوت کائناتی توانائی کے ایک صاف ستھرے لین دین میں بدل جاتی ہے۔ کسی کا خون نہیں بہتا۔",
+   "یہ ترجمے کا لبادہ اوڑھے ہوئے تبدیلی ہے، اور اس کے پیچھے کی نیت سیاسی ہے۔ دیانند سرسوتی نے 1875 میں آریہ سماج کی بنیاد اس دعوے پر رکھی کہ وید ایک خدا، عقل اور سبزی خور غذا کی تعلیم دیتے ہیں۔ ان کے حساب سے جانوروں کی قربانی بعد میں آئی ہوئی بگاڑ تھی۔ اس لیے گوشت کا ذکر کرنے والے ہر منتر کو گھسیٹ کر اس کے مادے تک لے جانا تھا اور اسے استعمال کے بجائے اشتقاق سے پڑھنا تھا۔ کافی گہرا کھودیے تو کوئی بھی جانور گھل کر صفت بن جاتا ہے۔ کوئی بھی دعوت استعارہ بن جاتی ہے۔ وید سے ایسا کچھ بھی نہیں کہلوایا گیا جس سے انیسویں صدی کے کسی اصلاح پسند ہندو کو شرم آئے۔",
+   "والمیکی رامائن کے ساتھ بھی یہی سلوک ہوا۔ بن باس کے راستے میں گنگا پار کرتے ہوئے سیتا ندی سے وعدہ کرتی ہیں کہ لوٹنے پر وہ اسے سُرا کے ہزار گھڑے اور گوشت کے ساتھ پکا چاول چڑھائیں گی: سُرا گھٹ سہسرین مانس بھوتودنین۔ ان مرکبات میں کچھ بھی مبہم نہیں ہے۔ پی وی کانے ان کا ترجمہ جوں کا توں کرتے ہیں۔ آئی آئی ٹی کانپور کی ٹیم بھی یہی کرتی ہے۔ دیبرائے بھی۔",
+   "رومیش چندر دت، جو 1899 میں ان وکٹوریائی قارئین کے لیے لکھ رہے تھے جو چاہتے تھے کہ ہندوستانی رزمیے اتوار کے وعظ جیسے پڑھے جائیں، دونوں کو ہٹا دیتے ہیں۔ ان کی جگہ سیتا برہمنوں کو خیرات میں ایک لاکھ بےداغ گائیں دینے کا وعدہ کرتی ہیں۔ شراب غائب۔ گوشت غائب۔ ایک کشتری عورت کی ندی دیوی سے مانی ہوئی منت اب پجاریوں کو دیا گیا دان بن جاتی ہے۔ نوآبادیاتی دور کو ضرورت تھی کہ ہندو تہذیب سبزی خور، پرہیزگار اور اخلاقی طور پر برتر دکھائی دے، اور متن کو کاٹ چھانٹ کر اسی ناپ کا کر دیا گیا۔",
+   "اسے تین زمانوں کی ایک صاف ستھری کہانی کی طرح سنانے کا جی چاہتا ہے۔ سائن کے پاس چھپانے کو کچھ نہیں تھا، کیونکہ وہ جس رسمی دنیا کی خدمت میں تھے، وہ جانوروں کی قربانی کو دھرم مانتی تھی، اس لیے لفظی معنی پر ٹکے رہنے میں ان کا کچھ نہیں جاتا تھا۔ نوآبادیاتی مترجموں کو اپنی ساکھ بچانی تھی، پہلے مغرب کی نظروں میں اور پھر اس ہندوستانی متوسط طبقے کی نظروں میں جس نے مغربی فیصلوں کو جوں کا توں نگل لیا تھا۔ جدید مترجم، اس بےچینی سے آزاد ہو کر، سیدھے متن پر لوٹ آئے۔ مگر کانے اس کہانی کو بگاڑ دیتے ہیں۔ وہ 1880 میں پیدا ہوئے، اپنی ہسٹری آف دھرم شاستر کا زیادہ تر حصہ انگریزی راج میں لکھا، اور گوشت یا شراب پر ذرا نہیں جھجکے۔ تقسیم کی لکیر کبھی نوآبادیاتی بنام مابعد نوآبادیاتی نہیں تھی۔ لکیر یہ تھی کہ مترجم کو متن سے کسی چیز کا دفاع کروانا تھا یا نہیں۔ کانے، جو قانون داں تھے، جاننا چاہتے تھے کہ قانون کیا رہا تھا۔ دیانند طے کرنا چاہتے تھے کہ ہندو دھرم کو کیا بننا چاہیے۔",
+   "اس لیے وید مذہبی صحیفے کی طرح کم اور متنازع زمین کی طرح زیادہ برتاؤ کرتا ہے۔ ہر کوئی اس پر ملکیت کا دعویٰ کرتا ہے۔ اس کی سند کی دہائی مسلسل دی جاتی ہے، اور اس کے مضمون پر ہمیشہ مول تول چلتا رہتا ہے۔ جو لفظی معنی والا بھینسے اور شراب کو باقی رکھتا ہے، وہ ایک انتخاب کر رہا ہے۔ جو استعارہ پسند انہیں توانائی اور بادل بنا دیتا ہے، وہ دوسرا انتخاب کر رہا ہے۔ عجیب بات ہے کہ وہ وکٹوریائی، جو انہیں سیدھے مٹا دیتا ہے، ان سب میں سب سے ایماندار ہے۔ اس کی خاموشی مان لیتی ہے کہ متن وہ نہیں کہتا جو اس کے دور کو اس سے کہلوانا تھا۔",
+   "وید کا معنی وہی ہوتا ہے جو دور کا تقاضا ہو۔ ہمیشہ سے یہی ہوتا آیا ہے۔"
+  ],
+  "sawal": "کسی قدیم کتاب کا حوالہ دینے سے پہلے کیا ہم پوچھتے ہیں کہ ترجمہ کس کا ہے؟",
+  "homePoints": [
+   "رگ وید 5.29.8 میں اندر تین سو بھینسے کھاتے ہیں؛ سائن اور دیبرائے یہی پڑھتے ہیں، 1977 کا آریہ سماجی ترجمہ اسے ’تین سو بھینسوں کی توانائی‘ بنا دیتا ہے۔",
+   "سیتا کی گنگا سے منت میں سُرا اور گوشت ہے؛ رومیش چندر دت کے 1899 کے ترجمے میں یہ برہمنوں کو ایک لاکھ گایوں کا دان بن جاتی ہے۔",
+   "تقسیم نوآبادیاتی بنام جدید کی نہیں، اس بات کی ہے کہ مترجم متن سے کس چیز کا دفاع کروانا چاہتا ہے۔"
+  ],
+  "photoAlt": "کاغذ کاٹ کر بنایا کولاژ: نیلے پس منظر پر کتابوں کا ڈھیر، پیچھے کاغذ کا گول چاند، اور کاغذ کی پٹیوں پر ہندی میں لکھا ’رگ وید 5.29.8‘، ’تین سو بھینسے‘، ’یا تین سو بھینسوں کی توانائی؟‘، ’سُرا اور گوشت کہاں گئے؟‘، ساتھ میں ٹھپا ’ترجمہ یا تبدیلی؟‘۔",
+  "photoCap": "کولاژ: دیش کال",
+  "src": "ڈیکن ہیرالڈ",
+  "srcDate": "18 نومبر 2026",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}
