@@ -582,7 +582,7 @@ module.exports = function (H) {
         } else if (v.id) {
           inner = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.label || w.h)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
         } else return "";
-        return `<figure class="hw-video"><div class="hw-vframe">${inner}</div>${v.cap ? `<figcaption>${esc(v.cap)}</figcaption>` : ""}</figure>`;
+        return `<figure class="hw-video"><div class="hw-vframe">${inner}</div>${v.cap ? `<figcaption>${mdLink(v.cap, lg)}</figcaption>` : ""}</figure>`;
       };
       if (inl) {
         const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
