@@ -1,0 +1,63 @@
+{
+  "out": "public/media/hamsafar/2026-12-17-manoj-nath-megasthenes-se-mutton-mahal-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 1712,
+  "bg": [
+    22,
+    84,
+    92
+  ],
+  "dark": [
+    6,
+    30,
+    34
+  ],
+  "halftone": [
+    15,
+    62,
+    68
+  ],
+  "motif": "coin-stairs",
+  "strips": [
+    {
+      "t": "मेगस्थनीज से मटन महल तक",
+      "x": 56,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 46,
+      "front": true
+    },
+    {
+      "t": "पहला दर्पण किसके हाथ में है?",
+      "x": 600,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 32,
+      "front": true
+    },
+    {
+      "t": "गौरव की अनुभूति और गौरव का भ्रम",
+      "x": 60,
+      "y": 600,
+      "r": -3,
+      "style": "red",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "सम्मान पट्टिका, बिकाऊ",
+      "x": 640,
+      "y": 712,
+      "r": -2,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    }
+  ],
+  "manual": true
+}

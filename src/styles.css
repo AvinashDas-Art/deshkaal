@@ -2190,6 +2190,17 @@ html[lang="ur"] .vjpromo-h{line-height:1.85}
 
 /* क्रमांकित पैरा: 1. 2. 3. (हमसफ़र) */
 .hw-body .hw-num{padding-inline-start:36px;position:relative}
+.hw-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s2);margin:var(--s3) 0 var(--s5)}
+.hw-gal.hw-gal-1{grid-template-columns:minmax(0,320px)}
+.hw-gal figure{margin:0}
+.hw-gal a{display:block;border:1px solid var(--rule,#d9d2c3);background:#fff;transition:transform .15s}
+.hw-gal a:hover{transform:translateY(-2px)}
+.hw-gal img{display:block;width:100%;height:auto}
+.hw-gal figcaption{font-size:13px;line-height:1.4;color:var(--ink-2);margin-top:4px}
+.hw-body .hw-ref{font-size:.92em;padding-inline-start:48px;position:relative;margin-top:var(--s4)}
+.hw-body .hw-ref b{position:absolute;inset-inline-start:0;color:var(--geru)}
+.hw-fn{font-size:.7em;line-height:0}
+.hw-fn a{text-decoration:none;color:var(--geru)}
 .hw-body .hw-num b{position:absolute;inset-inline-start:0;top:.1em;font-family:var(--f-head);font-weight:600;color:var(--geru)}
 
 /* ===== परिसीमन विशेष: विशेष आमुख (होमपेज के सबसे ऊपर) ===== */

@@ -1,0 +1,70 @@
+{
+  "out": "public/media/vishesh/chhattisgarh-vidhansabha-adivasi.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 1517,
+  "bg": [
+    120,
+    46,
+    22
+  ],
+  "dark": [
+    40,
+    14,
+    6
+  ],
+  "halftone": [
+    92,
+    34,
+    16
+  ],
+  "motif": "bare-tree",
+  "strips": [
+    {
+      "t": "जल, जंगल, ज़मीन",
+      "x": 50,
+      "y": 50,
+      "r": -5,
+      "style": "ink",
+      "px": 52,
+      "front": true
+    },
+    {
+      "t": "बहरों को सुनाने के लिए",
+      "x": 640,
+      "y": 120,
+      "r": 4,
+      "style": "paper",
+      "px": 34,
+      "front": true
+    },
+    {
+      "t": "आरक्षण, पेसा, वन अधिकार",
+      "x": 60,
+      "y": 640,
+      "r": -3,
+      "style": "red",
+      "px": 32,
+      "front": true
+    },
+    {
+      "t": "पच्चीस बरस की अनसुनी मांगें",
+      "x": 600,
+      "y": 720,
+      "r": -2,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    }
+  ],
+  "stamp": {
+    "t": "सुनवाई कब?",
+    "x": 740,
+    "y": 480,
+    "r": -8,
+    "px": 66
+  },
+  "manual": true
+}
