@@ -1,4 +1,4 @@
-/* मोहल्ला लाइव: होमपेज पर सबसे ऊपर एक पुराने पते की तख़्ती (मालिक का आदेश, 16 दिसंबर 2026)
+/* मोहल्ला लाइव: होमपेज पर सबसे नीचे, हमसफ़र के ठीक बाद, एक पुराने पते की तख़्ती (मालिक का आदेश, 16 दिसंबर 2026)
    मोहल्ला लाइव (2009-2017) अविनाश दास का हिंदी बहस-मंच था। डोमेन किसी और के हाथ गया, लेख ग़ायब हो गये;
    इंटरनेट आर्काइव की प्रतियों से बहाल होकर अब https://mohallalive.pages.dev पर है।
    चालू/बंद: data/mohalla-live.json में active (false करने पर पट्टी नहीं बनती), चाहें तो until (YYYY-MM-DD)।
@@ -93,7 +93,7 @@ module.exports = function ({ esc, IST_TODAY }) {
       </span>
     </span>
     <span class="ml-tx">
-      <span class="ml-k"><i aria-hidden="true"></i>${esc(X.kick)}</span>
+      <span class="ml-k">${esc(X.kick)}</span>
       <strong class="ml-h1">${esc(X.h[0])}<span>${esc(X.h[1])}</span>${esc(X.h[2])}</strong>
       <span class="ml-dek">${esc(X.dek)}</span>
       <span class="ml-st">${X.stats.map(([n, l]) => `<span><b>${esc(n)}</b>${esc(l)}</span>`).join("")}</span>
@@ -106,6 +106,7 @@ module.exports = function ({ esc, IST_TODAY }) {
     <span class="ml-fine">${esc(X.fine)}</span>
   </span>
 </a>
+<script>(function(){var m=document.currentScript.parentNode;if(!("IntersectionObserver" in window))return;m.classList.add("ml-wait");var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){m.classList.remove("ml-wait");o.disconnect()}},{threshold:.2});o.observe(m.querySelector(".ml-street"))})();</script>
 </section>`;
   }
   return { band, on };

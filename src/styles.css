@@ -2564,7 +2564,7 @@ html[lang="ur"] .ch-tx{line-height:2.2}
 
 /* ---------- मोहल्ला लाइव: पुराने पते की तख़्ती (src/mohalla.js) ---------- */
 .mohalla{--wall:#E9DFC6;--wall-2:#DCCFAF;--wall-ink:#3A3125;--enamel:#1E3A8C;--enamel-2:#16306F;--plate-w:#F5F1E4;--win:#3B3F4A;--win-on:#F4C45A;--house:#5A4E40;--house-2:#4A4035;--ml-red:#C8361B;--enamel-num:#1E3A8C;
-  margin:var(--s4) 0 var(--s7);position:relative}
+  margin:var(--s7) 0;position:relative}
 :root[data-theme="dark"] .mohalla{--wall:#26221D;--wall-2:#1F1B17;--wall-ink:#E9DFC6;--house:#4A4238;--house-2:#5C5245;--win:#1C1A17;--enamel-num:#9AA8EA}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mohalla{--wall:#26221D;--wall-2:#1F1B17;--wall-ink:#E9DFC6;--house:#4A4238;--house-2:#5C5245;--win:#1C1A17;--enamel-num:#9AA8EA}}
 .ml-a{display:block;color:var(--wall-ink);border-top:6px solid var(--ml-red);overflow:hidden;
@@ -2617,7 +2617,6 @@ html[lang="ur"] .ch-tx{line-height:2.2}
 /* बात */
 .ml-tx{display:flex;flex-direction:column;align-items:flex-start}
 .ml-k{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-ui);font-size:14px;font-weight:600;letter-spacing:1.2px;color:var(--ml-red)}
-.ml-k i{width:28px;height:2px;background:currentColor}
 .ml-h1{display:block;font-family:var(--f-paint);font-weight:400;font-size:clamp(34px,4.1vw,56px);line-height:1.22;margin:10px 0 0;text-wrap:balance;color:var(--wall-ink)}
 .ml-h1 span{color:var(--ml-red);background:linear-gradient(transparent 72%,rgba(244,196,90,.55) 72%,rgba(244,196,90,.55) 92%,transparent 92%)}
 .ml-dek{display:block;font-family:var(--f-body);font-size:18px;line-height:1.75;margin-top:var(--s2);color:var(--wall-ink);opacity:.88;max-width:56ch}
@@ -2641,6 +2640,7 @@ html[lang="ur"] .ch-tx{line-height:2.2}
 .ml-win{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 18%}
 .ml-win i{display:block;height:9px;background:var(--win);animation:ml-lit .5s var(--d) both}
 .ml-win i.off{animation:none}
+.mohalla.ml-wait .ml-win i{animation-play-state:paused}
 .ml-door{display:block;align-self:center;width:28%;height:14px;background:var(--house-2);border-radius:5px 5px 0 0;margin-top:5px}
 .ml-h small{position:absolute;top:100%;left:0;right:0;text-align:center;font-family:var(--f-ui);font-size:13px;font-weight:600;padding-top:10px;color:var(--wall-ink);opacity:.8}
 .ml-h small em{font-style:normal}
