@@ -1,183 +1,32 @@
 {
-  "active": true,
-  "id": "roy-apocalypse",
-  "href": "/hamsafar/2026-10-16-arundhati-roy-apocalypse-now/",
-  "img": "/media/hamsafar/lekhak-arundhati-roy.jpg",
-  "from": "2026-10-18",
-  "to": "2026-10-22",
-  "days": [
-    {
-      "date": "2026-10-18",
-      "variant": "poster",
-      "hi": {
-        "kicker": "अरुंधती रॉय · पूरा निबंध",
-        "h": "क़यामत अभी नहीं आयी है, मगर उसकी आहट है",
-        "quote": "पर एआई उपनिवेशवाद का वह रूप है जिसकी कल्पना हममें से बहुत कम लोग कर सकते हैं। यह पूंजीवाद की आख़िरी मंज़िल है।",
-        "cta": "पूरा निबंध पढ़िए, हिंदी, उर्दू और अंग्रेज़ी में"
-      },
-      "en": {
-        "kicker": "Arundhati Roy · the full essay",
-        "h": "Apocalypse Now and Then",
-        "quote": "But AI is colonisation of a kind few of us can even imagine. It's capitalism's final destination.",
-        "cta": "Read the full essay, in English, Hindi and Urdu"
-      },
-      "ur": {
-        "kicker": "اروندھتی رائے · مکمل مضمون",
-        "h": "قیامت ابھی نہیں آئی، مگر اس کی آہٹ ہے",
-        "quote": "مگر اے آئی نوآبادیات کی وہ صورت ہے جس کا تصور ہم میں سے بہت کم لوگ کر سکتے ہیں۔ یہ سرمایہ داری کی آخری منزل ہے۔",
-        "cta": "مکمل مضمون پڑھیں، اردو، ہندی اور انگریزی میں"
-      }
-    },
-    {
-      "date": "2026-10-19",
-      "variant": "questions",
-      "hi": {
-        "kicker": "AI: पूंजीवाद की आख़िरी मंज़िल",
-        "h": "तीन सवाल जो अरुंधती रॉय का निबंध आपसे पूछता है",
-        "qs": [
-          "जब एआई ने डैश पर क़ब्ज़ा कर लिया है, तो आने वाली पीढ़ियों की भाषा किसकी होगी?",
-          "जो लोग मशीन बना रहे हैं, वे ही उससे क्यों डरते हैं?",
-          "अगर दौलत बराबर बांटी जाए, तो हर इंसान को बुनियादी आय आज ही क्यों नहीं मिल सकती?"
-        ],
-        "cta": "निबंध पढ़िए"
-      },
-      "en": {
-        "kicker": "Read it again today",
-        "h": "Three questions the essay asks you",
-        "qs": [
-          "If AI owns the dash, whose language will the next generation inherit?",
-          "Why are the people building the machine afraid of it?",
-          "If wealth were shared out, why could everyone not have a basic income today?"
-        ],
-        "cta": "Read the essay →"
-      },
-      "ur": {
-        "kicker": "آج پھر پڑھیے",
-        "h": "تین سوال جو یہ مضمون آپ سے پوچھتا ہے",
-        "qs": [
-          "جب اے آئی نے ڈیش پر قبضہ کر لیا، تو آنے والی نسلوں کی زبان کس کی ہو گی؟",
-          "جو لوگ مشین بنا رہے ہیں، وہی اس سے کیوں ڈرتے ہیں؟",
-          "اگر دولت برابر تقسیم کی جائے، تو ہر انسان کو بنیادی آمدنی آج ہی کیوں نہیں مل سکتی؟"
-        ],
-        "cta": "مضمون پڑھیں ←"
-      }
-    },
-    {
-      "date": "2026-10-20",
-      "variant": "strip",
-      "hi": {
-        "kicker": "तीसरा दिन",
-        "h": "अरुंधती रॉय का पूरा निबंध, तीन भाषाओं में",
-        "note": "क़रीब 25 मिनट का पाठ · हिंदी, उर्दू और मूल अंग्रेज़ी",
-        "cta": "अभी पढ़िए →"
-      },
-      "en": {
-        "kicker": "Day three",
-        "h": "Arundhati Roy's full essay, in three languages",
-        "note": "About 25 minutes · Hindi, Urdu and the original English",
-        "cta": "Read it now →"
-      },
-      "ur": {
-        "kicker": "تیسرا دن",
-        "h": "اروندھتی رائے کا مکمل مضمون، تین زبانوں میں",
-        "note": "تقریباً 25 منٹ کا مطالعہ · اردو، ہندی اور اصل انگریزی",
-        "cta": "ابھی پڑھیں ←"
-      }
-    },
-    {
-      "date": "2026-10-21",
-      "variant": "facts",
-      "hi": {
-        "kicker": "आंकड़ों में निबंध",
-        "h": "एक निबंध, जो पढ़ा जाना चाहिए",
-        "facts": [
-          {
-            "n": "5,000+",
-            "l": "शब्द"
-          },
-          {
-            "n": "66",
-            "l": "पैराग्राफ़"
-          },
-          {
-            "n": "3",
-            "l": "भाषाएं"
-          },
-          {
-            "n": "~25",
-            "l": "मिनट"
-          }
-        ],
-        "cta": "पढ़ना शुरू कीजिए"
-      },
-      "en": {
-        "kicker": "The essay in numbers",
-        "h": "One essay that deserves to be read",
-        "facts": [
-          {
-            "n": "5,000+",
-            "l": "words"
-          },
-          {
-            "n": "66",
-            "l": "paragraphs"
-          },
-          {
-            "n": "3",
-            "l": "languages"
-          },
-          {
-            "n": "~25",
-            "l": "minutes"
-          }
-        ],
-        "cta": "Start reading"
-      },
-      "ur": {
-        "kicker": "اعداد و شمار میں مضمون",
-        "h": "ایک مضمون جو پڑھا جانا چاہیے",
-        "facts": [
-          {
-            "n": "5,000+",
-            "l": "الفاظ"
-          },
-          {
-            "n": "66",
-            "l": "پیراگراف"
-          },
-          {
-            "n": "3",
-            "l": "زبانیں"
-          },
-          {
-            "n": "~25",
-            "l": "منٹ"
-          }
-        ],
-        "cta": "پڑھنا شروع کریں"
-      }
-    },
-    {
-      "date": "2026-10-22",
-      "variant": "epigraph",
-      "hi": {
-        "kicker": "आख़िरी मौक़ा",
-        "quote": "Cyclopes को फलने-फूलने के लिए शायद मानवता को मरना पड़े।",
-        "by": "अरुंधती रॉय",
-        "cta": "पूरा निबंध पढ़िए"
-      },
-      "en": {
-        "kicker": "Last chance",
-        "quote": "For Cyclopes to thrive, humanity may have to die.",
-        "by": "Arundhati Roy",
-        "cta": "Read the full essay"
-      },
-      "ur": {
-        "kicker": "آخری موقع",
-        "quote": "شاید Cyclopes کے پھلنے پھولنے کے لیے انسانیت کو مرنا پڑے۔",
-        "by": "اروندھتی رائے",
-        "cta": "مکمل مضمون پڑھیں"
-      }
-    }
-  ]
+ "active": true,
+ "id": "vinod-verma-chhattisgarh",
+ "href": "/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz/",
+ "img": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz-1.jpg",
+ "from": "2026-12-16",
+ "to": "2026-12-16",
+ "days": [
+  {
+   "date": "2026-12-16",
+   "variant": "strip",
+   "hi": {
+    "kicker": "विशेष · विनोद वर्मा की रपट",
+    "h": "छत्तीसगढ़: बहरों को सुनाने के लिए आदिवासी आवाज़ बुलंद",
+    "note": "15 दिसंबर की विधानसभा घटना, चार तस्वीरें और वीडियो; भगत सिंह से बिरसा मुंडा तक। पढ़िए, पांच मिनट में।",
+    "cta": "पूरी रपट पढ़िए"
+   },
+   "en": {
+    "kicker": "Special · Vinod Verma's report",
+    "h": "Chhattisgarh: the Adivasi voice rises to make the deaf hear",
+    "note": "The assembly events of 15 December, four photographs and a video; from Bhagat Singh to Birsa Munda. Read it in five minutes.",
+    "cta": "Read the full report"
+   },
+   "ur": {
+    "kicker": "خصوصی · ونود ورما کی رپورٹ",
+    "h": "چھتیس گڑھ: بہروں کو سنانے کے لیے آدیواسی آواز بلند",
+    "note": "15 دسمبر کی اسمبلی کی کارروائی، چار تصویریں اور ایک ویڈیو؛ بھگت سنگھ سے برسا منڈا تک۔ پانچ منٹ میں پڑھیں۔",
+    "cta": "پوری رپورٹ پڑھیں"
+   }
+  }
+ ]
 }

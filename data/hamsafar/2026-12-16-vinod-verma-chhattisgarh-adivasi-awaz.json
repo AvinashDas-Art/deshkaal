@@ -33,6 +33,7 @@
   "लेकिन भाजपा की बहरी सरकार कुछ सुनने को तैयार ही नहीं थी।",
   "भाजपा ने जिस आदिवासी को मुख्यमंत्री बनाया है, वह भी बहरों की तरह बैठा रहा। गूंगे की तरह भी।",
   "तो आदिवासियों ने फ़ैसला किया कि बहरों की सरकार को ऊंची आवाज़ में अपनी बात समझाई जाए।",
+  "[[video]]",
   "[[img:1]]",
   "वे विधानसभा में घुस गये।",
   "सदन तक पहुंच गये। मुख्यमंत्री के कार्यालय में घुस गये। कई जगह तोड़फोड़ की।",
@@ -108,6 +109,12 @@
    "cap": "तोड़फोड़: टूटता कांच। फ़ोटो सौजन्य: विनोद वर्मा"
   }
  ],
+ "video": {
+  "src": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz.mp4",
+  "poster": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz-video.jpg",
+  "label": "विधानसभा परिसर में आंदोलनकारियों की भीड़",
+  "cap": "15 दिसंबर को छत्तीसगढ़ विधानसभा परिसर में आंदोलनकारियों की भीड़ और मौके पर खड़ी फ़ायर ब्रिगेड की गाड़ी। वीडियो सौजन्य: विनोद वर्मा"
+ },
  "en": {
   "h": "Chhattisgarh: the Adivasi voice rises to make the deaf hear",
   "dek": "Vinod Verma's report on Adivasi protesters entering the Chhattisgarh assembly on 15 December and the vandalism that followed. From Bhagat Singh's pamphlet to Birsa Munda's Ulgulan: the question is how loud a voice must be raised when the government refuses to listen.",
@@ -135,6 +142,7 @@
    "But the BJP's deaf government was not ready to listen to anything at all.",
    "The Adivasi whom the BJP made chief minister also sat like the deaf. Like the mute too.",
    "So the Adivasis decided that the deaf government would be made to understand their case in a loud voice.",
+   "[[video]]",
    "[[img:1]]",
    "They entered the assembly.",
    "They reached the House. They entered the chief minister's office. They vandalised at several places.",
@@ -198,7 +206,13 @@
     "cap": "Vandalism: breaking glass. Photo courtesy: Vinod Verma"
    }
   ],
-  "tr": "Translated from Hindi by the Deshkaal desk."
+  "tr": "Translated from Hindi by the Deshkaal desk.",
+  "video": {
+   "src": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz.mp4",
+   "poster": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz-video.jpg",
+   "label": "A crowd of protesters at the assembly campus",
+   "cap": "A crowd of protesters at the Chhattisgarh assembly campus on 15 December and the fire brigade vehicle at the spot. Video courtesy: Vinod Verma"
+  }
  },
  "ur": {
   "h": "چھتیس گڑھ: بہروں کو سنانے کے لیے آدیواسی آواز بلند",
@@ -227,6 +241,7 @@
    "لیکن بی جے پی کی بہری سرکار کچھ سننے کو تیار ہی نہیں تھی۔",
    "بی جے پی نے جس آدیواسی کو وزیر اعلیٰ بنایا ہے، وہ بھی بہروں کی طرح بیٹھا رہا۔ گونگوں کی طرح بھی۔",
    "تو آدیواسیوں نے فیصلہ کیا کہ بہروں کی سرکار کو بلند آواز میں اپنی بات سمجھائی جائے۔",
+   "[[video]]",
    "[[img:1]]",
    "وہ اسمبلی میں گھس گئے۔",
    "ایوان تک پہنچ گئے۔ وزیر اعلیٰ کے دفتر میں گھس گئے۔ کئی جگہ توڑ پھوڑ کی۔",
@@ -290,6 +305,12 @@
     "cap": "توڑ پھوڑ: ٹوٹتا شیشہ۔ تصویر بشکریہ: ونود ورما"
    }
   ],
-  "tr": "ہندی سے ترجمہ: دیش کال ڈیسک۔"
+  "tr": "ہندی سے ترجمہ: دیش کال ڈیسک۔",
+  "video": {
+   "src": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz.mp4",
+   "poster": "/media/hamsafar/2026-12-16-vinod-verma-chhattisgarh-adivasi-awaz-video.jpg",
+   "label": "اسمبلی کے احاطے میں مظاہرین کا ہجوم",
+   "cap": "15 دسمبر کو چھتیس گڑھ اسمبلی کے احاطے میں مظاہرین کا ہجوم اور موقع پر کھڑی فائر بریگیڈ کی گاڑی۔ ویڈیو بشکریہ: ونود ورما"
+  }
  }
 }

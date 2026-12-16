@@ -572,9 +572,18 @@ module.exports = function (H) {
       const isVerse = p => /^\[\[kavita:[^\]]*\]\]\n/.test(p);
       const verse = p => { const m = p.match(/^\[\[kavita:([^\]]*)\]\]\n([\s\S]*)$/); return `<figure class="hw-verse">${m[1] ? `<figcaption><span aria-hidden="true">❝</span> ${esc(m[1])}</figcaption>` : ""}<blockquote><p>${esc(m[2].trim()).split("\n").map(l => `<span class="hw-vl"><em>${l}</em></span>`).join("")}</p></blockquote></figure>`; };
       const link = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
-      /* "[[video]]" वाली अकेली पंक्ति = बीच में यूट्यूब वीडियो (video: {id, label, cap}) */
+      /* "[[video]]" वाली अकेली पंक्ति = बीच में वीडियो (video: {id} या {src, poster, label, cap}) */
       const hasVid = body.includes("[[video]]");
-      const videoFig = () => { const v = w.video || {}; if (!v.id) return ""; return `<figure class="hw-video"><div class="hw-vframe"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.label || w.h)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>${v.cap ? `<figcaption>${esc(v.cap)}</figcaption>` : ""}</figure>`; };
+      const videoFig = () => {
+        const v = w.video || {};
+        let inner = "";
+        if (v.src) {
+          inner = `<video class="hw-videoel" controls playsinline preload="metadata"${v.poster ? ` poster="${esc(v.poster)}"` : ""}${v.label ? ` aria-label="${esc(v.label)}"` : ""}><source src="${esc(v.src)}" type="video/mp4">${(v.tracks || []).map(k => `<track kind="subtitles" srclang="${esc(k.lang)}" label="${esc(k.label)}" src="${esc(k.src)}"${k.default ? " default" : ""}>`).join("")}</video>`;
+        } else if (v.id) {
+          inner = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.label || w.h)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+        } else return "";
+        return `<figure class="hw-video"><div class="hw-vframe">${inner}</div>${v.cap ? `<figcaption>${esc(v.cap)}</figcaption>` : ""}</figure>`;
+      };
       if (inl) {
         const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
         const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
