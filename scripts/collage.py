@@ -6,7 +6,7 @@
    "bg": [176, 28, 24], "motif": "pen-chain",
    "strips": [{"t": "भारत में रोक", "x": 90, "y": 120, "r": -6, "style": "paper|ink|red", "px": 44}],
    "stamp": {"t": "राष्ट्रविरोधी?", "x": 760, "y": 640, "r": -9, "px": 78}}
-motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
+motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल), forest-ash (जलता जंगल, ठूंठ, नीचे जड़ें और धातु की गांठें). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
   नये मोटिफ़ MOTIFS{} में जोड़ें.
 सारी तस्वीरें ख़ुद कोड से खिंचती हैं: कोई असली व्यक्ति, लोगो या किसी का कार्टून इसमें नहीं आता.
 """
@@ -755,7 +755,145 @@ def motif_desert_steps(canvas, rnd, size):
         paper_poly(canvas, rnd, [(fx - 3, fy - 3), (fx + 3, fy - 3), (fx + 3, fy + 3), (fx - 3, fy + 3)], (176, 40, 36), amp=0.2, step=6, off=(0, 1), blur=1, alpha=40)
 
 
-MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps}
+def _blob(cx, cy, rx, ry, seed):
+    """अनियमित काग़ज़ी गोला: पत्तों का झुंड या बादल."""
+    pts = []
+    for k in range(20):
+        a = 2 * math.pi * k / 20
+        r = 1 + 0.10 * math.sin(3 * a + seed) + 0.06 * math.cos(5 * a - seed)
+        pts.append((cx + rx * r * math.cos(a), cy + ry * r * math.sin(a)))
+    return pts
+
+
+def _trimmed_tree(canvas, rnd, x, base_y, trunk_h, canopy_r, pal):
+    """काग़ज़ से कटा हरा पेड़: तना और तीन तहों का पत्तों का झुंड."""
+    tw = max(9, trunk_h * 0.085)
+    paper_poly(canvas, rnd, [(x - tw, base_y + 3), (x - tw * 0.62, base_y - trunk_h),
+                             (x + tw * 0.25, base_y - trunk_h * 0.98), (x + tw, base_y + 3)],
+               (82, 52, 30), amp=1.4, step=9, off=(6, 9), blur=5, alpha=130)
+    paper_poly(canvas, rnd, [(x - tw * 0.28, base_y), (x - tw * 0.10, base_y - trunk_h * 0.86),
+                             (x + tw * 0.28, base_y - trunk_h * 0.86), (x + tw * 0.46, base_y)],
+               (124, 82, 46), amp=1.2, step=9, off=(2, 3), blur=2, alpha=90)
+    cy = base_y - trunk_h
+    for dx, dy, rr, col in [
+        (0, -canopy_r * 0.20, canopy_r, pal[0]),
+        (-canopy_r * 0.56, canopy_r * 0.08, canopy_r * 0.74, pal[1]),
+        (canopy_r * 0.52, -canopy_r * 0.04, canopy_r * 0.70, pal[1]),
+        (-canopy_r * 0.10, -canopy_r * 0.62, canopy_r * 0.64, pal[2]),
+        (canopy_r * 0.24, canopy_r * 0.34, canopy_r * 0.52, pal[2]),
+    ]:
+        paper_poly(canvas, rnd, _blob(x + dx, cy + dy, rr, rr * 0.88, rnd.uniform(0, 3)),
+                   col, amp=2.8, step=12, off=(5, 8), blur=6, alpha=105)
+
+
+def _burning_stump(canvas, rnd, x, base_y, h, w):
+    """जली हुई ठूंठी: ऊपर से टूटा, किनारों से कोयला झड़ता."""
+    pts = [(x - w * 0.5, base_y + 3), (x - w * 0.46, base_y - h * 0.52),
+           (x - w * 0.60, base_y - h * 0.72), (x - w * 0.22, base_y - h * 0.58),
+           (x - w * 0.26, base_y - h), (x - w * 0.02, base_y - h * 0.70),
+           (x + w * 0.14, base_y - h * 0.96), (x + w * 0.30, base_y - h * 0.60),
+           (x + w * 0.52, base_y - h * 0.78), (x + w * 0.40, base_y - h * 0.38),
+           (x + w * 0.52, base_y + 3)]
+    paper_poly(canvas, rnd, pts, (34, 26, 24), amp=1.3, step=8, off=(6, 9), blur=5, alpha=130)
+    paper_poly(canvas, rnd, [(x - w * 0.22, base_y - h * 0.10), (x - w * 0.18, base_y - h * 0.58),
+                             (x + w * 0.04, base_y - h * 0.54), (x + w * 0.10, base_y - h * 0.10)],
+               (76, 48, 32), amp=1.0, step=8, off=(2, 3), blur=2, alpha=95)
+
+
+def _tongue(canvas, rnd, cx, base_y, h, w, lean, col):
+    """एक काग़ज़ी जीभ/लौ: नीचे चौड़ी, ऊपर बारीकी से मुड़ी हुई."""
+    left = bezier((cx - w * 0.5, base_y),
+                  (cx - w * 0.56, base_y - h * 0.32),
+                  (cx - w * 0.18 + lean * 0.35, base_y - h * 0.70),
+                  (cx + lean, base_y - h), 26)
+    right = bezier((cx + lean, base_y - h),
+                   (cx + w * 0.22 + lean * 0.45, base_y - h * 0.60),
+                   (cx + w * 0.48, base_y - h * 0.30),
+                   (cx + w * 0.5, base_y), 26)
+    paper_poly(canvas, rnd, left + right, col, amp=1.1, step=8, off=(4, 6), blur=5, alpha=110)
+
+
+def _flame(canvas, rnd, cx, base_y, h, w, cols):
+    """काग़ज़ी आग: हर तह में तीन-चार जुड़ी लौ, बाहर लाल, भीतर सोना."""
+    tongues = [(-0.30, 0.62, 0.58, -0.14), (0.02, 1.00, 0.72, 0.10), (0.31, 0.76, 0.56, 0.20)]
+    for scale, col in zip((1.0, 0.74, 0.48), cols):
+        for ox, hh, ww, ln in tongues:
+            _tongue(canvas, rnd, cx + ox * w, base_y, h * hh * scale, w * ww * max(0.4, scale),
+                    ln * w * max(0.4, scale), col)
+
+
+def _root_curve(canvas, start, p1, p2, end, width):
+    """ज़मीन के नीचे उतरती काली जड़."""
+    path = bezier(start, p1, p2, end, 30)
+    d = ImageDraw.Draw(canvas)
+    for i in range(len(path) - 1):
+        w = max(1, int(v(width * (1 - 0.75 * i / len(path)))))
+        d.line((v(path[i][0]), v(path[i][1]), v(path[i + 1][0]), v(path[i + 1][1])),
+               fill=(20, 12, 8, 255), width=w)
+
+
+def motif_forest_ash(canvas, rnd, size):
+    """जंगल जलता हुआ: बाईं तरफ हरा पेड़, दाईं तरफ़ लौ और ठूंठ; नीचे जड़ें और धातु की गांठें."""
+    W, H = size
+    sun_disc(canvas, rnd, W * 0.70, H * 0.33, H * 0.29, col=(244, 224, 178), ht=(228, 184, 118))
+    # दूर की पहाड़ियां
+    paper_poly(canvas, rnd, [(-20, H * 0.63), (W * 0.22, H * 0.55), (W * 0.47, H * 0.62),
+                             (W * 0.72, H * 0.54), (W + 20, H * 0.62), (W + 20, H * 0.78), (-20, H * 0.78)],
+               (18, 58, 46), amp=2.2, step=14, off=(0, -5), blur=7, alpha=95)
+    paper_poly(canvas, rnd, [(-20, H * 0.69), (W * 0.30, H * 0.64), (W * 0.58, H * 0.70),
+                             (W * 0.86, H * 0.63), (W + 20, H * 0.69), (W + 20, H * 0.80), (-20, H * 0.80)],
+               (30, 76, 56), amp=2.2, step=14, off=(0, -4), blur=6, alpha=100)
+    gy = H * 0.735
+    # ज़मीन
+    paper_poly(canvas, rnd, [(-20, gy), (W * 0.32, gy - 8), (W * 0.66, gy + 4), (W + 20, gy - 5),
+                             (W + 20, H + 20), (-20, H + 20)],
+               (58, 36, 24), amp=2.0, step=14, off=(0, -5), blur=8, alpha=115)
+    # धातु की गांठें और चट्टानें
+    for i in range(9):
+        cx = rnd.uniform(W * 0.08, W * 0.92)
+        cy = rnd.uniform(H * 0.84, H * 0.97)
+        r = rnd.uniform(20, 46)
+        pts = [(cx - r, cy + r * 0.28), (cx - r * 0.62, cy - r * 0.46), (cx + r * 0.05, cy - r * 0.82),
+               (cx + r * 0.78, cy - r * 0.26), (cx + r * 0.62, cy + r * 0.46)]
+        col = [(92, 102, 110), (150, 86, 50), (184, 140, 62), (112, 76, 48)][i % 4]
+        paper_poly(canvas, rnd, pts, col, amp=2.0, step=8, off=(4, 6), blur=4, alpha=120)
+        paper_poly(canvas, rnd, [(cx - r * 0.34, cy - r * 0.10), (cx + r * 0.10, cy - r * 0.46),
+                                 (cx + r * 0.34, cy - r * 0.12), (cx - r * 0.02, cy + r * 0.14)],
+                   tuple(min(255, c + 34) for c in col), amp=1.0, step=8, off=(1, 2), blur=2, alpha=70)
+    # जड़ें
+    for x, dx, dep in [(150, -86, 124), (285, -34, 150), (410, 52, 134), (520, 108, 114)]:
+        _root_curve(canvas, (x, gy + 2), (x + dx * 0.25, gy + dep * 0.38),
+                    (x + dx * 0.72, gy + dep * 0.72), (x + dx, gy + dep), 8)
+        _root_curve(canvas, (x, gy + 8), (x - dx * 0.4, gy + dep * 0.42),
+                    (x - dx * 0.9, gy + dep * 0.70), (x - dx * 1.1, gy + dep * 0.94), 4)
+    # जंगल (बाईं ओर)
+    pal = [(30, 94, 58), (54, 122, 68), (88, 148, 84)]
+    _trimmed_tree(canvas, rnd, 150, gy + 4, 220, 88, pal)
+    _trimmed_tree(canvas, rnd, 285, gy + 4, 286, 104, pal)
+    _trimmed_tree(canvas, rnd, 410, gy + 4, 246, 92, pal)
+    _trimmed_tree(canvas, rnd, 520, gy + 4, 300, 108, [(24, 84, 52), (48, 110, 62), (82, 130, 72)])
+    # आग और ठूंठ (दाईं ओर)
+    _flame(canvas, rnd, 628, gy + 8, 205, 132, [(210, 54, 34), (238, 116, 40), (250, 204, 82)])
+    _flame(canvas, rnd, 716, gy + 8, 168, 112, [(204, 48, 32), (234, 108, 38), (248, 196, 78)])
+    _flame(canvas, rnd, 792, gy + 8, 132, 94, [(198, 44, 30), (228, 98, 36), (246, 186, 74)])
+    _burning_stump(canvas, rnd, 868, gy + 6, 92, 52)
+    _burning_stump(canvas, rnd, 942, gy + 6, 62, 40)
+    _burning_stump(canvas, rnd, 1010, gy + 6, 78, 46)
+    # उड़ती चिंगारियां और राख
+    d = ImageDraw.Draw(canvas)
+    for _ in range(22):
+        ex, ey = rnd.uniform(W * 0.46, W * 0.92), rnd.uniform(H * 0.18, gy - 10)
+        r = rnd.uniform(3, 8)
+        d.polygon([(v(ex), v(ey - r)), (v(ex + r * 0.6), v(ey)), (v(ex), v(ey + r * 0.8)), (v(ex - r * 0.6), v(ey))],
+                  fill=(rnd.randint(226, 252), rnd.randint(140, 204), rnd.randint(50, 96), 235))
+    for _ in range(7):
+        ax, ay = rnd.uniform(W * 0.50, W * 0.90), rnd.uniform(H * 0.14, gy - 70)
+        r = rnd.uniform(8, 18)
+        paper_poly(canvas, rnd, _blob(ax, ay, r, r * 0.42, rnd.uniform(0, 3)), (126, 122, 112),
+                   amp=1.2, step=7, off=(2, 3), blur=3, alpha=90)
+
+
+MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash}
 
 
 def build(spec):
