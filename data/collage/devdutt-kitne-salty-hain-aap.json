@@ -1,0 +1,14 @@
+{
+  "out": "public/media/vishesh/devdutt-kitne-salty-hain-aap.jpg",
+  "size": [1200, 840],
+  "seed": 1218,
+  "bg": [46, 96, 58],
+  "dark": [16, 40, 22], "halftone": [80, 132, 86],
+  "motif": "moon",
+  "strips": [
+    {"t": "आप कितने ‘सॉल्टी’ हैं?", "x": 50, "y": 60, "r": -5, "style": "ink", "px": 48, "front": true},
+    {"t": "वाल्मीकि: भूख और डर", "x": 50, "y": 560, "r": 3, "style": "paper", "px": 36, "front": true},
+    {"t": "हनुमान: जिज्ञासा", "x": 60, "y": 680, "r": -3, "style": "red", "px": 38, "front": true}
+  ],
+  "stamp": {"t": "ईर्ष्या", "x": 820, "y": 640, "r": -8, "px": 60, "wear": 200}
+}

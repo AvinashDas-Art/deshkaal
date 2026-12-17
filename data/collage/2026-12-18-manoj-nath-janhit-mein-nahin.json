@@ -1,0 +1,62 @@
+{
+  "out": "public/media/hamsafar/2026-12-18-manoj-nath-janhit-mein-nahin-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 1812,
+  "bg": [
+    22,
+    84,
+    92
+  ],
+  "dark": [
+    6,
+    30,
+    34
+  ],
+  "halftone": [
+    15,
+    62,
+    68
+  ],
+  "motif": "museum-tunnel",
+  "strips": [
+    {
+      "t": "जनहित में नहीं, तो किसके हित में?",
+      "x": 56,
+      "y": 40,
+      "r": -3,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "not at all in public interest",
+      "x": 640,
+      "y": 150,
+      "r": 3,
+      "style": "paper",
+      "px": 28,
+      "front": true
+    },
+    {
+      "t": "पांच सौ बयालीस करोड़ की सुरंग",
+      "x": 60,
+      "y": 740,
+      "r": -2,
+      "style": "red",
+      "px": 30,
+      "front": true
+    }
+  ],
+  "stamp": {
+    "t": "स्मृति बनाम विस्मृति",
+    "x": 770,
+    "y": 680,
+    "r": -6,
+    "px": 44,
+    "wear": 160
+  },
+  "manual": true
+}

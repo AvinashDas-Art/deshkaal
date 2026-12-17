@@ -1,0 +1,217 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-kitne-salty-hain-aap",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-18",
+ "pub": "2026-12-18T06:00:00+05:30",
+ "active": true,
+ "h": "आप कितने ‘सॉल्टी’ हैं? जलन, वाल्मीकि की भूख और हनुमान की जिज्ञासा",
+ "dek": "नयी पीढ़ी जलन को ‘सॉल्टी’ कहकर हल्का कर देती है। देवदत्त पटनायक कैकेयी, कुंती, क़ाबील और इयागो से होते हुए वाल्मीकि और हनुमान की उस कथा तक जाते हैं, जिसमें हनुमान अपनी लिखी रामायण ख़ुद खा जाते हैं।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-kitne-salty-hain-aap.jpg",
+ "photoW": 1200,
+ "photoH": 840,
+ "photoAlt": "काग़ज़-कटाई शैली का कोलाज: हरी पृष्ठभूमि पर काग़ज़ का हंसिया-चांद, तारे और एक क़लम; काग़ज़ की पट्टियों पर लिखा है ‘आप कितने ‘सॉल्टी’ हैं?’, ‘वाल्मीकि: भूख और डर’, ‘हनुमान: जिज्ञासा’, साथ में ठप्पा ‘ईर्ष्या’।",
+ "photoCap": "कोलाज: देशकाल",
+ "note": "इंस्टाग्राम और रैंकिंग के इस दौर में जलन हर दिन की चीज़ है, पर उसका नाम लेना अब भी मुश्किल है; इसीलिए नयी पीढ़ी उसे ‘सॉल्टी’ कहकर टाल देती है। देवदत्त पटनायक इस छोटे से शब्द को पकड़कर एक बड़ा सवाल उठाते हैं: जिस भावना को न विज्ञान नाप सकता है, न कोई ऐप, उसे समझने का रास्ता क्या है। उनका जवाब है कहानियां, और वे दिखाते हैं कि रामायण में कैकेयी, महाभारत में कुंती और कौरव, बाइबल में क़ाबील और शेक्सपियर में इयागो, सबकी कहानी किसी न किसी नमक से चलती है। लेख का दिल वाल्मीकि और हनुमान की वह लोककथा है, जिसमें नारद की चुगली से बेचैन वाल्मीकि केले के पत्तों पर लिखी हनुमान की रामायण देखते हैं, और हनुमान उसे खा जाते हैं। यहां से देवदत्त आज की शिक्षा तक आते हैं, जो नंबरों और पहचान के भूखे ‘वाल्मीकि’ गढ़ रही है, जबकि उसे जिज्ञासु ‘हनुमान’ गढ़ने चाहिए। बच्चों के रिपोर्ट कार्ड से लेकर लाइक गिनते वयस्कों तक, यह लेख हर उस पाठक के लिए है जो कभी किसी और की चमक देखकर चुप हो गया हो।",
+ "pull": "वाल्मीकि ने इसलिए लिखा क्योंकि वे भूखे थे और डरे हुए थे। हनुमान ने इसलिए लिखा क्योंकि वे जिज्ञासु थे। फ़र्क़ यही है।",
+ "body": [
+  "जेन ज़ी ने जलन के बारे में बात करने का एक नरम, लगभग खिलंदड़ा तरीक़ा ढूंढ़ लिया है। वे इसे ‘सॉल्टी’ होना कहते हैं, यानी नमकीन। जलन नहीं। ईर्ष्या नहीं। बस सॉल्टी। यह शब्द हल्का-फुल्का है, मीम के लायक़ है, किसी को चुभता नहीं। इससे आप अपनी बेचैनी मान लेते हैं और अपनी कमज़ोरी क़बूल भी नहीं करनी पड़ती। किसी और की कामयाबी, उसकी लोकप्रियता, उसकी चमक-दमक या उसे मिलने वाला ध्यान मुंह का ज़ायक़ा बिगाड़ देता है। तो आप कह देते हैं कि आप सॉल्टी हैं।",
+  "यह बात मायने रखती है, क्योंकि जलन का जिज्ञासा, सीखने और कल्पना से गहरा रिश्ता है। फिर भी कोई स्कूल, कोई विश्वविद्यालय, कोई विषय हमें यह नहीं सिखाता कि इसे समझें कैसे। ऐसा कोई ऐप नहीं जो इसे नाप सके। विज्ञान नहीं जानता कि इससे कैसे निपटे। हम पर सूचनाओं और ज्ञान की बौछार होती रहती है, फिर भी कोई यह नहीं बताता कि जलन को कैसे संभालें। अपने भीतर के नमक से हम कैसे निपटें? दूसरों के भीतर के नमक को हम कैसे झेलें?",
+  "जलन कल्पना से आकार पायी हुई भूख है। हम चमकना चाहते हैं, वह इंसान बनना चाहते हैं जिससे दूसरे जलें। क्लास में अव्वल आना, वायरल होना, लाइक बटोरना, ट्रॉफ़ियां जीतना, यह सब दूसरों के भीतर नमक घोल देना है। जलन आगे धकेलती है। वह महत्वाकांक्षा को हवा देती है। वह होड़ को ईंधन देती है। और फिर भी उसे नापा नहीं जा सकता। आप उसे देख नहीं सकते। उसकी गिनती नहीं कर सकते। विज्ञान उसका अध्ययन नहीं कर सकता। इंजीनियरिंग उसे डिज़ाइन नहीं कर सकती। गणित उसका हिसाब नहीं लगा सकता।",
+  "तो हम कैसे जानें कि जलन सच्ची चीज़ है? हम इसे कहानियों से जानते हैं। इसीलिए मिथक मायने रखते हैं। मिथक उन चीज़ों का अध्ययन करते हैं जिन्हें नापा नहीं जा सकता, पर जिनके होने से इनकार नहीं किया जा सकता। प्रेम। डर। चाह। शर्म। जलन।",
+  "सोचें तो ज़्यादातर कहानियां किसी न किसी नमक से, जलन के किसी स्वाद से शुरू होती हैं। रामायण में कैकेयी को कौशल्या से जलन होती है, जब उन्हें पता चलता है कि कौशल्या के बेटे का राजतिलक होने वाला है। महल में उन्हें अपनी हैसियत ख़तरे में दिखती है, और यही डर क़दम में बदल जाता है। महाभारत में जलन बार-बार आती है। गांधारी उनसे पहले गर्भवती होती हैं, तो कुंती बेचैन हो जाती हैं, और फिर तब, जब माद्री एक ही गर्भ से दो बेटों को जन्म देती हैं। कुंती को डर है कि मां के रूप में भी और रानी के रूप में भी वे किसी की छाया में न दब जाएं। कौरव पांडवों से जलते हैं। सौ होकर भी वे पांडु के पांच बेटों की क़ाबिलियत, उनके आकर्षण और उनके नैतिक क़द की बराबरी नहीं कर पाते। कमतरी का यही एहसास दुश्मनी और जंग का ईंधन बन जाता है। तो जलन कोई किनारे की भावना नहीं है; यह वह ताक़त है जो कहानी को आगे धकेलती है।",
+  "यह ढर्रा हर जगह है। प्रेमियों की कहानियां ईर्ष्या और शक से चलती हैं। भाई-बहनों की कहानियां अक्सर पक्षपात के इर्द-गिर्द घूमती हैं, जहां एक बच्चे को दूसरे पर तरजीह दी जाती है। बाइबल में क़ाबील, हाबील को मार डालता है, क्योंकि ईश्वर उसकी भेंट के बजाय हाबील की भेंट को पसंद करता है। शेक्सपियर का इयागो ऑथेलो को उसकी कामयाबी और उसकी सुंदर पत्नी से जलकर बर्बाद कर देता है। आज भी लोगों को रैंक देकर और रिपोर्ट कार्डों की तुलना करके हम जलन भड़काते रहते हैं, और पुरानी कहानियों को नये रूपों में ज़िंदा रखते हैं।",
+  "जलन के बारे में वाल्मीकि और हनुमान की एक सुंदर कथा है। वाल्मीकि रामायण लिखते हैं और उनकी ख़ूब वाहवाही होती है। जलन भड़काने के पेशेवर उस्ताद नारद उनसे कहते हैं कि किसी ने उनसे भी अच्छी रामायण लिख दी है। वाल्मीकि का चैन उड़ जाता है। वे बेचैन हो जाते हैं, असुरक्षित, किसी पुष्टि के भूखे। केले के पेड़ों के एक वन में उन्हें हनुमान मिलते हैं, जहां पत्तों पर रामायण उकेरी हुई है। वह उनकी अपनी रामायण से कहीं ज़्यादा सुंदर है। वाल्मीकि घबरा जाते हैं। उनकी रचना की चमक फीकी पड़ जाएगी। उनकी पहचान मिट जाएगी। और तब हनुमान कुछ असाधारण करते हैं। वे अपनी रामायण खा जाते हैं। उसे पूरी तरह मिटा देते हैं। क्यों? क्योंकि उन्होंने भूख या डर से नहीं लिखा था। उन्होंने जिज्ञासा से लिखा था। वे राम को समझना चाहते थे। जिज्ञासा पूरी हुई, तो रचना का काम भी पूरा हो गया। शोहरत मायने नहीं रखती थी। चमक-दमक मायने नहीं रखती थी। जलन मायने नहीं रखती थी। वाल्मीकि ने इसलिए लिखा क्योंकि वे भूखे थे और डरे हुए थे। हनुमान ने इसलिए लिखा क्योंकि वे जिज्ञासु थे। फ़र्क़ यही है।",
+  "आज की शिक्षा वाल्मीकि गढ़ती है। नंबरों के भूखे। नाकामी से डरे हुए। चमक-दमक और पहचान के दीवाने। उसे गढ़ने चाहिए हनुमान। जिज्ञासु दिमाग़, जो जीतने के लिए नहीं, समझने के लिए सीखते हैं।",
+  "जलन हमेशा रहेगी। नमक कभी ग़ायब नहीं होगा। पर शिक्षा को हमें यह पहचानना सिखाना चाहिए कि कब हमें भूख और डर हांक रहे हैं, और कब जिज्ञासा राह दिखा रही है। क्योंकि भूख और डर हमें थका डालेंगे। जिज्ञासा हमें आज़ाद करेगी। जलन वह भावना है जिसमें लगाम हमारे हाथ से फिसल जाती है। हमें हमारा अपना मन नहीं, कोई दूसरा हांकने लगता है। दूसरों के लिए अपने नमक में हम अपनी ही ज़िंदगी की मिठास भूल जाते हैं।"
+ ],
+ "sawal": "आप जो सीख रहे हैं, वह जीतने के लिए है या समझने के लिए?",
+ "homePoints": [
+  "जलन कल्पना से आकार पायी भूख है: उसे न विज्ञान नाप सकता है, न कोई ऐप; उसे हम कहानियों से जानते हैं।",
+  "कैकेयी, कुंती, कौरव, क़ाबील और इयागो: ज़्यादातर कहानियां किसी न किसी नमक से शुरू होती हैं।",
+  "हनुमान ने अपनी रामायण खा ली, क्योंकि उन्होंने जिज्ञासा से लिखा था, भूख या डर से नहीं।"
+ ],
+ "src": "मुंबई मिरर",
+ "srcDate": "25 जनवरी 2026",
+ "srcUrl": "https://www.mumbaimirror.com/sunday-read/how-salty-are-you-698377",
+ "mirror": {
+  "label": "devdutt.com",
+  "url": "https://devdutt.com/how-salty-are-you/"
+ },
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "firstPub": {
+  "hi": "यह लेख पहली बार अंग्रेज़ी में ‘How Salty Are You?’ नाम से मुंबई मिरर में 25 जनवरी 2026 को छपा, और 17 दिसंबर 2026 को लेखक की वेबसाइट devdutt.com पर।",
+  "en": "This article first appeared as ‘How Salty Are You?’ in Mumbai Mirror on 25 January 2026, and on the author's website devdutt.com on 17 December 2026.",
+  "ur": "یہ مضمون پہلی بار انگریزی میں ’How Salty Are You?‘ کے نام سے ممبئی مرر میں 25 جنوری 2026 کو چھپا، اور 17 دسمبر 2026 کو مصنف کی ویب سائٹ devdutt.com پر۔"
+ },
+ "en": {
+  "h": "How Salty Are You?",
+  "dek": "The young call jealousy ‘salty’ and make it light. Devdutt Pattanaik moves through Kaikeyi, Kunti, Cain and Iago to the tale of Valmiki and Hanuman, in which Hanuman eats the Ramayana he himself wrote.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "In an age of Instagram and rankings, jealousy is an everyday thing, yet it is still hard to name; which is why the young brush it off as ‘salty’. Devdutt Pattanaik takes hold of this small word to raise a big question: how do we understand a feeling that neither science nor any app can measure? His answer is stories, and he shows how Kaikeyi in the Ramayana, Kunti and the Kauravas in the Mahabharata, Cain in the Bible and Shakespeare's Iago are all moved by some form of saltiness. The heart of the piece is the folk tale of Valmiki and Hanuman, in which Valmiki, unsettled by Narada's gossip, sees Hanuman's Ramayana etched on banana leaves, and Hanuman eats it. From there Devdutt comes to today's education, which turns out ‘Valmikis’ hungry for marks and recognition when it should be shaping curious ‘Hanumans’. From children's report cards to adults counting likes, this piece is for every reader who has ever fallen silent at someone else's glow.",
+  "pull": "Valmiki wrote because he was hungry and frightened. Hanuman wrote because he was curious. That is the difference.",
+  "body": [
+   "Gen Z has found a gentle, almost playful way of talking about jealousy. They call it salty. Not jealous. Not envious. Just salty. The word is casual, meme-friendly, non-threatening. It allows one to acknowledge discomfort without admitting vulnerability. Someone else’s success, popularity, glamour, or attention leaves a bad taste. So, you say you are salty.",
+   "This matters because jealousy is deeply connected to curiosity, learning, and imagination. And yet, no school, no university, no discipline teaches us how to understand it. There is no app that measures it. Science doesn’t know how to deal with it. We are bombarded with information and knowledge, yet no one tells us how to cope with jealousy. How do we deal with the saltiness in us? How do we cope with the saltiness in others?",
+   "Jealousy is hunger shaped by imagination. We want to be glamorous, be that someone others are jealous of. To top a class, to go viral, to get likes, to win trophies, is to trigger saltiness in others. Jealousy motivates. It drives ambition. It fuels competition. And yet, it cannot be measured. You cannot see it. You cannot quantify it. Science cannot study it. Engineering cannot design it. Mathematics cannot calculate it.",
+   "So how do we know jealousy is real? We know it through stories. This is why mythology matters. Mythology studies things that cannot be measured but are undeniably real. Love. Fear. Desire. Shame. Jealousy.",
+   "If we think about it, most stories begin with some form of saltiness, the taste of jealousy. In the Ramayana, Kaikeyi grows jealous of Kaushalya when she learns that Kaushalya’s son will be crowned king. Her own status in the palace feels threatened, and this fear turns into action. In the Mahabharata, jealousy appears again and again. Kunti feels uneasy when Gandhari becomes pregnant before her, and later when Madri gives birth to two sons from a single pregnancy. Kunti fears being overshadowed, both as a mother and as a queen. The Kauravas are jealous of the Pandavas. Though they are a hundred in number, they cannot match the abilities, charisma, and moral stature of the five sons of Pandu. This sense of inadequacy becomes the fuel for rivalry and war. Jealousy, then, is not a side emotion; it is a force that propels the story forward.",
+   "This pattern is universal. Tales of lovers are driven by envy and suspicion. Stories of siblings often revolve around favoritism, where one child is preferred over another. In the Bible, Cain kills Abel because God favors Abel’s offering over his own. Shakespeare’s Iago destroys Othello out of envy for his success and his beautiful wife. Even today, by ranking people and comparing report cards, we continue to provoke jealousy, keeping old stories alive in new forms.",
+   "There is a beautiful story about jealousy involving Valmiki and Hanuman. Valmiki writes the Ramayana and is celebrated. Narada, the professional instigator of jealousy, tells him that someone has written an even better Ramayana. Valmiki’s peace vanishes. He becomes restless, insecure, hungry for confirmation. He finds Hanuman in a forest of banana trees, where the Ramayana is etched on leaves. It is infinitely more beautiful than his own. Valmiki panics. His work will be eclipsed. His identity erased. And then Hanuman does something extraordinary. He eats his own Ramayana. Destroys it completely. Why? Because he did not write out of hunger or fear. He wrote out of curiosity. He wanted to understand Rama. Once his curiosity was satisfied, the work had served its purpose. Fame did not matter. Glamour did not matter. Jealousy did not matter. Valmiki wrote because he was hungry and frightened. Hanuman wrote because he was curious. That is the difference.",
+   "Education today creates Valmikis. Hungry for marks. Frightened of failure. Obsessed with glamour and recognition. What it should create are Hanumans. Curious minds who learn not to win, but to understand.",
+   "Jealousy will always exist. Saltiness will never disappear. But education should teach us to recognise when we are driven by hunger and fear, and when we are guided by curiosity. Because hunger and fear will exhaust us. Curiosity will set us free. Jealousy is an emotion where the locus of control slips out of us. We are driven by the other, rather than the self. In our saltiness for others, we forget the sweetness of our own life."
+  ],
+  "sawal": "Is what you are learning meant to win, or to understand?",
+  "homePoints": [
+   "Jealousy is hunger shaped by imagination: no science or app can measure it; we know it through stories.",
+   "Kaikeyi, Kunti, the Kauravas, Cain and Iago: most stories begin with some form of saltiness.",
+   "Hanuman ate his own Ramayana, because he wrote out of curiosity, not hunger or fear."
+  ],
+  "photoAlt": "A paper-cut collage: a paper crescent moon, stars and a pen on a green background; torn paper strips read, in Hindi, ‘How salty are you?’, ‘Valmiki: hunger and fear’, ‘Hanuman: curiosity’, with a stamp, ‘jealousy’.",
+  "photoCap": "Collage: Deshkaal",
+  "src": "Mumbai Mirror",
+  "srcDate": "25 January 2026",
+  "translationNote": "",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own, as published in Mumbai Mirror and on devdutt.com."
+ },
+ "ur": {
+  "h": "آپ کتنے ’سالٹی‘ ہیں؟ جلن، والمیکی کی بھوک اور ہنومان کا تجسس",
+  "dek": "نئی نسل جلن کو ’سالٹی‘ کہہ کر ہلکا کر دیتی ہے۔ دیودت پٹنایک کیکئی، کنتی، قابیل اور ایاگو سے ہوتے ہوئے والمیکی اور ہنومان کی اس کتھا تک جاتے ہیں، جس میں ہنومان اپنی لکھی رامائن خود کھا جاتے ہیں۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "انسٹاگرام اور رینکنگ کے اس دور میں جلن ہر دن کی چیز ہے، مگر اس کا نام لینا اب بھی مشکل ہے؛ اسی لیے نئی نسل اسے ’سالٹی‘ کہہ کر ٹال دیتی ہے۔ دیودت پٹنایک اس چھوٹے سے لفظ کو پکڑ کر ایک بڑا سوال اٹھاتے ہیں: جس جذبے کو نہ سائنس ناپ سکتی ہے، نہ کوئی ایپ، اسے سمجھنے کا راستہ کیا ہے۔ ان کا جواب ہے کہانیاں، اور وہ دکھاتے ہیں کہ رامائن میں کیکئی، مہابھارت میں کنتی اور کورو، بائبل میں قابیل اور شیکسپیئر میں ایاگو، سب کی کہانی کسی نہ کسی نمک سے چلتی ہے۔ مضمون کا دل والمیکی اور ہنومان کی وہ لوک کتھا ہے، جس میں نارد کی چغلی سے بے چین والمیکی کیلے کے پتوں پر لکھی ہنومان کی رامائن دیکھتے ہیں، اور ہنومان اسے کھا جاتے ہیں۔ یہاں سے دیودت آج کی تعلیم تک آتے ہیں، جو نمبروں اور پہچان کے بھوکے ’والمیکی‘ گڑھ رہی ہے، جبکہ اسے متجسس ’ہنومان‘ گڑھنے چاہئیں۔ بچوں کے رپورٹ کارڈ سے لے کر لائک گنتے بڑوں تک، یہ مضمون ہر اس قاری کے لیے ہے جو کبھی کسی اور کی چمک دیکھ کر چپ ہو گیا ہو۔",
+  "pull": "والمیکی نے اس لیے لکھا کیونکہ وہ بھوکے تھے اور ڈرے ہوئے تھے۔ ہنومان نے اس لیے لکھا کیونکہ وہ متجسس تھے۔ فرق یہی ہے۔",
+  "body": [
+   "جین زی نے جلن کے بارے میں بات کرنے کا ایک نرم، تقریباً کھلنڈرا طریقہ ڈھونڈ لیا ہے۔ وہ اسے ’سالٹی‘ ہونا کہتے ہیں، یعنی نمکین۔ جلن نہیں۔ حسد نہیں۔ بس سالٹی۔ یہ لفظ ہلکا پھلکا ہے، میم کے لائق ہے، کسی کو چبھتا نہیں۔ اس سے آپ اپنی بے چینی مان لیتے ہیں اور اپنی کمزوری قبول بھی نہیں کرنی پڑتی۔ کسی اور کی کامیابی، اس کی مقبولیت، اس کی چمک دمک یا اسے ملنے والی توجہ منہ کا ذائقہ بگاڑ دیتی ہے۔ تو آپ کہہ دیتے ہیں کہ آپ سالٹی ہیں۔",
+   "یہ بات اہمیت رکھتی ہے، کیونکہ جلن کا تجسس، سیکھنے اور تخیل سے گہرا رشتہ ہے۔ پھر بھی کوئی اسکول، کوئی یونیورسٹی، کوئی مضمون ہمیں یہ نہیں سکھاتا کہ اسے سمجھیں کیسے۔ ایسا کوئی ایپ نہیں جو اسے ناپ سکے۔ سائنس نہیں جانتی کہ اس سے کیسے نمٹے۔ ہم پر معلومات اور علم کی بوچھاڑ ہوتی رہتی ہے، پھر بھی کوئی یہ نہیں بتاتا کہ جلن کو کیسے سنبھالیں۔ اپنے اندر کے نمک سے ہم کیسے نمٹیں؟ دوسروں کے اندر کے نمک کو ہم کیسے جھیلیں؟",
+   "جلن تخیل سے شکل پائی ہوئی بھوک ہے۔ ہم چمکنا چاہتے ہیں، وہ انسان بننا چاہتے ہیں جس سے دوسرے جلیں۔ کلاس میں اول آنا، وائرل ہونا، لائک بٹورنا، ٹرافیاں جیتنا، یہ سب دوسروں کے اندر نمک گھول دینا ہے۔ جلن آگے دھکیلتی ہے۔ وہ حوصلہ مندی کو ہوا دیتی ہے۔ وہ مقابلے کو ایندھن دیتی ہے۔ اور پھر بھی اسے ناپا نہیں جا سکتا۔ آپ اسے دیکھ نہیں سکتے۔ اس کی گنتی نہیں کر سکتے۔ سائنس اس کا مطالعہ نہیں کر سکتی۔ انجینئرنگ اسے ڈیزائن نہیں کر سکتی۔ ریاضی اس کا حساب نہیں لگا سکتی۔",
+   "تو ہم کیسے جانیں کہ جلن سچی چیز ہے؟ ہم اسے کہانیوں سے جانتے ہیں۔ اسی لیے اساطیر اہم ہیں۔ اساطیر ان چیزوں کا مطالعہ کرتی ہیں جنہیں ناپا نہیں جا سکتا، مگر جن کے ہونے سے انکار نہیں کیا جا سکتا۔ محبت۔ ڈر۔ خواہش۔ شرم۔ جلن۔",
+   "سوچیں تو زیادہ تر کہانیاں کسی نہ کسی نمک سے، جلن کے کسی ذائقے سے شروع ہوتی ہیں۔ رامائن میں کیکئی کو کوشلیا سے جلن ہوتی ہے، جب انہیں پتہ چلتا ہے کہ کوشلیا کے بیٹے کی تاج پوشی ہونے والی ہے۔ محل میں انہیں اپنی حیثیت خطرے میں دکھائی دیتی ہے، اور یہی ڈر عمل میں بدل جاتا ہے۔ مہابھارت میں جلن بار بار آتی ہے۔ گاندھاری ان سے پہلے حاملہ ہوتی ہیں تو کنتی بے چین ہو جاتی ہیں، اور پھر تب، جب مادری ایک ہی حمل سے دو بیٹوں کو جنم دیتی ہیں۔ کنتی کو ڈر ہے کہ ماں کے طور پر بھی اور رانی کے طور پر بھی وہ کسی کے سائے میں نہ دب جائیں۔ کورو پانڈووں سے جلتے ہیں۔ سو ہو کر بھی وہ پانڈو کے پانچ بیٹوں کی قابلیت، ان کی کشش اور ان کے اخلاقی قد کی برابری نہیں کر پاتے۔ کمتری کا یہی احساس دشمنی اور جنگ کا ایندھن بن جاتا ہے۔ تو جلن کوئی کنارے کا جذبہ نہیں ہے؛ یہ وہ طاقت ہے جو کہانی کو آگے دھکیلتی ہے۔",
+   "یہ ڈھرا ہر جگہ ہے۔ عاشقوں کی کہانیاں حسد اور شک سے چلتی ہیں۔ بھائی بہنوں کی کہانیاں اکثر طرف داری کے گرد گھومتی ہیں، جہاں ایک بچے کو دوسرے پر ترجیح دی جاتی ہے۔ بائبل میں قابیل، ہابیل کو مار ڈالتا ہے، کیونکہ خدا اس کی نذر کے بجائے ہابیل کی نذر کو پسند کرتا ہے۔ شیکسپیئر کا ایاگو اوتھیلو کو اس کی کامیابی اور اس کی خوبصورت بیوی سے جل کر برباد کر دیتا ہے۔ آج بھی لوگوں کو رینک دے کر اور رپورٹ کارڈوں کا موازنہ کر کے ہم جلن بھڑکاتے رہتے ہیں، اور پرانی کہانیوں کو نئی شکلوں میں زندہ رکھتے ہیں۔",
+   "جلن کے بارے میں والمیکی اور ہنومان کی ایک خوبصورت کتھا ہے۔ والمیکی رامائن لکھتے ہیں اور ان کی خوب واہ واہ ہوتی ہے۔ جلن بھڑکانے کے پیشہ ور استاد نارد ان سے کہتے ہیں کہ کسی نے ان سے بھی اچھی رامائن لکھ دی ہے۔ والمیکی کا چین اڑ جاتا ہے۔ وہ بے چین ہو جاتے ہیں، غیر محفوظ، کسی تصدیق کے بھوکے۔ کیلے کے درختوں کے ایک بن میں انہیں ہنومان ملتے ہیں، جہاں پتوں پر رامائن کندہ ہے۔ وہ ان کی اپنی رامائن سے کہیں زیادہ خوبصورت ہے۔ والمیکی گھبرا جاتے ہیں۔ ان کی تخلیق کی چمک ماند پڑ جائے گی۔ ان کی پہچان مٹ جائے گی۔ اور تب ہنومان کچھ غیر معمولی کرتے ہیں۔ وہ اپنی رامائن کھا جاتے ہیں۔ اسے پوری طرح مٹا دیتے ہیں۔ کیوں؟ کیونکہ انہوں نے بھوک یا ڈر سے نہیں لکھا تھا۔ انہوں نے تجسس سے لکھا تھا۔ وہ رام کو سمجھنا چاہتے تھے۔ تجسس پورا ہوا تو تخلیق کا کام بھی پورا ہو گیا۔ شہرت اہم نہیں تھی۔ چمک دمک اہم نہیں تھی۔ جلن اہم نہیں تھی۔ والمیکی نے اس لیے لکھا کیونکہ وہ بھوکے تھے اور ڈرے ہوئے تھے۔ ہنومان نے اس لیے لکھا کیونکہ وہ متجسس تھے۔ فرق یہی ہے۔",
+   "آج کی تعلیم والمیکی گڑھتی ہے۔ نمبروں کے بھوکے۔ ناکامی سے ڈرے ہوئے۔ چمک دمک اور پہچان کے دیوانے۔ اسے گڑھنے چاہئیں ہنومان۔ متجسس ذہن، جو جیتنے کے لیے نہیں، سمجھنے کے لیے سیکھتے ہیں۔",
+   "جلن ہمیشہ رہے گی۔ نمک کبھی غائب نہیں ہوگا۔ مگر تعلیم کو ہمیں یہ پہچاننا سکھانا چاہیے کہ کب ہمیں بھوک اور ڈر ہانک رہے ہیں، اور کب تجسس راہ دکھا رہا ہے۔ کیونکہ بھوک اور ڈر ہمیں تھکا ڈالیں گے۔ تجسس ہمیں آزاد کرے گا۔ جلن وہ جذبہ ہے جس میں لگام ہمارے ہاتھ سے پھسل جاتی ہے۔ ہمیں ہمارا اپنا من نہیں، کوئی دوسرا ہانکنے لگتا ہے۔ دوسروں کے لیے اپنے نمک میں ہم اپنی ہی زندگی کی مٹھاس بھول جاتے ہیں۔"
+  ],
+  "sawal": "آپ جو سیکھ رہے ہیں، وہ جیتنے کے لیے ہے یا سمجھنے کے لیے؟",
+  "homePoints": [
+   "جلن تخیل سے شکل پائی بھوک ہے: اسے نہ سائنس ناپ سکتی ہے، نہ کوئی ایپ؛ اسے ہم کہانیوں سے جانتے ہیں۔",
+   "کیکئی، کنتی، کورو، قابیل اور ایاگو: زیادہ تر کہانیاں کسی نہ کسی نمک سے شروع ہوتی ہیں۔",
+   "ہنومان نے اپنی رامائن کھا لی، کیونکہ انہوں نے تجسس سے لکھا تھا، بھوک یا ڈر سے نہیں۔"
+  ],
+  "photoAlt": "کاغذ کاٹ کر بنایا گیا کولاژ: ہرے پس منظر پر کاغذ کا ہلالی چاند، ستارے اور ایک قلم؛ کاغذ کی پٹیوں پر ہندی میں لکھا ہے ’آپ کتنے سالٹی ہیں؟‘، ’والمیکی: بھوک اور ڈر‘، ’ہنومان: تجسس‘، ساتھ میں ٹھپہ ’حسد‘۔",
+  "photoCap": "کولاژ: دیش کال",
+  "src": "ممبئی مرر",
+  "srcDate": "25 جنوری 2026",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}
