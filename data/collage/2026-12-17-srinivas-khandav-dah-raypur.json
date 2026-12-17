@@ -1,0 +1,21 @@
+{
+  "out": "public/media/hamsafar/2026-12-17-srinivas-khandav-dah-raypur-1.jpg",
+  "size": [1200, 840],
+  "seed": 1217,
+  "bg": [26, 72, 58],
+  "dark": [6, 20, 16],
+  "halftone": [18, 54, 42],
+  "motif": "forest-ash",
+  "strips": [
+    {"t": "जंगल और उसके रहवासी", "x": 62, "y": 38, "r": -3, "style": "ink", "px": 54, "front": true},
+    {"t": "‘सभ्य’ लोगों का नज़रिया", "x": 86, "y": 116, "r": 2, "style": "ink", "px": 44, "front": true},
+    {"t": "खांडव कोई खाली जंगल नहीं था", "x": 520, "y": 214, "r": 3, "style": "paper", "px": 34, "front": true},
+    {"t": "एक पूरा राज्य था", "x": 86, "y": 286, "r": -2, "style": "red", "px": 36, "front": true},
+    {"t": "जंगल में ठेकेदार राज है", "x": 706, "y": 462, "r": -2, "style": "paper", "px": 30, "front": true},
+    {"t": "बस तब अग्नि था, आज बुलडोज़र", "x": 62, "y": 612, "r": 2, "style": "red", "px": 34, "front": true},
+    {"t": "और माइनिंग लीज़ है", "x": 90, "y": 680, "r": -2, "style": "red", "px": 34, "front": true},
+    {"t": "आदिवासी पिछड़े नहीं, अलग हैं", "x": 650, "y": 724, "r": -1, "style": "paper", "px": 30, "front": true}
+  ],
+  "stamp": {"t": "खांडव-दाह", "x": 806, "y": 40, "r": 4, "px": 56},
+  "manual": true
+}
