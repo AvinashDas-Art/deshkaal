@@ -6,7 +6,7 @@
    "bg": [176, 28, 24], "motif": "pen-chain",
    "strips": [{"t": "भारत में रोक", "x": 90, "y": 120, "r": -6, "style": "paper|ink|red", "px": 44}],
    "stamp": {"t": "राष्ट्रविरोधी?", "x": 760, "y": 640, "r": -9, "px": 78}}
-motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल), forest-ash (जलता जंगल, ठूंठ, नीचे जड़ें और धातु की गांठें). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
+motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल), forest-ash (जलता जंगल, ठूंठ, नीचे जड़ें और धातु की गांठें), museum-tunnel (दो संग्रहालय, उनके नीचे सिक्कों वाली सुरंग, कटे पेड़ों के ठूंठ). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
   नये मोटिफ़ MOTIFS{} में जोड़ें.
 सारी तस्वीरें ख़ुद कोड से खिंचती हैं: कोई असली व्यक्ति, लोगो या किसी का कार्टून इसमें नहीं आता.
 """
@@ -893,7 +893,54 @@ def motif_forest_ash(canvas, rnd, size):
                    amp=1.2, step=7, off=(2, 3), blur=3, alpha=90)
 
 
-MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash}
+def motif_museum_tunnel(canvas, rnd, size):
+    """दो संग्रहालय, बीच में ज़मीन के नीचे सुरंग, सुरंग में बहते सिक्के, और ज़मीन पर कटे पेड़ों के ठूंठ."""
+    W, H = size
+    sun_disc(canvas, rnd, W * 0.5, H * 0.30, H * 0.20)
+    gy = H * 0.60                      # ज़मीन की रेखा
+    # ज़मीन के नीचे की मिट्टी
+    paper_poly(canvas, rnd, [(0, gy), (W, gy), (W, H), (0, H)], (58, 40, 30), off=(0, 6), alpha=90)
+    # सुरंग: दोनों इमारतों के नीचे से जुड़ता मेहराबदार रास्ता
+    tun = [(W * 0.20, gy + 30), (W * 0.80, gy + 30), (W * 0.80, gy + 150), (W * 0.20, gy + 150)]
+    paper_poly(canvas, rnd, tun, (20, 16, 14), off=(4, 6), alpha=120)
+    for i in range(9):                 # सुरंग की मेहराबें
+        x = W * 0.22 + i * (W * 0.56 / 8)
+        lay = Image.new("RGBA", (v(46), v(120)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        d.arc((v(2), v(2), v(44), v(90)), 180, 360, fill=(222, 160, 40, 255), width=v(4))
+        d.line((v(4), v(46), v(4), v(118)), fill=(222, 160, 40, 255), width=v(4))
+        d.line((v(42), v(46), v(42), v(118)), fill=(222, 160, 40, 255), width=v(4))
+        shadow_paste(canvas, lay, (x - 23, gy + 32), blur=3, off=(2, 3), alpha=80)
+    for i in range(11):                # सुरंग में लुढ़कते सिक्के
+        flying_coin(canvas, rnd, W * 0.24 + i * W * 0.05 + rnd.uniform(-8, 8), gy + 118 + rnd.uniform(-10, 6), rx=20, ry=7, deg=rnd.uniform(-20, 20), th=6)
+    # बायां: पुराना संग्रहालय, खंभे और त्रिकोणी छत
+    lx, lw, lh = W * 0.04, W * 0.30, H * 0.30
+    paper_block(canvas, rnd, lx, gy - lh, lw, lh, (232, 220, 190))
+    paper_poly(canvas, rnd, [(lx - 14, gy - lh + 4), (lx + lw / 2, gy - lh - 70), (lx + lw + 14, gy - lh + 4)], (206, 186, 150))
+    for i in range(6):
+        cx = lx + 22 + i * (lw - 44) / 5
+        paper_block(canvas, rnd, cx - 9, gy - lh + 26, 18, lh - 40, (190, 170, 136))
+    # दायां: नया संग्रहालय, तिरछे कोणीय खंड
+    rx0 = W * 0.60
+    blocks = [(rx0, gy - 190, 170, 190, (30, 30, 40)), (rx0 + 150, gy - 250, 150, 250, (176, 40, 36)), (rx0 + 280, gy - 160, 160, 160, (56, 54, 70))]
+    for x, y, w, h, col in blocks:
+        paper_block(canvas, rnd, x, y, w, h, col)
+        lay = Image.new("RGBA", (v(w), v(h)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        for k in range(3):
+            yy = 30 + k * (h - 50) / 3
+            d.rectangle((v(18), v(yy), v(w - 18), v(yy + 10)), fill=(250, 214, 110, 230))
+        shadow_paste(canvas, lay, (x, y), blur=2, off=(1, 1), alpha=40)
+    # ज़मीन पर कटे पुराने पेड़ों के ठूंठ
+    for x in (W * 0.38, W * 0.45, W * 0.53):
+        h = rnd.uniform(26, 40)
+        paper_block(canvas, rnd, x - 14, gy - h, 28, h + 6, (96, 64, 38))
+        lay = Image.new("RGBA", (v(34), v(14)), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).ellipse((0, 0, v(34), v(14)), fill=(214, 176, 120, 255))
+        shadow_paste(canvas, lay, (x - 17, gy - h - 6), blur=2, off=(1, 2), alpha=60)
+
+
+MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash, "museum-tunnel": motif_museum_tunnel}
 
 
 def build(spec):
