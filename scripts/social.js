@@ -61,7 +61,17 @@ async function igReady(id) {
   }
   throw new Error("Instagram कंटेनर तैयार नहीं हुआ: " + id);
 }
-async function igPublish(creation) { await igReady(creation); return api(`/${env.IG_USER_ID}/media_publish`, { creation_id: creation }); }
+async function igPublish(creation) {
+  await igReady(creation);
+  // Instagram कभी FINISHED के बाद भी "Media ID is not available" (9007) लौटाता है: थोड़ा रुककर तीन बार और कोशिश
+  for (let i = 0; ; i++) {
+    try { return await api(`/${env.IG_USER_ID}/media_publish`, { creation_id: creation }); }
+    catch (err) {
+      if (i >= 3 || !/9007|not ready|not available/i.test(err.message)) throw err;
+      await new Promise(r => setTimeout(r, 15000));
+    }
+  }
+}
 
 async function morning() {
   const slides = [`${day}-cover`, ...news.slice(0, 8).map(a => a.id), `${day}-end`];
