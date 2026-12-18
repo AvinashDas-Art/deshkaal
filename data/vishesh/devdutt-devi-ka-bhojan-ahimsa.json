@@ -1,0 +1,195 @@
+{
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "bandCap": "देवदत्त पटनायक",
+ "id": "devdutt-devi-ka-bhojan-ahimsa",
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "date": "2026-12-19",
+ "pub": "2026-12-19T06:00:00+05:30",
+ "active": true,
+ "h": "देवी को भूख लगी है: ‘अहिंसा’ के नाम पर थाली क्यों खाली?",
+ "dek": "हिंदू ख़तरे में हैं, यह कहकर सनातनी देवी की मांस-मदिरा वाली पूजा को ‘अहिंसा’ के नाम पर मिटा रहे हैं: देवदत्त पटनायक कालिका पुराण, तंत्र, ग़रीबों की रसोई और अयोध्या-मथुरा-काशी की ‘शुद्धता’ के बीच इस ख़तरे की पड़ताल करते हैं, और दिखाते हैं कि देवी की थाली बदलने की कहानी किसकी जेब और किसके डर से चलती है।",
+ "by": "देवदत्त पटनायक",
+ "photo": "/media/vishesh/devdutt-devi-ka-bhojan-ahimsa.jpg",
+ "photoW": 650,
+ "photoH": 480,
+ "photoAlt": "बांग्ला लोक-चित्र शैली की एक पेंटिंग: लाल पत्तियों वाले किनारे के भीतर सफ़ेद पृष्ठभूमि पर काली देवी खड़ी हैं। उनकी आंखें गोल और बड़ी हैं, मुंह से लंबी लाल जीभ बाहर लटकी है, जिस पर छोटे-छोटे लोगों की भीड़ बही जा रही है; एक हाथ में तलवार है, दूसरे में कटा सिर। पीछे धूसर पहाड़ और ऊपर दायें हाथ उठाये लोगों का झुंड है।",
+ "photoCap": "चित्र: लेखक की ओर से",
+ "note": "क्या ‘हिंदू ख़तरे में हैं’ पुरानी शिकायत है, या अब वह भोजन की राजनीति बन गयी है? देवदत्त पटनायक कालिका पुराण, तंत्र की परंपराओं और जैन-बौद्ध ग्रंथों की मिसालों से दिखाते हैं कि देवी को मांस-मदिरा का भोग चढ़ाना हमेशा से गांवों की आस्था और उनकी रसोई का हिस्सा था। जब अयोध्या, मथुरा, काशी और सोमनाथ ‘शुद्ध’ किये जाते हैं, तो साफ़ हो जाता है कि आस्था के नाम पर किसके भोजन को ‘गंदा’ और किसे ‘नीच’ ठहराया जा रहा है। वे यह भी याद दिलाते हैं कि ‘अहिंसा’ की यह भाषा कहीं से आकर ‘अपरिग्रह’ और लालच को कभी नहीं छूती। लेख का आख़िरी वाक्य खड़ा कर देता है: देवी सूखी धरती हैं और अंत में वह सबका ख़ून पी जाएगी। यह लेख इसलिए पढ़ने लायक़ है कि यह ‘शुद्धता’ की राजनीति पर सीधा, कड़ा और बेझिझक सवाल है।",
+ "pull": "डर ही उनका लाइसेंस है, और लूट-पाट ही उनका मक़सद है।",
+ "body": [
+  "हिंदू ख़तरे में हैं। इसलिए सनातनी ‘अहिंसा’ के नाम पर हिंदू देवी की पूजा-पद्धति को ख़त्म कर रहे हैं। यहां सिर्फ़ ‘अहिंसा’ की बात है, ‘अपरिग्रह’ की नहीं। यानी मांस बुरा है, लेकिन लालच अच्छा है। जमाखोरी अच्छी है। हिंदुओं को बचाने का यह कैसा अजीब तर्क है!",
+  "कालिका पुराण में स्पष्ट है कि देवी को भोग के रूप में मांस और मदिरा (शराब) अर्पित की जाती है। आज अयोध्या, मथुरा, काशी और सोमनाथ को मांस और मदिरा से मुक्त किया जा रहा है। उन्हें ‘शुद्ध’ किया जा रहा है, ‘नीच’ लोगों के ‘गंदे’ खान-पान से मुक्त किया जा रहा है। अगर देवी को उनकी पसंद का भोजन नहीं दिया जा सकता, तो संदेश साफ़ है, उनका यहां स्वागत नहीं है।",
+  "सनातनी लोग दुर्गा (जो शिव की पत्नी हैं) और वैष्णवी (जो विष्णु से विवाह करना चाहती हैं) के बीच भ्रम पैदा करते हैं। वे दोनों देवियों को शेर पर सवार दिखाते हैं ताकि लोगों में और ज़्यादा उलझन पैदा हो। 1200 साल पहले तक बौद्ध धर्म में तारा की पूजा नहीं होती थी। जैन धर्म में भी यक्षी की पूजा शुरू होने में 1500 साल लग गये। उनके भिक्षुओं ने देवियों को ‘वश’ में किया, उन्हें मांस और मदिरा त्यागने के लिए मजबूर किया। तारा और यक्षियां तंत्र परंपरा से आई हैं। तंत्र में ही शिव और शक्ति पति-पत्नी बने, जिन्हें मंदिरों में योगिनियों और डाकिनियों के बीच स्थापित किया गया। पूरे भारत के गांवों में यही आस्था थी। सनातनी इसे नफरत की नज़र से देखते हैं। ग़रीब लोग हर तरह का भोजन करते हैं, वे सात्विक भोजन का खर्च नहीं उठा सकते। उन्हें ‘गंदा’ और ‘अशुद्ध’ माना जाता है। लेकिन देवी उनसे प्रेम करती हैं। वह कोई भेदभाव नहीं करतीं।",
+  "अब सनातनी बार-बार चिल्लाते हैं कि हिंदू ख़तरे में हैं। यह मॉडल कहीं और से लिया गया है। यहूदी चरमपंथी कहते हैं कि दुनिया उनसे नफरत करती है, इसलिए उन्हें अपनी रक्षा के लिए दूसरों को मारने का अधिकार है। बीजिंग का कहना है कि चीन ने एक सदी तक अपमान सहा है, इसलिए बाकी सभ्यताओं का कोई महत्व नहीं है। इस्लामवादी कहते हैं कि मुसलमानों को ‘इस्लामोफोबिया’ का सामना करना पड़ता है, इसलिए हमला करना ही उनकी रक्षा है। सनातनियों ने, जिन्होंने कभी वेद नहीं पढ़े, इसी स्क्रिप्ट की नकल की है। डर ही उनका लाइसेंस है, और लूट-पाट ही उनका मक़सद है।",
+  "अंग्रेजों के शासनकाल में भारत की संपत्ति इंग्लैंड चली गयी। सनातनियों के दौर में, यह स्विट्जरलैंड जा रही है। जाहिर है, इसी से हिंदू ‘सुरक्षित’ रहते हैं। विदेश में एक सनातनी नेता गाय के बछड़े की खाल से बने जूते पहनता है, जबकि भक्तों से कहा जाता है कि वे गाय के गोबर और गोमूत्र का सम्मान करें। इस पर कोई आक्रोश नहीं। मुझे तो इसमें कोई तर्क समझ नहीं आता।",
+  "हर घर में एक देवी होती है। वह वही खाती है जो बाकी सब खाते हैं, अमीर हों या ग़रीब। वह पेड़-पौधे और जीव-जंतु, सब कुछ खाती है। वह जिसे भी पालती-पोसती है, उसी को खा भी जाती है। अगर आप ‘शुद्धता’ के तर्क पर उसे भोजन देने से मना करते हैं, तो आप उसे ख़ुद से दूर धकेल देते हैं। पर उसे कोई परवाह नहीं। वह सूखी धरती है, और अंत में वह सबका ख़ून पी जाएगी।"
+ ],
+ "sawal": "देवी की थाली ‘शुद्ध’ करने से किसका डर कम होता है?",
+ "homePoints": [
+  "देवदत्त पटनायक दिखाते हैं कि देवी को मांस-मदिरा का भोग चढ़ाना गांवों की आस्था और रसोई की परंपरा थी; ‘अहिंसा’ के नाम पर उसे ‘शुद्ध’ करना एक नयी राजनीति है।",
+  "कालिका पुराण, तंत्र, जैन-बौद्ध ग्रंथ और अयोध्या, मथुरा, काशी-सोमनाथ की ‘शुद्धता’ के बीच लेख पूछता है कि भोजन को ‘गंदा’ कहने का सवाल आस्था का है या वर्ग का।",
+  "‘डर ही उनका लाइसेंस है, और लूट-पाट ही उनका मक़सद है’: लेख ‘हिंदू ख़तरे में हैं’ के नारे को धर्म के नाम पर डर बेचने की राजनीति कहता है।"
+ ],
+ "translationNote": "हिंदी अनुवाद: देशकाल",
+ "src": null,
+ "srcDate": null,
+ "srcUrl": null,
+ "en": {
+  "h": "The goddess is hungry: why is her plate emptied in the name of ‘ahimsa’?",
+  "dek": "Sanatanis are wiping out the goddess’s meat-and-wine worship in the name of ‘ahimsa’, saying Hindus are in danger: Devdutt Pattanaik sifts the Kalika Purana, Tantra, the kitchens of the poor and the ‘purity’ of Ayodhya, Mathura and Kashi, and shows whose purse and whose fear drive the changing plate of the goddess.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "note": "Is ‘Hindus are in danger’ an old complaint, or has it now become the politics of food? Devdutt Pattanaik draws on the Kalika Purana, Tantric traditions and Jain and Buddhist texts to show that offering the goddess meat and wine was always part of village faith and its kitchen. When Ayodhya, Mathura, Kashi and Somnath are ‘purified’, it becomes clear whose food is being called ‘dirty’ and who is being called ‘inferior’ in the name of faith. He also reminds us that this language of ‘ahimsa’ comes from somewhere, and never touches ‘aparigraha’ or greed. The last sentence of the piece makes one sit up: the goddess is the dry earth, and in the end she will drink everyone’s blood. The piece is worth reading because it asks a direct, hard, unapologetic question about the politics of ‘purity’.",
+  "pull": "Fear is the licence. Plunder is the purpose.",
+  "body": [
+   "Hindus are in danger. So Sanatanis are wiping out worship of Hindu goddess in the name of 'ahimsa'. Only 'ahimsa' not 'aparigraha'. So meat is bad but greed is good. Hoarding is good. Strange logic to save Hindus.",
+   "The Kalika Purana is clear that the goddess gets meat and alcohol as offerings. Today Ayodhya, Mathura, Kashi and Somnath are being made meat-free and alcohol-free. They are being purified. Purged of ‘dirty’ food of ‘inferior’ people. If the goddess cannot be given what she likes to eat, the message is clear, she is not welcome.",
+   "Sanatanis confuse Durga who marries Shiva with Vaishnavi who wants to marry Vishnu. They make both goddesses ride lions to confuse more people. Buddhists did not worship Tara, until 1200 years ago. Jains waited 1,500 years before venerating the Yakshi. Their monks ‘tamed’ goddesses - forced them to give up meat and alcohol. Tara and the Yakshis came from Tantra. It was in Tantra that Shiva and Shakti became husband and wife, enshrined in temples ringed by yoginis and dakinis. This was the faith of villages across India. Sanatanis hate it. Poor people eat all kinds of food - they cannot afford Satvik food. They are seen as dirty, filthy. But goddess loves them. She does not discriminate.",
+   "Now Sanatanis shout, again and again, that Hindus are in danger. The model is borrowed. Jewish extremists say everyone hates Jews so that gives them right to kill in defence. Beijing says China suffered a century of humiliation, so other civilisations do not matter. Islamists say Muslims face Islamophobia, so attack is defence. Sanatanis, who have never read the Vedas, have copied the script. Fear is the licence. Plunder is the purpose.",
+   "Under the British, India’s wealth went to England. Under the Sanatanis, it goes to Switzerland. Apparently that keeps Hindus safe. So does a Sanatani leader abroad in shoes made from skin of cow’s baby, while the faithful are told to revere cow dung and cow urine. No outrage. I still cannot see the logic.",
+   "In every home there is a goddess. She eats what everyone eats. The rich and the poor. She eats plants and animals. Whatever she nourishes, she consumes. Deny her food based on ‘purity’ logic and you push her away. She does not care. She is the dry earth, and in the end she will drink everyone’s blood."
+  ],
+  "sawal": "Whose fear is eased by making the goddess’s plate ‘pure’?",
+  "homePoints": [
+   "Devdutt Pattanaik shows that offering the goddess meat and wine was part of village faith and its kitchen; ‘purifying’ it in the name of ‘ahimsa’ is a new politics.",
+   "Between the Kalika Purana, Tantra, Jain and Buddhist texts and the ‘purity’ of Ayodhya, Mathura, Kashi and Somnath, the piece asks whether calling food ‘dirty’ is a question of faith or of class.",
+   "‘Fear is the licence. Plunder is the purpose’: the essay calls the cry that ‘Hindus are in danger’ the politics of selling fear in the name of religion."
+  ],
+  "photoAlt": "A painting in the Bengali folk style: within a border of red leaves, the dark goddess stands on a white ground. Her eyes are large and round, her long red tongue hangs out, and small figures of people flow along it; she holds a sword in one hand and a severed head in another. Behind her is a grey hill and, at the top right, a crowd of figures with raised arms.",
+  "photoCap": "Image: from the author",
+  "translationNote": "English text: Devdutt Pattanaik",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator.",
+  "tr": "The English text is the author's own."
+ },
+ "ur": {
+  "h": "دیوی کو بھوک لگی ہے: ’اہنسا‘ کے نام پر تھالی کیوں خالی؟",
+  "dek": "ساناتنی ’اہنسا‘ کے نام پر دیوی کی گوشت اور شراب والی پوجا مٹا رہے ہیں، یہ کہہ کر کہ ہندو خطرے میں ہیں: دیودت پٹنایک کالیکا پران، تنتر، غریبوں کے باورچی خانے اور ایودھیا، متھرا اور کاشی کی ’پاکیزگی‘ کے درمیان اس خطرے کی پڑتال کرتے ہیں، اور دکھاتے ہیں کہ دیوی کی تھالی بدلنے کی کہانی کس کی جیب اور کس کے خوف سے چلتی ہے۔",
+  "by": "دیودت پٹنایک",
+  "tag": "خصوصی ہم سفر",
+  "note": "کیا ’ہندو خطرے میں ہیں‘ کوئی پرانی شکایت ہے، یا اب وہ کھانے کی سیاست بن گئی ہے؟ دیودت پٹنایک کالیکا پران، تنتر کی روایات اور جین و بدھ مت کے متنوں کے حوالے سے دکھاتے ہیں کہ دیوی کو گوشت اور شراب چڑھانا ہمیشہ سے گاؤں کے عقیدے اور اس کے باورچی خانے کا حصہ تھا۔ جب ایودھیا، متھرا، کاشی اور سومناتھ ’پاک‘ کیے جا رہے ہیں، تو صاف ہو جاتا ہے کہ عقیدے کے نام پر کس کے کھانے کو ’گندا‘ اور کسے ’نیچ‘ کہا جا رہا ہے۔ وہ یہ بھی یاد دلاتے ہیں کہ ’اہنسا‘ کی یہ زبان کہیں سے آ کر ’اپرگرہ‘ اور لالچ کو کبھی نہیں چھوتی۔ مضمون کا آخری جملہ کھڑا کر دیتا ہے: دیوی سوکھی دھرتی ہیں اور آخر میں وہ سب کا خون پی جائے گی۔ یہ مضمون اس لیے پڑھنے کے قابل ہے کہ یہ ’پاکیزگی‘ کی سیاست پر سیدھا، سخت اور بے جھجک سوال ہے۔",
+  "pull": "ڈر ہی ان کا لائسنس ہے، اور لوٹ مار ہی ان کا مقصد ہے۔",
+  "body": [
+   "ہندو خطرے میں ہیں۔ اس لیے سناتنی ‘اہنسا’ کے نام پر ہندو دیوی کی پوجا کا طریقہ ختم کر رہے ہیں۔ یہاں صرف ‘اہنسا’ کی بات ہے، ‘اپرگرہ’ کی نہیں۔ یعنی گوشت برا ہے، لیکن لالچ اچھا ہے۔ ذخیرہ اندوزی اچھی ہے۔ ہندوؤں کو بچانے کا یہ کیسا عجیب استدلال ہے!",
+   "کالکا پران میں صاف ہے کہ دیوی کو بھوگ کے طور پر گوشت اور مدیرہ (شراب) پیش کیا جاتا ہے۔ آج ایودھیا، متھرا، کاشی اور سوم ناتھ کو گوشت اور شراب سے آزاد کیا جا رہا ہے۔ انہیں ‘پاک’ کیا جا رہا ہے، ‘نیچ’ لوگوں کے ‘گندے’ کھانے پینے سے آزاد کیا جا رہا ہے۔ اگر دیوی کو ان کی پسند کا کھانا نہیں دیا جا سکتا تو پیغام صاف ہے: ان کا یہاں خیر مقدم نہیں ہے۔",
+   "سناتنی لوگ درگا (جو شیو کی بیوی ہیں) اور ویشنوی (جو وشنو سے شادی کرنا چاہتی ہیں) کے درمیان الجھن پیدا کرتے ہیں۔ وہ دونوں دیویوں کو شیر پر سوار دکھاتے ہیں تاکہ لوگوں میں اور زیادہ الجھن پیدا ہو۔ 1200 سال پہلے تک بدھ مذہب میں تارا کی پوجا نہیں ہوتی تھی۔ جین مذہب میں بھی یکشی کی پوجا شروع ہونے میں 1500 سال لگ گئے۔ ان کے بھکشوؤں نے دیویوں کو ‘قابو’ میں کیا، انہیں گوشت اور مدیرہ چھوڑنے پر مجبور کیا۔ تارا اور یکشیاں تنتر کی روایت سے آئی ہیں۔ تنتر میں ہی شیو اور شکتی میاں بیوی بنے، جنہیں مندروں میں یوگنیوں اور ڈاکینیوں کے درمیان نصب کیا گیا۔ پورے ہندوستان کے گاؤں میں یہی عقیدہ تھا۔ سناتنی اسے نفرت کی نظر سے دیکھتے ہیں۔ غریب لوگ ہر طرح کا کھانا کھاتے ہیں، وہ ساتوک کھانے کا خرچ نہیں اٹھا سکتے۔ انہیں ‘گندا’ اور ‘ناپاک’ مانا جاتا ہے۔ لیکن دیوی ان سے محبت کرتی ہیں۔ وہ کوئی امتیاز نہیں کرتیں۔",
+   "اب سناتنی بار بار چلاتے ہیں کہ ہندو خطرے میں ہیں۔ یہ ماڈل کہیں اور سے لیا گیا ہے۔ یہودی انتہا پسند کہتے ہیں کہ دنیا ان سے نفرت کرتی ہے، اس لیے انہیں اپنے دفاع کے لیے دوسروں کو مارنے کا حق ہے۔ بیجنگ کا کہنا ہے کہ چین نے ایک صدی تک ذلت برداشت کی ہے، اس لیے باقی تہذیبوں کی کوئی اہمیت نہیں۔ اسلام پسند کہتے ہیں کہ مسلمانوں کو ‘اسلاموفوبیا’ کا سامنا کرنا پڑتا ہے، اس لیے حملہ کرنا ہی ان کا دفاع ہے۔ جن سناتنیوں نے کبھی وید نہیں پڑھے، انہوں نے اسی اسکرپٹ کی نقل کی ہے۔ ڈر ہی ان کا لائسنس ہے، اور لوٹ مار ہی ان کا مقصد ہے۔",
+   "انگریزوں کے دورِ حکومت میں ہندوستان کی دولت انگلینڈ چلی گئی۔ سناتنیوں کے دور میں، یہ سوئٹزرلینڈ جا رہی ہے۔ ظاہر ہے، اسی سے ہندو ‘محفوظ’ رہتے ہیں۔ بیرونِ ملک ایک سناتنی رہنما گائے کے بچھڑے کی کھال سے بنے جوتے پہنتا ہے، جبکہ بھکتوں سے کہا جاتا ہے کہ وہ گائے کا گوبر اور گوموتر کا احترام کریں۔ اس پر کوئی برہمی نہیں۔ مجھے تو اس میں کوئی منطق سمجھ نہیں آتی۔",
+   "ہر گھر میں ایک دیوی ہوتی ہے۔ وہ وہی کھاتی ہے جو باقی سب کھاتے ہیں، امیر ہوں یا غریب۔ وہ پیڑ پودے اور جانور، سب کچھ کھاتی ہے۔ وہ جسے بھی پالتی پوسوتی ہے، اسی کو کھا بھی جاتی ہے۔ اگر آپ ‘پاکیزگی’ کی دلیل پر اسے کھانا دینے سے انکار کرتے ہیں، تو آپ اسے خود سے دور دھکیل دیتے ہیں۔ پر اسے کوئی پرواہ نہیں۔ وہ سوکھی زمین ہے، اور آخر میں وہ سب کا خون پی جائے گی۔"
+  ],
+  "sawal": "دیوی کی تھالی ’پاک‘ کرنے سے کس کا خوف کم ہوتا ہے؟",
+  "homePoints": [
+   "دیودت پٹنایک دکھاتے ہیں کہ دیوی کو گوشت اور شراب چڑھانا گاؤں کے عقیدے اور اس کے باورچی خانے کی روایت تھا؛ ’اہنسا‘ کے نام پر اسے ’پاک‘ کرنا ایک نئی سیاست ہے۔",
+   "کالیکا پران، تنتر، جین و بدھ مت کے متنوں اور ایودھیا، متھرا، کاشی و سومناتھ کی ’پاکیزگی‘ کے درمیان مضمون پوچھتا ہے کہ کھانے کو ’گندا‘ کہنے کا سوال عقیدے کا ہے یا طبقے کا۔",
+   "’خوف ہی ان کا لائسنس ہے، اور لوٹ کھسوٹ ہی ان کا مقصد ہے‘: مضمون ’ہندو خطرے میں ہیں‘ کے نعرے کو مذہب کے نام پر خوف بیچنے کی سیاست کہتا ہے۔"
+  ],
+  "photoAlt": "بنگالی لوک مصوری کی ایک پینٹنگ: سرخ پتوں والے حاشیے کے اندر سفید پس منظر پر سیاہ دیوی کھڑی ہیں۔ ان کی آنکھیں بڑی اور گول ہیں، منہ سے لمبی سرخ زبان لٹک رہی ہے جس پر چھوٹے چھوٹے لوگوں کے ہجوم بہہ رہے ہیں؛ ایک ہاتھ میں تلوار اور دوسرے میں کٹا ہوا سر ہے۔ پیچھے سرمئی پہاڑ اور اوپر دائیں طرف ہاتھ اٹھائے لوگوں کا ہجوم ہے۔",
+  "photoCap": "تصویر: مصنف کی طرف سے",
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "bio": "دیودت پٹنایک اسطورہ شناس، مصنف اور مصور ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ }
+}
