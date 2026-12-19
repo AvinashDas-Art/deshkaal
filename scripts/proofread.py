@@ -86,7 +86,7 @@ def check_hindi_text(rep, f, where, text, level="error"):
     for m in DOMAIN.finditer(MD_LINK.sub(r"\1", text)):
         rep.add("error", f, where, f"पाठ में कच्चा वेब-पता: «{m.group(0)}» (फ़ॉरवर्ड का कूड़ा?)")
     for m in REPEAT_WORD.finditer(text):
-        rep.add("error", f, where, f"शब्द दो बार: «{m.group(0)}»")
+        rep.add(level, f, where, f"शब्द दो बार: «{m.group(0)}»")
     if text.count("‘") != text.count("’"):
         rep.add("error", f, where, f"‘ बनाम ’ बेमेल ({text.count('‘')}/{text.count('’')})")
     if text.count("“") != text.count("”"):
