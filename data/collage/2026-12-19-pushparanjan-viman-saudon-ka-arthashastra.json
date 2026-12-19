@@ -1,0 +1,62 @@
+{
+  "out": "public/media/hamsafar/2026-12-19-pushparanjan-viman-saudon-ka-arthashastra-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 122,
+  "bg": [
+    40,
+    56,
+    68
+  ],
+  "dark": [
+    10,
+    14,
+    17
+  ],
+  "halftone": [
+    28,
+    40,
+    48
+  ],
+  "motif": "coin-stairs",
+  "strips": [
+    {
+      "t": "विमान सौदों का अर्थशास्त्र",
+      "x": 66,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "भारत इस वास्ते एक बड़ा बाज़ार है",
+      "x": 691,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "लेकिन, विमानों की सप्लाई की चर्चा शायद न हो",
+      "x": 66,
+      "y": 560,
+      "r": -3,
+      "style": "red",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "एक बड़ा ऑर्डर हासिल करने का मतलब…",
+      "x": 601,
+      "y": 690,
+      "r": -2,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    }
+  ]
+}
