@@ -1,0 +1,53 @@
+{
+  "out": "public/media/hamsafar/2026-12-21-srinivas-chalo-aabadi-badhayein-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 600,
+  "bg": [
+    176,
+    28,
+    24
+  ],
+  "dark": [
+    45,
+    7,
+    6
+  ],
+  "halftone": [
+    126,
+    20,
+    17
+  ],
+  "motif": "coin-stairs",
+  "strips": [
+    {
+      "t": "चलो आबादी बढ़ाएं!",
+      "x": 66,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "अब फिर से दनादन बच्चे पैदा करने का टाइम आ गया है",
+      "x": 449,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "जो भी हो, सुझाव स्वागतयोग्य है",
+      "x": 66,
+      "y": 560,
+      "r": -3,
+      "style": "red",
+      "px": 30,
+      "front": true
+    }
+  ]
+}
