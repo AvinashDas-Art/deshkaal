@@ -1,0 +1,363 @@
+{
+ "id": "bank-of-maharashtra-cyber-fraud-padtal",
+ "kind": "padtal",
+ "date": "2026-12-22",
+ "pub": "2026-12-22T12:55:00+05:30",
+ "active": true,
+ "lead": true,
+ "leadUntil": "2026-12-22",
+ "homeFeature": false,
+ "photo": "/media/vishesh/girish-malviya.jpg",
+ "og": "/og/girish-malviya-bank-of-maharashtra-padtal.png",
+ "photoW": 740,
+ "photoH": 925,
+ "photoAlt": "गिरीश मालवीय की तस्वीर: चश्मे और गहरे नीले पोलो शर्ट में, पीछे दीवार पर चित्र।",
+ "h": "OTP भी था, मेकर-चेकर भी: फिर ₹92.54 करोड़ कैसे निकले?",
+ "leadA": "OTP भी था, मेकर-चेकर भी:",
+ "leadB": "फिर ₹92.54 करोड़ कैसे निकले?",
+ "leadKicker": "गिरीश मालवीय की पड़ताल · बैंक ऑफ़ महाराष्ट्र · 14-17 दिसंबर",
+ "tag": "पड़ताल · डिजिटल बैंकिंग",
+ "src": "",
+ "srcDate": "",
+ "by": "गिरीश मालवीय",
+ "dek": "पुलिस के मुताबिक़ हमलावरों ने MahaPay के मेकर-चेकर अधिकार बदले और OTP सत्यापन से छेड़छाड़ की; 1,113 ट्रांजैक्शन 57 बैंकों तक पहुंचे, और पूरा राज़ तब खुला जब एक खाते से साढ़े चार लाख रुपये कटने का SMS आया।",
+ "note": "14 से 17 दिसंबर के बीच बैंक ऑफ़ महाराष्ट्र के कॉरपोरेट पेमेंट सिस्टम में सेंध लगी। ₹92.54 करोड़ की इस घटना में असली सवाल रकम का नहीं, उस तंत्र का है जो पैसे को मंज़ूरी देता है। मेकर-चेकर के अधिकार बदले गये और OTP सत्यापन से छेड़छाड़ हुई; हज़ारों ट्रांजैक्शन बिना अलर्ट निकल गये। यह पड़ताल पुणे पुलिस की शुरुआती जांच के दावों को बारीकी से खोलती है। कई सवाल अभी अनुत्तरित हैं और जांच चल रही है।",
+ "pull": "यह सिर्फ़ ₹92.54 करोड़ की साइबर चोरी का मामला नहीं है। यह भारत के डिजिटल भुगतान ढांचे की सुरक्षा पर उठा सवाल है।",
+ "bio": "गिरीश मालवीय स्वतंत्र टिप्पणीकार, लेखक और पत्रकार हैं। वे समसामयिक आर्थिक नीतियों, बाज़ार और राजनीति के संगम पर लिखते हैं।",
+ "collage": [
+  {
+   "src": "/media/vishesh/girish-malviya/t1-portrait.jpg",
+   "alt": "गिरीश मालवीय",
+   "pos": "center 20%"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t2-mahapay.jpg",
+   "alt": "MahaPay: कॉरपोरेट पेमेंट सिस्टम, 14-17 दिसंबर 2026"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t3-92-crore.jpg",
+   "alt": "₹92.54 करोड़: पहले चरण में गयी रकम"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t4-1113.jpg",
+   "alt": "1,113 ट्रांजैक्शन, 57 बैंक"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t5-156-banks.jpg",
+   "alt": "दूसरी परत: 156 बैंक, लगभग 7,900 ट्रांजैक्शन"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t6-maker-checker-otp.jpg",
+   "alt": "मेकर, चेकर, OTP: भरोसे के तीन पहरे"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t7-4-5-lakh.jpg",
+   "alt": "₹4.5 लाख का अनधिकृत डेबिट, SMS अलर्ट"
+  },
+  {
+   "src": "/media/vishesh/girish-malviya/t8-alert.jpg",
+   "alt": "सवाल: 1,113 ट्रांजैक्शन पर अलर्ट क्यों नहीं बजा?"
+  }
+ ],
+ "collageCap": "कोलाज: देशकाल। तस्वीर गिरीश मालवीय की ओर से। आंकड़े पुणे पुलिस के, जैसा लेख में बताया गया।",
+ "facts": [
+  {
+   "n": "₹92.54",
+   "l": "करोड़ · पहले चरण में ट्रांसफ़र"
+  },
+  {
+   "n": "1,113",
+   "l": "ट्रांजैक्शन · 57 बैंक"
+  },
+  {
+   "n": "156",
+   "l": "बैंक · दूसरी परत"
+  },
+  {
+   "n": "~7,900",
+   "l": "ट्रांजैक्शन · दूसरी परत"
+  }
+ ],
+ "factsNote": "पुणे पुलिस के आंकड़े, जैसा लेख में बताया गया है।",
+ "body": [
+  "बैंक ऑफ़ महाराष्ट्र पर 14 से 17 दिसंबर 2026 के बीच हुआ साइबर हमला आम बैंक धोखाधड़ी से काफ़ी आगे की कहानी है। इसे ₹92.54 करोड़ की चोरी कहकर ख़त्म नहीं किया जा सकता। हमलावरों ने बैंक के कॉरपोरेट पेमेंट सिस्टम में सेंध लगायी, हज़ारों लेनदेन कराये और रकम को कई बैंकों के नेटवर्क में फैला दिया।",
+  "आम धोखाधड़ी में ठग ग्राहक तक पहुंचते हैं। वे फ़िशिंग लिंक भेजते हैं, पासवर्ड या OTP मांगते हैं, धमकाते हैं, ख़ुद को फ़र्ज़ी पुलिस या बैंक अफ़सर बताते हैं, या ग्राहक से ही ट्रांजैक्शन करवा लेते हैं। कई मामलों में कार्ड, ATM स्विच, SWIFT या किसी भुगतान प्रणाली की तकनीकी गड़बड़ी का फ़ायदा उठाया जाता है। यह मामला उस अलग ज़मीन पर खड़ा है। यहां हमलावरों ने किसी एक खाताधारक की पहचान चुराने के बजाय बैंक के कॉरपोरेट पेमेंट प्लेटफ़ॉर्म और उसके प्रमाणीकरण तंत्र को निशाना बनाया।",
+  "## मेकर-चेकर: भरोसे का दोहरा पहरा",
+  "इसे समझने के लिए बैंक के कॉरपोरेट बैंकिंग सिस्टम को देखना होगा। किसी कंपनी या सरकारी विभाग के खाते से बड़ी रकम ट्रांसफ़र करने के लिए आमतौर पर एक व्यक्ति की मंज़ूरी काफ़ी नहीं होती। बैंक मेकर-चेकर नाम की व्यवस्था चलाते हैं। मेकर सिस्टम में पेमेंट की जानकारी भरता है: किसे, कितना और किस खाते में भेजना है। इसके बाद चेकर अलग से उन जानकारियों की जांच करता है और सही मिलने पर लेन-देन को मंज़ूरी देता है।",
+  "इस तंत्र का मक़सद साफ़ है। अगर कोई कर्मचारी ग़लती करे या जानबूझकर ग़लत ट्रांजैक्शन करे, तो दूसरा व्यक्ति उसे रोक सके। यानी पेमेंट शुरू करने और उसे मंज़ूर करने का अधिकार अलग-अलग लोगों के पास रहता है। मगर पुणे पुलिस की शुरुआती जांच बताती है कि हमलावरों ने इसी मेकर-चेकर व्यवस्था की भूमिकाओं से छेड़छाड़ की। आरोप है कि सिस्टम में मेकर और चेकर के अधिकार बदल दिये गये, जिससे अनधिकृत बल्क ट्रांजैक्शन किये जा सकें।",
+  "दूसरा पहरा OTP यानी वन-टाइम पासवर्ड का था। इसका काम ही यह पक्का करना है कि मंज़ूरी उसी व्यक्ति ने दी है, जिसे अधिकार है। बैंक के OTP वेरिफिकेशन सिस्टम से भी छेड़छाड़ की गयी। यहां मामला सिर्फ़ ग्राहक की पहचान चुराने का नहीं रह जाता। सवाल सिस्टम के उस हिस्से पर जाता है, जो तय करता है कि कौन-सी मंज़ूरी असली है और कौन-सा आदेश नक़ली।",
+  "## MahaPay और ₹92.54 करोड़ की पहली परत",
+  "जिस प्लेटफ़ॉर्म पर यह हमला हुआ, वह MahaPay है, बैंक ऑफ़ महाराष्ट्र का ऑनलाइन कॉरपोरेट पेमेंट सिस्टम। पुणे पुलिस के मुताबिक़ हमलावरों ने शुरुआती दौर में क़रीब 1,113 ट्रांजैक्शन किये और 57 अलग-अलग बैंकों के खातों में पैसा भेजा। कुल रकम 92,54,71,502 रुपये बतायी गयी है, यानी क़रीब ₹92.54 करोड़।",
+  "जांच जब आगे बढ़ी तो रकम के दूसरे स्तर पर 156 बैंकों और लगभग 7,900 ट्रांजैक्शन का नेटवर्क सामने आया। यानी हमला किसी एक खाते या एक बैंक तक सीमित नहीं था। रकम को अलग-अलग बैंकों के खातों में भेजा गया और वहां से आगे ट्रांसफ़र किया गया, ताकि जांच एजेंसियों के लिए पैसे का पूरा रास्ता पकड़ना मुश्किल हो जाए। यह फैलाव बताता है कि हमलावरों की पूरी योजना पहले से तैयार थी।",
+  "अब सवाल वह है, जिसका जवाब पुणे पुलिस अभी तलाश रही है। हमलावरों ने सिस्टम में एंट्री कैसे हासिल की? क्या सर्वर की कोई तकनीकी कमी थी? चोरी हुए लॉगिन क्रेडेंशियल इस्तेमाल हुए या कोई और रास्ता था? इन सवालों का जवाब जांच के बाद ही मिलेगा।",
+  "## अलर्ट क्यों नहीं बजा?",
+  "इस बीच एक और सवाल है, जो शायद सबसे ज़्यादा चुभता है। हज़ारों खातों के नेटवर्क में रकम इतनी तेज़ी से ट्रांसफ़र हुई, तो शुरुआती स्तर पर बैंक को अलर्ट क्यों नहीं मिला? रिपोर्ट के मुताबिक़ इस पूरे फ़्रॉड का पता एक अपेक्षाकृत छोटे लेन-देन से चला। एक कॉरपोरेट खाताधारक के खाते से क़रीब ₹4.5 लाख का अनधिकृत डेबिट हुआ। उस खाते में SMS अलर्ट चालू था। अनजान ट्रांजैक्शन का मैसेज मिलते ही उसने बैंक को इसकी जानकारी दी।",
+  "बैंक ने अपने सिस्टम की जांच शुरू की। इसी दौरान सर्वर पर एक ऐसी फ़ाइल मिलने की बात सामने आयी, जो सामान्य गतिविधि का हिस्सा नहीं थी। आगे की जांच में पता चला कि मामला सिर्फ़ एक खाते तक सीमित नहीं है, बल्कि कई कॉरपोरेट खातों से बड़ी रकम निकाली गयी है।",
+  "## बैंक का दावा: रकम लौटी, सवाल बाकी",
+  "बैंक ऑफ़ महाराष्ट्र का कहना है कि ठगी की रकम वापस पा ली गयी है। यह दावा ज़रूरी है, पर इससे सारे सवाल ख़त्म नहीं होते। बैंक का ग्राहकों के खातों में रकम लौटाना और पुलिस का अपराधियों से पूरी रकम बरामद करना, ये दो अलग बातें हैं। ग्राहक का खाता पहले की हालत में लौट आया, इसका मतलब यह नहीं कि अपराधी और उसका रास्ता भी पकड़ लिया गया।",
+  "इस फ़्रॉड की सबसे ख़तरनाक बात यह है कि यह अब सिर्फ़ शुरुआती सुरक्षा की विफलता का सवाल नहीं है। सवाल बैंकिंग सिस्टम की उस पूरी व्यवस्था पर खड़ा है, जो डिजिटल भुगतान को मंज़ूरी देती है, उस पर निगरानी रखती है और संदिग्ध लेन-देन रोकती है। जब 1,113 ट्रांजैक्शन एक साथ निकल जाएं और सिस्टम का सायरन न बजे, तो बात किसी एक बैंक की सुरक्षा से आगे जाती है।",
+  "यह सिर्फ़ ₹92.54 करोड़ की साइबर चोरी का मामला नहीं है। यह भारत के डिजिटल भुगतान ढांचे की सुरक्षा पर उठा सवाल है।",
+  "## अंत में, AI एजेंट की आशंका",
+  "और यह सवाल जिस वक़्त उठा है, वह और भी चिंता की बात है। इसी दिसंबर के पहले पखवाड़े में दुनिया भर के बैंकों में ऐसे फ़्रॉड होने की आशंका सामने आयी है।",
+  "जो पैटर्न दिख रहा है, उससे यह अनुमान भी लगाया जा रहा है कि इन हमलों में AI एजेंट का इस्तेमाल हुआ हो सकता है। यह अभी सिर्फ़ आशंका है, पुख़्ता सबूत नहीं।",
+  "लेकिन अगर ऐसा है, तो सवाल और बड़ा हो जाता है। जो हमलावर न सोता है, न थकता है, उसके सामने बैंक का पहरा कब तक टिकेगा? तब सवाल यह नहीं रहता कि किस बैंक ने कहां चूक की। सवाल यह होता है कि हमारे बैंकों में जमा पैसा किसके भरोसे है?"
+ ],
+ "nazarTitle": "भरोसा लौटाने के लिए काग़ज़ी भरोसा काफ़ी नहीं",
+ "nazar": [
+  "बैंक कह रहा है कि रकम वापस आ गयी। यह ज़रूरी क़दम है, पर यह सवाल ख़त्म नहीं करता कि हज़ारों ट्रांजैक्शन बिना मंज़ूरी निकलने के बाद सिस्टम ने ख़तरे की घंटी क्यों नहीं बजायी। ग्राहक को यह भरोसा किसी के वादे से नहीं, इस बात से मिलता है कि उसके पैसे पर उसकी मंज़ूरी के बिना हाथ नहीं लग सकता।",
+  "इसलिए सिर्फ़ रकम वापस कर देना काफ़ी नहीं। यह ज़रूरी है कि बैंक यह बताए कि मेकर-चेकर के अधिकार कैसे बदले गये और OTP का सत्यापन कैसे धोखा खा गया। स्वतंत्र जांच और सार्वजनिक जवाबदेही के बिना यह भरोसा नहीं लौटेगा कि अगली बार ऐसा नहीं होगा।"
+ ],
+ "questions": [
+  "सिस्टम में मेकर और चेकर के अधिकार किसने, कब और कैसे बदले?",
+  "OTP सत्यापन से छेड़छाड़ कैसे हुई? इसमें कोई कर्मचारी शामिल था या कमी सिस्टम में थी?",
+  "1,113 ट्रांजैक्शन पर बैंक का फ़्रॉड-मॉनिटरिंग सिस्टम ख़ामोश क्यों रहा?",
+  "बैंक ने कितनी रकम ग्राहकों को लौटायी और कितनी अपराधियों से बरामद हुई?",
+  "क्या RBI और CERT-In को समय पर सूचना दी गयी? क्या पहले हुए ऑडिट में यह जोखिम पकड़ा गया था?"
+ ],
+ "sawal": "जब OTP ही धोखा खा जाए, तो मंज़ूरी का भरोसा किस पर?",
+ "homePoints": [
+  "14-17 दिसंबर: पुलिस के मुताबिक़ MahaPay में मेकर-चेकर के अधिकार बदले गये और OTP सत्यापन से छेड़छाड़ हुई।",
+  "1,113 ट्रांजैक्शन, 57 बैंक, ₹92.54 करोड़; दूसरी परत में 156 बैंक और क़रीब 7,900 ट्रांजैक्शन।",
+  "पूरा राज़ एक SMS से: करीब साढ़े चार लाख रुपये के अनधिकृत डेबिट की सूचना कॉरपोरेट खाताधारक ने बैंक को दी।"
+ ],
+ "refs": [
+  {
+   "t": "मेकर-चेकर",
+   "s": "पेमेंट शुरू करने और मंज़ूरी देने की ज़िम्मेदारी अलग-अलग लोगों को सौंपने की व्यवस्था।"
+  },
+  {
+   "t": "OTP",
+   "s": "वन-टाइम पासवर्ड, यानी लेन-देन के वक़्त जारी होने वाला कोड जो व्यक्ति की पहचान पक्की करता है।"
+  },
+  {
+   "t": "MahaPay",
+   "s": "बैंक ऑफ़ महाराष्ट्र का कॉरपोरेट ऑनलाइन पेमेंट सिस्टम।"
+  },
+  {
+   "t": "बल्क ट्रांजैक्शन",
+   "s": "एक साथ कई भुगतानों का बैच, जिसमें कई प्राप्तकर्ताओं को रकम भेजी जाती है।"
+  }
+ ],
+ "author": {
+  "photo": "/media/vishesh/girish-malviya.jpg",
+  "hi": {
+   "name": "गिरीश मालवीय",
+   "role": "स्वतंत्र टिप्पणीकार, लेखक और पत्रकार",
+   "bio": [
+    "स्वतंत्र टिप्पणीकार, लेखक और पत्रकार गिरीश मालवीय समसामयिक आर्थिक नीतियों, बाज़ार और राजनीति के संगम पर लिखते हैं।",
+    "भारतीय अर्थव्यवस्था की वृद्धि दर, GST और कर व्यवस्था, मंदी की आशंकाओं, कॉर्पोरेट प्रभाव तथा मीडिया की भूमिका पर उनकी टिप्पणियां अक्सर साझा की जाती हैं।"
+   ]
+  },
+  "en": {
+   "name": "Girish Malviya",
+   "role": "Independent commentator, writer and journalist",
+   "bio": [
+    "Girish Malviya is an independent commentator, writer and journalist who writes at the meeting point of contemporary economic policy, markets and politics.",
+    "His observations on India's growth rate, GST and the tax system, fears of recession, corporate influence and the role of the media are widely shared."
+   ]
+  },
+  "ur": {
+   "name": "گیریش مالویہ",
+   "role": "آزاد تبصرہ نگار، مصنف اور صحافی",
+   "bio": [
+    "آزاد تبصرہ نگار، مصنف اور صحافی گیریش مالویہ عصری اقتصادی پالیسیوں، منڈی اور سیاست کے سنگم پر لکھتے ہیں۔",
+    "بھارتی معیشت کی شرح نمو، جی ایس ٹی اور ٹیکس نظام، کساد بازاری کے خدشات، کارپوریٹ اثرات اور میڈیا کے کردار پر ان کی تبصرے اکثر شیئر کیے جاتے ہیں۔"
+   ]
+  }
+ },
+ "rights": {
+  "hi": "लेख के सारे अधिकार गिरीश मालवीय के पास हैं। विचार लेखक के हैं।",
+  "en": "All rights to this piece rest with Girish Malviya. The views are the author's.",
+  "ur": "اس تحریر کے تمام حقوق گیریش مالویہ کے پاس ہیں۔ خیالات مصنف کے ہیں۔"
+ },
+ "en": {
+  "h": "OTP was in place. Maker-checker was in place. So how did ₹92.54 crore get out?",
+  "leadA": "OTP was in place. Maker-checker was in place.",
+  "leadB": "So how did ₹92.54 crore get out?",
+  "leadKicker": "Girish Malviya investigates · Bank of Maharashtra · 14-17 December",
+  "tag": "Investigation · Digital banking",
+  "by": "Girish Malviya",
+  "dek": "According to the police, attackers changed maker-checker permissions in MahaPay and tampered with OTP verification. 1,113 transactions reached 57 banks, and the fraud came to light only after one account holder got a text message about ₹4.5 lakh missing from the account.",
+  "note": "Between 14 and 17 December, the corporate payments system of Bank of Maharashtra was breached. In this ₹92.54 crore episode, the real question is not the money but the machinery that authorises it. Maker-checker permissions and OTP verification were both compromised; thousands of transactions went through with no alert. This investigation breaks down the claims in the Pune police's preliminary inquiry. Several questions remain unanswered, and the inquiry is still under way.",
+  "pull": "This is not merely a case of a ₹92.54 crore cyber theft. It is a question raised about the safety of India's digital payments architecture.",
+  "bio": "Girish Malviya is an independent commentator, writer and journalist.",
+  "tr": "Translated from Hindi by the Deshkaal desk.",
+  "collageCap": "Collage: Deshkaal. Photograph courtesy of Girish Malviya. Figures: Pune police, as cited in the article.",
+  "facts": [
+   {
+    "n": "₹92.54",
+    "l": "crore · moved in the first phase"
+   },
+   {
+    "n": "1,113",
+    "l": "transactions · 57 banks"
+   },
+   {
+    "n": "156",
+    "l": "banks · second layer"
+   },
+   {
+    "n": "~7,900",
+    "l": "transactions · second layer"
+   }
+  ],
+  "factsNote": "Pune police figures, as cited in the article.",
+  "body": [
+   "The cyber attack on Bank of Maharashtra between 14 and 17 December 2026 is a story that goes well beyond ordinary bank fraud. It cannot be summed up as a theft of ₹92.54 crore. The attackers breached the bank's corporate payments system, pushed through thousands of transactions and spread the money across a network of banks.",
+   "In an ordinary fraud, the con artist reaches the customer directly. They send a phishing link, ask for a password or OTP, threaten the person, pose as police or bank officials, or get the customer to make the transfer themselves. In many cases they exploit a card, an ATM switch, SWIFT or some other payment system. This case sits on different ground. Instead of stealing one account holder's identity, the attackers went after the bank's corporate payments platform and its verification machinery.",
+   "## Maker-checker: a double lock",
+   "To understand this, we have to look at how corporate banking works. A company or a government department usually cannot move a large sum on one person's approval. Banks run a maker-checker system. The maker enters the payment details: who is to be paid, how much, and into which account. A checker then independently verifies that information and approves the transaction if it is correct.",
+   "The purpose is straightforward. If one employee makes a mistake or deliberately enters a wrong transaction, another can stop it. The power to initiate a payment and the power to approve it rest with different people. But the Pune police's preliminary inquiry suggests the attackers interfered with these very roles. It is alleged that the maker and checker permissions in the system were changed so that unauthorised bulk transactions could be made.",
+   "The second lock was the OTP, the one-time password. Its job is to make sure that the approval came from the person authorised to give it. The bank's OTP verification system was also tampered with. This is no longer simply a case of stolen customer identity. The question now concerns the part of the system that decides which approval is real and which instruction is fake.",
+   "## MahaPay and the first layer of the ₹92.54 crore",
+   "The platform that was attacked is MahaPay, Bank of Maharashtra's online corporate payments system. According to the Pune police, the attackers first made about 1,113 transactions and sent money to accounts in 57 different banks. The total is given as ₹92,54,71,502, or about ₹92.54 crore.",
+   "When investigators went further, a second layer emerged: 156 banks and nearly 7,900 transactions. In other words, the attack was not confined to one account or one bank. The money was sent to accounts in different banks and then moved on, making it hard for investigating agencies to trace the full trail. The spread suggests that the attackers had planned the whole operation in advance.",
+   "The question now is one the Pune police are still trying to answer. How did the attackers get into the system? Was there a technical flaw in the servers, were stolen login credentials used, or was there some other route? The answers will emerge only from the investigation.",
+   "## Why did no alarm ring?",
+   "There is another question that cuts deeper. If money could move so fast across a network of thousands of accounts, why did the bank not get an alert early on? According to reports, the entire fraud came to light from a relatively small transaction. A corporate account holder's account was debited about ₹4.5 lakh without authorisation. SMS alerts were active on that account. As soon as the message about the unfamiliar transaction arrived, the holder informed the bank.",
+   "The bank began examining its systems. During this, a file came to light on the server that was not part of normal activity. Further investigation showed the matter was not confined to one account: large sums had been taken out of several corporate accounts.",
+   "## The bank says the money is back. The questions remain.",
+   "Bank of Maharashtra says the stolen money has been recovered. The claim matters, but it does not answer every question. A bank returning money to customers' accounts and the police recovering the full sum from the culprits are two different things. The customer's account may be whole again; that does not mean the thief and the trail have been caught.",
+   "The most dangerous aspect of this fraud is that it is no longer simply a question of an initial security failure. The question now stands over the whole machinery that authorises digital payments, monitors them and blocks suspicious transactions. When 1,113 transactions can go through and the system's alarm stays silent, the issue goes beyond the security of one bank.",
+   "This is not merely a case of a ₹92.54 crore cyber theft. It is a question raised about the safety of India's digital payments architecture.",
+   "## And then there is the AI-agent suspicion",
+   "The timing makes it more worrying. In the first fortnight of this very December, there have been reports of suspected frauds of this kind at banks around the world.",
+   "The pattern on view has also led to the suspicion that AI agents may have been used in these attacks. This is only a suspicion so far, not hard evidence.",
+   "But if it is true, the question grows larger. An attacker who neither sleeps nor tires: how long can a bank's watch hold out? Then the question is no longer which bank slipped where. The question is: on whose word does the money in our banks rest?"
+  ],
+  "nazarTitle": "A trust restored only on paper is no trust at all",
+  "nazar": [
+   "The bank says the money is back. That is a necessary step, but it does not answer why the system kept quiet after thousands of transactions went out without approval. A customer's trust comes not from an assurance but from the fact that nobody can touch her money without her consent.",
+   "Returning the money alone is therefore not enough. The bank must explain how maker-checker permissions were changed and how OTP verification was fooled. Without an independent inquiry and public accountability, the confidence that this will not happen again will not return."
+  ],
+  "questions": [
+   "Who changed the maker and checker permissions in the system, when and how?",
+   "How was OTP verification tampered with? Was an employee involved, or was the flaw inside the system?",
+   "Why was the bank's fraud-monitoring system silent through 1,113 transactions?",
+   "How much did the bank return to customers, and how much was recovered from the culprits?",
+   "Were RBI and CERT-In informed in time? Did an earlier audit catch this risk?"
+  ],
+  "sawal": "If the OTP itself can be fooled, whose word does the approval rest on?",
+  "homePoints": [
+   "14-17 December: the police say maker-checker permissions in MahaPay were changed and OTP verification was tampered with.",
+   "1,113 transactions, 57 banks, ₹92.54 crore; a second layer leads to 156 banks and nearly 7,900 transactions.",
+   "The whole trail came out of one SMS: a corporate account holder told the bank about an unauthorised debit of about ₹4.5 lakh."
+  ],
+  "refs": [
+   {
+    "t": "Maker-checker",
+    "s": "A system that gives the job of initiating a payment and the job of approving it to different people."
+   },
+   {
+    "t": "OTP",
+    "s": "A one-time password, the code issued at the time of a transaction to confirm the person's identity."
+   },
+   {
+    "t": "MahaPay",
+    "s": "Bank of Maharashtra's online corporate payments system."
+   },
+   {
+    "t": "Bulk transaction",
+    "s": "A batch of several payments sent together to many beneficiaries."
+   }
+  ],
+  "images": [],
+  "refsTitle": "Terms, in plain words"
+ },
+ "ur": {
+  "h": "او ٹی پی بھی تھا، میکر چیکر بھی: پھر ₹92.54 کروڑ کیسے نکل گئے؟",
+  "leadA": "او ٹی پی بھی تھا، میکر چیکر بھی:",
+  "leadB": "پھر ₹92.54 کروڑ کیسے نکل گئے؟",
+  "leadKicker": "گیریش مالویہ کی پڑتال · بینک آف مہاراشٹر · 14-17 دسمبر",
+  "tag": "پڑتال · ڈیجیٹل بینکنگ",
+  "by": "گیریش مالویہ",
+  "dek": "پولیس کے مطابق حملہ آوروں نے مہا پے میں میکر چیکر کے اختیارات بدلے اور او ٹی پی تصدیق سے چھیڑ چھاڑ کی؛ 1,113 ٹرانزیکشنز 57 بینکوں تک پہنچیں، اور پورا راز تب کھلا جب ایک کھاتے سے ساڑھے چار لاکھ روپے کٹنے کا ایس ایم ایس آیا۔",
+  "note": "14 سے 17 دسمبر کے درمیان بینک آف مہاراشٹر کے کارپوریٹ پیمنٹ سسٹم میں دراندازی ہوئی۔ ₹92.54 کروڑ کے اس معاملے میں اصل سوال رقم کا نہیں، اس نظام کا ہے جو رقم کی منظوری دیتا ہے۔ میکر چیکر کے اختیارات اور او ٹی پی تصدیق، دونوں سے چھیڑ چھاڑ کی گئی؛ ہزاروں ٹرانزیکشنز بغیر کسی الرٹ کے نکل گئیں۔ یہ پڑتال پونے پولیس کی ابتدائی تحقیقات کے دعووں کو باریکی سے کھولتی ہے۔ کئی سوالات ابھی جواب طلب ہیں اور تحقیقات جاری ہیں۔",
+  "pull": "یہ صرف ₹92.54 کروڑ کی سائبر چوری کا معاملہ نہیں ہے۔ یہ بھارت کے ڈیجیٹل ادائیگی نظام کی حفاظت پر اٹھا سوال ہے۔",
+  "bio": "گیریش مالویہ آزاد تبصرہ نگار، مصنف اور صحافی ہیں۔",
+  "tr": "ہندی سے ترجمہ: دیش کال ڈیسک",
+  "collageCap": "کولاژ: دیش کال۔ تصویر گیریش مالویہ کی طرف سے۔ اعداد و شمار پونے پولیس کے، جیسے مضمون میں بتایا گیا۔",
+  "facts": [
+   {
+    "n": "₹92.54",
+    "l": "کروڑ · پہلی پرت میں منتقل"
+   },
+   {
+    "n": "1,113",
+    "l": "ٹرانزیکشنز · 57 بینک"
+   },
+   {
+    "n": "156",
+    "l": "بینک · دوسری پرت"
+   },
+   {
+    "n": "~7,900",
+    "l": "ٹرانزیکشنز · دوسری پرت"
+   }
+  ],
+  "factsNote": "پونے پولیس کے اعداد و شمار، جیسے مضمون میں بتایا گیا ہے۔",
+  "body": [
+   "بینک آف مہاراشٹر پر 14 سے 17 دسمبر 2026 کے درمیان ہونے والا سائبر حملہ عام بینک دھوکہ دہی سے کہیں آگے کی کہانی ہے۔ اسے ₹92.54 کروڑ کی چوری کہہ کر ختم نہیں کیا جا سکتا۔ حملہ آوروں نے بینک کے کارپوریٹ پیمنٹ سسٹم میں دراندازی کی، ہزاروں لین دین کرائے اور رقم کو کئی بینکوں کے نیٹ ورک میں پھیلا دیا۔",
+   "عام دھوکہ دہی میں ٹھگ خود صارف تک پہنچتا ہے۔ وہ فشنگ لنک بھیجتا ہے، پاس ورڈ یا او ٹی پی مانگتا ہے، دھمکاتا ہے، خود کو جعلی پولیس یا بینک افسر بتاتا ہے، یا صارف سے ہی ٹرانزیکشن کروا لیتا ہے۔ کئی معاملوں میں کارڈ، اے ٹی ایم سوئچ، سوئفٹ یا کسی اور ادائیگی نظام کی تکنیکی خرابی سے فائدہ اٹھایا جاتا ہے۔ یہ معاملہ اس سے الگ زمین پر کھڑا ہے۔ یہاں حملہ آوروں نے کسی ایک کھاتہ دار کی پہچان چرانے کے بجائے بینک کے کارپوریٹ پیمنٹ پلیٹ فارم اور اس کے تصدیقی نظام کو نشانہ بنایا۔",
+   "## میکر چیکر: بھروسے کا دوہرا پہرہ",
+   "اسے سمجھنے کے لیے بینک کے کارپوریٹ بینکنگ نظام کو دیکھنا ہوگا۔ کسی کمپنی یا سرکاری محکمے کے کھاتے سے بڑی رقم منتقل کرنے کے لیے عام طور پر ایک شخص کی منظوری کافی نہیں ہوتی۔ بینک میکر چیکر نام کا نظام چلاتے ہیں۔ میکر نظام میں پیمنٹ کی تفصیل درج کرتا ہے: کس کو، کتنا اور کس کھاتے میں بھیجنا ہے۔ اس کے بعد چیکر الگ سے ان تفصیلات کی جانچ کرتا ہے اور درست ملنے پر لین دین کی منظوری دیتا ہے۔",
+   "اس نظام کا مقصد صاف ہے۔ اگر کوئی ملازم غلطی کرے یا جان بوجھ کر غلط ٹرانزیکشن کرے تو دوسرا شخص اسے روک سکے۔ یعنی پیمنٹ شروع کرنے اور اسے منظور کرنے کا اختیار الگ الگ لوگوں کے پاس رہتا ہے۔ مگر پونے پولیس کی ابتدائی تحقیقات بتاتی ہیں کہ حملہ آوروں نے اسی میکر چیکر نظام کے کرداروں سے چھیڑ چھاڑ کی۔ الزام ہے کہ نظام میں میکر اور چیکر کے اختیارات بدل دیے گئے، جس سے غیر مجاز بلک ٹرانزیکشنز کیے جا سکیں۔",
+   "دوسرا پہرہ او ٹی پی یعنی ون ٹائم پاس ورڈ کا تھا۔ اس کا کام یہی یقینی بنانا ہے کہ منظوری اسی شخص نے دی ہے جسے اختیار حاصل ہے۔ بینک کے او ٹی پی تصدیقی نظام سے بھی چھیڑ چھاڑ کی گئی۔ اب معاملہ صرف صارف کی شناخت چرانے کا نہیں رہتا۔ سوال نظام کے اس حصے پر جاتا ہے جو طے کرتا ہے کہ کون سی منظوری اصلی ہے اور کون سا حکم جعلی۔",
+   "## مہا پے اور ₹92.54 کروڑ کی پہلی پرت",
+   "جس پلیٹ فارم پر یہ حملہ ہوا وہ مہا پے (MahaPay) ہے، بینک آف مہاراشٹر کا آن لائن کارپوریٹ پیمنٹ سسٹم۔ پونے پولیس کے مطابق حملہ آوروں نے ابتدا میں تقریباً 1,113 ٹرانزیکشنز کیں اور 57 الگ الگ بینکوں کے کھاتوں میں رقم بھیجی۔ کل رقم 92,54,71,502 روپے بتائی گئی ہے، یعنی تقریباً ₹92.54 کروڑ۔",
+   "جب تفتیش آگے بڑھی تو رقم کی دوسری پرت میں 156 بینکوں اور تقریباً 7,900 ٹرانزیکشنز کا نیٹ ورک سامنے آیا۔ یعنی حملہ کسی ایک کھاتے یا ایک بینک تک محدود نہیں تھا۔ رقم مختلف بینکوں کے کھاتوں میں بھیجی گئی اور وہاں سے آگے منتقل کی گئی، تاکہ تحقیقاتی ایجنسیوں کے لیے رقم کا پورا سراغ لگانا مشکل ہو جائے۔ یہ پھیلاؤ بتاتا ہے کہ حملہ آوروں کی پوری منصوبہ بندی پہلے سے تیار تھی۔",
+   "اب سوال وہ ہے جس کا جواب پونے پولیس ابھی تلاش کر رہی ہے۔ حملہ آوروں نے نظام میں داخلہ کیسے حاصل کیا؟ کیا سرور میں کوئی تکنیکی خرابی تھی؟ چوری شدہ لاگ اِن کریڈینشلز استعمال ہوئے یا کوئی اور راستہ تھا؟ ان سوالوں کے جواب تفتیش کے بعد ہی ملیں گے۔",
+   "## الرٹ کیوں نہیں بجا؟",
+   "اس دوران ایک اور سوال ہے جو شاید سب سے زیادہ چبھتا ہے۔ ہزاروں کھاتوں کے نیٹ ورک میں رقم اتنی تیزی سے منتقل ہوئی، تو ابتدا میں بینک کو الرٹ کیوں نہیں ملا؟ رپورٹ کے مطابق اس پورے فراڈ کا پتہ ایک نسبتاً چھوٹے لین دین سے چلا۔ ایک کارپوریٹ کھاتہ دار کے کھاتے سے تقریباً ₹4.5 لاکھ کا غیر مجاز ڈیبٹ ہوا۔ اس کھاتے میں ایس ایم ایس الرٹ چالو تھا۔ انجان ٹرانزیکشن کا پیغام ملتے ہی اس نے بینک کو اطلاع دی۔",
+   "بینک نے اپنے نظام کی جانچ شروع کی۔ اسی دوران سرور پر ایک ایسی فائل ملنے کی بات سامنے آئی جو عام سرگرمی کا حصہ نہیں تھی۔ آگے کی تفتیش میں پتہ چلا کہ معاملہ صرف ایک کھاتے تک محدود نہیں، بلکہ کئی کارپوریٹ کھاتوں سے بڑی رقم نکالی گئی ہے۔",
+   "## بینک کا دعویٰ: رقم لوٹ آئی، سوالات باقی",
+   "بینک آف مہاراشٹر کا کہنا ہے کہ دھوکہ دہی کی رقم واپس مل گئی ہے۔ یہ دعویٰ اہم ہے، مگر اس سے سارے سوال ختم نہیں ہوتے۔ بینک کا صارفین کے کھاتوں میں رقم لوٹانا اور پولیس کا مجرموں سے پوری رقم برآمد کرنا، یہ دو الگ باتیں ہیں۔ صارف کا کھاتہ پہلی حالت میں لوٹ آیا، اس کا مطلب یہ نہیں کہ مجرم اور اس کا راستہ بھی پکڑ لیا گیا۔",
+   "اس فراڈ کی سب سے خطرناک بات یہ ہے کہ یہ اب صرف ابتدائی سیکورٹی کی ناکامی کا سوال نہیں ہے۔ سوال بینکنگ نظام کے اس پورے انتظام پر کھڑا ہے جو ڈیجیٹل ادائیگیوں کی منظوری دیتا ہے، ان پر نگرانی رکھتا ہے اور مشکوک لین دین روکتا ہے۔ جب 1,113 ٹرانزیکشنز ایک ساتھ نکل جائیں اور نظام کا سائرن نہ بجے، تو بات کسی ایک بینک کی سیکورٹی سے آگے نکل جاتی ہے۔",
+   "یہ صرف ₹92.54 کروڑ کی سائبر چوری کا معاملہ نہیں ہے۔ یہ بھارت کے ڈیجیٹل ادائیگی نظام کی حفاظت پر اٹھا سوال ہے۔",
+   "## آخر میں، اے آئی ایجنٹ کا خدشہ",
+   "اور یہ سوال جس وقت اٹھا ہے، وہ اور بھی فکر کی بات ہے۔ اسی دسمبر کے پہلے پندرہ دنوں میں دنیا بھر کے بینکوں میں ایسے فراڈ کے حوالے سے خدشات ظاہر کیے جا رہے ہیں۔",
+   "جو پیٹرن دکھ رہا ہے، اس سے یہ اندازہ بھی لگایا جا رہا ہے کہ ان حملوں میں اے آئی ایجنٹ کا استعمال ہوا ہو سکتا ہے۔ یہ ابھی صرف خدشہ ہے، پختہ ثبوت نہیں۔",
+   "لیکن اگر ایسا ہے تو سوال اور بڑا ہو جاتا ہے۔ جو حملہ آور نہ سوتا ہے نہ تھکتا ہے، اس کے سامنے بینک کا پہرہ کب تک ٹکے گا؟ پھر سوال یہ نہیں رہتا کہ کس بینک نے کہاں کوتاہی کی۔ سوال یہ ہوتا ہے کہ ہمارے بینکوں میں جمع رقم کس کے بھروسے پر ہے؟"
+  ],
+  "nazarTitle": "بھروسا لوٹانے کے لیے کاغذی بھروسا کافی نہیں",
+  "nazar": [
+   "بینک کہہ رہا ہے کہ رقم واپس آ گئی۔ یہ ضروری قدم ہے، مگر یہ سوال ختم نہیں کرتا کہ ہزاروں ٹرانزیکشنز بغیر منظوری نکلنے کے بعد نظام نے خطرے کی گھنٹی کیوں نہیں بجائی۔ صارف کو یہ بھروسا کسی کے وعدے سے نہیں، اس بات سے ملتا ہے کہ اس کے پیسے پر اس کی منظوری کے بغیر ہاتھ نہیں لگ سکتا۔",
+   "اسی لیے صرف رقم واپس کر دینا کافی نہیں۔ یہ ضروری ہے کہ بینک یہ بتائے کہ میکر چیکر کے اختیارات کیسے بدلے گئے اور او ٹی پی کی تصدیق کیسے دھوکہ کھا گئی۔ آزاد جانچ اور عوامی جوابدہی کے بغیر یہ بھروسا نہیں لوٹے گا کہ اگلی بار ایسا نہیں ہوگا۔"
+  ],
+  "questions": [
+   "نظام میں میکر اور چیکر کے اختیارات کس نے، کب اور کیسے بدلے؟",
+   "او ٹی پی تصدیق سے چھیڑ چھاڑ کیسے ہوئی؟ اس میں کوئی ملازم شریک تھا یا خرابی نظام میں تھی؟",
+   "1,113 ٹرانزیکشنز پر بینک کا فراڈ مانیٹرنگ نظام خاموش کیوں رہا؟",
+   "بینک نے کتنی رقم صارفین کو لوٹائی اور کتنی مجرموں سے برآمد ہوئی؟",
+   "کیا آر بی آئی اور سرٹ اِن کو وقت پر اطلاع دی گئی؟ کیا پہلے ہوئے آڈٹ میں یہ خطرہ پکڑا گیا تھا؟"
+  ],
+  "sawal": "جب او ٹی پی ہی دھوکہ کھا جائے تو منظوری کا بھروسا کس پر؟",
+  "homePoints": [
+   "14-17 دسمبر: پولیس کے مطابق مہا پے میں میکر چیکر کے اختیارات بدلے گئے اور او ٹی پی تصدیق سے چھیڑ چھاڑ کی گئی۔",
+   "1,113 ٹرانزیکشنز، 57 بینک، ₹92.54 کروڑ؛ دوسری پرت میں 156 بینک اور تقریباً 7,900 ٹرانزیکشنز۔",
+   "پورا راز ایک ایس ایم ایس سے کھلا: کارپوریٹ کھاتہ دار نے تقریباً ساڑھے چار لاکھ روپے کے غیر مجاز ڈیبٹ کی اطلاع بینک کو دی۔"
+  ],
+  "refs": [
+   {
+    "t": "میکر چیکر",
+    "s": "پیمنٹ شروع کرنے اور منظوری دینے کی ذمہ داری الگ الگ لوگوں کو دینے کا نظام۔"
+   },
+   {
+    "t": "او ٹی پی",
+    "s": "ون ٹائم پاس ورڈ، یعنی لین دین کے وقت جاری ہونے والا کوڈ جو شخص کی شناخت یقینی بناتا ہے۔"
+   },
+   {
+    "t": "مہا پے",
+    "s": "بینک آف مہاراشٹر کا کارپوریٹ آن لائن پیمنٹ سسٹم۔"
+   },
+   {
+    "t": "بلک ٹرانزیکشن",
+    "s": "ایک ساتھ کئی ادائیگیوں کا بیچ، جس میں کئی وصول کنندگان کو رقم بھیجی جاتی ہے۔"
+   }
+  ],
+  "images": [],
+  "refsTitle": "الفاظ کے معنی"
+ },
+ "images": [],
+ "refsTitle": "शब्दों का मतलब"
+}

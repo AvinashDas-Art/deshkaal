@@ -1846,7 +1846,25 @@ html[dir="rtl"] .hw-fig figcaption{padding:0;border:0}
 .vh-refs ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
 .vh-refs li a{display:block;font:600 15.5px/1.5 var(--f-ui);color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .vh-refs li a:hover{color:var(--lal)}
+.vh-refs li strong{display:block;font:600 15.5px/1.5 var(--f-ui);color:var(--ink)}
 .vh-refs li span{display:block;font:400 13px/1.5 var(--f-ui);color:var(--ink-2)}
+/* पड़ताल के आँकड़े: पन्ने पर एक नज़र में */
+.vh-facts{margin:8px 0 clamp(24px,3.5vw,38px);padding:22px 26px 18px;background:#17181c;color:#f1ebdd;border-left:6px solid var(--lal)}
+[dir="rtl"] .vh-facts{border-left:0;border-right:6px solid var(--lal)}
+.vh-facts-k{margin:0 0 15px!important;font:800 12px/1.4 var(--f-ui)!important;letter-spacing:.13em;text-transform:uppercase;color:#f06456}
+.vh-facts-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.vh-fact{padding:0 18px;border-inline-start:1px solid rgba(241,235,221,.24)}
+.vh-fact:first-child{border-inline-start:0;padding-inline-start:0}
+.vh-fact b{display:block;font-family:var(--f-poster);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:1.06;letter-spacing:-.01em;color:#f1ebdd;white-space:nowrap}
+.vh-fact span{display:block;margin-top:4px;font:500 13.5px/1.5 var(--f-ui);color:#c7bfb4}
+.vh-facts-note{margin:14px 0 0!important;font:400 12.5px/1.5 var(--f-ui)!important;color:#a9a093}
+@media (max-width:700px){
+  .vh-facts{padding:16px 16px 14px}
+  .vh-facts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vh-fact{padding:0 12px}
+  .vh-fact:nth-child(3){border-inline-start:0;padding-inline-start:0}
+  .vh-fact:nth-child(n+3){border-top:1px solid rgba(241,235,221,.2);margin-top:14px;padding-top:14px}
+}
 @media (prefers-reduced-motion:reduce){.nbc figure{animation:none}}
 
 /* विशेष ख़बर-खंड: ज्ञानेश कुमार पर जनता का महाभियोग (sec "rajaji"), विशेष हमसफ़र के ऊपर */

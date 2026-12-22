@@ -150,8 +150,10 @@ module.exports = function (H) {
     const vLabel = t.videoLabel || (lg === "en" ? "Watch the interview" : lg === "ur" ? "انٹرویو دیکھیے" : "इंटरव्यू देखिए");
     const vidBlock = w.video && (w.video.id || w.video.src) ? `<section class="vh-video${w.video.src ? " vh-video-own" : ""}" id="video"><p class="vh-section-k">${esc(vLabel)}</p>${w.video.src ? `<div class="nb-vframe">${videoTag(w, t)}</div><p class="vh-video-link">${t.videoCap ? `<span>${esc(t.videoCap)}</span> ` : ""}<a href="${esc(w.video.src)}" download>${X.dlVideo}</a></p>` : `${videoTag(w, t)}<p class="vh-video-link"><a href="https://youtu.be/${esc(w.video.id)}" target="_blank" rel="noopener">${lg === "en" ? "Open on YouTube ↗" : lg === "ur" ? "یوٹیوب پر دیکھیں ↗" : "यूट्यूब पर देखें ↗"}</a></p>`}</section>` : "";
     const collageBlock = w.collage ? `<figure class="nbc-wrap"><div class="nbc-page-in">${collage(w, "nbc-page")}</div><figcaption>${esc(t.collageCap || X.collageK)}</figcaption></figure>` : "";
-    const refsBlock = (t.refs || w.refs || []).length ? `<aside class="vh-refs"><p class="vh-section-k">${X.refsK}</p><ul>${(t.refs || w.refs).map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a><span>${esc(r.s || "")}</span></li>`).join("")}</ul></aside>` : "";
+    const refsBlock = (t.refs || w.refs || []).length ? `<aside class="vh-refs"><p class="vh-section-k">${esc(t.refsTitle || X.refsK)}</p><ul>${(t.refs || w.refs).map(r => `<li>${r.u ? `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a>` : `<strong>${esc(r.t)}</strong>`}<span>${esc(r.s || "")}</span></li>`).join("")}</ul></aside>` : "";
     const qBlock = (t.questions || w.questions || []).length ? `<aside class="vh-qs"><p class="vh-section-k">${X.qTitle}</p><ol>${(t.questions || w.questions).map(q => `<li>${esc(q)}</li>`).join("")}</ol></aside>` : "";
+    const factList = t.facts || w.facts || [];
+    const factsBlock = factList.length ? `<aside class="vh-facts"><p class="vh-facts-k">${lg === "en" ? "The investigation, in numbers" : lg === "ur" ? "پڑتال، اعداد و شمار میں" : "पड़ताल, आंकड़ों में"}</p><div class="vh-facts-grid">${factList.map(f => `<div class="vh-fact"><b>${esc(f.n)}</b><span>${esc(f.l)}</span></div>`).join("")}</div>${(t.factsNote || w.factsNote) ? `<p class="vh-facts-note">${esc(t.factsNote || w.factsNote)}</p>` : ""}</aside>` : "";
     const body = `<article class="vh-page" data-id="${esc(w.id)}">
   <header class="vh-hero">
     <p class="vh-k"><span class="vh-tag">${esc(tagOf(w, t, X))}</span> ${esc(pageSrc)}${pageSrcDate ? ` · ${esc(pageSrcDate)}` : ""}</p>
@@ -165,6 +167,7 @@ module.exports = function (H) {
   <div class="vh-txt">
     ${w.video && w.video.top ? vidBlock : ""}
     ${t.pull ? `<blockquote class="vh-q vh-q-lead">${esc(t.pull)}</blockquote>` : ""}
+    ${factsBlock}
     ${bodyHtml}
     ${w.video && !w.video.top ? vidBlock : ""}
     ${(t.nazar || w.nazar || []).length ? `<aside class="vh-editorial"><p class="vh-section-k">${X.viewTitle}</p><h2>${t.nazarTitle || w.nazarTitle || (lg === "hi" ? "आंदोलन का चेहरा, उसके पीछे की मेहनत" : lg === "en" ? "The face of a movement, and the work behind it" : "تحریک کا چہرہ، اور اس کے پیچھے کی محنت")}</h2>${(t.nazar || w.nazar).map(p => `<p>${esc(p)}</p>`).join("")}</aside>` : ""}
