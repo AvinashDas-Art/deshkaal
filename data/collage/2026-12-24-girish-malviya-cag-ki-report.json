@@ -1,0 +1,44 @@
+{
+  "out": "public/media/hamsafar/2026-12-24-girish-malviya-cag-ki-report-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 673,
+  "bg": [
+    16,
+    82,
+    72
+  ],
+  "dark": [
+    4,
+    21,
+    18
+  ],
+  "halftone": [
+    11,
+    59,
+    51
+  ],
+  "motif": "moon",
+  "strips": [
+    {
+      "t": "कैग की रिपोर्ट",
+      "x": 66,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "कैग ने इसे बोली की गोपनीयता से जुड़ा गंभीर जोखिम माना है",
+      "x": 470,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 26,
+      "front": true
+    }
+  ]
+}
