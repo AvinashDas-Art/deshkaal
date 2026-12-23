@@ -609,11 +609,16 @@ html[dir="rtl"] .hs-art{box-shadow:-22px 22px 0 var(--lal);margin:10px 0 22px 22
 .hq-q small{font-family:var(--f-ui);font-size:15px;font-weight:600;letter-spacing:.08em;color:var(--lal)}
 .hq-q p{margin:10px auto 0;max-width:15em;font-family:var(--f-head);font-weight:600;font-size:clamp(40px,5.4vw,82px);line-height:1.25;color:var(--ink);text-wrap:balance}
 .hq-q p::before{content:"“";color:var(--lal)} .hq-q p::after{content:"”";color:var(--lal)}
-.hq-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;margin-top:28px;align-items:start}
-.hero-q .hero-h{font-size:clamp(50px,5.6vw,90px)}
+.hq-body{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:48px;margin-top:28px;align-items:start}
+.hq-lead{min-width:0}
+.hero-q .hero-h{font-size:clamp(50px,5.6vw,90px);width:auto}
 .hero-q .hero-foot{grid-template-columns:minmax(0,1fr)}
 .hero-q .hero-foot .sawal{display:none}
 .hero-q .dek{margin-top:0}
+/* आँकड़े दोनों कॉलम के नीचे एक पूरी पट्टी में: बाईं सुर्ख़ी और दाईं सामग्री का संतुलन */
+.hero-q > .ank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.hero-q > .ank>div{max-width:none;padding:16px 20px 16px 16px}
+@media (max-width:699px){.hero-q > .ank{grid-template-columns:minmax(0,1fr)}}
 
 /* शनि: लाल पट्टी, आधा पन्ना लाल */
 .hero-red{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:stretch;padding-top:28px}

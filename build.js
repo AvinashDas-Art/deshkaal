@@ -316,7 +316,7 @@ function hero(L, kick = T.bigDebate) {
   if (wd === 3) return `<section class="hero hero-sun">${A("hs-art")}<div class="hero-text">${heroText(L, kick)}${ankBlock(L)}${heroFoot(L)}${cr}</div></section>`;
   if (wd === 4) return `<section class="hero hero-ink"><div class="hero-text">${heroText(L, kick)}${ankBlock(L)}${heroFoot(L)}</div><div class="hi-side">${A("hi-art")}${cr}</div></section>`;
   if (wd === 5) return `<section class="hero hero-q"><div class="hq-top">${A("hq-art")}<div class="hq-q"><small>${T.question}</small><p>${esc(L.sawal)}</p></div></div>${cr}
-    <div class="hq-body"><div>${heroText(L, kick)}${ankBlock(L)}</div><div>${heroFoot(L)}</div></div></section>`;
+    <div class="hq-body"><div class="hq-lead">${heroText(L, kick)}</div><div>${heroFoot(L)}</div></div>${ankBlock(L)}</section>`;
   if (wd === 6) return `<section class="hero hero-red"><div class="hr-block">${heroText(L, kick)}${ankBlock(L)}</div>${A("hr-art")}<div class="hr-foot">${cr}${heroFoot(L)}</div></section>`;
   return `<section class="hero">
   <a class="hero-art" href="${href(L)}" tabindex="-1">${art(L)}</a><span class="hero-slash" aria-hidden="true"></span>${L.photo ? `<span class="hero-credit">${credit(L)}</span>` : ""}
