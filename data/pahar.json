@@ -8,7 +8,8 @@
   { "src": "/media/shailesh/pahad-badal-dhoop.jpg", "pos": "50% 40%", "alt": { "hi": "बादलों से छनती धूप, नीचे पहाड़ी घाटी", "en": "Sunlight through clouds over a hill valley", "ur": "بادلوں سے چھنتی دھوپ، نیچے پہاڑی وادی" } },
   { "src": "/media/shailesh/hari-pahadiyan.jpg", "pos": "50% 60%", "alt": { "hi": "हरी पहाड़ियों पर चरते मवेशी", "en": "Cattle grazing on green hills", "ur": "ہری پہاڑیوں پر چرتے مویشی" } },
   { "src": "/media/shailesh/dhan-khet-ped.jpg", "pos": "50% 50%", "alt": { "hi": "धान के खेत में अकेला पेड़, पीछे पहाड़", "en": "A lone tree in a paddy field, hills behind", "ur": "دھان کے کھیت میں اکیلا پیڑ، پیچھے پہاڑ" } },
-  { "src": "/media/shailesh/pani-par-jhopdi.jpg", "pos": "50% 50%", "alt": { "hi": "पानी पर तैरती एक झोपड़ी", "en": "A hut floating on water", "ur": "پانی پر تیرتی ایک جھونپڑی" } }
+  { "src": "/media/shailesh/pani-par-jhopdi.jpg", "pos": "50% 50%", "alt": { "hi": "पानी पर तैरती एक झोपड़ी", "en": "A hut floating on water", "ur": "پانی پر تیرتی ایک جھونپڑی" } },
+  { "src": "/media/shailesh/naya-165.jpg", "pos": "60% 85%", "alt": { "hi": "नारंगी बादलों के नीचे पेड़ों के पीछे सूरज", "en": "The sun behind trees under orange clouds", "ur": "نارنجی بادلوں کے نیچے پیڑوں کے پیچھے سورج" } }
  ],
  "shaam": [
   { "src": "/media/shailesh/maidan-dhalta-suraj.jpg", "pos": "50% 88%", "alt": { "hi": "मैदान पर ढलता सूरज", "en": "The sun setting over an open field", "ur": "میدان پر ڈھلتا سورج" } },
@@ -18,7 +19,9 @@
   { "src": "/media/shailesh/goalpost-suraj.jpg", "pos": "50% 60%", "alt": { "hi": "गोलपोस्ट के पीछे डूबता सूरज, परछाइयों में खिलाड़ी", "en": "The sun setting behind a goalpost, players in silhouette", "ur": "گول پوسٹ کے پیچھے ڈوبتا سورج، پرچھائیوں میں کھلاڑی" } },
   { "src": "/media/shailesh/naya-60.jpg", "pos": "50% 60%", "alt": { "hi": "सूरज डूबने के बाद शहर की बत्तियां", "en": "City lights after sundown", "ur": "سورج ڈوبنے کے بعد شہر کی بتیاں" } },
   { "src": "/media/shailesh/narangi-aasman-suraj.jpg", "pos": "50% 62%", "alt": { "hi": "नारंगी आसमान में पेड़ों के पीछे डूबता सूरज", "en": "The sun setting behind trees in an orange sky", "ur": "نارنجی آسمان میں پیڑوں کے پیچھے ڈوبتا سورج" } },
-  { "src": "/media/shailesh/naya-16.jpg", "pos": "50% 60%", "alt": { "hi": "झील के किनारे पेड़ों के पीछे सूर्यास्त", "en": "Sunset behind trees by a lake", "ur": "جھیل کے کنارے پیڑوں کے پیچھے غروب آفتاب" } }
+  { "src": "/media/shailesh/naya-16.jpg", "pos": "50% 60%", "alt": { "hi": "झील के किनारे पेड़ों के पीछे सूर्यास्त", "en": "Sunset behind trees by a lake", "ur": "جھیل کے کنارے پیڑوں کے پیچھے غروب آفتاب" } },
+  { "src": "/media/shailesh/naya-160.jpg", "pos": "50% 62%", "alt": { "hi": "पेड़ों के पीछे बैंगनी-लाल होता सांझ का आसमान", "en": "The evening sky turning purple and red behind trees", "ur": "پیڑوں کے پیچھے بینگنی اور لال ہوتا شام کا آسمان" } },
+  { "src": "/media/shailesh/naya-163.jpg", "pos": "50% 40%", "alt": { "hi": "धुंधले गुलाबी आसमान में सूरज और उड़ता पक्षी", "en": "A bird in flight against the sun in a hazy pink sky", "ur": "دھندلے گلابی آسمان میں سورج اور اڑتا پرندہ" } }
  ],
  "raat": [
   { "src": "/media/shailesh/pura-chand-jhopdi.jpg", "pos": "50% 82%", "alt": { "hi": "पूरे चांद के नीचे एक झोपड़ी", "en": "A hut under a full moon", "ur": "پورے چاند کے نیچے ایک جھونپڑی" } },
@@ -28,6 +31,9 @@
   { "src": "/media/shailesh/raat-jheel-tower.jpg", "pos": "50% 60%", "alt": { "hi": "रात में झील और रोशन मीनार", "en": "A lake at night and a lit tower", "ur": "رات میں جھیل اور روشن مینار" } },
   { "src": "/media/shailesh/shakhon-me-chand.jpg", "pos": "50% 68%", "alt": { "hi": "शाखों के बीच से झांकता पूरा चांद", "en": "A full moon seen through branches", "ur": "شاخوں کے بیچ سے جھانکتا پورا چاند" } },
   { "src": "/media/shailesh/raat-badal-basti.jpg", "pos": "50% 62%", "alt": { "hi": "चांदनी में चमकता बादल, नीचे बस्ती की रोशनी", "en": "A moonlit cloud above the lights of a settlement", "ur": "چاندنی میں چمکتا بادل، نیچے بستی کی روشنی" } },
-  { "src": "/media/shailesh/raat-ped-parchhai.jpg", "pos": "50% 60%", "alt": { "hi": "रात के नीले आसमान में पेड़ों की परछाइयां", "en": "Silhouettes of trees against a blue night sky", "ur": "رات کے نیلے آسمان میں پیڑوں کی پرچھائیاں" } }
+  { "src": "/media/shailesh/raat-ped-parchhai.jpg", "pos": "50% 60%", "alt": { "hi": "रात के नीले आसमान में पेड़ों की परछाइयां", "en": "Silhouettes of trees against a blue night sky", "ur": "رات کے نیلے آسمان میں پیڑوں کی پرچھائیاں" } },
+  { "src": "/media/shailesh/naya-157.jpg", "pos": "55% 30%", "alt": { "hi": "चांदनी रात में गुलाबी फूल, ऊपर धुंधला चांद", "en": "Pink flowers on a moonlit night, a hazy moon above", "ur": "چاندنی رات میں گلابی پھول، اوپر دھندلا چاند" } },
+  { "src": "/media/shailesh/naya-158.jpg", "pos": "50% 45%", "alt": { "hi": "नंगी टहनियों के बीच से झांकता पूरा चांद", "en": "A full moon peering through bare branches", "ur": "ننگی ٹہنیوں کے بیچ سے جھانکتا پورا چاند" } },
+  { "src": "/media/shailesh/naya-159.jpg", "pos": "45% 48%", "alt": { "hi": "पेड़ों की परछाइयों के बीच नारंगी चांद", "en": "An orange moon among the shadows of trees", "ur": "پیڑوں کی پرچھائیوں کے بیچ نارنجی چاند" } }
  ]
 }

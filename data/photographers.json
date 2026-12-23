@@ -12,7 +12,7 @@
     "en": "Photograph: Shailesh Mishra",
     "ur": "تصویر: شیلش مشر"
    },
-   "count": 149,
+   "count": 168,
    "photos": [
     {
      "file": "library/shailesh-mishra/01.jpg",
@@ -907,6 +907,120 @@
      "w": 1050,
      "h": 1400,
      "date": "2026-12-12"
+    },
+    {
+     "file": "library/shailesh-mishra/150.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-12-13"
+    },
+    {
+     "file": "library/shailesh-mishra/151.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-12-14"
+    },
+    {
+     "file": "library/shailesh-mishra/152.jpg",
+     "w": 944,
+     "h": 1400,
+     "date": "2026-12-17"
+    },
+    {
+     "file": "library/shailesh-mishra/153.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/154.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/155.jpg",
+     "w": 1400,
+     "h": 1297,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/156.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/157.jpg",
+     "w": 1400,
+     "h": 1049,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/158.jpg",
+     "w": 726,
+     "h": 932,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/159.jpg",
+     "w": 1135,
+     "h": 1400,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/160.jpg",
+     "w": 1400,
+     "h": 1050,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/161.jpg",
+     "w": 627,
+     "h": 1400,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/162.jpg",
+     "w": 1400,
+     "h": 1400,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/163.jpg",
+     "w": 830,
+     "h": 827,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/164.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-12-18"
+    },
+    {
+     "file": "library/shailesh-mishra/165.jpg",
+     "w": 1119,
+     "h": 1400,
+     "date": "2026-12-19"
+    },
+    {
+     "file": "library/shailesh-mishra/166.jpg",
+     "w": 1050,
+     "h": 1400,
+     "date": "2026-12-20"
+    },
+    {
+     "file": "library/shailesh-mishra/167.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-12-21"
+    },
+    {
+     "file": "library/shailesh-mishra/168.jpg",
+     "w": 630,
+     "h": 1400,
+     "date": "2026-12-22"
     }
    ]
   },
