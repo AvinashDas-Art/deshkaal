@@ -5,7 +5,7 @@
  "h": "दो आंखें",
  "dek": "लेडीज़ टेलर की दुकान, ढीला काज और सात बरस पुरानी दो आंखें: एक बुज़ुर्ग कवि की 'सौंदर्य-साधना' पर ललन चतुर्वेदी का व्यंग्य।",
  "by": "ललन चतुर्वेदी",
- "bio": "ललन चतुर्वेदी व्यंग्य लिखते हैं। 'दो आंखें' देशकाल में उनकी पहली रचना है।",
+ "bio": "ललन चतुर्वेदी का जन्म 10 मई 1966 को मुजफ्फरपुर (बिहार) के पश्चिमी इलाक़े में नारायणी नदी के तट पर स्थित बैजलपुर ग्राम में हुआ। उन्होंने हिंदी में एमए और बीएड किया तथा विश्वविद्यालय अनुदान आयोग की नेट जेआरएफ परीक्षा उत्तीर्ण की। उनकी प्रकाशित कृतियों में दो व्यंग्य संकलन ‘प्रश्नकाल का दौर’ और ‘बुद्धिजीवी और गधे’, तथा तीन कविता संग्रह ‘ईश्वर की डायरी’, ‘यह देवताओं का सोने का समय है’ और ‘आवाज़ घर’ शामिल हैं। साहित्य की स्तरीय पत्रिकाओं और प्रतिष्ठित वेब पोर्टलों पर उनकी कविताएं और व्यंग्य प्रकाशित होते रहे हैं। वे रांची में रहते हैं। उनका लेखन-सूत्र है: ‘जो देखता हूं, वही लिखता हूं।’",
  "cat": "साहित्य",
  "pull": "कपड़ों का क्या कहें, अब तो रिश्तों के भी रफ़ूगर नहीं मिलते।",
  "body": [
@@ -30,7 +30,7 @@
   "h": "Two Eyes",
   "dek": "A ladies' tailor's shop, a loose buttonhole and two eyes from seven years ago: Lalan Chaturvedi's satire on an old poet's 'devotion to beauty'.",
   "by": "Lalan Chaturvedi",
-  "bio": "Lalan Chaturvedi writes satire. 'Two Eyes' is his first piece in Deshkaal.",
+  "bio": "Lalan Chaturvedi was born on 10 May 1966 in Baijalpur village, on the bank of the Narayani river in the western part of Muzaffarpur, Bihar. He has an MA in Hindi and a B.Ed., and cleared the UGC NET JRF examination. His published books include two collections of satire, ‘Prashnkaal ka Daur’ and ‘Buddhijeevi aur Gadhe’, and three poetry collections, ‘Ishwar ki Diary’, ‘Yeh Devtaon ka Sone ka Samay Hai’ and ‘Aawaz Ghar’. His poems and satire have appeared in literary magazines and reputed web portals. He lives in Ranchi. His writing motto: ‘I write what I see.’",
   "pull": "Why speak only of clothes, now there are no darners even for relationships.",
   "tr": "Translated from Hindi by the Deshkaal desk.",
   "body": [
@@ -54,13 +54,14 @@
     "alt": "An arched window spilling light, cut from paper, with lines from the piece itself",
     "cap": "Collage: Deshkaal"
    }
-  ]
+  ],
+  "place": "Ranchi"
  },
  "ur": {
   "h": "دو آنکھیں",
   "dek": "لیڈیز ٹیلر کی دکان، ڈھیلا کاج اور سات برس پرانی دو آنکھیں: ایک بزرگ شاعر کی 'حسن پرستی' پر للن چترویدی کا طنز۔",
   "by": "للن چترویدی",
-  "bio": "للن چترویدی طنز لکھتے ہیں۔ 'دو آنکھیں' دیش کال میں ان کی پہلی تحریر ہے۔",
+  "bio": "للن چترویدی کی پیدائش 10 مئی 1966 کو بہار کے مظفرپور کے مغربی علاقے میں ناراینی ندی کے کنارے واقع گاؤں بیجل پور میں ہوئی۔ انہوں نے ہندی میں ایم اے اور بی ایڈ کیا، اور یونیورسٹی گرانٹس کمیشن کی نیٹ جے آر ایف کا امتحان پاس کیا۔ ان کی شائع شدہ کتابوں میں طنز کے دو مجموعے ‘پرشن کال کا دور’ اور ‘بدھی جیوی اور گدھے’، اور شاعری کے تین مجموعے ‘ایشور کی ڈائری’، ‘یہ دیوتاؤں کا سونے کا وقت ہے’ اور ‘آواز گھر’ شامل ہیں۔ ان کی نظمیں اور طنز ادبی رسالوں اور معتبر ویب پورٹلز پر شائع ہوتے رہے ہیں۔ وہ رانچی میں رہتے ہیں۔ ان کا تحریری نصب العین: ‘جو دیکھتا ہوں، وہی لکھتا ہوں۔’",
   "pull": "کپڑوں کا کیا کہیں، اب تو رشتوں کے بھی رفوگر نہیں ملتے۔",
   "tr": "ہندی سے ترجمہ: دیش کال ڈیسک",
   "body": [
@@ -84,7 +85,8 @@
     "alt": "روشنی بکھیرتی محرابی کھڑکی: کاغذ سے کٹی شکلوں پر تحریر کے اپنے ٹکڑے",
     "cap": "کولاج: دیش کال"
    }
-  ]
+  ],
+  "place": "رانچی"
  },
  "images": [
   {
@@ -94,5 +96,7 @@
    "alt": "रोशनी बिखेरती मेहराबदार खिड़की: काग़ज़ से कटी आकृतियों पर रचना के अपने अंश",
    "cap": "कोलाज: देशकाल"
   }
- ]
+ ],
+ "photo": "/media/hamsafar/lekhak-lalan-chaturvedi.jpg",
+ "place": "रांची"
 }
