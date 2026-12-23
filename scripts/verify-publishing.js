@@ -37,7 +37,10 @@ async function main(){
   const indiaDay = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   assert.equal(latest,indiaDay,'Daily edition is stale or future-dated');
   const res=await fetch('https://deshkaal.xyz/?publishing-check='+Date.now(),{signal:AbortSignal.timeout(30000)});
-  assert.equal(res.status,200); verify(await res.text());
+  assert.equal(res.status,200); const live=await res.text(); verify(live);
+  // लाइव पन्ना इसी कोड का हो, पिछली तैनाती का नहीं
+  const look = h => h.match(/\/ghar\.css\?v=([0-9a-f]+)/)?.[1];
+  assert(look(live) && look(live)===look(fs.readFileSync('dist/index.html','utf8')),'Live homepage is an older deployment');
   for(const a of items.filter(isRuralReport)) {
    const page=await fetch(`https://deshkaal.xyz/lekh/${a.id}/?publishing-check=${Date.now()}`,{signal:AbortSignal.timeout(30000)});
    assert.equal(page.status,200); const text=await page.text();
