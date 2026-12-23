@@ -1,0 +1,206 @@
+/* होमपेज "चार पहर" (23 दिसंबर 2026)। सिर्फ़ मुखपृष्ठ पर, styles.css के बाद आता है। रंग और फ़ॉन्ट styles.css के हैं।
+   data-pahar सजावट तय करता है, data-theme/data-paper रंग। नियम DESIGN.md में: लकीरें नहीं, रंग और ख़ाली जगह सेक्शन अलग करते हैं। */
+:root{--g:max(20px,calc(50vw / var(--z,1) - 600px));--dhaga:#8C7355;--bat:#D9C7A6}
+.ghar *{min-width:0}html{overflow-x:clip}.ghar{overflow-x:clip;transition:background .6s,color .6s}
+.ghar main{display:flex;flex-direction:column}.ghar main>*{flex:none}.ghar main>.wrap{width:100%}
+.g-top{position:relative;height:108px;text-align:center;direction:ltr}
+.g-mh{margin:0;line-height:1;padding-top:8px;pointer-events:none}
+.g-mast{position:relative;display:inline-block;font:400 76px/1.08 var(--f-paint);padding:.1em .1em 0}
+.g-mast::before{content:"";position:absolute;width:.86em;height:.86em;border-radius:50%;background:var(--lal);left:47%;top:56%;transform:translate(-50%,-50%)}
+.g-mast span{position:relative;display:inline-block;filter:url(#brush);-webkit-text-stroke:.022em var(--ink);transform:rotate(-1.5deg)}
+html[lang=en] .g-mast{font-size:66px;padding-top:.2em;letter-spacing:.015em}
+html[lang=ur] .g-mast{font-family:"Lalezar","Yatra One",serif;font-size:74px;line-height:1.12;padding-top:.02em}
+#gl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+.g-top.gl #gl{display:block}.gl .g-mast,.gl #sun{opacity:0}
+.g-kona{position:absolute;left:20px;top:10px;margin:0;font:15px/1.4 var(--f-ui);color:var(--ink-2)}.g-kona2{left:auto;right:20px;font:300 17px/1.3 var(--f-head)}
+html[lang=ur] .g-kona{direction:rtl;font-family:var(--f-ui)}html[lang=ur] .g-kona:not(.g-kona2){left:auto;right:20px}html[lang=ur] .g-kona2{right:auto;left:20px}
+.g-bar{position:relative;z-index:20;display:flex;align-items:center;gap:24px;padding:0 var(--g)}
+.g-cats{flex:1;display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none;font:16px/1.5 var(--f-ui);color:var(--ink-2)}
+.g-cats a{flex:none;padding:8px 0}.g-cats a:hover,.g-cats a.on{color:var(--neel)}.g-cats a.arch{color:var(--geru)}
+.g-ctl{flex:none;display:flex;align-items:center;gap:4px}
+.g-ctl .langs summary{border:0;color:var(--ink);min-height:44px;padding:0 8px}.g-ctl .sic{width:44px;height:44px;margin:0}
+.g-menu{position:relative}.g-menu>summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:44px;height:44px}.g-menu>summary::-webkit-details-marker{display:none}.g-menu>summary:focus-visible{outline:2px solid var(--neel)}
+[dir=rtl] .g-menu>summary svg{transform:scaleX(-1)}
+.g-pat{position:absolute;inset-inline-end:0;top:calc(100% + 4px);width:260px;padding:16px;background:var(--paper);color:var(--ink);border-radius:8px;box-shadow:0 16px 48px -8px #0007;display:grid;gap:4px;font:16px/1.5 var(--f-ui)}
+.g-pat p{margin:0 0 8px;color:var(--ink-2);font-size:15px}.g-pat>a,.g-pat .ctl{border:0;background:none;border-radius:4px;padding:10px 8px;min-height:44px;font:inherit;text-align:start;color:inherit}.g-pat>a:hover,.g-pat .ctl:hover{background:var(--paper-2)}
+.g-aks{display:flex;align-items:center;gap:8px;padding-inline-start:8px}.g-aks span{flex:1}.g-pat .g-aks .ctl{min-width:52px;text-align:center;background:var(--paper-2);font-size:18px}
+.g-pat .support-ribbon{margin:8px 0 0;border:0;padding:0;background:none}.g-pat .support-ribbon-link{width:100%;min-height:44px}
+
+/* पगडंडी: चार पहर, एक सूरज */
+.g-sky{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.g-sky path{fill:none;stroke-linecap:round}
+/* पुराना महीन धागा: बटी हुई दो लड़ें, कहीं-कहीं निकला रेशा */
+:root[data-theme=dark]{--dhaga:#8F8168;--bat:#C9BB9C}
+.g-dh{stroke:var(--dhaga);stroke-width:1.15}.g-bt{stroke:var(--bat);stroke-width:.5;stroke-dasharray:1.8 2.9;opacity:.8}.g-rs{stroke:var(--dhaga);stroke-width:.55;opacity:.5}
+#sun{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;background:var(--lal)}
+#grab{position:absolute;width:52px;height:52px;margin:-26px;border-radius:50%;touch-action:none;cursor:grab;z-index:2}#grab:active{cursor:grabbing}
+.g-path button{position:absolute;bottom:2px;transform:translateX(-50%);background:none;border:0;color:var(--ink-2);font:400 22px/1.2 var(--f-paint);padding:14px 8px 4px;min-height:44px;cursor:pointer}
+.g-path button[aria-pressed=true]{color:var(--lal)}[data-theme=dark] .g-path button[aria-pressed=true]{color:var(--haldi)}
+
+/* कमरे */
+.g-room :is(img,.art){display:block}.g-room :is(h2,h3,p,dl,dd){margin:0}
+.g-room{position:relative;padding:72px var(--g)}
+.g-sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:32px}
+.g-sh h2{font:400 clamp(34px,4.4vw,48px)/1.2 var(--f-paint)}.g-sh p{font:16px/1.6 var(--f-ui);color:var(--ink-2);max-width:34em}
+.g-room h3{font:500 24px/1.4 var(--f-head);text-wrap:balance}.g-room a:hover h3{color:var(--neel)}
+
+/* आमुख: हर पहर में सबसे ऊपर, हर पहर में नया रूप */
+.g-sawal{padding-top:0}
+.g-sawal .g-in{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;gap:0 48px}
+.g-q{align-self:end;padding-top:40px}.g-q small{color:var(--geru);font-weight:600;font-size:17px}.g-q p{font:600 clamp(34px,4.3vw,58px)/1.28 var(--f-head);text-wrap:balance}
+.g-lekh{align-self:start;padding:24px 0 40px}.g-lekh h2{font:600 clamp(32px,3.2vw,42px)/1.05 var(--f-poster)}.g-lekh b{display:block;color:var(--lal);font-weight:600}.g-lekh p{margin:8px 0;font-size:18px}
+.g-fig{display:none;position:relative;margin:0;margin-inline-end:calc(var(--g)*-1);grid-column:2;grid-row:1/3;min-height:min(68vh,560px)}
+.g-fig :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.g-fig figcaption{position:absolute;inset-inline-end:20px;bottom:8px;font:14px/1.6 var(--f-ui);color:#fff;text-shadow:0 0 6px #000,0 0 2px #000}
+.g-sawal dl{grid-column:1/-1;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px}
+.g-sawal dl div{background:#CF3A2E;color:#fff;padding:16px 24px;display:flex;gap:16px;align-items:center}
+.g-sawal dt{flex:none;font:600 48px/1 var(--f-poster);padding-top:6px}.g-sawal dd{font:16px/1.5 var(--f-ui)}
+[data-pahar=subah] .g-f-subah,[data-pahar=shaam] .g-f-shaam,[data-pahar=raat] .g-f-raat{display:block}
+.g-fig :is(img,canvas){object-position:var(--pos,50% 40%)}
+.g-f-raat :is(img,canvas){-webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%)}
+/* दोपहर: आंकड़े ही तस्वीर हैं */
+[data-pahar=dopahar] .g-sawal{background:#2E3F8F;color:#fff;--geru:#F0E3C6;--ink-2:#DDE1F0;--neel:#fff}
+[data-pahar=dopahar] .g-sawal .g-in{grid-template-rows:auto auto;padding-top:40px}[data-pahar=dopahar] .g-q{padding:0;align-self:start}
+[data-pahar=dopahar] .g-lekh{padding:24px 0 0}[data-pahar=dopahar] .g-lekh b{color:#F0E3C6}
+[data-pahar=dopahar] .g-sawal dl{grid-column:2;grid-row:1/3;grid-template-columns:1fr;gap:16px;align-content:space-between}
+[data-pahar=dopahar] .g-sawal dl div{background:none;padding:0;display:block}
+[data-pahar=dopahar] .g-sawal dt{font-size:clamp(72px,8.4vw,112px);line-height:.86}
+[data-pahar=dopahar] .g-sawal .pc::after{content:"";display:block;height:16px;margin-top:8px;background:linear-gradient(90deg,#F1F2EE var(--v),#ffffff2e var(--v))}
+/* शाम: पूरा आसमान */
+[data-pahar=shaam] .g-sawal{background:#0d0b0b;color:#fff;--geru:#F0E3C6;--ink-2:#E4D8BE;--neel:#F0E3C6}
+[data-pahar=shaam] .g-sawal .g-in{position:static;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;padding-top:min(38vh,300px);align-items:end}
+[data-pahar=shaam] .g-f-shaam{position:absolute;inset:0;margin:0}[data-pahar=shaam] .g-fig figcaption{bottom:auto;top:8px}
+[data-pahar=shaam] .g-f-shaam :is(img,canvas){height:62%}[data-pahar=shaam] .g-f-shaam::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,#0d0b0ba6 40%,#0d0b0b 61%)}
+[data-pahar=shaam] :is(.g-q,.g-lekh,.g-sawal dl){position:relative;z-index:1;align-self:end}[data-pahar=shaam] .g-q{padding:0 0 32px}[data-pahar=shaam] .g-lekh{padding:0 0 32px}[data-pahar=shaam] .g-lekh b{color:#F0A08F}
+
+/* कच्चा चिट्ठा: खाकी लिफ़ाफ़ा फटा और दबी हुई ख़बर दिखी */
+.g-chittha{--ink-2:#4A3D26;color:#1F2126;background:#C9AD7C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .13' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .08 .5 0 0 0 -.12'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+[data-theme=dark] .g-chittha{background-color:#7B6440;color:#F6EBDD;--ink-2:#F0E3C6}
+.g-lifafa{display:grid;grid-template-columns:repeat(12,1fr);gap:20px 12px;margin:0 -14px}
+.g-lifafa a{position:relative;display:grid;grid-column:span 5}.g-lifafa a:nth-child(4n+1),.g-lifafa a:nth-child(4n){grid-column:span 7}
+.g-resha,.g-chhed>i,.g-chhed>i::before{position:absolute;inset:0}
+.g-resha{background:#EBD9B4;clip-path:var(--f)}.g-chhed{position:relative;display:grid;align-items:center;background:#6E5836;clip-path:var(--p)}
+.g-chhed>i{filter:blur(5px)}.g-chhed>i::before{content:"";background:#FFFDF6;clip-path:var(--p);translate:4px 9px}
+.g-resha,.g-chhed{transition:clip-path .9s cubic-bezier(.2,.8,.3,1)}.g-band :is(.g-resha,.g-chhed){clip-path:var(--q)}.g-band:focus-visible :is(.g-resha,.g-chhed){clip-path:var(--p)}
+.g-matn{position:relative;padding:44px 48px 40px;color:#1F2126;--ink-2:#555963;--neel:#2E3F8F}.g-matn h3{font:700 clamp(24px,2.35vw,31px)/1.42 var(--f-hand)}.g-lifafa a:nth-child(4n+1) h3,.g-lifafa a:nth-child(4n) h3{font-size:clamp(25px,2.9vw,38px)}
+
+/* तख़्तियां */
+.g-morche{background:#CF3A2E;color:#fff;--neel:#fff}.g-morche .g-sh p{color:#fff;font-size:18px}.g-morche .g-sh h2{font-size:clamp(48px,7vw,88px);line-height:1.1}
+.g-takht{display:grid;grid-template-columns:repeat(6,1fr);gap:0 40px;margin-bottom:-48px}.g-takht .g-who{margin-bottom:48px}
+.g-takht a{grid-column:span var(--s);display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}
+.g-board{background:#F1F2EE;color:#1F2126;box-shadow:6px 6px 0 #8f2118;padding:24px;display:flex;flex-direction:column;gap:8px}
+.g-board small{color:#555963}.g-board strong{font:600 clamp(32px,3.4vw,44px)/1.08 var(--f-poster);text-wrap:balance;flex:1}.g-board em{font:700 18px/1.4 var(--f-hand);color:#A63E26}
+.g-pole{width:16px;height:56px;margin:0 auto;background:linear-gradient(90deg,#c99a5b 60%,#8d6430 60%)}
+.g-who{font:17px/1.6 var(--f-ui);padding-top:8px}.g-who b{display:block;font-weight:600}
+.g-takht a:nth-child(3n+1) .g-board{rotate:-1.6deg}.g-takht a:nth-child(3n) .g-board{rotate:1.4deg}.g-takht a:nth-child(3n+2) .g-board{rotate:.5deg}
+
+/* नुक़्ता-ए-नज़र: हर अख़बार अपने नाम से पहचाना जाए */
+.g-parche{display:grid;grid-template-columns:repeat(6,1fr);gap:56px 40px}.g-parche article:nth-child(3n+2){translate:0 48px}.g-nazar{padding-bottom:120px}
+.g-parche article,.g-kitab article{grid-column:span var(--s)}.g-parche a,.g-kitab a{display:block}
+.g-parche :is(img,.art){width:100%;aspect-ratio:4/5;object-fit:cover}
+.g-parche b{display:block;width:fit-content;max-width:92%;position:relative;margin-top:-28px;background:var(--paper);padding-block:12px 0;padding-inline-end:20px;font:600 34px/1 var(--f-poster);color:var(--geru)}
+.g-parche h3{margin-top:4px}.g-parche p{font-size:17px;color:var(--ink-2);margin:8px 0}
+
+/* कार्टून: चौखटा एक, तस्वीर चाहे जिस नाप की हो */
+.g-toon{background:#DDB45F;color:#1F2126;--ink-2:#4a3a17}[data-theme=dark] .g-toon{background:#4A391B;color:#E2E1DA;--ink-2:#D3C4A4}
+.g-wall{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.g-wall a{background:#fff;color:#1F2126;padding:16px 16px 20px}.g-wall img{width:100%;height:auto;aspect-ratio:1.55;object-fit:contain}
+.g-wall span{display:block;font:15px/1.6 var(--f-ui);padding-top:16px}.g-wall b{display:block;font:400 26px/1.3 var(--f-paint)}
+.g-toon.g-lead .g-sh h2{font-size:clamp(44px,6vw,72px)}
+
+/* गांव-जवार: ज़मीन और आसमान */
+.g-gaon{background:#5B2A1C;color:#F6EBDD;--ink-2:#E2C9B4;--neel:#F0E3C6}
+.g-gaon .g-duo{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:end;margin:0;margin-block-end:-72px;margin-inline-start:calc(var(--g)*-1)}.g-gaon .g-duo :is(img,.art){width:100%;height:560px;object-fit:cover;object-position:50% 30%}.g-gaon .g-duo>div{padding-bottom:72px}
+.g-duo h3{font-size:clamp(28px,3.2vw,40px)}.g-duo p{margin:12px 0}.g-ask{font:700 24px/1.5 var(--f-hand);color:#F0C987}
+
+/* रोशनदान: अंधेरा हॉल, रोशन परदा */
+.g-film{background:#0E0F12;color:#E2E1DA;--ink-2:#A6A7A2;--neel:#F0E3C6;text-align:center;overflow:clip}.g-film .g-sh{justify-content:center;flex-direction:column;align-items:center}
+.g-film .g-duo{display:block;max-width:880px;margin:auto}.g-film .g-duo img{width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 0 140px 10px #d9ae5c40}.g-film .g-duo span{display:block;max-width:680px;margin:40px auto 0}
+
+/* सुख़न-सराय: ताज़ा छपी जिल्दें */
+.g-sarai{background:var(--paper-2)}.g-chand{display:none}.g-lead .g-chand{display:block;padding:16px 0 56px}
+.g-chand q{display:block;font:500 clamp(32px,4.6vw,60px)/1.4 var(--f-head);max-width:16em;quotes:none;text-wrap:balance}.g-chand small{font-size:17px}
+.g-kitab{display:grid;grid-template-columns:repeat(6,1fr);gap:56px 48px}
+.g-jild{display:flex;flex-direction:column;aspect-ratio:3/4;background:var(--j);color:var(--t,#fff);border-radius:2px 8px 8px 2px;overflow:hidden;box-shadow:inset 10px 0 12px -8px #0006,10px 14px 24px -10px #0007;transition:transform .3s}
+a:hover .g-jild{transform:perspective(900px) rotateY(-9deg)}.g-jild h3,a:hover .g-jild h3{flex:1;padding-block:28px 16px;padding-inline:32px 24px;font:600 clamp(22px,2.1vw,28px)/1.4 var(--f-head);color:inherit}.g-jild :is(img,.art){width:100%;height:52%;object-fit:cover}
+.g-kitab article:nth-child(6n+1){--j:#A63E26}.g-kitab article:nth-child(6n+2){--j:#F0E3C6;--t:#1F2126}.g-kitab article:nth-child(6n+3){--j:#2E3F8F}.g-kitab article:nth-child(6n+4){--j:#D9AE5C;--t:#1F2126}.g-kitab article:nth-child(6n+5){--j:#1F2126}.g-kitab article:nth-child(6n+6){--j:#CF3A2E}
+.g-kitab p{font-size:17px;margin:20px 0 4px}
+
+/* हमसफ़र: डाक से आये कार्ड, एक बड़ा, तीन छोटे, और एक ख़ाली, पाठक के नाम */
+.g-ham{background:var(--haldi-soft)}.g-ham .g-sh h2{font-size:clamp(44px,6vw,72px)}
+.g-daak{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.g-daak a{position:relative;display:flex;flex-direction:column;background:#FBF8F0;color:#1F2126;--ink-2:#555963;--neel:#2E3F8F;padding-bottom:28px;box-shadow:0 8px 20px -10px #0006;transition:transform .25s}.g-daak a:hover{transform:translateY(-4px) rotate(-.4deg)}
+.g-daak a::after{content:"";position:absolute;inset:auto 0 0;height:8px;background:repeating-linear-gradient(115deg,#CF3A2E 0 14px,#FBF8F0 14px 24px,#2E3F8F 24px 38px,#FBF8F0 38px 48px)}
+.g-daak>a>img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 15%}
+.g-tikat{position:absolute;inset-inline-end:14px;top:0;margin-top:calc(75% * .72);width:78px;padding:6px;background:#fff;rotate:4deg;filter:drop-shadow(0 2px 3px #0005);-webkit-mask:linear-gradient(#000 0 0) 50%/calc(100% - 10px) calc(100% - 10px) no-repeat,radial-gradient(circle,#0000 2.4px,#000 2.9px) -5px -5px/10px 10px round;mask:linear-gradient(#000 0 0) 50%/calc(100% - 10px) calc(100% - 10px) no-repeat,radial-gradient(circle,#0000 2.4px,#000 2.9px) -5px -5px/10px 10px round}
+.g-tikat img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.g-daak h3{font-size:21px;padding:52px 18px 6px}.g-daak small{padding:0 18px}
+.g-daak a:first-child{grid-area:1/1/3/3;padding-bottom:40px}.g-daak a:first-child>img{flex:1 1 300px;height:0;min-height:300px;aspect-ratio:auto}
+.g-daak a:first-child .g-tikat{position:relative;inset-inline-end:auto;align-self:flex-end;margin-block:-96px -84px;margin-inline:0 32px;width:140px;flex:none}
+.g-daak q{quotes:none;font:700 clamp(21px,2vw,25px)/1.55 var(--f-hand);color:#A63E26;padding-block:32px 0;padding-inline:32px 196px;min-height:120px}
+.g-daak a:first-child h3{font-size:clamp(26px,2.7vw,34px);padding:20px 32px 6px}.g-daak a:first-child small{padding:0 32px;font-size:16px}
+.g-khali{padding:20px 18px 32px;gap:12px}.g-khali .g-tikat{position:static;align-self:flex-end;margin:0 0 auto}.g-khali .g-tikat span{display:grid;place-items:center;aspect-ratio:4/5;background:#E6E8E1;color:#555963;font:700 16px/1.3 var(--f-hand);text-align:center}
+.g-khali b{font:700 25px/1.4 var(--f-hand);text-wrap:balance}.g-khali>span{font:15px/1.6 var(--f-ui);color:#555963}.g-khali em{align-self:flex-start;background:#CF3A2E;color:#fff;font:400 21px/1 var(--f-paint);padding:15px 20px 11px}.g-khali:hover em{background:#b52f24}
+.g-dev{display:grid;grid-template-columns:128px 1fr;gap:32px;align-items:center;margin-top:48px}.g-dev img{width:100%;border-radius:50%;aspect-ratio:1;object-fit:cover}.g-dev h3{font-size:clamp(24px,2.6vw,32px)}
+
+/* मोहल्ला लाइव: हर टिप्पणी भीड़ में एक शख़्स */
+.g-moh{background:#2E3F8F;color:#fff;--ink-2:#DDE1F0;--neel:#F0E3C6;display:grid;grid-template-columns:1fr 1.15fr;gap:24px 56px;overflow:clip}
+.g-moh h2{font:400 clamp(52px,7vw,92px)/1.12 var(--f-paint)}.g-moh header p{font:18px/1.7 var(--f-ui);max-width:28em;margin-top:12px}
+.g-chauk{position:relative;grid-column:2;grid-row:1/3;min-height:560px;margin-block:-72px;margin-inline-end:calc(var(--g)*-1)}.g-chauk canvas{position:absolute;inset:0;width:100%;height:100%}
+.g-gin{position:absolute;left:50%;top:50%;translate:-50% -50%;text-align:center;font:16px/1.4 var(--f-ui);pointer-events:none}.g-gin b{display:block;font:600 128px/.8 var(--f-poster);color:#F0E3C6}
+.g-bahas{align-self:end}.g-bahas h3{font-size:clamp(28px,3vw,38px);min-height:2.8em}
+.g-aur{font:15px/1.6 var(--f-ui);color:var(--ink-2);margin-top:24px}.g-chuno{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 32px}.g-chuno button{border:0;border-radius:24px;min-width:60px;height:48px;padding:6px 16px 0;background:#ffffff1f;color:#fff;font:600 26px/1 var(--f-poster);cursor:pointer}.g-chuno button[aria-pressed=true]{background:#F0E3C6;color:#1F2126}
+.g-chalo{display:inline-block;background:#CF3A2E;color:#fff;font:400 24px/1 var(--f-paint);padding:18px 28px 14px}.g-chalo:hover{background:#b52f24}
+footer{padding:32px var(--g);font:16px/1.7 var(--f-ui);color:var(--ink-2)}
+@media(max-width:860px){.g-mast{font-size:68px}.g-takht,.g-parche,.g-kitab,.g-daak{grid-template-columns:1fr 1fr;gap:40px 24px}.g-takht{row-gap:0}.g-takht a:nth-child(n) .g-who{margin-bottom:40px}.g-parche article:nth-child(n){translate:none}.g-parche article:nth-child(even){translate:0 32px}
+.g-daak a:first-child{grid-area:auto/1/auto/-1}.g-lifafa a:nth-child(n){grid-column:span 6}.g-matn{padding:36px 36px 32px}.g-gaon .g-duo{gap:32px}.g-moh{grid-template-columns:1fr}.g-chauk{grid-column:1;grid-row:auto;min-height:420px;margin:0 calc(var(--g)*-1)}
+.g-sawal dl div{flex-direction:column;align-items:flex-start;gap:4px;padding:16px}.g-sawal .g-in{column-gap:24px}}
+@media(max-width:560px){.ghar main{font-size:17px}.g-room{padding-block:48px}.g-sh{margin-bottom:24px}.g-takht,.g-wall,.g-sawal dl{grid-template-columns:1fr}
+.g-sawal{padding-top:0}.g-sawal .g-in,[data-pahar=shaam] .g-sawal .g-in{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+.g-sawal .g-in>:is(.g-fig,dl),[data-pahar=dopahar] .g-sawal dl{grid-column:1;grid-row:auto}.g-fig{order:-1;margin:0 -20px;min-height:240px}.g-f-raat{min-height:310px}.g-q{padding-top:24px}.g-lekh{padding:16px 0 24px}
+.g-f-raat :is(img,canvas){-webkit-mask:none;mask:none}[data-pahar=dopahar] .g-sawal dl{margin-top:24px}.g-sawal dl div{flex-direction:row;align-items:center;gap:16px}[data-pahar=shaam] .g-f-shaam{position:relative;inset:auto;margin:0 -20px}[data-pahar=shaam] .g-f-shaam :is(img,canvas){height:100%}[data-pahar=shaam] .g-f-shaam::after{background:linear-gradient(transparent 70%,#0d0b0b)}[data-pahar=shaam] .g-sawal .g-in{padding-top:0}[data-pahar=shaam] .g-q{padding:24px 0 0}[data-pahar=shaam] .g-lekh{padding:16px 0 24px}
+
+.g-lifafa a:nth-child(n){grid-column:1/-1}.g-lifafa{gap:12px;margin:0 -12px}.g-matn{padding:32px 32px 28px}.g-daak a:first-child>img{flex:none;height:auto;min-height:0;aspect-ratio:4/3}.g-daak a:first-child .g-tikat{width:96px;margin-block:-64px -48px;margin-inline:0 16px}.g-daak q{padding-block:16px 0;padding-inline:18px 124px;min-height:64px;font-size:19px}.g-daak a:first-child h3{font-size:23px;padding:16px 18px 6px}.g-daak a:first-child small{padding:0 18px}
+.g-parche{grid-template-columns:1fr;gap:40px}.g-parche article:nth-child(n){translate:none}.g-parche :is(img,.art){aspect-ratio:4/3;object-position:50% 25%}.g-nazar{padding-bottom:48px}
+.g-gaon .g-duo{grid-template-columns:1fr;margin:0 -20px;gap:24px}.g-gaon .g-duo :is(img,.art){height:320px}.g-gaon .g-duo>div{padding:0 20px}.g-film .g-duo{margin:0 -20px}.g-film .g-duo span{padding:0 20px;margin-top:28px}
+.g-kitab{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 24px;scroll-padding:20px;gap:20px;scrollbar-width:none}.g-kitab article{flex:0 0 72%;scroll-snap-align:start}.g-daak{gap:12px}.g-daak a:nth-child(n+2) h3{font-size:18px;padding:44px 12px 4px}.g-daak a:nth-child(n+2) small{padding:0 12px}.g-daak a:nth-child(n+2):not(.g-khali) .g-tikat{width:62px;inset-inline-end:8px}.g-khali{padding:12px 12px 28px;gap:8px}.g-khali b{font-size:20px}.g-khali>span{font-size:14px}.g-khali em{font-size:18px;padding:14px 14px 10px}.g-khali .g-tikat{width:70px}.g-jild h3,a:hover .g-jild h3{font-size:22px}
+.g-dev{grid-template-columns:80px 1fr;gap:16px;margin-top:24px}.g-dev h3{font-size:21px}.g-chauk{min-height:360px;margin:0 -20px}.g-gin b{font-size:104px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---- असली अंक के लिए: कम-ज़्यादा ख़बरें, बिना आंकड़ों का आमुख, उर्दू, और कभी-कभार वाली पट्टियां ---- */
+.g-room .save{color:inherit;font-size:inherit}.g-room .credit{font:inherit;color:inherit}
+.g-sawal .g-in{align-items:start}
+.g-sawal .g-lamba dt{font-size:36px}[data-pahar=dopahar] .g-sawal .g-lamba dt{font-size:clamp(48px,5.4vw,72px);line-height:1}
+[data-pahar=dopahar] .g-noank .g-f-subah{display:block;grid-row:1/3;margin-block:-40px -72px}
+.g-lifafa a:last-child:nth-child(odd){grid-column:1/-1}
+.g-chauda .g-jild{flex-direction:row;aspect-ratio:3/2}.g-chauda .g-jild :is(img,.art){width:46%;height:100%}
+.g-wall.n1{grid-template-columns:minmax(0,760px);justify-content:center}
+.g-aurgaon{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;margin-top:40px}.g-gaon .g-duo+.g-aurgaon{margin-top:128px}.g-aurgaon :is(img,.art){width:100%;aspect-ratio:3/2;object-fit:cover}.g-aurgaon p{margin:4px 0;font-size:17px}
+.ghar .g-gaon .pariband{margin:0;padding:0;border:0;background:none;color:inherit}.ghar .g-gaon .pariband::before,.ghar .g-gaon .pariband::after{content:none}
+.g-sawal dt,.g-gin b,.g-chuno button{font-family:"Teko",var(--f-poster)}
+.g-room .g-sab{margin:32px 0 0;font:500 20px/1.5 var(--f-head)}.g-sab a{color:var(--geru)}
+.g-daak a>img+h3{padding-top:20px}
+.g-upar:not(:has(>:not([hidden]))){display:none}
+.g-khaas{padding-block:24px}
+/* लकीरें नहीं */
+.ghar .band .act{width:100%}
+.ghar :is(.lastread,.band,.appband,footer,.ginti,.hdkbar,.morcha-rib,.weekly-band){border:0}.ghar .band>div+div{border:0}.ghar .band{gap:0 24px}
+html[lang=en] .g-room{--f-ui:"Noto Sans Devanagari",system-ui,sans-serif}
+html[lang=en] .g-board strong,html[lang=en] .g-lekh h2{line-height:1}
+html[lang=ur] .g-room :is(h2,h3,b,strong,em,q,small,p,dd){line-height:1.9}
+html[lang=ur] .g-room :is(.g-sh h2,.g-moh h2){line-height:1.7}html[lang=ur] .g-room .g-sh h2{line-height:1.7}
+html[lang=ur] .g-room .g-gin b,html[lang=ur] .g-chuno button{line-height:1}html[lang=ur] .g-room .g-q p{font-size:clamp(28px,3.4vw,46px)}html[lang=ur] .g-room .g-lekh h2{font-size:clamp(25px,2.6vw,34px)}
+html[lang=ur] .g-board strong{font-size:clamp(24px,2.5vw,32px)}html[lang=ur] .g-parche b{font-size:24px;padding-block:4px 0}html[lang=ur] .g-path button{padding-bottom:0;line-height:1.5}
+html[lang=ur] .g-daak a:first-child h3{font-size:26px}html[lang=ur] .g-bahas h3{min-height:3.8em}html[lang=ur] .g-khali em,html[lang=ur] .g-chalo{line-height:1.4;padding-block:8px}
+html[lang=ur] .g-jild h3,html[lang=ur] a:hover .g-jild h3{font-size:21px;padding-block:16px 8px}
+[dir=rtl] .g-f-raat :is(img,canvas){-webkit-mask-image:linear-gradient(270deg,transparent,#000 40%);mask-image:linear-gradient(270deg,transparent,#000 40%)}
+[dir=rtl][data-pahar=dopahar] .g-sawal .pc::after{background:linear-gradient(270deg,#F1F2EE var(--v),#ffffff2e var(--v))}
+@media(max-width:1000px){.g-kona{display:none}}
+@media(max-width:860px){.g-takht,.g-parche,.g-kitab{grid-template-columns:1fr 1fr}.g-takht a,.g-parche article,.g-kitab article{grid-column:auto}
+.g-takht a:last-child:nth-child(odd),.g-parche article:last-child:nth-child(odd){grid-column:1/-1}.g-parche article:last-child:nth-child(odd) :is(img,.art){aspect-ratio:16/9}
+.g-chauda .g-jild{flex-direction:column;aspect-ratio:3/4}.g-chauda .g-jild :is(img,.art){width:100%;height:52%}}
+@media(max-width:560px){.g-top{height:92px}.g-mast{font-size:47px}.g-mh{padding-top:10px}html[lang=en] .g-mast{font-size:31px;padding-top:.65em}html[lang=ur] .g-mast{font-size:46px}
+.g-path button{font-size:16px;padding-inline:4px}html[lang=en] .g-path button{font-size:15px}.g-bar{gap:8px;padding-inline-end:8px}.g-ctl{gap:0}.g-ctl .langs summary{padding:0 4px}
+.g-takht,.g-parche{grid-template-columns:1fr}.g-takht a:nth-child(n),.g-parche article:nth-child(n){grid-column:auto}.g-parche article:nth-child(n) :is(img,.art){aspect-ratio:4/3}
+[data-pahar=dopahar] .g-noank .g-f-subah{margin-block:-40px 0}.g-aurgaon{grid-template-columns:104px 1fr;gap:16px;margin-top:32px}.g-gaon .g-duo+.g-aurgaon{margin-top:88px}
+html[lang=ur] .g-room .g-fig{min-height:240px}}

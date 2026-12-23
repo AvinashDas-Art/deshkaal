@@ -124,5 +124,5 @@ module.exports = function ({ esc, IST_TODAY }) {
     const X = P[lg] || P.hi;
     return `<a class="mlp" href="${esc(URL)}" target="_blank" rel="noopener" lang="${lg}"${lg === "ur" ? ' dir="rtl"' : ""}><span class="mlp-in"><span class="mlp-k">${esc(X.k)}</span><span class="mlp-t"><span class="mlp-l">${esc(X.t)}</span><span class="mlp-s">${esc(X.s)}</span></span><span class="mlp-u"><span class="mlp-host" dir="ltr">${esc(HOST)}</span><span class="mlp-go">${esc(X.go)}</span><i aria-hidden="true">${lg === "ur" ? "←" : "→"}</i></span></span></a>`;
   }
-  return { band, strip, on };
+  return { band, strip, on, URL };
 };

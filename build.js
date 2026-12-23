@@ -99,7 +99,7 @@ const supportRibbon = () => `<div class="support-ribbon" role="complementary" ar
 const supportEnd = () => `<section class="article-support" aria-label="${LG === "en" ? "Reader support" : LG === "ur" ? "قارئین کا تعاون" : "पाठक-सहयोग"}">
   <div><b>${LG === "en" ? "If this work matters to you..." : LG === "ur" ? "اگر یہ کام آپ کے لیے اہم ہے..." : "अगर यह काम आपके लिए मायने रखता है..."}</b><p>${LG === "en" ? "Support Deshkaal with an amount of your choice. One-time and voluntary. Reading remains free." : LG === "ur" ? "اپنی پسند کی رقم سے دیش کال کا ساتھ دیجیے۔ یہ ایک بار کا رضاکارانہ تعاون ہے۔ پڑھنا مفت رہے گا۔" : "अपनी पसंद की राशि से देशकाल का साथ दीजिए। यह एकमुश्त, स्वैच्छिक सहयोग है। पढ़ना मुफ़्त रहेगा।"}</p></div>${RZP_BUTTON_SCRIPT}
 </section>`;
-function layout({ title, desc, url, body, tab = "", catOn = "", extraHead = "", image = "/og.png", published = "", alt = null, noindex = false }) {
+function layout({ title, desc, url, body, tab = "", catOn = "", extraHead = "", image = "/og.png", published = "", alt = null, noindex = false, ghar = null }) {
   const B = BRAND[LG];
   const homepageTitle = url === "/" ? "देशकाल (Deshkaal) · ख़बरें, संपादकीय और साहित्य" : "";
   const full = homepageTitle || (title ? `${title} · ${B}` : `${B}${LG === "en" ? "" : " (Deshkaal)"} · ${T.tagline}`);
@@ -111,8 +111,20 @@ function layout({ title, desc, url, body, tab = "", catOn = "", extraHead = "", 
   const fonts = LG === "ur"
     ? "family=Yatra+One&family=Lalezar&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600&family=Teko:wght@500;600"
     : "family=Yatra+One&family=Kalam:wght@400;700&family=Laila:wght@300;500;600&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Sans+Devanagari:wght@400;500" + (LG === "en" ? "&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Fraunces:opsz,wght@9..144,500;9..144,600" : "");
+  /* ऊपर के बटन: भीतरी पन्नों की पट्टी और होमपेज के मेन्यू, दोनों में यही */
+  const ctl = {
+    live: LIVE_ON ? `<a class="livepill" href="/live/" title="${T.liveWall}"><i aria-hidden="true"></i><span>${T.liveShort}</span></a>` : "",
+    langs: `<details class="langs"><summary aria-label="${T.langLabel}">${LANGNAME[LG]}</summary><div class="lmenu">${LANGS.map(l => `<a href="${pageIn(l)}" lang="${l}"${l === LG ? ' aria-current="true"' : ""}>${LANGNAME[l]}</a>`).join("")}</div></details>`,
+    smaller: `<button class="ctl" id="smaller" aria-label="${T.smaller}">${LG === "hi" ? "अ" : LG === "ur" ? "ا" : "A"}−</button>`,
+    bigger: `<button class="ctl" id="bigger" aria-label="${T.bigger}">${LG === "hi" ? "अ" : LG === "ur" ? "ا" : "A"}+</button>`,
+    theme: `<button class="ctl" id="theme">${T.theme}</button>`,
+    who: `<button class="ctl" id="who">${T.signin}</button>`,
+    search: `<button class="sic" id="sopen" type="button" aria-haspopup="dialog" aria-label="${SR[LG].t}" title="${SR[LG].t}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.2" stroke="currentColor" stroke-width="2.2"/><path d="M7.4 8.4a3.2 3.2 0 0 1 2.6-1.6" stroke="currentColor" stroke-width="1.6" opacity=".55"/><path d="M14.7 14.7 20.5 20.5" stroke="#CF3A2E" stroke-width="3.4"/></svg></button>`,
+    support: supportRibbon()
+  };
+  const cats = `<a href="${PRE}/" class="${catOn === "सब" ? "on" : ""}">${T.all}</a>${CATS.map(c => `<a href="${PRE}/shreni/${SLUG[c]}/" class="${catOn === c ? "on" : ""}">${cn(c)}</a>`).join("")}<a href="${PRE}/hamsafar/" class="arch ${tab === "hamsafar" ? "on" : ""}">${LG === "ur" ? "ہم سفر" : LG === "en" ? "Hamsafar" : "हमसफ़र"}</a><a href="${PRE}/purane/" class="arch ${tab === "purane" ? "on" : ""}">${T.archive}</a>`;
   return `<!doctype html>
-<html lang="${LG}"${LG === "ur" ? ' dir="rtl"' : ""}>
+<html lang="${LG}"${LG === "ur" ? ' dir="rtl"' : ""}${ghar ? ' data-pahar="subah"' : ""}>
 <head>
   <meta name="google-adsense-account" content="ca-pub-9435995432087598">
 <meta charset="utf-8">
@@ -145,7 +157,9 @@ function layout({ title, desc, url, body, tab = "", catOn = "", extraHead = "", 
 <link rel="alternate" type="application/rss+xml" title="देशकाल" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${fonts}&display=swap">
-<link rel="stylesheet" href="/styles.css?v=${AV}">
+<link rel="stylesheet" href="/styles.css?v=${AV}">${ghar ? `
+<link rel="stylesheet" href="/ghar.css?v=${AV}">
+${GH.headScript}` : ""}
 ${extraHead}
 ${["/", "/en/", "/ur/"].includes(url) ? `<script type="application/ld+json">${JSON.stringify([
   { "@context": "https://schema.org", "@type": "WebSite", "name": "देशकाल", "alternateName": ["Deshkaal", "deshkaal.xyz", "دیش کال", "Desh Kaal"], "url": SITE + "/", "inLanguage": ["hi", "en", "ur"],
@@ -155,32 +169,33 @@ ${["/", "/en/", "/ur/"].includes(url) ? `<script type="application/ld+json">${JS
     "sameAs": ["https://t.me/deshkaal", "https://whatsapp.com/channel/0029Vb8hHGPBadmUpTWYYI1W", "https://www.facebook.com/1042770568927482", "https://deshkaalxyz.substack.com"] }
 ]).replace(/</g, "\\u003c")}</script>` : ""}
 </head>
-<body>
+<body${ghar ? ' class="ghar"' : ""}>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="brush" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03 0.11" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
-${ML.strip(LG)}
+${ghar ? GH.top({ ...ghar, ctl, cats, mast: MAST[LG], AV }) : `${ML.strip(LG)}
 <div class="wrap" id="top">
   <div class="strip">
     <span class="date">${dayLabel(today.date)} · ${T.daily}</span>
     <div class="controls">
-      ${LIVE_ON ? `<a class="livepill" href="/live/" title="${T.liveWall}"><i aria-hidden="true"></i><span>${T.liveShort}</span></a>` : ""}
+      ${ctl.live}
       ${SHOW_PAPER ? `<a class="paper" href="/akhbar/" title="${T.paper}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v9a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12.5h7M7 16h4"/></svg><span>${T.paper}</span></a>` : ""}
-      <details class="langs"><summary aria-label="${T.langLabel}">${LANGNAME[LG]}</summary><div class="lmenu">${LANGS.map(l => `<a href="${pageIn(l)}" lang="${l}"${l === LG ? ' aria-current="true"' : ""}>${LANGNAME[l]}</a>`).join("")}</div></details>
-      <button class="ctl" id="smaller" aria-label="${T.smaller}">${LG === "hi" ? "अ" : LG === "ur" ? "ا" : "A"}−</button>
-      <button class="ctl" id="bigger" aria-label="${T.bigger}">${LG === "hi" ? "अ" : LG === "ur" ? "ا" : "A"}+</button>
-      <button class="ctl" id="theme">${T.theme}</button>
-      <button class="ctl" id="who">${T.signin}</button>
-      <button class="sic" id="sopen" type="button" aria-haspopup="dialog" aria-label="${SR[LG].t}" title="${SR[LG].t}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.2" stroke="currentColor" stroke-width="2.2"/><path d="M7.4 8.4a3.2 3.2 0 0 1 2.6-1.6" stroke="currentColor" stroke-width="1.6" opacity=".55"/><path d="M14.7 14.7 20.5 20.5" stroke="#CF3A2E" stroke-width="3.4"/></svg></button>
-      ${supportRibbon()}
+      ${ctl.langs}
+      ${ctl.smaller}
+      ${ctl.bigger}
+      ${ctl.theme}
+      ${ctl.who}
+      ${ctl.search}
+      ${ctl.support}
     </div>
   </div>
   <header class="masthead">
     <${title ? "p" : "h1"} class="mh"><a href="${PRE}/" class="mast" aria-label="${B}"><span class="w">${MAST[LG]}</span></a></${title ? "p" : "h1"}>
     <p class="tag">${T.tagline}</p>
     <nav class="cats" aria-label="${T.cats}">
-      <a href="${PRE}/" class="${catOn === "सब" ? "on" : ""}">${T.all}</a>${CATS.map(c => `<a href="${PRE}/shreni/${SLUG[c]}/" class="${catOn === c ? "on" : ""}">${cn(c)}</a>`).join("")}<a href="${PRE}/hamsafar/" class="arch ${tab === "hamsafar" ? "on" : ""}">${LG === "ur" ? "ہم سفر" : LG === "en" ? "Hamsafar" : "हमसफ़र"}</a><a href="${PRE}/purane/" class="arch ${tab === "purane" ? "on" : ""}">${T.archive}</a>
+      ${cats}
     </nav>
-  </header>
+  </header>`}
   <main>${body}</main>
+${ghar ? `<div class="wrap">` : ""}
   <footer>
     <a class="mast small totop-mast" href="#top" aria-label="${LG === "en" ? "Back to top" : LG === "ur" ? "اوپر جائیں" : "सबसे ऊपर जाएं"}"><span class="w">${MAST[LG]}</span></a>
     <span>${T.foot}</span>
@@ -215,12 +230,13 @@ ${ML.strip(LG)}
 </div>
 <a class="totop" href="#top" id="totop" aria-label="${LG === "en" ? "Back to top" : LG === "ur" ? "اوپر جائیں" : "सबसे ऊपर जाएं"}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5 12 5.5l6 6"/></svg><span>${LG === "en" ? "Top" : LG === "ur" ? "اوپر" : "ऊपर"}</span></a>
 <script src="/art.js?v=${AV}"></script>
-<script src="/client.js?v=${AV}"></script>
+<script src="/client.js?v=${AV}"></script>${ghar ? `
+<script src="/ghar.js?v=${AV}"></script>` : ""}
 </body>
 </html>`;
 }
 
-const AV = require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/akhbar.css", "src/charcha-client.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8);
+const AV = require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/akhbar.css", "src/charcha-client.js", "src/ghar.css", "src/ghar-client.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8);
 const SHOW_PAPER = false; // ईपेपर बंद (मालिक का फ़ैसला, 11 नवंबर 2026): पुराने अंक /akhbar/<date>/ पर बने रहते हैं, लिंक और नयी PDF नहीं
 const SR = {
   hi: { ph: "कोई ख़बर, लेखक, जगह या मुद्दा खोजिए", t: "खोज", close: "बंद करें", hint: "जैसे: मज़दूर, बिहार, PARI, ग़ज़ा, किसान" },
@@ -269,10 +285,6 @@ function chartSVG(c) {
 }
 const dayNo = d => Math.floor(Date.parse(d + "T00:00:00Z") / 864e5);
 const heroPick = d => { const t = new Date(d + "T00:00:00Z"); if (t.getUTCDay() === 0) return 0; const n = dayNo(d); return [1, 2, 3, 4, 5, 6][(n + Math.floor(n / 7)) % 6]; };
-/* ख़बरों की प्रस्तुति: तारीख़ से तय, लगातार दो दिन अलग (वर्ग gv0-3 ग्रिड के लिए, kv0-3 ख़बर-सूची के लिए) */
-const presPick = (d, n) => { const k = dayNo(d); const gv = (k + Math.floor(k / 4)) % 4, kv = (k + Math.floor(k / 5)) % 4;
-  const ok = (v, c) => v === 1 && !(c >= 6 && c % 3 === 0) ? 2 : v;
-  return { vichar: ok(gv, n.vichar), pari: ok((gv + 2) % 4, n.pari), khabar: kv }; };
 function heroRally(L, kick) {
   const R = { hi: { tag: "विशेष कवरेज", sub: "रामलीला मैदान · 1 नवंबर 2026 · आठ भाषण, एक मंच", more: "पूरी कवरेज पढ़िए", of: "नेताओं की आवाज़ें" },
     en: { tag: "Special coverage", sub: "Ramlila Maidan · 1 November 2026 · eight speeches, one stage", more: "Read the full coverage", of: "The voices" },
@@ -385,15 +397,18 @@ const toonBand = c0 => { const c = toonL(c0), K = TC[LG], cfg = artistCfg(c); re
   <figure class="toon-board"><a class="toon-frame" href="${cartoonURL(c)}" aria-label="${TOON[LG][2]}"><span class="toon-tape l" aria-hidden="true"></span><span class="toon-tape r" aria-hidden="true"></span><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"></a>
   <figcaption><span class="toon-sig">${esc(c.artist)}</span><span>${dayLabel(c.date)}</span></figcaption></figure></section>`; };
 
-const toonDuoBand = () => { /* 4 दिसंबर 2026 से: तन्मय त्यागी की 'मोहब्बत की दुकान' पहली, सतीश आचार्य दूसरे; मालिक का कार्टून `slot: true` हो तो वही पहले (15 दिसंबर 2026 से) */ const rank = c => artistSlug(c) === "tanmay-tyagi" ? 0 : artistSlug(c) === "satish-acharya" ? 2 : 1; const today = PUB_TOONS.filter(c => c.date === LATEST_DAY).sort((a, b) => (b.slot ? 1 : 0) - (a.slot ? 1 : 0) || rank(a) - rank(b)); let cards = today.slice(0, 2); if (cards.length < 2) { const have = new Set(cards.map(artistSlug)); DUO_SLUGS.forEach(slug => { if (cards.length < 2 && !have.has(slug)) { const c = latestArtist(slug); if (c) { cards.push(c); have.add(slug); } } }); } cards = cards.slice(0, 2).sort((a, b) => (b.slot ? 1 : 0) - (a.slot ? 1 : 0) || rank(a) - rank(b)); if (!cards.length) return "";
+const duoCards = () => { /* 4 दिसंबर 2026 से: तन्मय त्यागी की 'मोहब्बत की दुकान' पहली, सतीश आचार्य दूसरे; मालिक का कार्टून `slot: true` हो तो वही पहले (15 दिसंबर 2026 से) */ const rank = c => artistSlug(c) === "tanmay-tyagi" ? 0 : artistSlug(c) === "satish-acharya" ? 2 : 1; const today = PUB_TOONS.filter(c => c.date === LATEST_DAY).sort((a, b) => (b.slot ? 1 : 0) - (a.slot ? 1 : 0) || rank(a) - rank(b)); let cards = today.slice(0, 2); if (cards.length < 2) { const have = new Set(cards.map(artistSlug)); DUO_SLUGS.forEach(slug => { if (cards.length < 2 && !have.has(slug)) { const c = latestArtist(slug); if (c) { cards.push(c); have.add(slug); } } }); } cards = cards.slice(0, 2).sort((a, b) => (b.slot ? 1 : 0) - (a.slot ? 1 : 0) || rank(a) - rank(b)); return cards; };
+/* होमपेज का कार्टून-कमरा: शीर्षक और कार्ड */
+const toonRoom = () => { const cards = duoCards(); if (!cards.length) return null;
   /* एक ही कार्टूनिस्ट के दो कार्टून: एक छतरी, एक शीर्षक */
-  if (cards.length >= 2 && artistSlug(cards[0]) === artistSlug(cards[1]) && cards[0].duo) { const cfg = artistCfg(cards[0]), D = cards[0].duo, H = D.h[LG] || D.h.hi, DD = D.dek[LG] || D.dek.hi;
-    const items = cards.map(c0 => { const c = toonL(c0); return `<article class="toon-one-item"><a class="toon-card-img" href="${cartoonURL(c)}"><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"></a><p class="toon-one-cap"><b>${esc(c.subject || "")}</b><a href="${cartoonURL(c)}">${c.chutki ? TC[LG].read : TOON[LG][2]}</a></p></article>`; }).join("");
-    return `<section class="toon-duo toon-one"><div class="toon-duo-head"><div><p class="kicker">${esc(cfg[LG])}</p><h3>${esc(H)}</h3></div><p>${esc(DD)}</p></div><div class="toon-duo-grid">${items}</div></section>`; }
+  const kaard = (c0, t, by) => { const c = toonL(c0); return { url: cartoonURL(c), img: c.img, w: c.w, hgt: c.h, alt: c.alt, t: t(c), by: by(c) }; };
+  if (cards.length >= 2 && artistSlug(cards[0]) === artistSlug(cards[1]) && cards[0].duo) { const D = cards[0].duo;
+    return { h: D.h[LG] || D.h.hi, dek: D.dek[LG] || D.dek.hi, cards: cards.map(c0 => kaard(c0, c => c.subject || artistCfg(c0)[LG], () => artistCfg(c0)[LG])) }; }
   const tyagiLead = artistSlug(cards[0]) === "tanmay-tyagi"; const SEC2 = cards[1] ? toonL(cards[1]).artist : "";
   const TITLE = tyagiLead ? (LG === "en" ? "Mohabbat Ki Dukaan" : LG === "ur" ? "محبت کی دکان" : "मोहब्बत की दुकान") : (LG === "en" ? "Two lines, two views" : LG === "ur" ? "دو لکیریں، دو نظریے" : "रेखाओं की दो आवाज़ें");
   const BLURB = tyagiLead ? (LG === "en" ? `Tanmaya Tyagi's line, and ${SEC2}'s beside it.` : LG === "ur" ? `تنمے تیاگی کی لکیر، اور ساتھ ${SEC2} کی۔` : `तन्मय त्यागी की लकीर, और साथ में ${SEC2} की।`) : (LG === "en" ? "Two cartoonists, two ways of looking at the day." : LG === "ur" ? "دو کارٹونسٹ، دن کو دیکھنے کے دو انداز۔" : "दो कार्टूनिस्ट, दिन को देखने के दो अलग अंदाज़।");
-  return `<section class="toon-duo"><div class="toon-duo-head"><div><p class="kicker">${LG === "en" ? "CARTOONS" : LG === "ur" ? "کارٹون" : "कार्टून"}</p><h3>${TITLE}</h3></div><p>${BLURB}</p></div><div class="toon-duo-grid">${cards.map(c0 => { const c = toonL(c0), cfg = artistCfg(c); return `<article class="toon-card"><div class="toon-card-top"><div><h4>${esc(cfg[LG])}</h4><p>${esc(c.artist)}</p></div><a href="${artistURL(artistSlug(c))}">${LG === "en" ? "All cartoons →" : LG === "ur" ? "سب کارٹون ←" : "पूरा पन्ना →"}</a></div><a class="toon-card-img" href="${cartoonURL(c)}"><span class="toon-tape l" aria-hidden="true"></span><span class="toon-tape r" aria-hidden="true"></span><img src="${c.img}" width="${c.w}" height="${c.h}" alt="${esc(c.alt)}" loading="lazy"></a><div class="toon-card-foot"><span>${dayLabel(c.date)}</span><a href="${cartoonURL(c)}">${LG === "en" ? "Open cartoon" : LG === "ur" ? "کارٹون دیکھیں" : "कार्टून देखिए"} ↗</a></div></article>`; }).join("")}</div></section>`; };
+  const sabhar = { hi: ", साभार", en: ", courtesy the artist", ur: "، بشکریہ" }[LG];
+  return { h: TITLE, dek: BLURB, cards: cards.map(c0 => kaard(c0, () => artistCfg(c0)[LG], c => c.artist + (c0.srcUrl || c0.credit ? sabhar : ""))) }; };
 
 function cartoonPage(c0) {
   const c = toonL(c0), K = TC[LG], cfg = artistCfg(c), others = PUB_TOONS.filter(x => x !== c0 && artistSlug(x) === artistSlug(c0)).slice(0, 8).map(toonL), url = cartoonURL(c), u = encodeURIComponent(`${SITE}${url}`), t = encodeURIComponent(`${cfg[LG]}: ${K.of(c.artist)}`);
@@ -628,18 +643,18 @@ const T100 = fs.existsSync("data/time100.json") ? JSON.parse(fs.readFileSync("da
 const T1 = o => (o && (o[LG] || o.hi)) || "";
 /* हम देखेंगे: दो ज़ुबानों की पत्रिका का अंक-पट्टा (data/hum-dekhenge.json; आमुख के ठीक नीचे) */
 const HDK = fs.existsSync("data/hum-dekhenge.json") ? JSON.parse(fs.readFileSync("data/hum-dekhenge.json", "utf8")) : null;
+/* हम देखेंगे: नया अंक आने की तारीख़ (from) से ठीक एक महीना दिखता है, फिर अपने आप हट जाता है (मालिक का आदेश, 23 दिसंबर 2026)।
+   नये अंक पर data/hum-dekhenge.json में from, pdf, cover, kicker, meta और strip बदलिए, बस। */
+const hdkTak = d => { const t = new Date(d + "T00:00:00Z"), m = t.getUTCMonth(); t.setUTCMonth(m + 1); if (t.getUTCMonth() !== (m + 1) % 12) t.setUTCDate(0); return t.toISOString().slice(0, 10); };
+const hdkOn = () => !!(HDK && HDK.active && HDK.from && IST_TODAY >= HDK.from && IST_TODAY < hdkTak(HDK.from));
 function humDekhengeBlock() {
-  if (!HDK || !HDK.active) return "";
-  /* पतली विज़ुअल पट्टी: अंक का कवर, नाम, एक पंक्ति का परिचय और PDF की कड़ी */
-  const X = {
-    hi: { tag: "विशेष", k: "दो ज़ुबानें · एक पन्ना · नवंबर 2026", meta: "48 पन्ने · 10 टुकड़े", cta: "पूरा अंक पढ़ें (PDF)" },
-    en: { tag: "Special", k: "Two languages · one page · November 2026", meta: "48 pages · 10 pieces", cta: "Read the full issue (PDF)" },
-    ur: { tag: "خصوصی", k: "دو زبانیں · ایک صفحہ · نومبر 2026", meta: "48 صفحات · 10 تحریریں", cta: "پورا شمارہ پڑھیں (PDF)" }
-  }[LG] || {};
+  if (!hdkOn()) return "";
+  const pick = o => (o && (o[LG] || o.hi)) || "";
+  const X = { ...{ hi: { tag: "विशेष", cta: "पूरा अंक पढ़ें (PDF)" }, en: { tag: "Special", cta: "Read the full issue (PDF)" }, ur: { tag: "خصوصی", cta: "پورا شمارہ پڑھیں (PDF)" } }[LG], k: pick(HDK.kicker), meta: pick(HDK.meta) };
   const A = LG === "en" ? "en" : "hi";
   return `<section class="hdkbar" dir="ltr" aria-labelledby="hdk-t">
   <a class="hdkbar-l" href="${HDK.pdf}" target="_blank" rel="noopener">
-    <img class="hdkbar-cover" src="/media/hum-dekhenge/november-2026-cover.jpg" alt="" width="52" height="72" loading="lazy" decoding="async">
+    <img class="hdkbar-cover" src="${esc(HDK.cover)}" alt="" width="52" height="72" loading="lazy" decoding="async">
     <span class="hdkbar-tx">
       <span class="hdkbar-top"><span class="hdkbar-tag">${esc(X.tag)}</span><span class="hdkbar-k">${esc(X.k)}</span></span>
       <b class="hdkbar-h" id="hdk-t"><span lang="hi">हम देखेंगे</span><span class="hdkbar-en" lang="en">Hum Dekhenge</span></b>
@@ -671,12 +686,6 @@ function time100Page() {
 }
 
 /* ज़मीन के मोर्चे (sec "jan"): देश भर के जनपक्षीय और मानवाधिकार आंदोलनों की रोज़ की ख़बरें, "मोर्चा-पट्टी" के ढंग में */
-function janBand(items, head) {
-  if (!items.length) return "";
-  const states = [...new Set(items.map(a => a.state).filter(Boolean))];
-  return `<section class="jan">${head("jan")}${states.length ? `<p class="jan-states"><span>${T.janToday}</span>${states.map(x => `<b>${esc(x)}</b>`).join("")}</p>` : ""}
-  <div class="jan-grid">${items.map((a, i) => `<article class="jan-card"><a href="${href(a)}"><span class="jan-no" aria-hidden="true">${i + 1}</span><p class="jan-place">${esc(a.place || a.state || cn(a.cat))}</p><h4>${esc(a.h)}</h4><p class="dek">${esc(a.dek)}</p>${a.ask ? `<p class="jan-ask"><b>${T.janAsk}</b> ${esc(a.ask)}</p>` : ""}</a><p class="src">${esc(a.pub)} · ${esc(a.date)} · ${saveBtn(a)}</p></article>`).join("")}</div></section>`;
-}
 
 function homePage() {
   const by = k => today.items.filter(a => a.sec === k);
@@ -688,28 +697,19 @@ function homePage() {
   const pari = today.items.filter(a => isRuralReport(a));
   
   const vid = today.items.find(a => a.sec === "video");
-  const PV = presPick(today.date, { vichar: vichar.length, pari: pari.length });
   const head = k => `<div class="sechead sec-${k}"><h3>${T.sec[k][0]}</h3><p>${T.sec[k][1]}</p></div>`;
   const kRow = a => `<article><a href="${href(a)}"><p class="kicker">${cn(a.cat)} · ${esc(a.pub)}</p><h4>${esc(a.h)}</h4><p class="dek">${esc(a.dek)}</p></a><p class="src">${esc(a.by)} · ${esc(a.date)} · ${saveBtn(a)}</p></article>`;
   const NT = fs.existsSync("data/notice.json") ? JSON.parse(fs.readFileSync("data/notice.json", "utf8")) : null;
   const notice = NT && NT.date === IST_TODAY && NT[LG] ? `<aside class="notice" data-date="${NT.date}"><span class="nt-k">${LG === "en" ? "A note" : LG === "ur" ? "ایک گزارش" : "एक गुज़ारिश"}</span><p>${esc(NT[LG])}</p></aside>` : "";
-  const body = `${notice}<div class="lastread" id="lastread" hidden></div>${NI.ribbon(LG)}${PS.front(LG)}${PS.toonWall(LG)}${NI.band(LG)}${VH.lead(LG)}${campaignBand()}${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>` : ""}
-  ${hero(L, (M ? T.sec.morcha[0] : T.sec.amukh[0]) + (L.by ? " · " + esc(L.by) : ""))}${humDekhengeBlock()}
-  ${VOICES(LG, today, PRE)}${M ? liveTeaser() + morchaBand(M) + "</section>" : liveTeaser()}
+  /* रोज़ के कमरे src/ghar.js बनाता है। कभी-कभार वाली पट्टियां दो जगह बैठती हैं: upar (आमुख से पहले) और khaas (उस पहर के ख़ास कमरे के बाद)। */
+  const upar = `${notice}<div class="lastread" id="lastread" hidden></div>${NI.ribbon(LG)}${PS.front(LG)}${PS.toonWall(LG)}${NI.band(LG)}${VH.lead(LG)}${campaignBand()}`;
+  const khaas = `${M ? `<section class="special"><div class="morcha-rib"><span class="mr-tag">${T.special}</span><b>${T.sec.morcha[0]}</b>${LIVE_ON ? `<a class="mr-wall" href="/live/">${T.liveWall}</a>` : (LIVE_ARCHIVE ? `<a class="mr-wall" href="${PRE}/live/">${(LA[LG] || LA.hi).k} →</a>` : "")}</div>${liveTeaser()}${morchaBand(M)}</section>` : liveTeaser()}${humDekhengeBlock()}${VOICES(LG, today, PRE)}
   ${rajaji.length ? `<section class="rajaji">${head("rajaji")}${rajaji[0].photo ? `<article class="rj-lead"><a href="${href(rajaji[0])}">${art(rajaji[0])}<div class="in"><p class="kicker">${esc(rajaji[0].pub)} · ${esc(rajaji[0].date)}</p><h3>${esc(rajaji[0].h)}</h3><p class="dek">${esc(rajaji[0].dek)}</p></div></a></article>` : ""}<div class="clist">${(rajaji[0].photo ? rajaji.slice(1) : rajaji).map(kRow).join("")}</div></section>` : ""}
-  ${janBand(jan, head)}
-  ${VH.band(LG) || weeklyBand()}
-  ${vis.length ? `<section class="visesh-band"><div class="sechead sec-visesh"><h3>${LG === "en" ? "Special feature" : LG === "ur" ? "خصوصی تحریر" : "विशेष आलेख"}</h3><p>${LG === "en" ? "One piece worth a pause" : LG === "ur" ? "ایک تحریر جو ٹھہر کر پڑھنے کی ہے" : "एक टिप्पणी, जो ठहरकर पढ़ने लायक़ है"}</p></div>${vis.map(a => `<article class="visesh"><a href="${href(a)}">${art(a)}<div class="in"><p class="kicker">${cn(a.cat)} · ${esc(a.by)}</p><h3>${esc(a.h)}</h3><p class="dek">${esc(a.dek)}</p><span class="vmore">${LG === "en" ? "Read the piece →" : LG === "ur" ? "پوری تحریر پڑھیں ←" : "पूरा आलेख पढ़ें →"}</span></div></a></article>`).join("")}</section>` : ""}
-  ${vichar.length ? `<section class="vichar">${head("vichar")}<div class="grid g3 gv${PV.vichar}">${vichar.map(card).join("")}</div></section>` : ""}
-  ${khabar.length ? `<section class="khabar">${head("khabar")}<div class="clist kv${PV.khabar}">${khabar.map(kRow).join("")}</div></section>` : ""}
-  ${pari.length ? `<section class="pariband">${head("pari")}<div class="grid g3 gv${PV.pari}">${pari.map(card).join("")}</div></section>` : ""}
-  ${vid ? videoBand(vid) : ""}
-  ${lits.length ? `<section class="litband">${head("sahitya")}<div class="litgrid">${lits.map(lit).join("")}</div></section>` : ""}
-  ${PS.frontOn ? "" : toonDuoBand()}
-  ${HS.band(LG)}
-  ${ML.band(LG)}
-  ${connect()}`;
-  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body, tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
+  ${VH.bandItem(LG) ? "" : weeklyBand()}
+  ${vis.length ? `<section class="visesh-band"><div class="sechead sec-visesh"><h3>${LG === "en" ? "Special feature" : LG === "ur" ? "خصوصی تحریر" : "विशेष आलेख"}</h3><p>${LG === "en" ? "One piece worth a pause" : LG === "ur" ? "ایک تحریر جو ٹھہر کر پڑھنے کی ہے" : "एक टिप्पणी, जो ठहरकर पढ़ने लायक़ है"}</p></div>${vis.map(a => `<article class="visesh"><a href="${href(a)}">${art(a)}<div class="in"><p class="kicker">${cn(a.cat)} · ${esc(a.by)}</p><h3>${esc(a.h)}</h3><p class="dek">${esc(a.dek)}</p><span class="vmore">${LG === "en" ? "Read the piece →" : LG === "ur" ? "پوری تحریر پڑھیں ←" : "पूरा आलेख पढ़ें →"}</span></div></a></article>`).join("")}</section>` : ""}`;
+  const ghar = { LG, PRE, T, esc, href, imgSrc, art, credit, saveBtn, splitHead, readMin, listenMin, dayLabel, dayNo, ytThumb, today, L, kick: M ? T.sec.morcha[0] : T.sec.amukh[0],
+    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, connect: connect() };
+  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
 }
 
 const isVid = a => !!(a.yt || a.ia);
@@ -852,6 +852,7 @@ const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), charch
    जुड़ जाए तो भी वह अंतिम अंक के बनने तक साइट पर नहीं आती (मालिक का निर्देश, 18 नवंबर 2026)। */
 const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
 const NI = require("./src/newissue.js")({ esc, IST_TODAY });
+const GH = require("./src/ghar.js"); // होमपेज "चार पहर"
 const ML = require("./src/mohalla.js")({ esc, IST_TODAY });
 const VJ = require("./src/vijnipti.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY, supportEnd });
 const VOICES = require("./src/voices.js")({ esc, href });
@@ -1055,6 +1056,8 @@ out("indexnow-urls.txt", require("./src/seo.js").pagesIn("dist", SITE).filter(p 
 out("styles.css", fs.readFileSync("src/styles.css", "utf8"));
 out("art.js", fs.readFileSync("src/art.js", "utf8"));
 out("client.js", fs.readFileSync("src/client.js", "utf8"));
+out("ghar.css", fs.readFileSync("src/ghar.css", "utf8"));
+out("ghar.js", fs.readFileSync("src/ghar-client.js", "utf8"));
 out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
 (function copyDir(from, to) {
   for (const f of fs.readdirSync(from)) {
@@ -1062,7 +1065,7 @@ out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
     if (fs.statSync(src).isDirectory()) copyDir(src, dst); else { fs.mkdirSync(to, { recursive: true }); fs.copyFileSync(src, dst); }
   }
 })("public", "dist");
-out("sw.js", fs.readFileSync("public/sw.js", "utf8").replace("__VERSION__", today.date + "-" + all.length + "-" + require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8)));
+out("sw.js", fs.readFileSync("public/sw.js", "utf8").replace("__VERSION__", today.date + "-" + all.length + "-" + require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/ghar.css", "src/ghar-client.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8)));
 console.log(`बन गयी: ${days.length} दिन, ${all.length} टिप्पणियां, ${CATS.length} श्रेणियां · English ${HAS.en.size}, اردو ${HAS.ur.size}`);
 
 // support ribbon polish

@@ -1,0 +1,33 @@
+{
+ "_": "होमपेज के आमुख की तस्वीरें, पहर के हिसाब से। हर दिन अगली तस्वीर अपने आप आती है; जो उस दिन किसी लेख में लगी हो या पिछले छह दिन में छपी हो, वह छोड़ दी जाती है। pos = object-position। सारी तस्वीरें शैलेश मिश्र की।",
+ "subah": [
+  { "src": "/media/shailesh/khet-subah.jpg", "pos": "60% 50%", "alt": { "hi": "गुलाबी सुबह में खेत, पेड़ और उगता सूरज", "en": "A field, a tree and the rising sun on a pink morning", "ur": "گلابی صبح میں کھیت، پیڑ اور اگتا سورج" } },
+  { "src": "/media/shailesh/dhan-khet-pahad.jpg", "pos": "50% 60%", "alt": { "hi": "बादलों के नीचे धान के खेत और पहाड़", "en": "Paddy fields and hills under clouds", "ur": "بادلوں کے نیچے دھان کے کھیت اور پہاڑ" } },
+  { "src": "/media/shailesh/jheel-gol-tapu.jpg", "pos": "50% 60%", "alt": { "hi": "झील पर तैरते गोल हरे टापू", "en": "Round green islands floating on a lake", "ur": "جھیل پر تیرتے گول ہرے ٹاپو" } },
+  { "src": "/media/shailesh/jheel-safed-ghar.jpg", "pos": "50% 50%", "alt": { "hi": "झील के किनारे सफ़ेद घर और पानी में उसकी छाया", "en": "A white house by a lake and its reflection", "ur": "جھیل کے کنارے سفید گھر اور پانی میں اس کا عکس" } },
+  { "src": "/media/shailesh/pahad-badal-dhoop.jpg", "pos": "50% 40%", "alt": { "hi": "बादलों से छनती धूप, नीचे पहाड़ी घाटी", "en": "Sunlight through clouds over a hill valley", "ur": "بادلوں سے چھنتی دھوپ، نیچے پہاڑی وادی" } },
+  { "src": "/media/shailesh/hari-pahadiyan.jpg", "pos": "50% 60%", "alt": { "hi": "हरी पहाड़ियों पर चरते मवेशी", "en": "Cattle grazing on green hills", "ur": "ہری پہاڑیوں پر چرتے مویشی" } },
+  { "src": "/media/shailesh/dhan-khet-ped.jpg", "pos": "50% 50%", "alt": { "hi": "धान के खेत में अकेला पेड़, पीछे पहाड़", "en": "A lone tree in a paddy field, hills behind", "ur": "دھان کے کھیت میں اکیلا پیڑ، پیچھے پہاڑ" } },
+  { "src": "/media/shailesh/pani-par-jhopdi.jpg", "pos": "50% 50%", "alt": { "hi": "पानी पर तैरती एक झोपड़ी", "en": "A hut floating on water", "ur": "پانی پر تیرتی ایک جھونپڑی" } }
+ ],
+ "shaam": [
+  { "src": "/media/shailesh/maidan-dhalta-suraj.jpg", "pos": "50% 88%", "alt": { "hi": "मैदान पर ढलता सूरज", "en": "The sun setting over an open field", "ur": "میدان پر ڈھلتا سورج" } },
+  { "src": "/media/shailesh/naya-66.jpg", "pos": "50% 72%", "alt": { "hi": "पेड़ों और छतों के पीछे नारंगी सूरज", "en": "An orange sun behind trees and rooftops", "ur": "پیڑوں اور چھتوں کے پیچھے نارنجی سورج" } },
+  { "src": "/media/shailesh/naya-17.jpg", "pos": "50% 45%", "alt": { "hi": "पहाड़ के पीछे ढलता सूरज, नीचे झील", "en": "The sun going down behind hills, a lake below", "ur": "پہاڑ کے پیچھے ڈھلتا سورج، نیچے جھیل" } },
+  { "src": "/media/shailesh/gahra-lal-suraj.jpg", "pos": "50% 62%", "alt": { "hi": "गहरे लाल आसमान में डूबता सूरज", "en": "The sun sinking in a deep red sky", "ur": "گہرے لال آسمان میں ڈوبتا سورج" } },
+  { "src": "/media/shailesh/goalpost-suraj.jpg", "pos": "50% 60%", "alt": { "hi": "गोलपोस्ट के पीछे डूबता सूरज, परछाइयों में खिलाड़ी", "en": "The sun setting behind a goalpost, players in silhouette", "ur": "گول پوسٹ کے پیچھے ڈوبتا سورج، پرچھائیوں میں کھلاڑی" } },
+  { "src": "/media/shailesh/naya-60.jpg", "pos": "50% 60%", "alt": { "hi": "सूरज डूबने के बाद शहर की बत्तियां", "en": "City lights after sundown", "ur": "سورج ڈوبنے کے بعد شہر کی بتیاں" } },
+  { "src": "/media/shailesh/narangi-aasman-suraj.jpg", "pos": "50% 62%", "alt": { "hi": "नारंगी आसमान में पेड़ों के पीछे डूबता सूरज", "en": "The sun setting behind trees in an orange sky", "ur": "نارنجی آسمان میں پیڑوں کے پیچھے ڈوبتا سورج" } },
+  { "src": "/media/shailesh/naya-16.jpg", "pos": "50% 60%", "alt": { "hi": "झील के किनारे पेड़ों के पीछे सूर्यास्त", "en": "Sunset behind trees by a lake", "ur": "جھیل کے کنارے پیڑوں کے پیچھے غروب آفتاب" } }
+ ],
+ "raat": [
+  { "src": "/media/shailesh/pura-chand-jhopdi.jpg", "pos": "50% 82%", "alt": { "hi": "पूरे चांद के नीचे एक झोपड़ी", "en": "A hut under a full moon", "ur": "پورے چاند کے نیچے ایک جھونپڑی" } },
+  { "src": "/media/shailesh/patton-upar-chand.jpg", "pos": "42% 50%", "alt": { "hi": "सुनहरे पत्तों के ऊपर पूरा चांद", "en": "A full moon above golden leaves", "ur": "سنہرے پتوں کے اوپر پورا چاند" } },
+  { "src": "/media/shailesh/raat-ghati-batti.jpg", "pos": "50% 60%", "alt": { "hi": "रात में घाटी और दूर क़स्बे की बत्तियां", "en": "A valley at night and the lights of a far town", "ur": "رات میں وادی اور دور قصبے کی بتیاں" } },
+  { "src": "/media/shailesh/badal-ke-paas-chand.jpg", "pos": "50% 50%", "alt": { "hi": "बादल के किनारे चमकता चांद", "en": "The moon shining at the edge of a cloud", "ur": "بادل کے کنارے چمکتا چاند" } },
+  { "src": "/media/shailesh/raat-jheel-tower.jpg", "pos": "50% 60%", "alt": { "hi": "रात में झील और रोशन मीनार", "en": "A lake at night and a lit tower", "ur": "رات میں جھیل اور روشن مینار" } },
+  { "src": "/media/shailesh/shakhon-me-chand.jpg", "pos": "50% 68%", "alt": { "hi": "शाखों के बीच से झांकता पूरा चांद", "en": "A full moon seen through branches", "ur": "شاخوں کے بیچ سے جھانکتا پورا چاند" } },
+  { "src": "/media/shailesh/raat-badal-basti.jpg", "pos": "50% 62%", "alt": { "hi": "चांदनी में चमकता बादल, नीचे बस्ती की रोशनी", "en": "A moonlit cloud above the lights of a settlement", "ur": "چاندنی میں چمکتا بادل، نیچے بستی کی روشنی" } },
+  { "src": "/media/shailesh/raat-ped-parchhai.jpg", "pos": "50% 60%", "alt": { "hi": "रात के नीले आसमान में पेड़ों की परछाइयां", "en": "Silhouettes of trees against a blue night sky", "ur": "رات کے نیلے آسمان میں پیڑوں کی پرچھائیاں" } }
+ ]
+}

@@ -2,9 +2,20 @@
 
 This file is the instruction set for the daily scheduled run that publishes Deshkaal. The run reads it at the start, every day.
 
-## मोहल्ला लाइव की तख़्ती (मालिक का आदेश, 16 दिसंबर 2026; स्थायी)
-- होमपेज पर सबसे नीचे, हमसफ़र के ठीक बाद (मालिक ने 16 दिसंबर को ऊपर से नीचे करवाया), मोहल्ला लाइव (https://mohallalive.pages.dev) के आर्काइव की बड़ी पट्टी रहती है: `src/mohalla.js`, सामग्री और चालू/बंद `data/mohalla-live.json` में। तीनों भाषाओं में अपने आप बनती है।
-- रोज़ के अंक में इसे न हटाइए, न बदलिए। मालिक कहें तभी `active` को `false` कीजिए (या `until` में आख़िरी तारीख़ डालिए)।
+## होमपेज "चार पहर" (मालिक का आदेश, 23 दिसंबर 2026; स्थायी, पुराने लेआउट-निर्देशों से ऊपर)
+- **अंक पहले की तरह सुबह एक ही बार बनता है।** पन्ना पाठक की घड़ी देखकर रूप बदलता है: सुबह 6-11, दोपहर 11-4, शाम 4-8, रात 8-6। रोज़ के रन को इसके लिए अलग से कुछ नहीं करना है। कोड: `src/ghar.js`, `src/ghar.css`, `src/ghar-client.js`; नियम: DESIGN.md।
+- **क्रम:** हर पहर में आमुख सबसे ऊपर, ठीक नीचे हमसफ़र, फिर उस पहर का ख़ास सेक्शन (`KRAM`)। यह मालिक का मंज़ूर किया क्रम है, रोज़ के अंक में न बदलिए।
+- **आमुख:** `sawal` अब पोस्टर की पहली पंक्ति है, इसलिए ज़रूर दीजिए (70 अक्षर तक)। `ank` दो-तीन हों तो बेहतर: दोपहर का आमुख उन्हीं से बनता है, और "57%" जैसे आंकड़े के नीचे अनुपात की पट्टी अपने आप बनती है। आंकड़े न हों तो वहां आमुख की तस्वीर आती है। `hero` के रूप (poster, shabd, ank) होमपेज पर अब असर नहीं करते।
+- **पहर की तस्वीरें:** `data/pahar.json` से तारीख़ के हिसाब से घूमती हैं। आमुख में लगी तस्वीर सुबह दिखती है; वह शाम या रात वाली सूची की हो तो उसी पहर में।
+- **तख़्तियां (`jan`):** `ask` ही तख़्ती की हेडलाइन है। चाहें तो `tag` भी दीजिए: आंदोलन किस मुक़ाम पर है, 3-5 शब्द ("धरने का सातवां दिन", "36 घंटे का धरना"), सिर्फ़ रिपोर्ट में लिखी बात, तीनों भाषाओं में।
+- **कार्टून:** दोनों एक ही नाप के चौखटे में बैठते हैं, इसलिए किसी भी आकार का कार्टून चलेगा।
+
+## मोहल्ला लाइव (मालिक का आदेश, 23 दिसंबर 2026; स्थायी)
+- होमपेज के बीच में नीला चौक, जिसमें एक पुरानी बहस की हर टिप्पणी भीड़ में एक शख़्स है। बहसों की सूची `src/ghar.js` के `BAHAS` में है, रोज़ एक अपने आप सामने आती है। पुरानी तख़्ती न लौटाइए।
+- भीतरी पन्नों के ऊपर की पतली नीली पट्टी बनी रहेगी। बंद-चालू: `data/mohalla-live.json` (`active`, `until`)। मालिक कहें तभी बदलिए।
+
+## हम देखेंगे (मालिक का आदेश, 23 दिसंबर 2026; स्थायी)
+- नया अंक आने पर `data/hum-dekhenge.json` में `from` (जिस दिन लगे), `pdf`, `cover`, `kicker`, `meta` और `strip` बदलिए। वह `from` से एक महीना दिखेगा, फिर अपने आप हट जाएगा। नवंबर 2026 का अंक हट चुका है।
 
 ## 23 दिसंबर 2026, सुबह: चार चीज़ें आज के अंक में जोड़ी गईं (मालिक का आदेश)
 मालिक ने 23 दिसंबर की सुबह आदेश दिया: “विशेष हमसफ़र को छोड़ कर सारी चीज़ें आज ही छाप दीजिए। 23 दिसंबर को।” इसलिए 24 दिसंबर के लिए तैयार दो कार्टून, श्रीनिवास की टिप्पणी और डॉ कफ़ील ख़ान का इंटरव्यू 23 दिसंबर 2026 पर करके आज के अंक में छाप दिये गये हैं। ये दोबारा मत बनाइए।
@@ -291,7 +302,7 @@ Snippets are enough for discovery, for a `khabar` or live-wall line, and for che
 `motif` picks the collage drawing; choose the one closest to the subject. `seed` is any number, different for each piece.
 
 ## The issue: sections
-The front page shows, in order: आमुख (lead), नुक़्ता-ए-नज़र (6 editorials), कल का कच्चा चिट्ठा (yesterday's news), गांव-जवार (ग्रामीण पत्रकारिता), रोशनदान (today's video), सुख़न-सराय (literature). The page code reads `sec`; never rely on order alone.
+(Order on the page itself: see होमपेज "चार पहर" at the top of this file.) The issue is made of: आमुख (lead), नुक़्ता-ए-नज़र (6 editorials), कल का कच्चा चिट्ठा (yesterday's news), गांव-जवार (ग्रामीण पत्रकारिता), रोशनदान (today's video), सुख़न-सराय (literature). The page code reads `sec`; never rely on order alone.
 
 ## रोशनदान (video)
 - **Every day, one new video** (never one already on the site): a highly regarded documentary, report-film or lecture from the **last 30 days** (if nothing fits, up to 90 days), closely tied to the editorial policy (rights, caste, communal harmony, Adivasi and rural life, labour, environment, South Asia, Global South). Prefer established makers: Al Jazeera Witness / 101 East / Fault Lines, PARI films, Karwan e Mohabbat, Newslaundry and The Wire documentaries, university or public lectures by the writers in `WRITERS.md`.

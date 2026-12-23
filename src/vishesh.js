@@ -64,6 +64,10 @@ module.exports = function (H) {
   };
 
   /* होमपेज की बड़ी पट्टी */
+  /* होमपेज के लिए: छह दिन के भीतर का ताज़ा विशेष, उसी भाषा में */
+  const taza = () => ALL.find(x => x.homeFeature !== false && (Date.parse(LATEST) - Date.parse(x.date)) / 864e5 <= 6);
+  function bandItem(lg = "hi") { const w = taza(); if (!w) return null; const t = loc(w, lg); return { ...t, id: w.id, bandPhoto: w.bandPhoto || t.photo || w.photo, tagText: tagOf(w, t, T[lg] || T.hi) }; }
+
   function band(lg = "hi") {
     const w = ALL.find(x => x.homeFeature !== false && (Date.parse(LATEST) - Date.parse(x.date)) / 864e5 <= 6);
     if (!w) return "";
@@ -189,5 +193,5 @@ module.exports = function (H) {
     return layout({ title: t.h, desc: t.dek || "", url: url(w, lg), body, tab: "home", catOn: "सब", image: w.og || w.photo || "/og.png", published: w.date, alt });
   }
 
-  return { ALL, band, page, lead };
+  return { ALL, band, bandItem, url, page, lead };
 };

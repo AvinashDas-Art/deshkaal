@@ -632,5 +632,5 @@ module.exports = function (H) {
     return layout({ tab: "hamsafar", alt, title: `${w.h}: ${w.by}`, desc: w.dek || X.desc(w, X.kind[w.kind]), url: url(w0, lg), body: page + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`, image: fs.existsSync(path.join("public", "og", "hs-" + w0.id + ".png")) ? "/og/hs-" + w0.id + ".png" : (imgs[0] && /\.(jpe?g|png|webp)$/i.test(imgs[0].src) ? imgs[0].src : "/og.png"), published: w.date });
   }
 
-  return { ALL, has, band, invitePage, galleryPage, workPage, url };
+  return { ALL, has, loc, band, invitePage, galleryPage, workPage, url };
 };
