@@ -1,0 +1,616 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "पुष्यमित्र",
+  "en": "Pushyamitra",
+  "ur": "پشیہ متر"
+ },
+ "photo": "/media/hamsafar/lekhak-pushyamitra.jpg",
+ "pos": "60% 30%",
+ "alt": {
+  "hi": "चश्मा पहने पुष्यमित्र, गाल पर हाथ टिकाये",
+  "en": "Pushyamitra in glasses, a hand to his cheek",
+  "ur": "چشمہ پہنے پشیہ متر، گال پر ہاتھ ٹکائے"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "count": "1/7",
+ "ank": {
+  "hi": "2026 की सोलह रपटें",
+  "en": "Sixteen reports from 2026",
+  "ur": "2026 کی سولہ رپورٹیں"
+ },
+ "intro": {
+  "hi": "पूर्णिया के धमदाहा को अपना गांव कहने वाले पुष्यमित्र बिहार-झारखंड के घुमंतू पत्रकार हैं। 'रुकतापुर' और 'जब नील का दाग़ मिटा' जैसी किताबें उनके नाम हैं। 2026 में वे बाढ़ में घिरे घरों, टूटे पुलों और सवालों से घिरे थानों तक गये, और बिहार के मज़दूरों के पीछे-पीछे सूरत भी। यहां हर बोर्ड पर उस जगह का नाम है जहां की वह रपट है। नीचे उसका सार है और पूरी रपट का रास्ता।",
+  "en": "Pushyamitra, who calls Dhamdaha in Purnea his village, is a roving journalist of Bihar and Jharkhand and the author of books such as 'Ruktapur' and 'Jab Neel Ka Daag Mita'. In 2026 he went to homes ringed by floodwater, to broken bridges and to police stations facing hard questions, and followed Bihar's workers all the way to Surat. Each board here carries the name of the place a report is about. Below it is a summary, and the way to the full report.",
+  "ur": "پورنیہ کے دھمداہا کو اپنا گاؤں کہنے والے پشیہ متر بہار-جھارکھنڈ کے گھومنتو صحافی ہیں۔ 'رکتاپور' اور 'جب نیل کا داغ مٹا' جیسی کتابیں ان کے نام ہیں۔ 2026 میں وہ سیلاب میں گھرے گھروں، ٹوٹے پلوں اور سوالوں سے گھرے تھانوں تک گئے، اور بہار کے مزدوروں کے پیچھے پیچھے سورت بھی۔ یہاں ہر بورڈ پر اس جگہ کا نام ہے جہاں کی وہ رپورٹ ہے۔ نیچے اس کا خلاصہ ہے اور پوری رپورٹ کا راستہ۔"
+ },
+ "links": [
+  {
+   "t": {
+    "hi": "हमसफ़र में: मोकामा के डूबे खेत",
+    "en": "In Hamsafar: Mokama's drowned fields",
+    "ur": "ہم سفر میں: موکامہ کے ڈوبے کھیت"
+   },
+   "url": "/hamsafar/2026-11-24-pushyamitra-mokama-tal/"
+  },
+  {
+   "t": {
+    "hi": "हमसफ़र में: चुंबन की सज़ा",
+    "en": "In Hamsafar: Death for a kiss",
+    "ur": "ہم سفر میں: بوسے کی سزا"
+   },
+   "url": "/hamsafar/2026-10-20-pushyamitra-chumban-ki-saza/"
+  }
+ ],
+ "fine": {
+  "hi": "सार देशकाल ने लिखे हैं। पूरी रपटों के अधिकार लेखक और उन्हें छापने वाले संस्थानों के पास हैं।",
+  "en": "Summaries by Deshkaal. Rights in the full reports rest with the author and the publications that carried them.",
+  "ur": "خلاصے دیش کال نے لکھے ہیں۔ پوری رپورٹوں کے حقوق مصنف اور انہیں چھاپنے والے اداروں کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "सीवान",
+    "en": "Siwan",
+    "ur": "سیوان"
+   },
+   "sub": {
+    "hi": "बिहार",
+    "en": "Bihar",
+    "ur": "بہار"
+   },
+   "ank": {
+    "hi": "पांच बच्चे निकले थे, तीन लौटे",
+    "en": "Five children set out, three came back",
+    "ur": "پانچ بچے نکلے تھے، تین لوٹے"
+   },
+   "h": {
+    "hi": "गन्ने तोड़ने के बाद ऐसा क्या हुआ कि दो मुस्लिम किशोरों की जान चली गयी?",
+    "en": "Some sugarcane was picked. How did two Muslim boys end up dead?",
+    "ur": "گنے توڑنے کے بعد ایسا کیا ہوا کہ دو مسلم لڑکوں کی جان چلی گئی؟"
+   },
+   "dek": {
+    "hi": "मदरसे के लिए उश्र का अनाज लेने पांच बच्चे निकले थे। रास्ते में ई-रिक्शा ख़राब हुआ और बच्चे पास के खेत से गन्ना तोड़ने लगे। तीन लौट आये। 13 और 14 साल के दो लड़कों के शव दो दिन बाद मिले। परिवार इसे हत्या कहता है। आरोपी परिवार की बेटी इनकार करती है। पुलिस डॉक्टरों की शुरुआती रिपोर्ट के हवाले से डूबने की बात कहती है और जांच जारी बताती है।",
+    "en": "Five children had gone to collect ushr, a tithe of grain, for their madrasa. The e-rickshaw broke down and they began picking sugarcane from a field nearby. Three returned. The bodies of two boys, 13 and 14, were found two days later. The families call it murder. A daughter of the accused family denies it. Police cite the doctors' preliminary report to say the boys drowned, and say the inquiry is still on.",
+    "ur": "پانچ بچے مدرسے کے لیے عشر کا اناج لینے نکلے تھے۔ راستے میں ای-رکشا خراب ہوا اور بچے پاس کے کھیت سے گنا توڑنے لگے۔ تین لوٹ آئے۔ 13 اور 14 سال کے دو لڑکوں کی لاشیں دو دن بعد ملیں۔ خاندان اسے قتل کہتے ہیں۔ ملزم خاندان کی بیٹی انکار کرتی ہے۔ پولیس ڈاکٹروں کی ابتدائی رپورٹ کے حوالے سے ڈوبنے کی بات کہتی ہے اور جانچ جاری بتاتی ہے۔"
+   },
+   "pub": {
+    "hi": "द वायर हिंदी",
+    "en": "The Wire Hindi",
+    "ur": "دی وائر ہندی"
+   },
+   "date": "2026-12-08",
+   "url": "https://thewirehindi.com/342374/two-muslim-children-found-dead-in-bihar-questions-remain-over-what-happened/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "मकेर",
+    "en": "Maker",
+    "ur": "مکیر"
+   },
+   "sub": {
+    "hi": "सारण, बिहार",
+    "en": "Saran, Bihar",
+    "ur": "سارن، بہار"
+   },
+   "ank": {
+    "hi": "15 तटबंध, 24 जगह टूटे",
+    "en": "15 embankments, 24 breaches",
+    "ur": "15 پشتے، 24 جگہ ٹوٹے"
+   },
+   "h": {
+    "hi": "चेतावनी फ़ाइलों में दबी रह गयी, तटबंध पानी में बह गये",
+    "en": "The warning stayed in the files, the embankments went with the water",
+    "ur": "وارننگ فائلوں میں دبی رہ گئی، پشتے پانی میں بہہ گئے"
+   },
+   "dek": {
+    "hi": "जल संसाधन विभाग के काग़ज़ बताते हैं कि इस साल टूटे 15 तटबंधों में से नौ के ख़तरे की ख़बर उसे पिछले नवंबर से थी। चार जगह काम मंज़ूर हुआ, पांच को 'वेट एंड वाच' में छोड़ दिया गया। मकेर में 20.57 करोड़ की योजना के बाद भी तटबंध धंसा। विभाग के सचिव रिकॉर्ड जलप्रवाह को वजह बताते हैं। सात इंजीनियर निलंबित हुए हैं। रपट का सवाल है कि क्या ज़िम्मेदारी वहीं ख़त्म हो जाती है।",
+    "en": "Papers of the water resources department show it had known since last November that nine of the 15 embankments that broke this year were at risk. Work was cleared at four sites; five were left on 'wait and watch'. At Maker the embankment gave way despite a plan worth Rs 20.57 crore. The department's secretary blames record river flow. Seven engineers have been suspended. The report asks whether responsibility stops with them.",
+    "ur": "محکمہ آبی وسائل کے کاغذ بتاتے ہیں کہ اس سال ٹوٹے 15 پشتوں میں سے نو کے خطرے کی خبر اسے پچھلے نومبر سے تھی۔ چار جگہ کام منظور ہوا، پانچ کو 'ویٹ اینڈ واچ' میں چھوڑ دیا گیا۔ مکیر میں 20.57 کروڑ کے منصوبے کے بعد بھی پشتہ دھنس گیا۔ محکمے کے سکریٹری ریکارڈ بہاؤ کو وجہ بتاتے ہیں۔ سات انجینئر معطل ہوئے ہیں۔ رپورٹ کا سوال ہے کہ کیا ذمہ داری وہیں ختم ہو جاتی ہے۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-10",
+   "url": "https://biharchronicle.com/warnings-remained-buried-in-files-embankments-washed-awaythe-true-picture-of-the-2026-bihar-floods/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "दीघा घाट",
+    "en": "Digha Ghat",
+    "ur": "دیگھا گھاٹ"
+   },
+   "sub": {
+    "hi": "पटना",
+    "en": "Patna",
+    "ur": "پٹنہ"
+   },
+   "ank": {
+    "hi": "2017 में 1,238 राहत शिविर, इस साल 13",
+    "en": "1,238 relief camps in 2017, 13 this year",
+    "ur": "2017 میں 1,238 راحت کیمپ، اس سال 13"
+   },
+   "h": {
+    "hi": "50 लाख बाढ़ प्रभावित, सिर्फ़ 13 राहत शिविर: कैसे बदली बिहार की राहत व्यवस्था?",
+    "en": "50 lakh hit by floods, only 13 relief camps: how Bihar's relief system changed",
+    "ur": "50 لاکھ سیلاب متاثر، صرف 13 راحت کیمپ: کیسے بدلا بہار کا راحت نظام؟"
+   },
+   "dek": {
+    "hi": "16 सितंबर की सुबह दीघा घाट का राहत शिविर समेटा जा रहा था, जबकि कई घरों के आसपास पांच फ़ीट पानी बाक़ी था। सरकार का ज़ोर अब सामुदायिक रसोई और खाते में सात हज़ार रुपये पर है। बर्तन और कपड़ों के अलग से मिलने वाले 3,800 रुपये बंद हैं। आपदा प्रबंधन मंत्री गिनती 15 बताते हैं और कहते हैं कि जितनी ज़रूरत थी, उतने शिविर खुले।",
+    "en": "On the morning of 16 September the relief camp at Digha Ghat was being packed up while some homes still had five feet of water around them. The state now leans on community kitchens and Rs 7,000 sent to bank accounts. The separate Rs 3,800 for utensils and clothes has stopped. The disaster management minister puts the number of camps at 15 and says as many were opened as were needed.",
+    "ur": "16 ستمبر کی صبح دیگھا گھاٹ کا راحت کیمپ سمیٹا جا رہا تھا، جبکہ کئی گھروں کے آس پاس پانچ فٹ پانی باقی تھا۔ سرکار کا زور اب اجتماعی باورچی خانے اور کھاتے میں سات ہزار روپے پر ہے۔ برتن اور کپڑوں کے الگ سے ملنے والے 3,800 روپے بند ہیں۔ آفات انتظام کے وزیر گنتی 15 بتاتے ہیں اور کہتے ہیں کہ جتنی ضرورت تھی، اتنے کیمپ کھلے۔"
+   },
+   "pub": {
+    "hi": "मोंगाबे हिंदी",
+    "en": "Mongabay Hindi",
+    "ur": "مونگابے ہندی"
+   },
+   "date": "2026-09-24",
+   "url": "https://hindi.mongabay.com/2026/09/24/bihar-flood-relief-camps-community-kitchens-cash-transfer/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "मंगलपुर",
+    "en": "Mangalpur",
+    "ur": "منگل پور"
+   },
+   "sub": {
+    "hi": "पश्चिमी चंपारण",
+    "en": "West Champaran",
+    "ur": "مغربی چمپارن"
+   },
+   "ank": {
+    "hi": "26 जून से पानी में",
+    "en": "Under water since 26 June",
+    "ur": "26 جون سے پانی میں"
+   },
+   "h": {
+    "hi": "सवा तीन महीने लंबी बाढ़ का मुक़ाबला दो वक़्त की खिचड़ी से",
+    "en": "Facing a flood of over three months on khichdi twice a day",
+    "ur": "سوا تین مہینے لمبے سیلاب کا مقابلہ دو وقت کی کھچڑی سے"
+   },
+   "dek": {
+    "hi": "कलावती देवी के पति रोज़गार के लिए बाहर हैं। घर में पानी भरा तो उन्होंने चार चौकियां ईंटों पर चढ़ायीं, बच्चों को उसी पर बिठाया और एक कोने में चूल्हा जला लिया। पानी चौकी से दस इंच नीचे तक आ गया था। जिनके पास दो-तीन हज़ार रुपये थे, उन्होंने नाव मंगवा ली। कलावती के पास नहीं थे। दो पंचायतों की यह कहानी उनके चार बच्चों और पांच बकरियों के बीच से शुरू होती है।",
+    "en": "Kalavati Devi's husband works away from home. When water filled the house she raised four wooden cots on bricks, sat the children on them and lit a stove in one corner. The water came to within ten inches of the cots. Those who had two or three thousand rupees sent for a boat. She did not. This story of two panchayats begins with her, four children and five goats.",
+    "ur": "کلاوتی دیوی کے شوہر روزگار کے لیے باہر ہیں۔ گھر میں پانی بھرا تو انہوں نے چار چوکیاں اینٹوں پر چڑھائیں، بچوں کو اسی پر بٹھایا اور ایک کونے میں چولہا جلا لیا۔ پانی چوکی سے دس انچ نیچے تک آ گیا تھا۔ جن کے پاس دو تین ہزار روپے تھے، انہوں نے ناؤ منگوا لی۔ کلاوتی کے پاس نہیں تھے۔ دو پنچایتوں کی یہ کہانی ان کے چار بچوں اور پانچ بکریوں کے بیچ سے شروع ہوتی ہے۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-10-05",
+   "url": "https://hindi.newslaundry.com/2026/10/05/battling-a-flood-lasting-over-three-months-on-a-diet-of-khichdi-twice-a-day",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "सूरत",
+    "en": "Surat",
+    "ur": "سورت"
+   },
+   "sub": {
+    "hi": "एंब्रॉयडरी यूनिट, गुजरात",
+    "en": "Embroidery units, Gujarat",
+    "ur": "ایمبرائڈری یونٹ، گجرات"
+   },
+   "ank": {
+    "hi": "मालिकों का फ़ैसला: फ़ोन बाहर",
+    "en": "The owners' decision: phones stay out",
+    "ur": "مالکوں کا فیصلہ: فون باہر"
+   },
+   "h": {
+    "hi": "मोबाइल ही हमारा घर है, नौकरी चली जाए तब भी नहीं छोड़ सकते",
+    "en": "'Our mobile phone is our home. We can't give it up, even if it means losing our jobs?'",
+    "ur": "موبائل ہی ہمارا گھر ہے، نوکری چلی جائے تب بھی نہیں چھوڑ سکتے"
+   },
+   "dek": {
+    "hi": "10 अक्टूबर को यूनिट मालिकों ने तय किया कि फ़ैक्ट्री में मोबाइल नहीं चलेगा। वजह बतायी गयी काम की रफ़्तार और डिज़ाइन की चोरी। मज़दूरों के लिए गांव की ख़बर उसी फ़ोन से आती है और वहां के दुकानदार का पैसा उसी से जाता है। रपट छपने तक पाबंदी लागू नहीं हुई थी। इतवार की छुट्टी पर वीडियो बनाने वाले एक कारीगर की नौकरी गयी, फिर मालिक की शिकायत पर गिरफ़्तारी हुई।",
+    "en": "On 10 October unit owners resolved to ban mobile phones inside factories, citing productivity and design theft. For the workers, news from the village comes on that phone, and the shopkeeper back home is paid through it. The ban was yet to take effect when the report appeared. One worker who made a video celebrating Sundays off lost his job, and was later arrested on his employer's complaint.",
+    "ur": "10 اکتوبر کو یونٹ مالکوں نے طے کیا کہ فیکٹری میں موبائل نہیں چلے گا۔ وجہ بتائی گئی کام کی رفتار اور ڈیزائن کی چوری۔ مزدوروں کے لیے گاؤں کی خبر اسی فون سے آتی ہے اور وہاں کے دکاندار کا پیسہ اسی سے جاتا ہے۔ رپورٹ چھپنے تک پابندی لاگو نہیں ہوئی تھی۔ اتوار کی چھٹی پر ویڈیو بنانے والے ایک کاریگر کی نوکری گئی، پھر مالک کی شکایت پر گرفتاری ہوئی۔"
+   },
+   "pub": {
+    "hi": "द माइग्रेशन स्टोरी",
+    "en": "The Migration Story",
+    "ur": "دی مائگریشن اسٹوری"
+   },
+   "date": "2026-12-11",
+   "url": "https://themigrationstory.com/post/our-mobile-phone-is-our-home-we-cant-give-it-up-even-if-it-means-losing-our-jobs/",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "धमदाहा",
+    "en": "Dhamdaha",
+    "ur": "دھمداہا"
+   },
+   "sub": {
+    "hi": "पूर्णिया, बिहार",
+    "en": "Purnea, Bihar",
+    "ur": "پورنیہ، بہار"
+   },
+   "ank": {
+    "hi": "एक ट्रॉली पुआल: 2,500 रुपये",
+    "en": "One trolley of straw: Rs 2,500",
+    "ur": "ایک ٹرالی پوال: 2,500 روپے"
+   },
+   "h": {
+    "hi": "पराली: बिहार का अध्याय",
+    "en": "Parali: The Bihar Chapter",
+    "ur": "پرالی: بہار کا باب"
+   },
+   "dek": {
+    "hi": "किसान इंद्र कुमार ठाकुर ने तीन ट्रॉली पुआल एक पशुपालक को बेचना तय किया। उनका सवाल सीधा है: दाम मिल रहा हो तो कोई जलाएगा क्यों? बिहार में पुआल आज भी चारा है, और खेती और पशुओं के इसी पुराने रिश्ते से पराली का मामला यहां अलग दिखता है। मगर पांच साल में दुधारू पशु क़रीब दस फ़ीसदी घटे हैं और पराली जलाने की घटनाएं बनी हुई हैं। रपट पूछती है कि यह रिश्ता कब तक टिकेगा।",
+    "en": "Farmer Indra Kumar Thakur agreed to sell three trolleys of straw to a man who keeps buffaloes. His question is plain: if it fetches a price, why would anyone burn it? In Bihar straw is still fodder, and that old tie between fields and cattle makes the stubble story different here. But milch animals have fallen by nearly ten per cent in five years, and fires persist. The report asks how long the tie will hold.",
+    "ur": "کسان اندر کمار ٹھاکر نے تین ٹرالی پوال ایک مویشی پالنے والے کو بیچنا طے کیا۔ ان کا سوال سیدھا ہے: دام مل رہا ہو تو کوئی جلائے گا کیوں؟ بہار میں پوال آج بھی چارہ ہے، اور کھیتی اور مویشیوں کے اسی پرانے رشتے سے پرالی کا معاملہ یہاں الگ دکھتا ہے۔ مگر پانچ سال میں دودھ دینے والے مویشی قریب دس فیصد گھٹے ہیں اور پرالی جلانے کے واقعات بنے ہوئے ہیں۔ رپورٹ پوچھتی ہے کہ یہ رشتہ کب تک ٹکے گا۔"
+   },
+   "pub": {
+    "hi": "ON AIR, चिंतन",
+    "en": "ON AIR, Chintan",
+    "ur": "ON AIR، چنتن"
+   },
+   "date": "2026-12",
+   "url": "https://www.chintan-india.org/wp-content/uploads/2026/12/ON-AIR-DEC-2026-WEB.pdf",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "राघोपुर",
+    "en": "Raghopur",
+    "ur": "راگھوپور"
+   },
+   "sub": {
+    "hi": "वैशाली, बिहार",
+    "en": "Vaishali, Bihar",
+    "ur": "ویشالی، بہار"
+   },
+   "ank": {
+    "hi": "1,550 घाट, रोज़ 7,000 नावें",
+    "en": "1,550 ghats, 7,000 boats a day",
+    "ur": "1,550 گھاٹ، روز 7,000 ناویں"
+   },
+   "h": {
+    "hi": "रोज़ चल रही 7,000 नावों को कौन पहनाएगा सुरक्षा का हेलमेट?",
+    "en": "Who will put a safety helmet on the 7,000 boats that run every day?",
+    "ur": "روز چل رہی 7,000 ناؤں کو کون پہنائے گا حفاظت کا ہیلمٹ؟"
+   },
+   "dek": {
+    "hi": "13 अक्टूबर की रात राघोपुर में नाव पलटी और कम से कम 13 लोगों की मौत हुई। शुरुआती ख़बरों में इनमें बारह बच्चे बताये गये। बाइक पर हेलमेट न हो तो परिवहन विभाग का चालान फ़ोन पर आ जाता है। नावों का ज़िम्मा भी उसी विभाग का है, पर न लोड लाइन दिखती है, न लाइफ़ जैकेट। 2009 से अब तक के हादसे गिनाकर रपट बताती है कि हर बार निर्देश निकले और फिर भुला दिये गये।",
+    "en": "On the night of 13 October a boat capsized at Raghopur and at least 13 people died, twelve of them children by early accounts. Ride a motorbike without a helmet and the transport department's fine reaches your phone. The same department is in charge of boats, yet there are no load lines and no life jackets to be seen. Listing accidents since 2009, the report shows how orders were issued each time and then forgotten.",
+    "ur": "13 اکتوبر کی رات راگھوپور میں ناؤ پلٹی اور کم سے کم 13 لوگوں کی موت ہوئی۔ ابتدائی خبروں میں ان میں بارہ بچے بتائے گئے۔ بائیک پر ہیلمٹ نہ ہو تو محکمہ ٹرانسپورٹ کا چالان فون پر آ جاتا ہے۔ ناؤں کا ذمہ بھی اسی محکمے کا ہے، پر نہ لوڈ لائن دکھتی ہے، نہ لائف جیکٹ۔ 2009 سے اب تک کے حادثے گنا کر رپورٹ بتاتی ہے کہ ہر بار ہدایتیں نکلیں اور پھر بھلا دی گئیں۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-10-14",
+   "url": "https://biharchronicle.com/who-will-ensure-that-safety-helmets-are-worn-on-the-7000-boats-operating-daily-from-bihars-1550-ferry-ghats/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "सूरत",
+    "en": "Surat",
+    "ur": "سورت"
+   },
+   "sub": {
+    "hi": "कलेक्टर कचहरी, गुजरात",
+    "en": "Collector's office, Gujarat",
+    "ur": "کلکٹر کچہری، گجرات"
+   },
+   "ank": {
+    "hi": "8 घंटे: 14,300 रुपये। 12 घंटे: 35,000",
+    "en": "8 hours: Rs 14,300. 12 hours: Rs 35,000",
+    "ur": "8 گھنٹے: 14,300 روپے۔ 12 گھنٹے: 35,000"
+   },
+   "h": {
+    "hi": "प्रवासी मज़दूरों का 'गांव चलो अभियान': आठ घंटे की शिफ़्ट और साप्ताहिक छुट्टी की मांग पर अडिग",
+    "en": "Migrant workers' 'back to the village' campaign: firm on eight-hour shifts and a weekly day off",
+    "ur": "مہاجر مزدوروں کی 'گاؤں چلو مہم': آٹھ گھنٹے کی شفٹ اور ہفتہ وار چھٹی کی مانگ پر قائم"
+   },
+   "dek": {
+    "hi": "सूरत की कढ़ाई मशीनों पर आठ से दस लाख प्रवासी मज़दूर काम करते हैं। अगस्त से वे आठ घंटे की शिफ़्ट और हफ़्ते में एक छुट्टी मांग रहे हैं, नहीं तो गांव लौटने की बात कहते हैं। मालिकों के संगठन ने हामी भरी, मगर कम पैसे और ख़राब माल के जुर्माने की शर्त के साथ। यूनियन का आरोप है कि तीन से चार सौ लोग काम से निकाले गये। यह रपट कलीम सिद्दीकी के साथ लिखी गयी है।",
+    "en": "Eight to ten lakh migrants work Surat's embroidery machines. Since August they have been asking for eight-hour shifts and one day off a week, or else, they say, they will go back to their villages. The owners' association agreed, but with lower pay and a penalty for spoiled goods. The union alleges that three to four hundred people were thrown out of work. Written with Kaleem Siddiqui.",
+    "ur": "سورت کی کڑھائی مشینوں پر آٹھ سے دس لاکھ مہاجر مزدور کام کرتے ہیں۔ اگست سے وہ آٹھ گھنٹے کی شفٹ اور ہفتے میں ایک چھٹی مانگ رہے ہیں، نہیں تو گاؤں لوٹنے کی بات کہتے ہیں۔ مالکوں کی تنظیم نے ہامی بھری، مگر کم پیسے اور خراب مال کے جرمانے کی شرط کے ساتھ۔ یونین کا الزام ہے کہ تین سے چار سو لوگ کام سے نکالے گئے۔ یہ رپورٹ کلیم صدیقی کے ساتھ لکھی گئی ہے۔"
+   },
+   "pub": {
+    "hi": "डाउन टू अर्थ",
+    "en": "Down To Earth",
+    "ur": "ڈاؤن ٹو ارتھ"
+   },
+   "date": "2026-10-15",
+   "url": "https://hindi.downtoearth.org.in/economy/gaon-chalo-abhiyan-back-to-village-campaign-by-migrant-workers-in-surat",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "सूरत",
+    "en": "Surat",
+    "ur": "سورت"
+   },
+   "sub": {
+    "hi": "विधाता इंडस्ट्रियल ज़ोन, गुजरात",
+    "en": "Vidhata Industrial Zone, Gujarat",
+    "ur": "ودھاتا انڈسٹریل زون، گجرات"
+   },
+   "ank": {
+    "hi": "50 से ज़्यादा मज़दूरों से बात",
+    "en": "Over 50 workers interviewed",
+    "ur": "50 سے زیادہ مزدوروں سے بات"
+   },
+   "h": {
+    "hi": "सूरत का टेक्सटाइल उद्योग 'क़ानून' के बदले 'फ़ैमिली बिज़नेस' के सिस्टम से क्यों चलना चाहता है?",
+    "en": "Why does Surat's textile industry want to run as a 'family business' and not by the law?",
+    "ur": "سورت کی ٹیکسٹائل صنعت 'قانون' کے بدلے 'فیملی بزنس' کے سسٹم سے کیوں چلنا چاہتی ہے؟"
+   },
+   "dek": {
+    "hi": "फ़ैक्ट्री मालिक कहते हैं कि यहां रिश्ता परिवार जैसा है: एडवांस मिलता है, रहने की जगह मिलती है, बदले में बारह घंटे काम। पुष्यमित्र जिन मज़दूरों से मिले, वे सब हफ़्ते में एक दिन की छुट्टी चाहते थे। श्रम विभाग शिकायत का इंतज़ार करता है। ओडिशा से आये राजेश साहू का कहना है कि फ़ैमिली का सिस्टम मालिक अपने घर पर रखें, कारख़ाना क़ानून से चले।",
+    "en": "Factory owners say the bond here is like family: advances are given, a place to stay is given, and in return there are twelve hours of work. Every worker Pushyamitra met wanted one day off a week. The labour department waits for a complaint. Rajesh Sahu, who came from Odisha, says owners should keep the family system at home and run the factory by the law.",
+    "ur": "فیکٹری مالک کہتے ہیں کہ یہاں رشتہ خاندان جیسا ہے: ایڈوانس ملتا ہے، رہنے کی جگہ ملتی ہے، بدلے میں بارہ گھنٹے کام۔ پشیہ متر جن مزدوروں سے ملے، وہ سب ہفتے میں ایک دن کی چھٹی چاہتے تھے۔ محکمہ محنت شکایت کا انتظار کرتا ہے۔ اوڈیشہ سے آئے راجیش ساہو کا کہنا ہے کہ فیملی کا سسٹم مالک اپنے گھر پر رکھیں، کارخانہ قانون سے چلے۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-11",
+   "url": "https://biharchronicle.com/why-does-surats-textile-industry-prefer-to-operate-based-on-a-family-business-system-rather-than-by-law/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "गंडक",
+    "en": "Gandak",
+    "ur": "گنڈک"
+   },
+   "sub": {
+    "hi": "पश्चिमी चंपारण",
+    "en": "West Champaran",
+    "ur": "مغربی چمپارن"
+   },
+   "ank": {
+    "hi": "2010 में 10 घड़ियाल, अब क़रीब 1,000",
+    "en": "10 gharials in 2010, about 1,000 now",
+    "ur": "2010 میں 10 گھڑیال، اب قریب 1,000"
+   },
+   "h": {
+    "hi": "लुप्तप्राय घड़ियालों के लिए सुरक्षित बसेरा बनी बिहार की गंडक नदी",
+    "en": "Bihar's Gandak becomes a safe home for the endangered gharial",
+    "ur": "معدوم ہوتے گھڑیالوں کے لیے محفوظ بسیرا بنی بہار کی گنڈک ندی"
+   },
+   "dek": {
+    "hi": "2014-15 में पटना के चिड़ियाघर से 30 किशोर घड़ियाल लाकर गंडक में छोड़े गये। 2016 में अंडों का पहला घोंसला मिला, तब टीम को यक़ीन हुआ कि कोशिश रंग ला रही है। आज चंबल के बाद गंडक ही उनका सबसे बड़ा ठिकाना है। हर साल लोग 180 किलोमीटर के किनारे पर अंडे ढूंढते और बचाते हैं। जानकार चाहते हैं कि यह पूरा इलाक़ा संरक्षित घोषित हो।",
+    "en": "In 2014-15, thirty young gharials were brought from the Patna zoo and released into the Gandak. When the first nest of eggs turned up in 2016, the team knew the effort was working. Today, after the Chambal, the Gandak is their largest home. Each year people search 180 kilometres of riverbank to find and save the eggs. Experts want the whole stretch declared a protected area.",
+    "ur": "2014-15 میں پٹنہ کے چڑیا گھر سے 30 نوعمر گھڑیال لا کر گنڈک میں چھوڑے گئے۔ 2016 میں انڈوں کا پہلا گھونسلا ملا، تب ٹیم کو یقین ہوا کہ کوشش رنگ لا رہی ہے۔ آج چمبل کے بعد گنڈک ہی ان کا سب سے بڑا ٹھکانا ہے۔ ہر سال لوگ 180 کلومیٹر کے کنارے پر انڈے ڈھونڈتے اور بچاتے ہیں۔ ماہرین چاہتے ہیں کہ یہ پورا علاقہ محفوظ قرار دیا جائے۔"
+   },
+   "pub": {
+    "hi": "मोंगाबे हिंदी",
+    "en": "Mongabay Hindi",
+    "ur": "مونگابے ہندی"
+   },
+   "date": "2026-08-14",
+   "url": "https://hindi.mongabay.com/2026/08/14/gharial-conservation-gandak-river-bihar/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "बेहरावां चकिया",
+    "en": "Beharawan Chakiya",
+    "ur": "بہراواں چکیا"
+   },
+   "sub": {
+    "hi": "पुनपुन किनारे, पटना",
+    "en": "On the Punpun, Patna",
+    "ur": "پن پن کنارے، پٹنہ"
+   },
+   "ank": {
+    "hi": "4 अक्टूबर, सुबह साढ़े नौ बजे",
+    "en": "4 October, 9.30 in the morning",
+    "ur": "4 اکتوبر، صبح ساڑھے نو بجے"
+   },
+   "h": {
+    "hi": "दो मौतें, दर्जनों की नदी में छलांग: पुलिस कार्रवाई पर क्यों उठ रहे सवाल?",
+    "en": "Two deaths, dozens jump into the river: why the police action is being questioned",
+    "ur": "دو موتیں، درجنوں کی ندی میں چھلانگ: پولیس کارروائی پر کیوں اٹھ رہے سوال؟"
+   },
+   "dek": {
+    "hi": "पुलिस अवैध शराब पकड़ने गांव पहुंची और दर्जनों लोग पुनपुन में कूद गये। 68 साल के एक बुज़ुर्ग और एक किशोर के शव बाद में नदी से मिले। गांव वालों का आरोप है कि पुलिस ने दोनों को पीटकर नदी में फेंका। पुलिस इससे इनकार करती है और कहती है कि हमला उसकी टीम पर हुआ था। गांव शराब बनाने की बात मानता है। उसका सवाल कार्रवाई के तरीक़े पर है।",
+    "en": "Police came to the village to seize illicit liquor and dozens of people jumped into the Punpun. The bodies of a man of 68 and a teenage boy were later found in the river. Villagers allege the police beat both and threw them in. The police deny this and say it was their team that was attacked. The village admits to brewing liquor. Its question is about how the raid was carried out.",
+    "ur": "پولیس غیر قانونی شراب پکڑنے گاؤں پہنچی اور درجنوں لوگ پن پن میں کود گئے۔ 68 سال کے ایک بزرگ اور ایک نوعمر لڑکے کی لاشیں بعد میں ندی سے ملیں۔ گاؤں والوں کا الزام ہے کہ پولیس نے دونوں کو پیٹ کر ندی میں پھینکا۔ پولیس اس سے انکار کرتی ہے اور کہتی ہے کہ حملہ اس کی ٹیم پر ہوا تھا۔ گاؤں شراب بنانے کی بات مانتا ہے۔ اس کا سوال کارروائی کے طریقے پر ہے۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-10",
+   "url": "https://biharchronicle.com/two-deaths-dozens-jump-into-the-river-why-are-questions-being-raised-about-the-police-action-in-beharawan-chakiya/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "पटना",
+    "en": "Patna",
+    "ur": "پٹنہ"
+   },
+   "sub": {
+    "hi": "विधान परिषद",
+    "en": "Legislative Council",
+    "ur": "قانون ساز کونسل"
+   },
+   "ank": {
+    "hi": "80 लाख स्नातक, 4.85 लाख वोटर",
+    "en": "80 lakh graduates, 4.85 lakh voters",
+    "ur": "80 لاکھ گریجویٹ، 4.85 لاکھ ووٹر"
+   },
+   "h": {
+    "hi": "विधान परिषद का एलीट क्लब: दलित, अति पिछड़े और स्त्रियों के लिए दरवाज़ा कितना खुला?",
+    "en": "The Council's elite club: how open is the door to Dalits, the most backward and women?",
+    "ur": "قانون ساز کونسل کا ایلیٹ کلب: دلت، انتہائی پسماندہ اور عورتوں کے لیے دروازہ کتنا کھلا؟"
+   },
+   "dek": {
+    "hi": "बिहार विधान परिषद की बारह सीटें स्नातकों और शिक्षकों के वोट से भरती हैं। झारखंड अलग होने के बाद का रिकॉर्ड देखने पर इन सीटों पर न कोई दलित मिला, न कोई महिला। अति पिछड़ों में सिर्फ़ एक नाम है। वोटर बनने के लिए अलग से पंजीकरण कराना पड़ता है और ज़्यादातर लोग वहीं छूट जाते हैं। रपट पूछती है कि यह अनुभव का प्रतिनिधित्व है या कुछ समूहों को मिली बढ़त।",
+    "en": "Twelve seats in Bihar's Legislative Council are filled by the votes of graduates and teachers. The record since Jharkhand was carved out shows not one Dalit and not one woman in them, and a single name from the extremely backward classes. Voters must register separately, and most people drop out there. The report asks whether this represents experience, or an advantage a few groups enjoy.",
+    "ur": "بہار قانون ساز کونسل کی بارہ سیٹیں گریجویٹوں اور استادوں کے ووٹ سے بھرتی ہیں۔ جھارکھنڈ الگ ہونے کے بعد کا ریکارڈ دیکھنے پر ان سیٹوں پر نہ کوئی دلت ملا، نہ کوئی عورت۔ انتہائی پسماندہ طبقوں میں صرف ایک نام ہے۔ ووٹر بننے کے لیے الگ سے اندراج کرانا پڑتا ہے اور زیادہ تر لوگ وہیں چھوٹ جاتے ہیں۔ رپورٹ پوچھتی ہے کہ یہ تجربے کی نمائندگی ہے یا کچھ گروہوں کو ملی برتری۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-10",
+   "url": "https://biharchronicle.com/the-legislative-councils-elite-club-how-open-are-the-doors-for-dalits-the-extremely-backward-and-women/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "मोकामा",
+    "en": "Mokama",
+    "ur": "موکامہ"
+   },
+   "sub": {
+    "hi": "पटना, बिहार",
+    "en": "Patna, Bihar",
+    "ur": "پٹنہ، بہار"
+   },
+   "ank": {
+    "hi": "हलफ़नामे में 28 मामले",
+    "en": "28 cases in the affidavit",
+    "ur": "حلف نامے میں 28 معاملے"
+   },
+   "h": {
+    "hi": "कैसे 'मीडिया के डार्लिंग' बन गये 28 गंभीर आपराधिक मामलों के आरोपी अनंत सिंह?",
+    "en": "How Anant Singh, accused in 28 serious criminal cases, became the 'media's darling'",
+    "ur": "کیسے 'میڈیا کے ڈارلنگ' بن گئے 28 سنگین مجرمانہ معاملوں کے ملزم اننت سنگھ؟"
+   },
+   "dek": {
+    "hi": "मोकामा के विधायक अनंत सिंह की बातों पर मीम बनते हैं और इंटरव्यू की होड़ लगती है। 2025 के हलफ़नामे में उन्होंने अपने ऊपर 28 आपराधिक मामले बताये थे। आर्म्स एक्ट के दो मामलों में हाईकोर्ट उन्हें बरी कर चुका है। दुलारचंद यादव हत्याकांड में वे आरोपी हैं और 30 अक्टूबर को सुप्रीम कोर्ट ने उनकी ज़मानत रद्द की। रपट पूछती है कि इस हंसी के बीच पीड़ितों के परिवार कहां गये।",
+    "en": "Mokama MLA Anant Singh's lines become memes and reporters compete to interview him. In his 2025 affidavit he declared 28 criminal cases against himself. In two Arms Act cases the High Court has acquitted him. He is an accused in the Dularchand Yadav murder case, in which the Supreme Court cancelled his bail on 30 October. The report asks where, amid the laughter, the families of the victims have gone.",
+    "ur": "موکامہ کے ایم ایل اے اننت سنگھ کی باتوں پر میم بنتے ہیں اور انٹرویو کی ہوڑ لگتی ہے۔ 2025 کے حلف نامے میں انہوں نے اپنے اوپر 28 مجرمانہ معاملے بتائے تھے۔ آرمس ایکٹ کے دو معاملوں میں ہائی کورٹ انہیں بری کر چکا ہے۔ دلارچند یادو قتل معاملے میں وہ ملزم ہیں اور 30 اکتوبر کو سپریم کورٹ نے ان کی ضمانت رد کی۔ رپورٹ پوچھتی ہے کہ اس ہنسی کے بیچ متاثرین کے خاندان کہاں گئے۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-11-12",
+   "url": "https://biharchronicle.com/how-anant-singh-accused-in-28-serious-criminal-cases-became-medias-darling/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "कहलगांव",
+    "en": "Kahalgaon",
+    "ur": "کہلگاؤں"
+   },
+   "sub": {
+    "hi": "भागलपुर, बिहार",
+    "en": "Bhagalpur, Bihar",
+    "ur": "بھاگلپور، بہار"
+   },
+   "ank": {
+    "hi": "60 किलोमीटर का अभयारण्य",
+    "en": "A sanctuary 60 kilometres long",
+    "ur": "60 کلومیٹر کی پناہ گاہ"
+   },
+   "h": {
+    "hi": "मानवीय हस्तक्षेप से सैंक्चुअरी में भी सिमट रहा गंगा डॉल्फ़िन का दायरा",
+    "en": "Even inside its sanctuary, human activity is shrinking the Ganga dolphin's range",
+    "ur": "انسانی مداخلت سے سینکچوئری میں بھی سمٹ رہا گنگا ڈولفن کا دائرہ"
+   },
+   "dek": {
+    "hi": "सुल्तानगंज से कहलगांव तक की गंगा 1991 से डॉल्फ़िन का अभयारण्य है। इसी हिस्से में पुल बन रहे हैं और गिर भी रहे हैं। मई में सेतु टूटा तो नावें और जहाज़ बढ़ गये। डॉल्फ़िन देख नहीं सकती, आवाज़ से रास्ता पहचानती है, और मोटर का शोर उसे भटकाता है। मछुआरों के नेता एनटीपीसी के गंदे पानी पर आरोप लगाते हैं। रपट छपने तक कंपनी का जवाब नहीं आया था।",
+    "en": "The Ganga from Sultanganj to Kahalgaon has been a dolphin sanctuary since 1991. Bridges are being built on this very stretch, and falling into it. When the Vikramshila Setu broke in May, boats and ships multiplied. The dolphin cannot see; it finds its way by sound, and engine noise throws it off. A fishers' leader blames NTPC's dirty water. The company had not replied when the report was published.",
+    "ur": "سلطان گنج سے کہلگاؤں تک کی گنگا 1991 سے ڈولفن کی پناہ گاہ ہے۔ اسی حصے میں پل بن رہے ہیں اور گر بھی رہے ہیں۔ مئی میں پل ٹوٹا تو ناویں اور جہاز بڑھ گئے۔ ڈولفن دیکھ نہیں سکتی، آواز سے راستہ پہچانتی ہے، اور موٹر کا شور اسے بھٹکاتا ہے۔ مچھواروں کے رہنما این ٹی پی سی کے گندے پانی پر الزام لگاتے ہیں۔ رپورٹ چھپنے تک کمپنی کا جواب نہیں آیا تھا۔"
+   },
+   "pub": {
+    "hi": "मोंगाबे हिंदी",
+    "en": "Mongabay Hindi",
+    "ur": "مونگابے ہندی"
+   },
+   "date": "2026-07-03",
+   "url": "https://hindi.mongabay.com/2026/07/03/vikramshila-ganga-dolphin-sanctuary-construction-navigation-pollution/",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "भागलपुर",
+    "en": "Bhagalpur",
+    "ur": "بھاگلپور"
+   },
+   "sub": {
+    "hi": "विक्रमशिला सेतु, बिहार",
+    "en": "Vikramshila Setu, Bihar",
+    "ur": "وکرم شلا سیتو، بہار"
+   },
+   "ank": {
+    "hi": "दो साल में 14 और पुल गिरे",
+    "en": "14 other bridges fell in two years",
+    "ur": "دو سال میں 14 اور پل گرے"
+   },
+   "h": {
+    "hi": "सवाल उठा रहे धड़ाधड़ गिरते सेतु",
+    "en": "Bridge after bridge falls, and the questions rise",
+    "ur": "سوال اٹھا رہے دھڑا دھڑ گرتے پل"
+   },
+   "dek": {
+    "hi": "3-4 मई की रात 12.35 बजे विक्रमशिला सेतु का एक हिस्सा टूटकर गंगा में गिर गया। गाड़ियां पहले ही हटा ली गयी थीं। 2001 में खुले इस पुल से रोज़ कम से कम एक लाख लोग गुज़रते थे। गड़बड़ी की शिकायतें 2018 से आ रही थीं, भारी ट्रक चलते रहे, और मरम्मत का पैसा जारी होने से पहले पुल गिर गया। असर सात ज़िलों पर पड़ा।",
+    "en": "At 12.35 on the night of 3-4 May a section of the Vikramshila Setu broke and fell into the Ganga. Vehicles had already been cleared. At least one lakh people a day used the bridge, which opened in 2001. Complaints had been coming in since 2018, heavy trucks kept running, and it fell before money for repairs was released. Seven districts felt the blow.",
+    "ur": "3-4 مئی کی رات 12.35 بجے وکرم شلا سیتو کا ایک حصہ ٹوٹ کر گنگا میں گر گیا۔ گاڑیاں پہلے ہی ہٹا لی گئی تھیں۔ 2001 میں کھلے اس پل سے روز کم سے کم ایک لاکھ لوگ گزرتے تھے۔ گڑبڑی کی شکایتیں 2018 سے آ رہی تھیں، بھاری ٹرک چلتے رہے، اور مرمت کا پیسہ جاری ہونے سے پہلے پل گر گیا۔ اثر سات ضلعوں پر پڑا۔"
+   },
+   "pub": {
+    "hi": "इंडिया टुडे हिंदी",
+    "en": "India Today Hindi",
+    "ur": "انڈیا ٹوڈے ہندی"
+   },
+   "date": "2026-05-27",
+   "url": "https://www.indiatodayhindi.com/magazine/state/story/20260527-bihar-bhagalpur-ganga-bridge-vikramshila-setu-pul-collapsed-1393570-2026-05-27",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "पूर्णिया",
+    "en": "Purnea",
+    "ur": "پورنیہ"
+   },
+   "sub": {
+    "hi": "बिहार",
+    "en": "Bihar",
+    "ur": "بہار"
+   },
+   "ank": {
+    "hi": "वायरल कहानी में यह जगह भागलपुर थी",
+    "en": "The viral story said Bhagalpur",
+    "ur": "وائرل کہانی میں یہ جگہ بھاگلپور تھی"
+   },
+   "h": {
+    "hi": "व्यूज़ की भूख: वह मदद करने आयी थी, हमने बना दिया 'रशियन दुल्हनिया'",
+    "en": "Hungry for views: she came to help, we made her a 'Russian bride'",
+    "ur": "ویوز کی بھوک: وہ مدد کرنے آئی تھی، ہم نے بنا دیا 'رشین دلہنیا'"
+   },
+   "dek": {
+    "hi": "ब्रिटेन की संस्था शिविया की टीम पूर्णिया के गांवों में महिलाओं की रोज़ी-रोटी का काम देखने आयी थी। उस दौरे का वीडियो सोशल मीडिया पर रूसी प्रेमिका और बिहारी दूल्हे की कहानी बनकर चल पड़ा। जगह बदली, लड़के का नाम बदला, महिला का देश तक बदल गया। कई चैनलों ने जांचे बिना चला दिया। रपट वीडियो को उसकी असली जगह और असली लोगों तक वापस ले जाती है।",
+    "en": "A team from the British charity Shivia had come to villages in Purnea to see work on women's livelihoods. A video of the visit took off on social media as the tale of a Russian sweetheart and her Bihari groom. The place was changed, the young man's name was changed, even the woman's country was changed. Several channels ran it unchecked. The report takes the video back to its real place and real people.",
+    "ur": "برطانیہ کی تنظیم شیویا کی ٹیم پورنیہ کے گاؤں میں عورتوں کی روزی روٹی کا کام دیکھنے آئی تھی۔ اس دورے کا ویڈیو سوشل میڈیا پر روسی محبوبہ اور بہاری دولہے کی کہانی بن کر چل پڑا۔ جگہ بدلی، لڑکے کا نام بدلا، عورت کا ملک تک بدل گیا۔ کئی چینلوں نے جانچے بغیر چلا دیا۔ رپورٹ ویڈیو کو اس کی اصلی جگہ اور اصلی لوگوں تک واپس لے جاتی ہے۔"
+   },
+   "pub": {
+    "hi": "बिहार क्रॉनिकल",
+    "en": "Bihar Chronicle",
+    "ur": "بہار کرانیکل"
+   },
+   "date": "2026-10-15",
+   "url": "https://biharchronicle.com/a-hunger-for-viewsshe-came-to-help-but-we-turned-her-into-a-russian-bride/",
+   "lang": "hi"
+  }
+ ]
+}
