@@ -1,0 +1,130 @@
+[
+ {
+  "url": "https://sammukh.com/sanjay-bhise/",
+  "note": "मालिक का निर्देश (24 दिसंबर 2026 देर रात): 25 दिसंबर के सुबह के अंक के सुख़न-सराय (sahitya) में सबसे पहले, पहला (गैलरी) आइटम यही लगे, ‘पटाचारा के भीगे हुए दस पैसे’ (सम्मुख का लिंक https://sammukh.com/sanjay-bhise/), साथ में विनय सौरभ की फ़ेसबुक टिप्पणी, जो item की body के आख़िरी अनुच्छेद में है। `item` तैयार है; इसे जस का तस लीजिए (सिर्फ़ id, day जोड़िए)। इसकी अंग्रेज़ी और उर्दू सामग्री इसी फ़ाइल में `en` और `ur` में दी है; i18n की कड़ी में उसी id के साथ डालिए। साहित्य में कुल छह आइटम रखें। यह चयन 23 दिसंबर की प्रकाशित सामग्री है; साहित्य की समय-सीमा के भीतर है। इसे हटाइए नहीं, नीचे मत कीजिए, और इसका स्थान किसी और साहित्य-आइटम से मत बदलिए। आगे के साहित्य इसके बाद।",
+  "item": {
+   "sec": "sahitya",
+   "cat": "साहित्य",
+   "motif": "coins",
+   "seed": 26122501,
+   "h": "पटाचारा के भीगे हुए दस पैसे: बारिश में मौसी की मौत की स्मृति",
+   "dek": "सम्मुख में संजय भिसे की दस कविताएं छपी हैं। पहली कविता ‘पटाचारा के भीगे हुए दस पैसे’ में मुंबई की एक बारिश और उसके बीच मौसी की मौत की स्मृति है; कवि विनय सौरभ ने इसे फ़िल्म की तरह दिमाग़ में बस जाने वाली कविता कहा है।",
+   "by": "संजय भिसे",
+   "pub": "सम्मुख",
+   "date": "23 दिसंबर 2026",
+   "lang": "हिंदी",
+   "url": "https://sammukh.com/sanjay-bhise/",
+   "photo": {
+    "kind": "photo",
+    "src": "/media/sammukh/sanjay-bhise-2026-12-23.png",
+    "credit": "सम्मुख",
+    "note": "सम्मुख की प्रस्तुति ‘संजय भिसे की दस कविताएं’ का कार्ड"
+   },
+   "body": [
+    "‘सम्मुख’ ने 23 दिसंबर को संजय भिसे की दस कविताएं एक साथ प्रकाशित की हैं: ‘पटाचारा के भीगे हुए दस पैसे’, ‘पक्षाघात’, ‘अकाउंट क्लोज़्ड’, ‘भला हो इस बाज़ार का’, ‘शिनाख़्त’, ‘खोटी’, ‘थेरीव्यथा’, ‘मरने की इच्छा’, ‘कोई उम्मीद बर नहीं आती’ और ‘अप्रकाशित’।",
+    "पहली कविता उल्हासनगर की अस्सी के दशक की उस भयंकर बारिश में ले जाती है, जब पानी सड़कों पर चढ़ा हुआ था और छतरियां घुटने टेक चुकी थीं। कवि के सामने पुराने तसले में लकड़ियां जल रही हैं। उसी बारिश में लीला मावशी आती हैं, सिर पर ताज़ा घाव की पट्टी, भीगी साड़ी, थरथराता बदन। वे पल्लू की गीली गांठ खोलकर बालक को धुआंधार बरसात में भीगा दस पैसा देती हैं और ठीक मां की तरह मुस्कुराती हैं।",
+    "कविता में मारपीट, बेल्ट, बट्टे और सड़सी से उस स्त्री पर बरसी हिंसा के निशान हैं। वह रात तीन स्त्रियों के विलाप और बेमन से थाली में रखे हाथ के साथ बीतती है। अगली सुबह तेज़ बुख़ार है और ख़बर मिलती है कि लीला पानी में डूब गयीं। इस दुख के बीच कवि थेरीगाथा की पटाचारा को याद करता है और पूछता है: क्या वह कोई पटाचारा थी, जो अढ़ाई हज़ार साल बाद लौट आई है?",
+    "कवि विनय सौरभ ने फ़ेसबुक पर इस कविता को साझा करते हुए लिखा: “सम्मुख में आज संजय भिसे की कविताएं छपी हैं। पहली ही कविता ‘पटाचारा के भीगे हुए दस पैसे’ में मुंबई की एक बारिश और उसके बीच मौसी की मौत की स्मृति है। कुछ कविताएं होती हैं जो एक फ़िल्म की तरह आपके दिमाग़ में बस जाती हैं। पढ़ते हुए मन बेचैन होता है और वह आपके साथ हमेशा बनी रहती हैं। संजय पास होता तो उसे गले लगा लेता, पूछता कि कहां से लाते हो इतना मार्मिक शिल्प!”"
+   ],
+   "nazar": [
+    "‘पटाचारा के भीगे हुए दस पैसे’ उन कविताओं में है जो एक बार पढ़ने के बाद दिमाग़ में फ़िल्म की तरह चलती रहती हैं। उल्हासनगर की बारिश, तसले की आग और भीगी साड़ी में आई लीला मावशी के भीतर कवि एक पुराने दुख को वर्तमान बनाकर देखता है।",
+    "कविता स्त्री पर होने वाली हिंसा, उसकी अनदेखी और उन मर्यादाओं पर सवाल उठाती है जो उसे ‘मावशी’ कहकर दूर कर देती हैं। थेरीगाथा की पटाचारा को याद करना इस दुख को एक लंबे इतिहास से जोड़ता है।"
+   ],
+   "sawal": "अढ़ाई हज़ार साल बाद भी पटाचारा की कथा क्यों हमें चुभती है?",
+   "ref": [
+    [
+     "पटाचारा",
+     "बुद्धकालीन भिक्षुणी, जिसकी कथा थेरीगाथा में आती है। संजय भिसे की कविता उसी नाम और दुख को आज के उल्हासनगर में लाती है।"
+    ],
+    [
+     "थेरीगाथा",
+     "बौद्ध भिक्षुणियों के गाथाओं का पालि संग्रह।"
+    ],
+    [
+     "उल्हासनगर",
+     "मुंबई महानगर के पास का शहर; कविता में अस्सी के दशक की भीषण बारिश की स्मृति यहीं बसती है।"
+    ],
+    [
+     "सम्मुख",
+     "हिंदी की साहित्यिक वेब-पत्रिका। 23 दिसंबर 2026 को यहां संजय भिसे की दस कविताएं प्रकाशित हुईं।"
+    ]
+   ]
+  },
+  "en": {
+   "h": "The wet ten paise of Patachara: a memory of an aunt’s death in the rain",
+   "dek": "Sammukh has published ten poems by Sanjay Bhise. The first, ‘Patachara ke bhige hue das paise’, holds the memory of a Mumbai rain and an aunt’s death within it; the poet Vinay Saurabh has called it a poem that settles in the mind like a film.",
+   "by": "Sanjay Bhise",
+   "pub": "Sammukh",
+   "date": "23 December 2026",
+   "lang": "Hindi",
+   "body": [
+    "On 23 December, Sammukh published ten poems by Sanjay Bhise together: ‘Patachara ke bhige hue das paise’, ‘Pakshaghat’, ‘Account Closed’, ‘Bhala ho is bazar ka’, ‘Shinakht’, ‘Khoti’, ‘Therivyatha’, ‘Marne ki icchha’, ‘Koi ummeed bar nahin aati’ and ‘Aprakashit’.",
+    "The first poem goes back to the terrible rain of the 1980s in Ulhasnagar, when water rose in the streets and umbrellas buckled. Small sticks burn in an old brazier before the poet. Into that rain comes Lila Mavshi, a fresh bandage on a wound on her head, a wet sari, a shivering body. She opens the wet knot of her pallu and gives the boy a ten-paisa coin soaked in the downpour, smiling just like his mother.",
+    "The poem carries the marks of the violence rained on that woman, beatings, a belt, a baton, the edge of a sickle. That night passes to the sound of three women wailing, with their hands left on the plate, the food uneaten. In the morning there is high fever and the news that Lila has drowned. In the midst of that grief the poet remembers Patachara of the Therigatha and asks: was she a Patachara who has returned after two and a half thousand years?",
+    "Sharing the poem on Facebook, the poet Vinay Saurabh wrote: “Sammukh has today published Sanjay Bhise’s poems. In the very first poem, ‘Patachara ke bhige hue das paise’, there is a Mumbai rain and the memory of an aunt’s death within it. Some poems settle in your mind like a film. Reading them makes the heart restless, and they stay with you always. If Sanjay were near, I would embrace him and ask: where do you bring such moving craft from!”"
+   ],
+   "nazar": [
+    "‘Patachara ke bhige hue das paise’ is one of those poems that keep running through the mind like a film after a single reading. In the rain in Ulhasnagar, the heat of the brazier and Lila Mavshi arriving in a wet sari, the poet turns an old grief into a present one.",
+    "The poem questions the violence done to a woman, the way she is ignored, and the limits that push her away with the name ‘aunt’. Remembering Patachara of the Therigatha ties that grief to a long history."
+   ],
+   "sawal": "Why does Patachara’s story still sting, two and a half thousand years on?",
+   "ref": [
+    [
+     "Patachara",
+     "A nun of the Buddha’s time whose story appears in the Therigatha. Sanjay Bhise’s poem brings that name and that grief into the Ulhasnagar of today."
+    ],
+    [
+     "Therigatha",
+     "The Pali collection of verses by Buddhist nuns."
+    ],
+    [
+     "Ulhasnagar",
+     "A town near Mumbai; the poem’s memory of the terrible rain of the 1980s lives here."
+    ],
+    [
+     "Sammukh",
+     "A Hindi literary web magazine, where these ten poems by Sanjay Bhise appeared on 23 December 2026."
+    ]
+   ],
+   "photo_note": "Sammukh’s presentation card for ‘Sanjay Bhise’s ten poems’"
+  },
+  "ur": {
+   "h": "پٹاچارا کے بھیگے ہوئے دس پے: بارش میں ماسی کی موت کی یاد",
+   "dek": "’سمّکھ‘ نے سنجے بھِسے کی دس نظمیں شائع کی ہیں۔ پہلی نظم ’پٹاچارا کے بھیگے ہوئے دس پے‘ میں ممبئی کی ایک بارش اور اس کے درمیان ماسی کی موت کی یاد ہے؛ شاعر وِنے سوربھ نے اسے فلم کی طرح ذہن میں بیٹھ جانے والی نظم کہا ہے۔",
+   "by": "سنجے بھِسے",
+   "pub": "سمّکھ",
+   "date": "23 دسمبر 2026",
+   "lang": "ہندی",
+   "body": [
+    "’سمّکھ‘ نے 23 دسمبر کو سنجے بھِسے کی دس نظمیں ایک ساتھ شائع کی ہیں: ’پٹاچارا کے بھیگے ہوئے دس پے‘، ’پکشاگھات‘، ’اکاؤنٹ کلوزڈ‘، ’بھلا ہو اس بازار کا‘، ’شناخت‘، ’کھوٹی‘، ’تھیری ویاتھا‘، ’مرنے کی خواہش‘، ’کوئی امید بر نہیں آتی‘ اور ’اپرکاشت‘۔",
+    "پہلی نظم اسّی کی دہائی کی اس ہولناک بارش میں لے جاتی ہے جو الہاس نگر میں ہوئی تھی، جب گلیوں میں پانی چڑھ گیا تھا اور چھتریاں گھٹنے ٹیک چکی تھیں۔ شاعر کے سامنے پرانے تبّے میں لکڑیاں جل رہی ہیں۔ اسی بارش میں لیلا ماسی آتی ہیں، سر پر تازہ زخم کی پٹی، بھیگا ساڑھی، کپکپاتا بدن۔ وہ پلّو کی گیلی گرہ کھول کر لڑکے کو دھواں دھار بارش میں بھیگا دس پے دیتی ہیں اور ٹھیک ماں کی طرح مسکراتی ہیں۔",
+    "نظم میں اس عورت پر برستی ہوئی ہنسا کے نشان ہیں، مارپیٹ، بیلٹ، لاٹھی، درانتی کی دھار۔ وہ رات تین عورتوں کے بین اور پلیٹ میں بے دلی سے رکھے ہاتھ کے ساتھ گزرتی ہے۔ اگلی صبح تیز بخار ہے اور خبر ملتی ہے کہ لیلا پانی میں ڈوب گئیں۔ اسی غم کے درمیان شاعر تھیری گاتھا کی پٹاچارا کو یاد کرتا ہے اور پوچھتا ہے: کیا وہ کوئی پٹاچارا تھی جو ڈھائی ہزار سال بعد لوٹ آئی ہے؟",
+    "اس نظم کو فیس بک پر شیئر کرتے ہوئے شاعر وِنے سوربھ نے لکھا: ’سمّکھ میں آج سنجے بھِسے کی نظمیں چھپی ہیں۔ پہلی ہی نظم ’پٹاچارا کے بھیگے ہوئے دس پے‘ میں ممبئی کی ایک بارش اور اس کے درمیان ماسی کی موت کی یاد ہے۔ کچھ نظمیں ہوتی ہیں جو ایک فلم کی طرح آپ کے ذہن میں بیٹھ جاتی ہیں۔ پڑھتے ہوئے دل بے چین ہوتا ہے اور وہ آپ کے ساتھ ہمیشہ رہتی ہیں۔ سنجے قریب ہوتا تو اسے گلے لگا لیتا، پوچھتا کہ کہاں سے لاتے ہو اتنا دلسوز ہنر!‘"
+   ],
+   "nazar": [
+    "’پٹاچارا کے بھیگے ہوئے دس پے‘ ان نظموں میں ہے جو ایک بار پڑھنے کے بعد دماغ میں فلم کی طرح چلتی رہتی ہیں۔ الہاس نگر کی بارش، انگارے کی آنچ اور بھیگی ساڑھی میں آئی لیلا ماسی کے اندر شاعر ایک پرانے غم کو حال بنا کر دیکھتا ہے۔",
+    "نظم عورت پر ہونے والی ہنسا، اس سے صرفِ نظر اور ان حدود پر سوال اٹھاتی ہے جو اسے ’ماسی‘ کہہ کر دور کر دیتی ہیں۔ تھیری گاتھا کی پٹاچارا کو یاد کرنا اس غم کو ایک طویل تاریخ سے جوڑتا ہے۔"
+   ],
+   "sawal": "ڈھائی ہزار سال بعد بھی پٹاچارا کی کہانی ہمیں کیوں چبھتی رہتی ہے؟",
+   "ref": [
+    [
+     "پٹاچارا",
+     "بدھ دور کی بھکشونی، جن کی کہانی تھیری گاتھا میں آتی ہے۔ سنجے بھِسے کی نظم اسی نام اور غم کو آج کے الہاس نگر میں لاتی ہے۔"
+    ],
+    [
+     "تھیری گاتھا",
+     "بدھ بھکشونیوں کی گاتھاؤں کا پالی مجموعہ۔"
+    ],
+    [
+     "الہاس نگر",
+     "ممبئی کے قریب واقع شہر؛ نظم میں اسّی کی دہائی کی ہولناک بارش کی یاد یہیں بسی ہے۔"
+    ],
+    [
+     "سمّکھ",
+     "ہندی کی ادبی ویب رسالہ، جہاں 23 دسمبر 2026 کو سنجے بھِسے کی دس نظمیں شائع ہوئیں۔"
+    ]
+   ],
+   "photo_note": "سمّکھ کی پیشکش ’سنجے بھِسے کی دس نظمیں‘ کا کارڈ"
+  }
+ }
+]
