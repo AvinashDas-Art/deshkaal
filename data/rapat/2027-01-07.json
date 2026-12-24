@@ -1,0 +1,173 @@
+{
+ "active": true,
+ "roop": "meel",
+ "series": {
+  "hi": "साल बदला, मांग नहीं",
+  "en": "New year, same demand",
+  "ur": "سال بدلا، مانگ نہیں"
+ },
+ "title": {
+  "hi": "जहां बात सुनी गयी",
+  "en": "Where someone listened",
+  "ur": "جہاں بات سنی گئی"
+ },
+ "count": "7/7",
+ "intro": {
+  "hi": "छह दिन हमने वे मांगें रखीं जो नये साल में भी वहीं खड़ी थीं। आज वे पांच जगहें, जहां कोई दरवाज़ा खुला। कहीं पूरा, कहीं ज़रा-सा। हैदराबाद के गिग मज़दूर, तमिलनाडु के किसान और शिक्षक, कालडी के छात्र, फगवाड़ा के गन्ना किसान और थूथुकुडी के परिवार। इनमें से किसी को यह बिना मांगे नहीं मिला।",
+  "en": "For six days we set down demands that had walked into the new year unchanged. Today, five places where a door opened, some of them wide and some only a crack: gig workers in Hyderabad, farmers and teachers in Tamil Nadu, students in Kalady, cane growers in Phagwara, families in Thoothukudi. None of them got it without asking.",
+  "ur": "چھ دن ہم نے وہ مانگیں رکھیں جو نئے سال میں بھی وہیں کھڑی تھیں۔ آج وہ پانچ جگہیں، جہاں کوئی دروازہ کھلا۔ کہیں پورا، کہیں ذرا سا۔ حیدرآباد کے گگ مزدور، تمل ناڈو کے کسان اور استاد، کالڈی کے طلبہ، پھگواڑہ کے گنا کسان اور تھوتھوکڈی کے خاندان۔ ان میں سے کسی کو یہ بنا مانگے نہیں ملا۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "हर पत्थर के नीचे वह मांग है जो नीचे लिखी तारीख़ को देशकाल के जन-आंदोलन पन्ने पर दर्ज हुई थी।",
+  "en": "Under each milestone is a demand as recorded on Deshkaal's people's movements page on the date shown.",
+  "ur": "ہر پتھر کے نیچے وہ مانگ ہے جو نیچے لکھی تاریخ کو دیش کال کے عوامی تحریک کے صفحے پر درج ہوئی تھی۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "हैदराबाद",
+    "en": "Hyderabad",
+    "ur": "حیدرآباد"
+   },
+   "sub": {
+    "hi": "तेलंगाना",
+    "en": "Telangana",
+    "ur": "تلنگانہ"
+   },
+   "h": {
+    "hi": "गिग और प्लेटफ़ॉर्म मज़दूरों को पूरी सामाजिक सुरक्षा मिले",
+    "en": "Full social security for gig and platform workers",
+    "ur": "گِگ اور پلیٹ فارم مزدوروں کو پوری سماجی سلامتی ملے"
+   },
+   "dek": {
+    "hi": "डिलीवरी और कैब चलाने वाले मज़दूरों के लिए तेलंगाना में 14 नवंबर से नये नियम लागू होने थे। यूनियन ने कहा था कि बरसों की मांग अब अमल तक पहुंची है।",
+    "en": "New rules for delivery and cab workers were to take effect in Telangana from 14 November. The union had said that a demand of many years had finally reached the point of action.",
+    "ur": "ڈیلیوری اور کیب چلانے والے مزدوروں کے لیے تلنگانہ میں 14 نومبر سے نئے قاعدے لاگو ہونے تھے۔ یونین نے کہا تھا کہ برسوں کی مانگ اب عمل تک پہنچی ہے۔"
+   },
+   "date": "2026-11-13",
+   "url": "/lekh/2026-11-13-19/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "चेन्नई",
+    "en": "Chennai",
+    "ur": "چنئی"
+   },
+   "sub": {
+    "hi": "तमिलनाडु",
+    "en": "Tamil Nadu",
+    "ur": "تمل ناڈو"
+   },
+   "h": {
+    "hi": "शांतिपूर्ण प्रदर्शनों के सभी दर्ज मुक़दमे वापस लो",
+    "en": "Withdraw all cases filed over peaceful protests",
+    "ur": "پرامن احتجاج کے تمام درج مقدمے واپس لو"
+   },
+   "dek": {
+    "hi": "सरकार ने मई 2021 से अप्रैल 2026 के बीच किसानों और शिक्षकों के शांतिपूर्ण प्रदर्शनों पर दर्ज 600 मुक़दमे वापस लिये।",
+    "en": "The government withdrew 600 cases filed over peaceful protests by farmers and teachers between May 2021 and April 2026.",
+    "ur": "حکومت نے مئی 2021 سے اپریل 2026 کے بیچ کسانوں اور استادوں کے پرامن احتجاجوں پر درج 600 مقدمے واپس لیے۔"
+   },
+   "date": "2026-11-17",
+   "url": "/lekh/2026-11-17-19/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "कालडी",
+    "en": "Kalady",
+    "ur": "کالڈی"
+   },
+   "sub": {
+    "hi": "एर्नाकुलम, केरल",
+    "en": "Ernakulam, Kerala",
+    "ur": "ارناکولم، کیرالہ"
+   },
+   "h": {
+    "hi": "छात्रों का निलंबन रद्द हो, बुनियादी शैक्षिक सुविधाएं मिलें",
+    "en": "Revoke the students' suspension and provide basic academic facilities",
+    "ur": "طلبہ کی معطلی رد ہو، بنیادی تعلیمی سہولتیں ملیں"
+   },
+   "dek": {
+    "hi": "हाई कोर्ट की खंडपीठ के फ़ैसले के बाद सिंडिकेट ने सर्वसम्मति से छात्रों को वापस लेने का निर्णय किया।",
+    "en": "After a High Court division bench ruling, the Syndicate unanimously decided to take the students back.",
+    "ur": "ہائی کورٹ کی ڈویژن بنچ کے فیصلے کے بعد سنڈیکیٹ نے اتفاق رائے سے طلبہ کو واپس لینے کا فیصلہ کیا۔"
+   },
+   "date": "2026-12-08",
+   "url": "/lekh/2026-12-08-17/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "फगवाड़ा",
+    "en": "Phagwara",
+    "ur": "پھگواڑہ"
+   },
+   "sub": {
+    "hi": "पंजाब",
+    "en": "Punjab",
+    "ur": "پنجاب"
+   },
+   "h": {
+    "hi": "चीनी मिल खुले, इसी सत्र में पेराई हो",
+    "en": "Reopen the mill for this crushing season",
+    "ur": "اسی سیزن میں مل کھلے اور پیرائی ہو"
+   },
+   "dek": {
+    "hi": "गन्ना आयुक्त ख़ुद धरने पर आये और मिल चलवाने का भरोसा दिया। किसान इसी भरोसे पर उठे थे।",
+    "en": "The cane commissioner came to the sit-in in person and promised to get the mill running. It was on that promise that the farmers rose.",
+    "ur": "گنا کمشنر خود دھرنے پر آئے اور مل چلوانے کا بھروسہ دیا۔ کسان اسی بھروسے پر اٹھے تھے۔"
+   },
+   "date": "2026-12-15",
+   "url": "/lekh/2026-12-15-18/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "थूथुकुडी",
+    "en": "Thoothukudi",
+    "ur": "تھوتھوکڈی"
+   },
+   "sub": {
+    "hi": "तमिलनाडु",
+    "en": "Tamil Nadu",
+    "ur": "تمل ناڈو"
+   },
+   "h": {
+    "hi": "थूथुकुडी के परिवारों को बढ़ा हुआ मुआवज़ा",
+    "en": "More compensation for Thoothukudi's families",
+    "ur": "تھوتھوکڈی کے خاندانوں کو بڑھا ہوا معاوضہ"
+   },
+   "dek": {
+    "hi": "स्टरलाइट विरोधी आंदोलन में मारे गये 13 लोगों के परिवारों को अब कुल 50 लाख रुपये मिलेंगे, गंभीर रूप से घायल 40 लोगों को 10 लाख।",
+    "en": "Families of the 13 people killed in the anti-Sterlite movement will now get a total of Rs 50 lakh each, and the 40 seriously injured Rs 10 lakh each.",
+    "ur": "اسٹرلائٹ مخالف تحریک میں مارے گئے 13 لوگوں کے خاندانوں کو اب کل 50 لاکھ روپے ملیں گے، شدید زخمی 40 لوگوں کو 10 لاکھ۔"
+   },
+   "date": "2026-11-12",
+   "url": "/lekh/2026-11-12-18/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "सफ़वत ज़रगर",
+  "en": "Safwat Zargar",
+  "ur": "صفوت زرگر"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "title": {
+  "hi": "जो इंतज़ार ख़बर नहीं बनता",
+  "en": "The waiting that never makes the news",
+  "ur": "جو انتظار خبر نہیں بنتا"
+ },
+ "count": "6/7",
+ "ank": {
+  "hi": "कश्मीर और पंजाब: 2026 की सात रपटें",
+  "en": "Kashmir and Punjab: seven reports from 2026",
+  "ur": "کشمیر اور پنجاب: 2026 کی سات رپورٹیں"
+ },
+ "intro": {
+  "hi": "घटना एक दिन की होती है, इंतज़ार बरसों का। सफ़वत ज़रगर की रिपोर्टें घटना के बाद वाले घर में पहुंचती हैं, जब कैमरे जा चुके होते हैं। वहां कोई बाप बेटे की वापसी के काग़ज़ संभाले बैठा है, कोई छर्रों का मुआवज़ा मांग रहा है, और कोई 24 साल से एक क़त्ल का इंसाफ़। सफ़वत ज़रगर स्क्रोल के रिपोर्टर हैं। इस साल उन्होंने कश्मीर के साथ पंजाब, हरियाणा और राजस्थान के घरों से भी लिखा।",
+  "en": "An event lasts a day; the waiting lasts years. Safwat Zargar's reports reach the house after the event, when the cameras have gone. A father sits there with the papers for his son's return, someone asks for compensation for pellet wounds, and someone has been waiting 24 years for justice in a murder. Safwat Zargar is a reporter with Scroll. This year, along with Kashmir, the reports came from homes in Punjab, Haryana and Rajasthan too.",
+  "ur": "واقعہ ایک دن کا ہوتا ہے، انتظار برسوں کا۔ صفوت زرگر کی رپورٹیں واقعے کے بعد والے گھر میں پہنچتی ہیں، جب کیمرے جا چکے ہوتے ہیں۔ وہاں کوئی باپ بیٹے کی واپسی کے کاغذ سنبھالے بیٹھا ہے، کوئی چھروں کا معاوضہ مانگ رہا ہے، اور کوئی 24 سال سے ایک قتل کا انصاف۔ صفوت زرگر اسکرول کے رپورٹر ہیں۔ اس سال انہوں نے کشمیر کے ساتھ پنجاب، ہریانہ اور راجستھان کے گھروں سے بھی لکھا۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "चयन और सार देशकाल के हैं। पूरी रपटें उन्हें छापने वाले संस्थानों की साइट पर हैं और उनके सारे अधिकार उन्हीं के पास हैं।",
+  "en": "Selection and summaries by Deshkaal. The full reports are on the sites of the publications that carried them, which hold all rights.",
+  "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "राजौरी",
+    "en": "Rajouri",
+    "ur": "راجوری"
+   },
+   "sub": {
+    "hi": "जम्मू-कश्मीर",
+    "en": "Jammu and Kashmir",
+    "ur": "جموں و کشمیر"
+   },
+   "ank": {
+    "hi": "नागरिकता की अर्ज़ी 2015 से",
+    "en": "Citizenship plea pending since 2015",
+    "ur": "شہریت کی عرضی 2015 سے"
+   },
+   "h": {
+    "hi": "वाघा के उस पार गया बेटा",
+    "en": "The son who was sent across Wagah",
+    "ur": "واہگہ کے اس پار گیا بیٹا"
+   },
+   "dek": {
+    "hi": "पहलगाम हमले के बाद, 29 अप्रैल 2025 की सुबह चार बजे राजौरी के सज्जाद अहमद के 19 साल के बेटे आसिम को ले जाया गया और वाघा के पार भेज दिया गया। नागरिकता की अर्ज़ी 2015 से पड़ी थी। बाप अदालत गये। 25 मार्च को हाई कोर्ट ने कहा कि आसिम को वापस लाया जाए और आठ हफ़्ते में नागरिकता दी जाए।",
+    "en": "After the Pahalgam attack, at four in the morning on 29 April 2025, Sajjad Ahmad's 19-year-old son Aasim was taken from Rajouri and sent across Wagah. His citizenship application had been pending since 2015. The father went to court. On 25 March the high court ordered that Aasim be brought back and given citizenship within eight weeks.",
+    "ur": "پہلگام حملے کے بعد، 29 اپریل 2025 کی صبح چار بجے راجوری کے سجاد احمد کے 19 سال کے بیٹے عاصم کو لے جایا گیا اور واہگہ کے پار بھیج دیا گیا۔ شہریت کی عرضی 2015 سے پڑی تھی۔ باپ عدالت گئے۔ 25 مارچ کو ہائی کورٹ نے کہا کہ عاصم کو واپس لایا جائے اور آٹھ ہفتے میں شہریت دی جائے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-04-14",
+   "url": "https://scroll.in/article/1091986/how-a-kashmiri-father-fought-to-bring-back-deported-son-from-pakistan",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "गांदरबल",
+    "en": "Ganderbal",
+    "ur": "گاندربل"
+   },
+   "sub": {
+    "hi": "जम्मू-कश्मीर",
+    "en": "Jammu and Kashmir",
+    "ur": "جموں و کشمیر"
+   },
+   "ank": {
+    "hi": "2000 में एक, 2026 में दूसरा",
+    "en": "One in 2000, another in 2026",
+    "ur": "2000 میں ایک، 2026 میں دوسرا"
+   },
+   "h": {
+    "hi": "एक घर, दो बेटे, दो बंदूक़ें",
+    "en": "One house, two sons, two guns",
+    "ur": "ایک گھر، دو بیٹے، دو بندوقیں"
+   },
+   "dek": {
+    "hi": "गांदरबल के मुग़ल परिवार के इश्फ़ाक़ को 2000 में मिलिटेंट ले गये थे। 26 साल बाद, 1 अप्रैल को, दूसरा बेटा रशीद फ़ौज की मुठभेड़ में मारा गया। एम.कॉम पढ़ा 28 साल का रशीद गांववालों के काग़ज़ बनवाता था। फ़ौज उसे आतंकवादी कहती है, परिवार मुठभेड़ को फ़र्ज़ी। मजिस्ट्रेट जांच का हुक्म हुआ है।",
+    "en": "Militants took Ishfaq, of a Mughal family in Ganderbal, in 2000. Twenty-six years later, on 1 April, another son, Rashid, was killed in an army encounter. Rashid, 28, with a master's in commerce, helped villagers with their documents. The army calls him a terrorist; the family says the encounter was staged. A magisterial inquiry has been ordered.",
+    "ur": "گاندربل کے مغل خاندان کے اشفاق کو 2000 میں ملیٹنٹ لے گئے تھے۔ 26 سال بعد، 1 اپریل کو، دوسرا بیٹا رشید فوج کی مڈبھیڑ میں مارا گیا۔ ایم کام پڑھا 28 سال کا رشید گاؤں والوں کے کاغذ بنواتا تھا۔ فوج اسے دہشت گرد کہتی ہے، خاندان مڈبھیڑ کو فرضی۔ مجسٹریٹ جانچ کا حکم ہوا ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-04-17",
+   "url": "https://scroll.in/article/1092152/in-2000-kashmir-family-lost-son-to-militants-26-years-later-another-son-to-army-encounter",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "पहलगाम",
+    "en": "Pahalgam",
+    "ur": "پہلگام"
+   },
+   "sub": {
+    "hi": "जम्मू-कश्मीर",
+    "en": "Jammu and Kashmir",
+    "ur": "جموں و کشمیر"
+   },
+   "ank": {
+    "hi": "काले पत्थर पर 26 नाम",
+    "en": "26 names on black granite",
+    "ur": "کالے پتھر پر 26 نام"
+   },
+   "h": {
+    "hi": "सेल्फ़ी पॉइंट से दो सौ मीटर",
+    "en": "Two hundred metres from the selfie point",
+    "ur": "سیلفی پوائنٹ سے دو سو میٹر"
+   },
+   "dek": {
+    "hi": "पहलगाम में 'आई लव पहलगाम' वाले सेल्फ़ी पॉइंट से दो सौ मीटर दूर काले पत्थर पर 26 नाम लिखे हैं। हमले के एक साल बाद भी सैलानी नहीं लौटे: 2024 में क़रीब 30 लाख, 2025 में 12 लाख से कम। रिपोर्ट उन घोड़ेवालों को भी याद करती है जिन्होंने उस दिन लोगों को नीचे उतारा था।",
+    "en": "In Pahalgam, two hundred metres from the 'I love Pahalgam' selfie point, 26 names are written on black granite. A year after the attack the tourists have not returned: about 30 lakh in 2024, under 12 lakh in 2025. The report also remembers the pony men who brought people down that day.",
+    "ur": "پہلگام میں 'آئی لو پہلگام' والے سیلفی پوائنٹ سے دو سو میٹر دور کالے پتھر پر 26 نام لکھے ہیں۔ حملے کے ایک سال بعد بھی سیاح نہیں لوٹے: 2024 میں قریب 30 لاکھ، 2025 میں 12 لاکھ سے کم۔ رپورٹ ان گھوڑے والوں کو بھی یاد کرتی ہے جنہوں نے اس دن لوگوں کو نیچے اتارا تھا۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-04-22",
+   "url": "https://scroll.in/article/1092253/one-year-after-terror-attack-pahalgam-remains-off-the-tourist-map",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "श्रीनगर",
+    "en": "Srinagar",
+    "ur": "سری نگر"
+   },
+   "sub": {
+    "hi": "कश्मीर घाटी",
+    "en": "The Kashmir valley",
+    "ur": "کشمیر وادی"
+   },
+   "ank": {
+    "hi": "2016 में क़रीब 6,000 ज़ख़्मी",
+    "en": "About 6,000 injured in 2016",
+    "ur": "2016 میں قریب 6,000 زخمی"
+   },
+   "h": {
+    "hi": "छर्रों के दस साल",
+    "en": "Ten years of pellets",
+    "ur": "چھروں کے دس سال"
+   },
+   "dek": {
+    "hi": "इंशा मुश्ताक़ को दस साल बाद 41 लाख रुपये मिले। 2016 में छर्रों से क़रीब छह हज़ार लोग ज़ख़्मी हुए थे, और ज़्यादातर अब भी मुआवज़े के इंतज़ार में हैं। मोहम्मद अशरफ़ वानी, 36, के नौ ऑपरेशन हुए और क़रीब नौ लाख रुपये लगे। वे ख़ुद को और अपने जैसों को ज़िंदा लाश कहते हैं।",
+    "en": "Insha Mushtaq received 41 lakh rupees after ten years. About six thousand people were injured by pellets in 2016, and most are still waiting for compensation. Mohammad Ashraf Wani, 36, has had nine surgeries at a cost of about nine lakh rupees. He calls himself and others like him living corpses.",
+    "ur": "انشا مشتاق کو دس سال بعد 41 لاکھ روپے ملے۔ 2016 میں چھروں سے قریب چھ ہزار لوگ زخمی ہوئے تھے، اور زیادہ تر اب بھی معاوضے کے انتظار میں ہیں۔ محمد اشرف وانی، 36، کے نو آپریشن ہوئے اور قریب نو لاکھ روپے لگے۔ وہ خود کو اور اپنے جیسوں کو زندہ لاش کہتے ہیں۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-08-06",
+   "url": "https://scroll.in/article/1094803/in-kashmir-most-pellet-gun-victims-wait-for-compensation-even-a-decade-later",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "जयपुर",
+    "en": "Jaipur",
+    "ur": "جے پور"
+   },
+   "sub": {
+    "hi": "राजस्थान से रूस",
+    "en": "From Rajasthan to Russia",
+    "ur": "راجستھان سے روس"
+   },
+   "ank": {
+    "hi": "26 परिवार सुप्रीम कोर्ट में",
+    "en": "26 families in the Supreme Court",
+    "ur": "26 خاندان سپریم کورٹ میں"
+   },
+   "h": {
+    "hi": "इक्कीस सेकेंड की आवाज़",
+    "en": "Twenty-one seconds of a voice",
+    "ur": "اکیس سیکنڈ کی آواز"
+   },
+   "dek": {
+    "hi": "जयपुर के टैक्सी ड्राइवर मनोज सिंह शेखावत, 33, अंडे की फ़ैक्टरी में नौकरी के भरोसे रूस गये और जंग में झोंक दिये गये। उनकी आख़िरी निशानी 15 अक्टूबर 2025 का 21 सेकेंड का एक ऑडियो है। 26 परिवार सुप्रीम कोर्ट में हैं: 14 के लोग मारे गये, 11 की कोई ख़बर नहीं, एक रूस की जेल में है।",
+    "en": "Manoj Singh Shekhawat, 33, a cab driver from Jaipur, went to Russia on the promise of a job in an egg factory and was pushed into the war. The last trace of him is a 21-second audio from 15 October 2025. Twenty-six families are in the Supreme Court: 14 men are dead, 11 have not been heard from, one is in a Russian prison.",
+    "ur": "جے پور کے ٹیکسی ڈرائیور منوج سنگھ شیخاوت، 33، انڈے کی فیکٹری میں نوکری کے بھروسے روس گئے اور جنگ میں جھونک دیے گئے۔ ان کی آخری نشانی 15 اکتوبر 2025 کا 21 سیکنڈ کا ایک آڈیو ہے۔ 26 خاندان سپریم کورٹ میں ہیں: 14 کے لوگ مارے گئے، 11 کی کوئی خبر نہیں، ایک روس کی جیل میں ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-08-25",
+   "url": "https://scroll.in/article/1095228/the-desperate-wait-of-families-of-indian-men-tricked-into-fighting-russias-war",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "सिरसा",
+    "en": "Sirsa",
+    "ur": "سرسا"
+   },
+   "sub": {
+    "hi": "हरियाणा",
+    "en": "Haryana",
+    "ur": "ہریانہ"
+   },
+   "ank": {
+    "hi": "24 साल का मुक़दमा",
+    "en": "A case 24 years long",
+    "ur": "24 سال کا مقدمہ"
+   },
+   "h": {
+    "hi": "अख़बार निकालने वाले का बेटा",
+    "en": "The newspaperman's son",
+    "ur": "اخبار نکالنے والے کا بیٹا"
+   },
+   "dek": {
+    "hi": "सिरसा के पत्रकार रामचंद्र छत्रपति ने डेरा प्रमुख पर लगे बलात्कार के आरोप छापे थे। अक्टूबर 2002 में उन्हें गोली मार दी गयी। इस मामले में राम रहीम को 2019 में सज़ा हुई और मार्च 2026 में हाई कोर्ट ने वह फ़ैसला पलट दिया। बेटे अंशुल अब सुप्रीम कोर्ट में हैं। राम रहीम बलात्कार के दूसरे मामले में सज़ा काट रहे हैं।",
+    "en": "Ram Chander Chhatrapati, a journalist in Sirsa, printed the rape allegations against the head of the Dera. He was shot in October 2002. Ram Rahim was convicted of the murder in 2019, and in March 2026 the high court overturned that verdict. Chhatrapati's son Anshul is now in the Supreme Court. Ram Rahim is still serving a sentence in a separate rape case.",
+    "ur": "سرسا کے صحافی رام چندر چھترپتی نے ڈیرہ سربراہ پر لگے ریپ کے الزام چھاپے تھے۔ اکتوبر 2002 میں انہیں گولی مار دی گئی۔ اس معاملے میں رام رحیم کو 2019 میں سزا ہوئی اور مارچ 2026 میں ہائی کورٹ نے وہ فیصلہ پلٹ دیا۔ بیٹے انشل اب سپریم کورٹ میں ہیں۔ رام رحیم ریپ کے دوسرے معاملے میں سزا کاٹ رہے ہیں۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-09-17",
+   "url": "https://scroll.in/article/1095775/a-journalist-exposing-rape-claims-against-dera-chief-was-killed-his-son-awaits-justice-24-years-on",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "मानसा",
+    "en": "Mansa",
+    "ur": "مانسا"
+   },
+   "sub": {
+    "hi": "पंजाब",
+    "en": "Punjab",
+    "ur": "پنجاب"
+   },
+   "ank": {
+    "hi": "13 अक्टूबर, कैमरा चालू था",
+    "en": "13 October, the camera was on",
+    "ur": "13 اکتوبر، کیمرہ چالو تھا"
+   },
+   "h": {
+    "hi": "सीधे प्रसारण में एक क़त्ल",
+    "en": "A murder on a live stream",
+    "ur": "براہ راست نشریات میں ایک قتل"
+   },
+   "dek": {
+    "hi": "मानसा के परविंदर सिंह झोटा कभी ख़ुद नशे में थे, फिर नशे के ख़िलाफ़ छापे मारने लगे। 13 अक्टूबर को ऐसे ही एक छापे के सीधे प्रसारण के दौरान एक केमिस्ट ने उन्हें गोली मार दी। आलोचक इस रास्ते को अपने हाथ में क़ानून लेना कहते हैं। रिपोर्ट पूछती है कि पंजाब के नौजवानों को यह रास्ता क्यों चुनना पड़ा।",
+    "en": "Parvinder Singh Jhota of Mansa was once an addict himself, and later raided those who sold drugs. On 13 October, during the live stream of one such raid, a chemist shot him. Critics call this path vigilantism. The report asks why young people in Punjab felt they had to take it.",
+    "ur": "مانسا کے پرویندر سنگھ جھوٹا کبھی خود نشے میں تھے، پھر نشے کے خلاف چھاپے مارنے لگے۔ 13 اکتوبر کو ایسے ہی ایک چھاپے کی لائیو نشریات کے دوران ایک کیمسٹ نے انہیں گولی مار دی۔ نقاد اس راستے کو قانون ہاتھ میں لینا کہتے ہیں۔ رپورٹ پوچھتی ہے کہ پنجاب کے نوجوانوں کو یہ راستہ کیوں چننا پڑا۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-10-29",
+   "url": "https://scroll.in/article/1096710/a-murder-live-streamed-spotlights-the-desperation-and-limits-of-punjabs-anti-drug-crusaders",
+   "lang": "en"
+  }
+ ]
+}

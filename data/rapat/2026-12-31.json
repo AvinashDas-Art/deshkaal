@@ -1,0 +1,282 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "सुकन्या शांता",
+  "en": "Sukanya Shantha",
+  "ur": "سکنیا شانتا"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "title": {
+  "hi": "पुलिस की गाड़ी के सामने एक लड़की",
+  "en": "A young woman in front of a police van",
+  "ur": "پولیس کی گاڑی کے سامنے ایک لڑکی"
+ },
+ "count": "7/7",
+ "ank": {
+  "hi": "जेल, पुलिस, जाति: 2026 की सात रपटें",
+  "en": "Prison, police, caste: seven reports from 2026",
+  "ur": "جیل، پولیس، ذات: 2026 کی سات رپورٹیں"
+ },
+ "intro": {
+  "hi": "साल का आख़िरी दिन और इस सफ़र की आख़िरी रिपोर्टर। सुकन्या शांता वहां जाती हैं जहां क़ानून बंद दरवाज़े के पीछे काम करता है: जेल, थाना, हॉस्टल का कमरा। इस साल उनकी रपटों में डर बहुत है, पर दो दरवाज़े खुले भी हैं। एक गांव ने अपनी जाति छोड़ने की क़सम खायी, और एक लड़की चलती पुलिस वैन के सामने खड़ी हो गयी। नये साल में हम इन्हीं दो तस्वीरों के साथ जाना चाहते हैं। सुकन्या शांता द वायर में सीनियर असिस्टेंट एडिटर हैं। जेलों में जातिगत भेदभाव पर उनकी रिपोर्टिंग और याचिका सुप्रीम कोर्ट के फ़ैसले तक पहुंची। इस साल मार्च में उन्हें मीडिया फ़ाउंडेशन का निडर पत्रकारिता सम्मान मिला।",
+  "en": "The last day of the year, and the last reporter of this journey. Sukanya Shantha goes where the law works behind closed doors: the prison, the police station, the hostel room. There is much fear in her reports this year, but two doors do open. A village resolved to give up caste, and a young woman stood in front of a moving police van. These are the two pictures we want to carry into the new year. Sukanya Shantha is a senior assistant editor at The Wire. Her reporting on caste discrimination in prisons, and her petition, led to a Supreme Court ruling. In March this year she received the Media Foundation's award for fearless journalism.",
+  "ur": "سال کا آخری دن اور اس سفر کی آخری رپورٹر۔ سکنیا شانتا وہاں جاتی ہیں جہاں قانون بند دروازے کے پیچھے کام کرتا ہے: جیل، تھانہ، ہاسٹل کا کمرہ۔ اس سال ان کی رپورٹوں میں ڈر بہت ہے، پر دو دروازے کھلے بھی ہیں۔ ایک گاؤں نے اپنی ذات چھوڑنے کی قسم کھائی، اور ایک لڑکی چلتی پولیس وین کے سامنے کھڑی ہو گئی۔ نئے سال میں ہم انہی دو تصویروں کے ساتھ جانا چاہتے ہیں۔ سکنیا شانتا دی وائر میں سینئر اسسٹنٹ ایڈیٹر ہیں۔ جیلوں میں ذات کے امتیاز پر ان کی رپورٹنگ اور عرضی سپریم کورٹ کے فیصلے تک پہنچی۔ اس سال مارچ میں انہیں میڈیا فاؤنڈیشن کا نڈر صحافت اعزاز ملا۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "चयन और सार देशकाल के हैं। पूरी रपटें उन्हें छापने वाले संस्थानों की साइट पर हैं और उनके सारे अधिकार उन्हीं के पास हैं।",
+  "en": "Selection and summaries by Deshkaal. The full reports are on the sites of the publications that carried them, which hold all rights.",
+  "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "तलोजा",
+    "en": "Taloja",
+    "ur": "تلوجا"
+   },
+   "sub": {
+    "hi": "नवी मुंबई",
+    "en": "Navi Mumbai",
+    "ur": "نوی ممبئی"
+   },
+   "ank": {
+    "hi": "5 साल 5 महीने",
+    "en": "5 years, 5 months",
+    "ur": "5 سال 5 مہینے"
+   },
+   "h": {
+    "hi": "पांच साल पांच महीने, बिना मुक़दमे के",
+    "en": "Five years, five months, no trial",
+    "ur": "پانچ سال پانچ مہینے، بنا مقدمے کے"
+   },
+   "dek": {
+    "hi": "कबीर कला मंच के सागर गोरखे और रमेश गायचोर तलोजा जेल से ज़मानत पर बाहर आये। पांच साल पांच महीने अंदर रहे और मुक़दमा शुरू नहीं हुआ। इंतज़ार ने नींद छीन ली, पर वे कहते हैं कि इज़्ज़त सलामत है।",
+    "en": "Sagar Gorkhe and Ramesh Gaichor of the Kabir Kala Manch walked out of Taloja jail on bail. They had spent five years and five months inside without a trial. The waiting took their sleep, but their dignity, they say, is intact.",
+    "ur": "کبیر کلا منچ کے ساگر گورکھے اور رمیش گائچور تلوجا جیل سے ضمانت پر باہر آئے۔ پانچ سال پانچ مہینے اندر رہے اور مقدمہ شروع نہیں ہوا۔ انتظار نے نیند چھین لی، پر وہ کہتے ہیں کہ عزت سلامت ہے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-01-27",
+   "url": "https://thewire.in/government/sagar-gorkhe-ramesh-gaichor-walk-out-of-taloja-jail",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "सौंदाला",
+    "en": "Soundala",
+    "ur": "سوندالا"
+   },
+   "sub": {
+    "hi": "अहिल्यानगर, महाराष्ट्र",
+    "en": "Ahilyanagar, Maharashtra",
+    "ur": "اہلیہ نگر، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "5 फ़रवरी, सबकी एक राय",
+    "en": "5 February, a unanimous vote",
+    "ur": "5 فروری، سب کی ایک رائے"
+   },
+   "h": {
+    "hi": "ख़ून तो बस लाल होता है",
+    "en": "Blood is simply red",
+    "ur": "خون تو بس لال ہوتا ہے"
+   },
+   "dek": {
+    "hi": "अहिल्यानगर के सौंदाला गांव ने पहले रक्तदान शिविर लगाया, दो सौ से ज़्यादा लोग आये। फिर 5 फ़रवरी को ग्राम सभा ने एक राय से ख़ुद को जाति-मुक्त घोषित किया। सरपंच शरदराव अरगड़े इसके पीछे हैं। गांव में अंतरजातीय शादी अब तक नहीं हुई, और रिपोर्ट यह बात भी दर्ज करती है।",
+    "en": "Soundala, a village in Ahilyanagar, first held a blood donation camp, and more than two hundred people came. Then on 5 February its village assembly unanimously declared itself caste-free. The sarpanch, Sharadrao Argade, is behind the idea. There has been no inter-caste marriage in the village yet, and the report records that too.",
+    "ur": "اہلیہ نگر کے سوندالا گاؤں نے پہلے خون کے عطیے کا کیمپ لگایا، دو سو سے زیادہ لوگ آئے۔ پھر 5 فروری کو گرام سبھا نے ایک رائے سے خود کو ذات سے آزاد قرار دیا۔ سرپنچ شرد راؤ ارگڑے اس کے پیچھے ہیں۔ گاؤں میں بین ذات شادی اب تک نہیں ہوئی، اور رپورٹ یہ بات بھی درج کرتی ہے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-02-12",
+   "url": "https://thewire.in/caste/in-maharashtra-a-village-came-together-to-declare-itself-caste-free",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "खरोला",
+    "en": "Kharola",
+    "ur": "کھرولا"
+   },
+   "sub": {
+    "hi": "लातूर, महाराष्ट्र",
+    "en": "Latur, Maharashtra",
+    "ur": "لاتور، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "उम्र 13 से 15 साल",
+    "en": "Aged 13 to 15",
+    "ur": "عمر 13 سے 15 سال"
+   },
+   "h": {
+    "hi": "पहले पिटे, फिर एफ़आईआर भी उन्हीं पर",
+    "en": "Beaten first, then booked first",
+    "ur": "پہلے پٹے، پھر ایف آئی آر بھی انہی پر"
+   },
+   "dek": {
+    "hi": "10 जुलाई को लातूर के खरोला में तार चोरी के इल्ज़ाम में 13 से 15 साल के तीन मुस्लिम स्कूली लड़कों को खंभे से बांधकर पीटा गया। पुलिस ने पहली एफ़आईआर उन्हीं लड़कों पर दर्ज की। पिटाई करने वालों पर मामला दस घंटे से ज़्यादा देर से बना। डीएसपी ने कहा कि तथ्य जांचे जा रहे हैं।",
+    "en": "On 10 July in Kharola, Latur, three Muslim schoolboys aged 13 to 15 were tied to a pole and beaten over an alleged theft of wire. The police registered the first FIR against the boys. The case against those who beat them came more than ten hours late. The deputy superintendent said facts were being verified.",
+    "ur": "10 جولائی کو لاتور کے کھرولا میں تار چوری کے الزام میں 13 سے 15 سال کے تین مسلم اسکولی لڑکوں کو کھمبے سے باندھ کر پیٹا گیا۔ پولیس نے پہلی ایف آئی آر انہی لڑکوں پر درج کی۔ پیٹنے والوں پر معاملہ دس گھنٹے سے زیادہ دیر سے بنا۔ ڈی ایس پی نے کہا کہ حقائق جانچے جا رہے ہیں۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-07-15",
+   "url": "https://thewire.in/rights/muslim-schoolboys-tied-to-pole-beaten-by-maratha-men-latur-police-file-fir-against-victims-first",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "आरएके मार्ग",
+    "en": "RAK Marg",
+    "ur": "آر اے کے مارگ"
+   },
+   "sub": {
+    "hi": "मुंबई",
+    "en": "Mumbai",
+    "ur": "ممبئی"
+   },
+   "ank": {
+    "hi": "थाने में क़रीब पांच घंटे",
+    "en": "About five hours in the station",
+    "ur": "تھانے میں قریب پانچ گھنٹے"
+   },
+   "h": {
+    "hi": "थाने में सात बच्चे",
+    "en": "Seven children in a police station",
+    "ur": "تھانے میں سات بچے"
+   },
+   "dek": {
+    "hi": "22 जुलाई को मुंबई में एक प्रदर्शन के दौरान पुलिस ने कार्यकर्ताओं और कॉमेडियनों के साथ सात बच्चों को भी उठाया और क़रीब पांच घंटे आरएके मार्ग थाने में रखा। संध्या फणसकर को तब ले जाया गया जब घर पर उनका 11 साल का बच्चा था।",
+    "en": "On 22 July, during a protest in Mumbai, the police picked up seven children along with activists and comedians, and kept them for about five hours at the RAK Marg station. Sandhya Phanaskar was taken away while her 11-year-old was at home.",
+    "ur": "22 جولائی کو ممبئی میں ایک احتجاج کے دوران پولیس نے کارکنوں اور کامیڈینوں کے ساتھ سات بچوں کو بھی اٹھایا اور قریب پانچ گھنٹے آر اے کے مارگ تھانے میں رکھا۔ سندھیا پھنسکر کو تب لے جایا گیا جب گھر پر ان کا 11 سال کا بچہ تھا۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-07-23",
+   "url": "https://thewire.in/government/mumbai-police-illegally-detain-children-minor-rights-activists-comedians-cjp-protest-youth",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "बेलगेरे",
+    "en": "Belagere",
+    "ur": "بیلگیرے"
+   },
+   "sub": {
+    "hi": "बेंगलुरु",
+    "en": "Bengaluru",
+    "ur": "بنگلورو"
+   },
+   "ank": {
+    "hi": "8 अगस्त, सुबह पांच बजे",
+    "en": "8 August, five in the morning",
+    "ur": "8 اگست، صبح پانچ بجے"
+   },
+   "h": {
+    "hi": "बांग्ला बोलने की पूछताछ",
+    "en": "Questioned for speaking Bengali",
+    "ur": "بنگلہ بولنے کی پوچھ گچھ"
+   },
+   "dek": {
+    "hi": "8 अगस्त की सुबह पांच बजे बेंगलुरु के बेलगेरे में बांग्ला बोलने वाले सौ से ज़्यादा मज़दूर गाड़ियों में भरे गये। फ़ोन खंगाले गये, और मज़दूरों ने पिटाई का आरोप लगाया। ख़बरों के मुताबिक़ इस अभियान में तीन हज़ार से ज़्यादा लोग उठाये गये। सरकार इसे कड़ी जांच कहती है।",
+    "en": "At five in the morning on 8 August, more than a hundred Bengali-speaking workers were loaded into vehicles in Belagere, Bengaluru. Their phones were searched, and workers alleged beatings. More than three thousand people were reportedly picked up in the operation. The government calls it strict verification.",
+    "ur": "8 اگست کی صبح پانچ بجے بنگلورو کے بیلگیرے میں بنگلہ بولنے والے سو سے زیادہ مزدور گاڑیوں میں بھرے گئے۔ فون کھنگالے گئے، اور مزدوروں نے پٹائی کا الزام لگایا۔ خبروں کے مطابق اس مہم میں تین ہزار سے زیادہ لوگ اٹھائے گئے۔ سرکار اسے کڑی جانچ کہتی ہے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-08-14",
+   "url": "https://thewire.in/rights/questions-on-imo-app-sir-bengaluru-police-targets-beats-and-detains-bengali-speaking-migrants",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "आईआईटी बॉम्बे",
+    "en": "IIT Bombay",
+    "ur": "آئی آئی ٹی بامبے"
+   },
+   "sub": {
+    "hi": "पवई, मुंबई",
+    "en": "Powai, Mumbai",
+    "ur": "پوائی، ممبئی"
+   },
+   "ank": {
+    "hi": "संस्थान ने बयान पर माफ़ी मांगी",
+    "en": "The institute apologised",
+    "ur": "ادارے نے بیان پر معافی مانگی"
+   },
+   "h": {
+    "hi": "आईआईटी का वह बयान जो वापस हुआ",
+    "en": "The statement IIT took back",
+    "ur": "آئی آئی ٹی کا وہ بیان جو واپس ہوا"
+   },
+   "dek": {
+    "hi": "आईआईटी बॉम्बे के 20 साल के दलित छात्र साहिल वाकोडे की 18 सितंबर को मौत हुई। संस्थान ने पहले नक़ल की बात कही, फिर माना कि वह जांची हुई नहीं थी और माफ़ी मांगी। छात्रों ने एक प्रोफ़ेसर पर कड़ी सज़ाओं और अपमान के आरोप लगाये हैं, कुछ लोग उनके बचाव में भी बोले। रिपोर्ट दोनों को दर्ज करती है।",
+    "en": "Sahil Wakode, a 20-year-old Dalit student at IIT Bombay, died on 18 September. The institute first spoke of cheating, then admitted that this had not been verified and apologised. Students have accused a professor of harsh punishments and humiliation; others spoke in the professor's defence. The report records both.",
+    "ur": "آئی آئی ٹی بامبے کے 20 سال کے دلت طالب علم ساحل واکوڈے کی 18 ستمبر کو موت ہوئی۔ ادارے نے پہلے نقل کی بات کہی، پھر مانا کہ وہ جانچی ہوئی نہیں تھی اور معافی مانگی۔ طلبہ نے ایک پروفیسر پر کڑی سزاؤں اور توہین کے الزام لگائے ہیں، کچھ لوگ ان کے بچاؤ میں بھی بولے۔ رپورٹ دونوں کو درج کرتی ہے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-09-23",
+   "url": "https://thewire.in/education/harsh-punishments-humiliation-berating-parents-the-tyranny-of-professor-doolla-at-the-heart-of-iit-bombay-student-suicide",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "शिवाजी पार्क",
+    "en": "Shivaji Park",
+    "ur": "شیواجی پارک"
+   },
+   "sub": {
+    "hi": "मुंबई",
+    "en": "Mumbai",
+    "ur": "ممبئی"
+   },
+   "ank": {
+    "hi": "एक वैन, एक लड़की",
+    "en": "One van, one woman",
+    "ur": "ایک وین، ایک لڑکی"
+   },
+   "h": {
+    "hi": "जो वैन के सामने खड़ी हो गयी",
+    "en": "The one who stood before the van",
+    "ur": "جو وین کے سامنے کھڑی ہو گئی"
+   },
+   "dek": {
+    "hi": "मुंबई का शिवाजी पार्क। पुलिस की वैन गिरफ़्तार प्रदर्शनकारियों को लेकर चल पड़ी है, और 27 साल की रिया यादव उसके सामने खड़ी हो जाती हैं। वैन रुकती है। अपने बारे में वे बस इतना कहती हैं कि सबसे पहले वे इस मुल्क की नागरिक हैं।",
+    "en": "Shivaji Park, Mumbai. A police van has begun to move with detained protesters inside, and Rhiya Yadav, 27, stands in front of it. The van stops. About herself she says only that she is, first of all, a citizen of this country.",
+    "ur": "ممبئی کا شیواجی پارک۔ پولیس کی وین گرفتار مظاہرین کو لے کر چل پڑی ہے، اور 27 سال کی ریا یادو اس کے سامنے کھڑی ہو جاتی ہیں۔ وین رکتی ہے۔ اپنے بارے میں وہ بس اتنا کہتی ہیں کہ سب سے پہلے وہ اس ملک کی شہری ہیں۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-07-24",
+   "url": "https://thewire.in/rights/rhiya-yadav-woman-who-stopped-mumbai-police-van-freed-protesters",
+   "lang": "en"
+  }
+ ]
+}

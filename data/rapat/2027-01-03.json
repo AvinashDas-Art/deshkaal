@@ -1,0 +1,144 @@
+{
+ "active": true,
+ "roop": "meel",
+ "series": {
+  "hi": "साल बदला, मांग नहीं",
+  "en": "New year, same demand",
+  "ur": "سال بدلا، مانگ نہیں"
+ },
+ "title": {
+  "hi": "सावित्रीबाई के स्कूल तक का रास्ता",
+  "en": "The road to Savitribai's school",
+  "ur": "ساوتری بائی کے اسکول تک کا راستہ"
+ },
+ "count": "3/7",
+ "intro": {
+  "hi": "आज सावित्रीबाई फुले का जन्मदिन है। वे स्कूल जाती थीं तो रास्ते में उन पर कीचड़ फेंका जाता था। अब रास्ते की रुकावटें दूसरी हैं: कहीं शिक्षक नहीं, कहीं वज़ीफ़ा अटका है, कहीं विश्वविद्यालय ही नहीं। और रतलाम में हॉस्टल की लड़कियां एक कंबल की बात कहने पांच किलोमीटर पैदल चलीं।",
+  "en": "Today is Savitribai Phule's birthday. On her way to school people threw mud at her. The obstacles on the road are different now: no teachers in one place, a scholarship stuck in another, no university at all in a third. And in Ratlam, girls from a hostel walked five kilometres to ask for a blanket.",
+  "ur": "آج ساوتری بائی پھلے کا یوم پیدائش ہے۔ وہ اسکول جاتی تھیں تو راستے میں ان پر کیچڑ پھینکی جاتی تھی۔ اب راستے کی رکاوٹیں دوسری ہیں: کہیں استاد نہیں، کہیں وظیفہ اٹکا ہے، کہیں یونیورسٹی ہی نہیں۔ اور رتلام میں ہاسٹل کی لڑکیاں ایک کمبل کی بات کہنے پانچ کلومیٹر پیدل چلیں۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "हर पत्थर के नीचे वह मांग है जो नीचे लिखी तारीख़ को देशकाल के जन-आंदोलन पन्ने पर दर्ज हुई थी।",
+  "en": "Under each milestone is a demand as recorded on Deshkaal's people's movements page on the date shown.",
+  "ur": "ہر پتھر کے نیچے وہ مانگ ہے جو نیچے لکھی تاریخ کو دیش کال کے عوامی تحریک کے صفحے پر درج ہوئی تھی۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "सुंगरो",
+    "en": "Sungro",
+    "ur": "سنگرو"
+   },
+   "sub": {
+    "hi": "वोखा, नगालैंड",
+    "en": "Wokha, Nagaland",
+    "ur": "ووکھا، ناگالینڈ"
+   },
+   "h": {
+    "hi": "सुंगरो स्कूल में स्थायी शिक्षक तुरंत नियुक्त करो",
+    "en": "Appoint permanent teachers at Sungro school right away",
+    "ur": "سُنگرو اسکول میں مستقل ٹیچر فوراً مقرر کرو"
+   },
+   "dek": {
+    "hi": "स्कूल में स्थायी शिक्षक नहीं थे। लोथा छात्र संघ ने परीक्षाओं की वजह से आंदोलन थामा था, ख़त्म नहीं किया था।",
+    "en": "The school had no permanent teachers. The Lotha students' union had paused its agitation because of examinations; it had not ended it.",
+    "ur": "اسکول میں مستقل استاد نہیں تھے۔ لوتھا طلبہ یونین نے امتحانوں کی وجہ سے تحریک روکی تھی، ختم نہیں کی تھی۔"
+   },
+   "date": "2026-11-12",
+   "url": "/lekh/2026-11-12-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "रतलाम",
+    "en": "Ratlam",
+    "ur": "رتلام"
+   },
+   "sub": {
+    "hi": "सागोद रोड, मध्य प्रदेश",
+    "en": "Sagod Road, Madhya Pradesh",
+    "ur": "ساگود روڈ، مدھیہ پردیش"
+   },
+   "h": {
+    "hi": "ठंड में कंबल मिलें, मेन्यू के मुताबिक़ ठीक खाना मिले",
+    "en": "Blankets for the cold, and proper food as per the menu",
+    "ur": "ٹھنڈ میں کمبل ملیں، مینو کے مطابق ٹھیک کھانا ملے"
+   },
+   "dek": {
+    "hi": "आदिवासी छात्रावास की लड़कियां पांच किलोमीटर पैदल चलकर कलेक्टोरेट पहुंची थीं। कड़ाके की ठंड थी और उनके पास कंबल नहीं थे।",
+    "en": "Girls from an Adivasi hostel had walked five kilometres to the collectorate. It was bitterly cold and they had no blankets.",
+    "ur": "آدیواسی ہاسٹل کی لڑکیاں پانچ کلومیٹر پیدل چل کر کلکٹریٹ پہنچی تھیں۔ کڑاکے کی ٹھنڈ تھی اور ان کے پاس کمبل نہیں تھے۔"
+   },
+   "date": "2026-11-26",
+   "url": "/lekh/2026-11-26-15/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "इंफाल",
+    "en": "Imphal",
+    "ur": "امپھال"
+   },
+   "sub": {
+    "hi": "मणिपुर",
+    "en": "Manipur",
+    "ur": "منی پور"
+   },
+   "h": {
+    "hi": "लंबित एसटी वज़ीफ़ा फ़ौरन जारी हो, आगे समय पर मिले",
+    "en": "Release the pending ST scholarships at once and pay them on time in future",
+    "ur": "رکا ہوا ایس ٹی وظیفہ فوراً جاری ہو، آگے وقت پر ملے"
+   },
+   "dek": {
+    "hi": "क़रीब 35 हज़ार आदिवासी छात्रों का 2025-26 का वज़ीफ़ा अटका हुआ था। दी हुई मोहलत ख़त्म हुई तो वे सड़क पर उतरे।",
+    "en": "The 2025-26 scholarships of about 35,000 tribal students were stuck. When the deadline they had given ran out, they took to the streets.",
+    "ur": "قریب 35 ہزار آدیواسی طلبہ کا 2025-26 کا وظیفہ اٹکا ہوا تھا۔ دی ہوئی مہلت ختم ہوئی تو وہ سڑک پر اترے۔"
+   },
+   "date": "2026-11-24",
+   "url": "/lekh/2026-11-24-17/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "सीधी",
+    "en": "Sidhi",
+    "ur": "سیدھی"
+   },
+   "sub": {
+    "hi": "गांधी चौक, मध्य प्रदेश",
+    "en": "Gandhi Chowk, Madhya Pradesh",
+    "ur": "گاندھی چوک، مدھیہ پردیش"
+   },
+   "h": {
+    "hi": "सीधी ज़िले में विश्वविद्यालय खोला जाये",
+    "en": "Open a university in Sidhi district",
+    "ur": "سیدھی ضلع میں یونیورسٹی کھولی جائے"
+   },
+   "dek": {
+    "hi": "छह साल से चल रही मांग पर छात्रों ने नायब तहसीलदार और एसडीएम को लौटा दिया, कलेक्टर को बुलाने पर अड़े रहे।",
+    "en": "Pressing a six-year-old demand, students sent back the naib tahsildar and the SDM and held out for the Collector to come.",
+    "ur": "چھ سال سے چل رہی مانگ پر طلبہ نے نائب تحصیلدار اور ایس ڈی ایم کو لوٹا دیا اور کلکٹر کو بلانے پر اڑے رہے۔"
+   },
+   "date": "2026-12-22",
+   "url": "/lekh/2026-12-22-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  }
+ ]
+}

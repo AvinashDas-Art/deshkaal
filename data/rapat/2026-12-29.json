@@ -1,0 +1,338 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "जयदीप हार्डीकर",
+  "en": "Jaideep Hardikar",
+  "ur": "جے دیپ ہارڈیکر"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "title": {
+  "hi": "खेत से निकला क़र्ज़ कहां तक जाता है",
+  "en": "How far a farm loan travels",
+  "ur": "کھیت سے نکلا قرض کہاں تک جاتا ہے"
+ },
+ "count": "5/7",
+ "ank": {
+  "hi": "महाराष्ट्र के खेत: 2026 की सात रपटें",
+  "en": "The farms of Maharashtra: seven reports from 2026",
+  "ur": "مہاراشٹر کے کھیت: 2026 کی سات رپورٹیں"
+ },
+ "intro": {
+  "hi": "एक किसान ने बीमार गायों के लिए एक लाख रुपये उधार लिये। वह क़र्ज़ उसे कंबोडिया के ऑपरेशन थिएटर तक ले गया, फिर लाओस के ठगी के अड्डे तक। जयदीप हार्डीकर की इस साल की तीन कड़ियों वाली रिपोर्ट यही रास्ता नापती है। उसके आसपास बाक़ी महाराष्ट्र है: डूबे अंगूर, महंगा डीज़ल, ग़ायब होते ऊंट और एक हेल्पलाइन, जिसकी घंटी बजती रहती है। जयदीप हार्डीकर बरसों से विदर्भ और मराठवाड़ा के गांवों में खेती का संकट दर्ज कर रहे हैं। 'रामराव: द स्टोरी ऑफ़ इंडियाज़ फ़ार्म क्राइसिस' उनकी किताब है। ये रपटें पीपल्स आर्काइव ऑफ़ रूरल इंडिया (पारी) में छपीं।",
+  "en": "A farmer borrowed one lakh rupees for his sick cows. The loan took him to an operating theatre in Cambodia, and then to a scam compound in Laos. Jaideep Hardikar's three-part report this year measures that road. Around it lies the rest of Maharashtra: drowned grapes, costly diesel, vanishing camels, and a helpline that keeps ringing. Jaideep Hardikar has spent years recording the farm crisis in the villages of Vidarbha and Marathwada. He is the author of Ramrao: The Story of India's Farm Crisis. These reports appeared in the People's Archive of Rural India (PARI).",
+  "ur": "ایک کسان نے بیمار گایوں کے لیے ایک لاکھ روپے ادھار لیے۔ وہ قرض اسے کمبوڈیا کے آپریشن تھیٹر تک لے گیا، پھر لاؤس کے ٹھگی کے اڈے تک۔ جے دیپ ہارڈیکر کی اس سال کی تین کڑیوں والی رپورٹ یہی راستہ ناپتی ہے۔ اس کے آس پاس باقی مہاراشٹر ہے: ڈوبے انگور، مہنگا ڈیزل، غائب ہوتے اونٹ اور ایک ہیلپ لائن، جس کی گھنٹی بجتی رہتی ہے۔ جے دیپ ہارڈیکر برسوں سے ودربھ اور مراٹھواڑا کے گاؤوں میں کھیتی کا بحران درج کر رہے ہیں۔ 'رام راؤ: دی اسٹوری آف انڈیاز فارم کرائسس' ان کی کتاب ہے۔ یہ رپورٹیں پیپلز آرکائیو آف رورل انڈیا (پاری) میں چھپیں۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "चयन और सार देशकाल के हैं। पूरी रपटें उन्हें छापने वाले संस्थानों की साइट पर हैं और उनके सारे अधिकार उन्हीं के पास हैं।",
+  "en": "Selection and summaries by Deshkaal. The full reports are on the sites of the publications that carried them, which hold all rights.",
+  "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "पुणे",
+    "en": "Pune",
+    "ur": "پونے"
+   },
+   "sub": {
+    "hi": "महाराष्ट्र",
+    "en": "Maharashtra",
+    "ur": "مہاراشٹر"
+   },
+   "ank": {
+    "hi": "रोज़ क़रीब दो दर्जन फ़ोन",
+    "en": "About two dozen calls a day",
+    "ur": "روز قریب دو درجن فون"
+   },
+   "h": {
+    "hi": "फ़ोन के उस पार कोई है",
+    "en": "Someone at the other end",
+    "ur": "فون کے اس پار کوئی ہے"
+   },
+   "dek": {
+    "hi": "पुणे की एक किसान हेल्पलाइन पर फ़ोन उठाने वाले ज़्यादातर मनोविज्ञान पढ़ रहे किसान घरों के बच्चे हैं। 20 साल के किरित उनमें से एक हैं। नांदेड़ की पार्वती मूंग के बीज मांगने के लिए फ़ोन करती हैं और फ़ोन रखने से पहले बस इतना कहती हैं: इस बहन का ख़याल रखना, दादा।",
+    "en": "At a farmers' helpline in Pune, many of those who pick up the phone are psychology students from farming homes. Kirit, 20, is one of them. Parvati calls from Nanded to ask for green gram seeds, and before she hangs up she says only this: keep this sister in mind, brother.",
+    "ur": "پونے کی ایک کسان ہیلپ لائن پر فون اٹھانے والے زیادہ تر نفسیات پڑھ رہے کسان گھروں کے بچے ہیں۔ 20 سال کے کرت ان میں سے ایک ہیں۔ ناندیڑ کی پاروتی مونگ کے بیج مانگنے کے لیے فون کرتی ہیں اور فون رکھنے سے پہلے بس اتنا کہتی ہیں: اس بہن کا خیال رکھنا، دادا۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-01-27",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/after-the-deluge-a-flood-of-calls-hi",
+    "en": "https://ruralindiaonline.org/article/after-the-deluge-a-flood-of-calls",
+    "ur": "https://ruralindiaonline.org/article/after-the-deluge-a-flood-of-calls"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
+    "hi": "जामगांव",
+    "en": "Jamgaon",
+    "ur": "جام گاؤں"
+   },
+   "sub": {
+    "hi": "सोलापुर, महाराष्ट्र",
+    "en": "Solapur, Maharashtra",
+    "ur": "سولاپور، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "एक एकड़ अंगूर",
+    "en": "One acre of grapes",
+    "ur": "ایک ایکڑ انگور"
+   },
+   "h": {
+    "hi": "जो बेलें छूकर पढ़ते हैं",
+    "en": "He reads the vines by touch",
+    "ur": "جو بیلیں چھو کر پڑھتے ہیں"
+   },
+   "dek": {
+    "hi": "सोलापुर के जामगांव में मालोजी चव्हाण, 31, देख नहीं सकते। वे अपनी एक एकड़ की अंगूर की बेलों को छूकर पहचानते हैं। सितंबर 2025 की बारिश में ज़िले की 47,000 हेक्टेयर से ज़्यादा फ़सल बर्बाद हुई और उनके घर का क़रीब दस लाख रुपये का नुक़सान हुआ।",
+    "en": "Maloji Chavan, 31, of Jamgaon in Solapur cannot see. He knows the vines on his one acre by touch. The rains of September 2025 ruined more than 47,000 hectares of crops in the district and cost his family about ten lakh rupees.",
+    "ur": "سولاپور کے جام گاؤں میں مالوجی چوہان، 31، دیکھ نہیں سکتے۔ وہ اپنی ایک ایکڑ کی انگور کی بیلوں کو چھو کر پہچانتے ہیں۔ ستمبر 2025 کی بارش میں ضلعے کی 47,000 ہیکٹیئر سے زیادہ فصل برباد ہوئی اور ان کے گھر کا قریب دس لاکھ روپے کا نقصان ہوا۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-02-24",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/a-solapur-farmer-s-darkest-hour-hi",
+    "en": "https://ruralindiaonline.org/article/a-solapur-farmer-s-darkest-hour",
+    "ur": "https://ruralindiaonline.org/article/a-solapur-farmer-s-darkest-hour"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
+    "hi": "रबारी डेरा",
+    "en": "A Rabari camp",
+    "ur": "رباری ڈیرہ"
+   },
+   "sub": {
+    "hi": "महाराष्ट्र",
+    "en": "Maharashtra",
+    "ur": "مہاراشٹر"
+   },
+   "ank": {
+    "hi": "2,500 भेड़-बकरियां, ऊंट एक भी नहीं",
+    "en": "2,500 sheep and goats, no camel",
+    "ur": "2,500 بھیڑ بکریاں، اونٹ ایک بھی نہیں"
+   },
+   "h": {
+    "hi": "बिना ऊंटों का कारवां",
+    "en": "A caravan without camels",
+    "ur": "بنا اونٹوں کا کارواں"
+   },
+   "dek": {
+    "hi": "रबारी चरवाहे किरसन जगमाल, 45, क़रीब 2,500 भेड़-बकरियों के साथ चलते हैं, पर उनके कारवां में अब ऊंट नहीं हैं। मुक़दमों और ज़ब्तियों से तंग आकर उन्होंने पिछले साल ऊंट बेच दिये। अब सामान बैलगाड़ी पर चलता है।",
+    "en": "Kirsan Jagmaal, 45, a Rabari herder, walks with about 2,500 sheep and goats, but there are no camels in his caravan any more. Worn down by police cases and confiscations, he sold them last year. The household now travels on bullock carts.",
+    "ur": "رباری چرواہے کرسن جگمال، 45، قریب 2,500 بھیڑ بکریوں کے ساتھ چلتے ہیں، پر ان کے کارواں میں اب اونٹ نہیں ہیں۔ مقدموں اور ضبطیوں سے تنگ آ کر انہوں نے پچھلے سال اونٹ بیچ دیے۔ اب سامان بیل گاڑی پر چلتا ہے۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-03-21",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/the-missing-camels-of-kirsan-s-caravan-hi",
+    "en": "https://ruralindiaonline.org/article/the-missing-camels-of-kirsan-s-caravan",
+    "ur": "https://ruralindiaonline.org/article/the-missing-camels-of-kirsan-s-caravan"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
+    "hi": "वाकवाड",
+    "en": "Wakwad",
+    "ur": "واکواڈ"
+   },
+   "sub": {
+    "hi": "महाराष्ट्र",
+    "en": "Maharashtra",
+    "ur": "مہاراشٹر"
+   },
+   "ank": {
+    "hi": "प्याज़: 2.11 रुपये किलो",
+    "en": "Onions: Rs 2.11 a kilo",
+    "ur": "پیاز: 2.11 روپے کلو"
+   },
+   "h": {
+    "hi": "जंग ईरान में, क़तार वाकवाड में",
+    "en": "War in Iran, a queue in Wakwad",
+    "ur": "جنگ ایران میں، قطار واکواڈ میں"
+   },
+   "dek": {
+    "hi": "वाकवाड के तुकाराम मासाल, 53, बीस-पच्चीस लीटर डीज़ल के लिए पांच पंपों के चक्कर काटते हैं, सत्तर-अस्सी किलोमीटर। डीज़ल सौ रुपये के क़रीब है, और सुरेश गायकवाड़ का प्याज़ 2.11 रुपये किलो बिका। खेतों में बैल लौट रहे हैं। केंद्र सरकार कहती है कि कमी नहीं है।",
+    "en": "Tukaram Masal, 53, of Wakwad goes round five pumps, seventy or eighty kilometres, for 20 to 25 litres of diesel. Diesel is close to a hundred rupees, and Suresh Gaikwad's onions sold at 2.11 rupees a kilo. Bullocks are returning to the fields. The Centre says there is no shortage.",
+    "ur": "واکواڈ کے تکارام ماسال، 53، بیس پچیس لیٹر ڈیزل کے لیے پانچ پمپوں کے چکر کاٹتے ہیں، ستر اسی کلومیٹر۔ ڈیزل سو روپے کے قریب ہے، اور سریش گائیکواڑ کی پیاز 2.11 روپے کلو بکی۔ کھیتوں میں بیل لوٹ رہے ہیں۔ مرکزی سرکار کہتی ہے کہ کمی نہیں ہے۔"
+   },
+   "pub": {
+    "hi": "पारी, तस्वीरें: महेश टिकले",
+    "en": "PARI, photographs: Mahesh Tickley",
+    "ur": "پاری، تصویریں: مہیش ٹکلے"
+   },
+   "date": "2026-06-10",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/iran-war-drives-maharashtra-farmers-to-bullocks-hi",
+    "en": "https://ruralindiaonline.org/article/iran-war-drives-maharashtra-farmers-to-bullocks",
+    "ur": "https://ruralindiaonline.org/article/iran-war-drives-maharashtra-farmers-to-bullocks"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
+    "hi": "मिंथुर",
+    "en": "Minthur",
+    "ur": "منتھر"
+   },
+   "sub": {
+    "hi": "चंद्रपुर, महाराष्ट्र",
+    "en": "Chandrapur, Maharashtra",
+    "ur": "چندرپور، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "1 लाख का क़र्ज़, 50 लाख का दावा",
+    "en": "Borrowed 1 lakh, claimed 50",
+    "ur": "1 لاکھ کا قرض، 50 لاکھ کا دعویٰ"
+   },
+   "h": {
+    "hi": "कड़ी 1: एक लाख से पचास लाख",
+    "en": "Part 1: from one lakh to fifty",
+    "ur": "کڑی 1: ایک لاکھ سے پچاس لاکھ"
+   },
+   "dek": {
+    "hi": "चंद्रपुर के रोशन कुले, 34, ने मार्च 2021 में बीमार गायों के इलाज के लिए एक लाख रुपये उधार लिये। सूद पर सूद चढ़ता गया और साहूकारों का दावा पचास लाख तक पहुंचा। दिसंबर 2025 में छह साहूकार गिरफ़्तार हुए, अब ज़मानत पर हैं। सबूतों की फ़ाइल 6,000 पन्नों की है।",
+    "en": "In March 2021 Roshan Kule, 34, of Chandrapur borrowed one lakh rupees to treat his sick cows. Interest piled on interest until the lenders claimed fifty lakh. Six of them were arrested in December 2025 and are now out on bail. The file of evidence runs to 6,000 pages.",
+    "ur": "چندرپور کے روشن کلے، 34، نے مارچ 2021 میں بیمار گایوں کے علاج کے لیے ایک لاکھ روپے ادھار لیے۔ سود پر سود چڑھتا گیا اور ساہوکاروں کا دعویٰ پچاس لاکھ تک پہنچا۔ دسمبر 2025 میں چھ ساہوکار گرفتار ہوئے، اب ضمانت پر ہیں۔ ثبوتوں کی فائل 6,000 صفحوں کی ہے۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-09-07",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/a-farm-loan-attracts-organ-traffickers-hi",
+    "en": "https://ruralindiaonline.org/article/a-farm-loan-attracts-organ-traffickers",
+    "ur": "https://ruralindiaonline.org/article/a-farm-loan-attracts-organ-traffickers"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
+    "hi": "कंबोडिया",
+    "en": "Cambodia",
+    "ur": "کمبوڈیا"
+   },
+   "sub": {
+    "hi": "अक्टूबर 2024",
+    "en": "October 2024",
+    "ur": "اکتوبر 2024"
+   },
+   "ank": {
+    "hi": "हाथ आये क़रीब साढ़े 7 लाख",
+    "en": "About 7.5 lakh reached him",
+    "ur": "ہاتھ آئے قریب ساڑھے 7 لاکھ"
+   },
+   "h": {
+    "hi": "कड़ी 2: सुबह पांच बजे, लाठियां",
+    "en": "Part 2: five in the morning, sticks",
+    "ur": "کڑی 2: صبح پانچ بجے، لاٹھیاں"
+   },
+   "dek": {
+    "hi": "साहूकार सुबह पांच बजे लाठियां लेकर आते थे। रोशन को फ़ेसबुक पर किडनी देने वालों का एक ग्रुप मिला, फिर व्हाट्सऐप पर बात चली। अक्टूबर 2024 में कंबोडिया में ऑपरेशन हुआ। हाथ में क़रीब साढ़े सात लाख रुपये आये। घर में किसी को पता नहीं था।",
+    "en": "The lenders came at five in the morning with sticks. Roshan found a group for kidney donors on Facebook, and the talk moved to WhatsApp. The operation took place in Cambodia in October 2024. About seven and a half lakh rupees reached him. No one at home knew.",
+    "ur": "ساہوکار صبح پانچ بجے لاٹھیاں لے کر آتے تھے۔ روشن کو فیس بک پر گردہ دینے والوں کا ایک گروپ ملا، پھر واٹس ایپ پر بات چلی۔ اکتوبر 2024 میں کمبوڈیا میں آپریشن ہوا۔ ہاتھ میں قریب ساڑھے سات لاکھ روپے آئے۔ گھر میں کسی کو پتا نہیں تھا۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-09-09",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/farmer-hounded-by-loan-sharks-to-sell-kidney-hi",
+    "en": "https://ruralindiaonline.org/article/farmer-hounded-by-loan-sharks-to-sell-kidney",
+    "ur": "https://ruralindiaonline.org/article/farmer-hounded-by-loan-sharks-to-sell-kidney"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
+    "hi": "लाओस",
+    "en": "Laos",
+    "ur": "لاؤس"
+   },
+   "sub": {
+    "hi": "गोल्डन ट्रायंगल",
+    "en": "The Golden Triangle",
+    "ur": "گولڈن ٹرائینگل"
+   },
+   "ank": {
+    "hi": "वादा: महीने का एक लाख",
+    "en": "The promise: a lakh a month",
+    "ur": "وعدہ: مہینے کا ایک لاکھ"
+   },
+   "h": {
+    "hi": "कड़ी 3: नौकरी के नाम पर क़ैद",
+    "en": "Part 3: a job that was a cage",
+    "ur": "کڑی 3: نوکری کے نام پر قید"
+   },
+   "dek": {
+    "hi": "क़र्ज़ फिर भी नहीं उतरा। जून 2025 में रोशन कंप्यूटर की नौकरी के लिए लाओस गये, जहां महीने के 90,000 से एक लाख रुपये मिलने थे। पासपोर्ट ले लिया गया और वे गोल्डन ट्रायंगल के एक साइबर ठगी के अड्डे में फंस गये। बाद में वे वहां से छुड़ाये गये।",
+    "en": "The debt still did not end. In June 2025 Roshan went to Laos for a computer job that was to pay 90,000 to one lakh rupees a month. His passport was taken and he was trapped in a scam compound in the Golden Triangle. He was later rescued.",
+    "ur": "قرض پھر بھی نہیں اترا۔ جون 2025 میں روشن کمپیوٹر کی نوکری کے لیے لاؤس گئے، جہاں مہینے کے 90,000 سے ایک لاکھ روپے ملنے تھے۔ پاسپورٹ لے لیا گیا اور وہ گولڈن ٹرائینگل کے ایک سائبر ٹھگی کے اڈے میں پھنس گئے۔ بعد میں وہ وہاں سے چھڑائے گئے۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-09-11",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/kidney-sold-farmer-walks-into-laos-job-trap-hi",
+    "en": "https://ruralindiaonline.org/article/kidney-sold-farmer-walks-into-laos-job-trap",
+    "ur": "https://ruralindiaonline.org/article/kidney-sold-farmer-walks-into-laos-job-trap"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  }
+ ]
+}

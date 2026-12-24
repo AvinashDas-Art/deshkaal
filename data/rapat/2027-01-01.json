@@ -1,0 +1,173 @@
+{
+ "active": true,
+ "roop": "meel",
+ "series": {
+  "hi": "साल बदला, मांग नहीं",
+  "en": "New year, same demand",
+  "ur": "سال بدلا، مانگ نہیں"
+ },
+ "title": {
+  "hi": "घर के बदले घर",
+  "en": "A home for a home",
+  "ur": "گھر کے بدلے گھر"
+ },
+ "count": "1/7",
+ "intro": {
+  "hi": "नये साल की पहली सुबह दरवाज़े पर तारीख़ बदलती है। इन पांच जगहों पर सवाल दरवाज़े का ही है। भोपाल की औरतें, धुबरी और नेल्ली के उजड़े परिवार, हल्द्वानी के वे गांव जो काग़ज़ पर हैं ही नहीं, और बठिंडा का वह परिवार जो तीन पीढ़ियों से एक प्लॉट पर बसा है। सब एक ही बात कह रहे थे: पहले बसाओ, फिर तोड़ो।",
+  "en": "On the first morning of the year the date changes on the door. In these five places the question is the door itself: women in Bhopal, uprooted families in Dhubri and Nellie, villages near Haldwani that do not exist on paper, and a family in Bathinda three generations on one plot. They were all saying the same thing: settle us first, then demolish.",
+  "ur": "نئے سال کی پہلی صبح دروازے پر تاریخ بدلتی ہے۔ ان پانچ جگہوں پر سوال دروازے کا ہی ہے۔ بھوپال کی عورتیں، دھوبری اور نیلی کے اجڑے خاندان، ہلدوانی کے وہ گاؤں جو کاغذ پر ہیں ہی نہیں، اور بٹھنڈا کا وہ خاندان جو تین پیڑھیوں سے ایک پلاٹ پر بسا ہے۔ سب ایک ہی بات کہہ رہے تھے: پہلے بساؤ، پھر توڑو۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "हर पत्थर के नीचे वह मांग है जो नीचे लिखी तारीख़ को देशकाल के जन-आंदोलन पन्ने पर दर्ज हुई थी।",
+  "en": "Under each milestone is a demand as recorded on Deshkaal's people's movements page on the date shown.",
+  "ur": "ہر پتھر کے نیچے وہ مانگ ہے جو نیچے لکھی تاریخ کو دیش کال کے عوامی تحریک کے صفحے پر درج ہوئی تھی۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "भोपाल",
+    "en": "Bhopal",
+    "ur": "بھوپال"
+   },
+   "sub": {
+    "hi": "ऐशबाग, मध्य प्रदेश",
+    "en": "Aishbagh, Madhya Pradesh",
+    "ur": "عیش باغ، مدھیہ پردیش"
+   },
+   "h": {
+    "hi": "घर के बदले घर, तोड़ने से पहले दूसरी जगह बसाओ",
+    "en": "A home for a home: resettle people before demolishing",
+    "ur": "گھر کے بدلے گھر، توڑنے سے پہلے دوسری جگہ بساؤ"
+   },
+   "dek": {
+    "hi": "हाउसिंग बोर्ड ने 13 नवंबर तक घर ख़ाली करने का आख़िरी नोटिस दिया था। औरतें अड़ी रहीं कि पहले दूसरी जगह दी जाए, फिर घर तोड़े जाएं।",
+    "en": "The housing board had given a final notice to vacate by 13 November. The women held their ground: give us another place first, then demolish.",
+    "ur": "ہاؤسنگ بورڈ نے 13 نومبر تک گھر خالی کرنے کا آخری نوٹس دیا تھا۔ عورتیں اڑی رہیں کہ پہلے دوسری جگہ دی جائے، پھر گھر توڑے جائیں۔"
+   },
+   "date": "2026-11-13",
+   "url": "/lekh/2026-11-13-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "धुबरी",
+    "en": "Dhubri",
+    "ur": "دھوبری"
+   },
+   "sub": {
+    "hi": "आलमगंज, असम",
+    "en": "Alamganj, Assam",
+    "ur": "عالم گنج، آسام"
+   },
+   "h": {
+    "hi": "बेदख़ली रोको, विस्थापितों को खाना, छत और वैकल्पिक ज़मीन दो",
+    "en": "Stop the evictions, give the displaced food, shelter and alternative land",
+    "ur": "بے دخلی روکو، بے گھر لوگوں کو کھانا، چھت اور متبادل زمین دو"
+   },
+   "dek": {
+    "hi": "असम में 550 से ज़्यादा परिवारों के घर गिराये गये थे और लोग खुले आसमान के नीचे थे। स्थानीय सांसद ने बेदख़ली रोकने और दूसरी ज़मीन देने की मांग की थी।",
+    "en": "The homes of more than 550 families had been demolished in Assam, and people were living under the open sky. The local MP had asked for the evictions to stop and for other land to be given.",
+    "ur": "آسام میں 550 سے زیادہ خاندانوں کے گھر گرائے گئے تھے اور لوگ کھلے آسمان کے نیچے تھے۔ مقامی ایم پی نے بے دخلی روکنے اور دوسری زمین دینے کی مانگ کی تھی۔"
+   },
+   "date": "2026-11-12",
+   "url": "/lekh/2026-11-12-17/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "गौलापार",
+    "en": "Gaulapar",
+    "ur": "گولاپار"
+   },
+   "sub": {
+    "hi": "हल्द्वानी, उत्तराखंड",
+    "en": "Haldwani, Uttarakhand",
+    "ur": "ہلدوانی، اتراکھنڈ"
+   },
+   "h": {
+    "hi": "राजस्व गांव का दर्जा और ज़मीन पर मालिकाना हक़",
+    "en": "Revenue village status and ownership rights over the land",
+    "ur": "ریونیو گاؤں کا درجہ اور زمین پر مالکانہ حق"
+   },
+   "dek": {
+    "hi": "हल्द्वानी के पास के सात गांवों के लोग ट्रैक्टरों में रैली लेकर निकले, गौला पुल पर रोके गये तो पैदल बुद्ध पार्क पहुंचे और राजस्व गांव का दर्जा मांगा।",
+    "en": "People from seven villages near Haldwani set out in a tractor rally; stopped at the Gaula bridge, they walked to Buddha Park and demanded revenue village status.",
+    "ur": "ہلدوانی کے پاس کے سات گاؤوں کے لوگ ٹریکٹروں میں ریلی لے کر نکلے، گولا پل پر روکے گئے تو پیدل بدھ پارک پہنچے اور ریونیو گاؤں کا درجہ مانگا۔"
+   },
+   "date": "2026-12-06",
+   "url": "/lekh/2026-12-06-17/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "नेल्ली",
+    "en": "Nellie",
+    "ur": "نیلی"
+   },
+   "sub": {
+    "hi": "मोरीगांव, असम",
+    "en": "Morigaon, Assam",
+    "ur": "موری گاؤں، آسام"
+   },
+   "h": {
+    "hi": "बेदख़ली से पहले पुनर्वास और पट्टाधारकों को उचित मुआवज़ा",
+    "en": "Rehabilitation before eviction and fair compensation for patta holders",
+    "ur": "بے دخلی سے پہلے بازآبادکاری اور پٹہ داروں کو مناسب معاوضہ"
+   },
+   "dek": {
+    "hi": "ज़मीन ख़ाली कराने की बातचीत के दौरान भीड़ और पुलिस में टकराव हुआ; ग्रामीण पट्टे होने का दावा करते हुए मुआवज़ा और पुनर्वास मांग रहे हैं।",
+    "en": "A crowd and police clashed during talks on clearing the land; villagers say they hold pattas and want compensation and rehabilitation.",
+    "ur": "زمین خالی کرانے کی بات چیت کے دوران بھیڑ اور پولیس میں ٹکراؤ ہوا؛ گاؤں والے پٹے ہونے کا دعویٰ کرتے ہوئے معاوضہ اور بازآبادکاری مانگ رہے ہیں۔"
+   },
+   "date": "2026-12-11",
+   "url": "/lekh/2026-12-11-18/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "बठिंडा",
+    "en": "Bathinda",
+    "ur": "بٹھنڈا"
+   },
+   "sub": {
+    "hi": "दयालपुरा मिर्ज़ा, पंजाब",
+    "en": "Dayalpura Mirza, Punjab",
+    "ur": "دیال پورہ مرزا، پنجاب"
+   },
+   "h": {
+    "hi": "तीन पीढ़ियों से बसे प्लॉट का मालिकाना हक़ दो",
+    "en": "Give ownership of the plot settled for three generations",
+    "ur": "تین پیڑھیوں سے بسے پلاٹ کا مالکانہ حق دو"
+   },
+   "dek": {
+    "hi": "तीन पीढ़ियों से जिस प्लॉट पर परिवार बसा है, उसके मालिकाना हक़ के लिए 12 लोग पानी की टंकी पर चढ़ गये थे।",
+    "en": "Twelve people climbed a water tank to demand ownership of the plot on which the family has lived for three generations.",
+    "ur": "تین پیڑھیوں سے جس پلاٹ پر خاندان بسا ہے، اس کے مالکانہ حق کے لیے 12 لوگ پانی کی ٹنکی پر چڑھ گئے تھے۔"
+   },
+   "date": "2026-11-18",
+   "url": "/lekh/2026-11-18-15/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  }
+ ]
+}

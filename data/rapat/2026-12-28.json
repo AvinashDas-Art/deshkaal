@@ -1,0 +1,247 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "रोकिबुज़ ज़मान",
+  "en": "Rokibuz Zaman",
+  "ur": "رقیب الزمان"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "title": {
+  "hi": "साबित करो कि तुम यहीं के हो",
+  "en": "Prove that you belong here",
+  "ur": "ثابت کرو کہ تم یہیں کے ہو"
+ },
+ "count": "4/7",
+ "ank": {
+  "hi": "पूर्वोत्तर और बंगाल: 2026 की छह रपटें",
+  "en": "The Northeast and Bengal: six reports from 2026",
+  "ur": "شمال مشرق اور بنگال: 2026 کی چھ رپورٹیں"
+ },
+ "intro": {
+  "hi": "पहले घर गया, फिर वोट, फिर मुल्क। रोकिबुज़ ज़मान की इस साल की रिपोर्टें एक ही लंबी क़तार की तस्वीरें हैं, जिसमें खड़े लोगों से बार-बार पूछा जा रहा है कि वे कौन हैं। असम का राजमिस्त्री, नलबाड़ी की 69 साल की औरत, मुर्शिदाबाद का बूढ़ा, कोलकाता की कैंसर मरीज़। हर बार काग़ज़ है, और हर बार काग़ज़ कम पड़ जाता है। रोकिबुज़ ज़मान स्क्रोल के लिए पूर्वोत्तर और बंगाल से लिखते हैं। नागरिकता, बेदख़ली और पहचान के सवाल उनकी रिपोर्टिंग के बीच में रहते हैं। 2026 का बिस्वजीत रॉय स्मृति सम्मान उन्हें मिला।",
+  "en": "First the house went, then the vote, then the country. Rokibuz Zaman's reports this year are pictures of one long queue in which people are asked, again and again, who they are. A mason in Assam, a 69-year-old woman from Nalbari, an old man in Murshidabad, a cancer patient in Kolkata. Each time there is paper, and each time the paper is not enough. Rokibuz Zaman reports for Scroll from the Northeast and Bengal, with citizenship, eviction and identity at the centre of his work. He won the 2026 Biswajit Roy Memorial Award.",
+  "ur": "پہلے گھر گیا، پھر ووٹ، پھر ملک۔ رقیب الزمان کی اس سال کی رپورٹیں ایک ہی لمبی قطار کی تصویریں ہیں، جس میں کھڑے لوگوں سے بار بار پوچھا جا رہا ہے کہ وہ کون ہیں۔ آسام کا راج مستری، نلباڑی کی 69 سال کی عورت، مرشد آباد کا بوڑھا، کولکاتا کی کینسر مریض۔ ہر بار کاغذ ہے، اور ہر بار کاغذ کم پڑ جاتا ہے۔ رقیب الزمان اسکرول کے لیے شمال مشرق اور بنگال سے لکھتے ہیں۔ شہریت، بے دخلی اور پہچان کے سوال ان کی رپورٹنگ کے بیچ میں رہتے ہیں۔ 2026 کا بسوجیت رائے یادگاری اعزاز انہیں ملا۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "चयन और सार देशकाल के हैं। पूरी रपटें उन्हें छापने वाले संस्थानों की साइट पर हैं और उनके सारे अधिकार उन्हीं के पास हैं।",
+  "en": "Selection and summaries by Deshkaal. The full reports are on the sites of the publications that carried them, which hold all rights.",
+  "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "धुबरी",
+    "en": "Dhubri",
+    "ur": "دھوبری"
+   },
+   "sub": {
+    "hi": "असम",
+    "en": "Assam",
+    "ur": "آسام"
+   },
+   "ank": {
+    "hi": "1,400 परिवारों के घर गिरे",
+    "en": "1,400 families lost their homes",
+    "ur": "1,400 خاندانوں کے گھر گرے"
+   },
+   "h": {
+    "hi": "घर टूटा, फिर नाम कटा",
+    "en": "The house fell, then the name",
+    "ur": "گھر ٹوٹا، پھر نام کٹا"
+   },
+   "dek": {
+    "hi": "धुबरी के राजमिस्त्री बोदियत जमाल, 42, सात महीने से उसी जगह तिरपाल के नीचे रहते हैं जहां उनका घर था। जुलाई 2025 में बिजली परियोजना के लिए 1,400 परिवारों के घर गिराये गये थे। अब मतदाता सूची में उनका और घर के नौ लोगों का नाम नहीं है। स्क्रोल की पड़ताल के मुताबिक़ क़रीब 5,700 बेदख़ल लोगों का वोट जा सकता है।",
+    "en": "Bodiat Jamal, 42, a mason in Dhubri, has lived for seven months under a tarpaulin where his house used to be. In July 2025 the homes of 1,400 families were razed for a power project. Now he and nine members of his family are missing from the electoral roll. Scroll's enquiries suggest about 5,700 evicted people may have lost their vote.",
+    "ur": "دھوبری کے راج مستری بودیت جمال، 42، سات مہینے سے اسی جگہ ترپال کے نیچے رہتے ہیں جہاں ان کا گھر تھا۔ جولائی 2025 میں بجلی منصوبے کے لیے 1,400 خاندانوں کے گھر گرائے گئے تھے۔ اب ووٹر لسٹ میں ان کا اور گھر کے نو لوگوں کا نام نہیں ہے۔ اسکرول کی پڑتال کے مطابق قریب 5,700 بے دخل لوگوں کا ووٹ جا سکتا ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-02-21",
+   "url": "https://scroll.in/article/1090844/home-was-razed-now-vote-gone-in-assam-hundreds-of-evicted-find-names-struck-off-electoral-roll",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "नलबाड़ी",
+    "en": "Nalbari",
+    "ur": "نلباڑی"
+   },
+   "sub": {
+    "hi": "असम से ढाका तक",
+    "en": "From Assam to Dhaka",
+    "ur": "آسام سے ڈھاکہ تک"
+   },
+   "ank": {
+    "hi": "उम्र 69, ज़ुबान सिर्फ़ असमिया",
+    "en": "Aged 69, speaks only Assamese",
+    "ur": "عمر 69، زبان صرف آسامی"
+   },
+   "h": {
+    "hi": "ढाका की बारिश में सकीना बेगम",
+    "en": "Sakina Begum in the Dhaka rain",
+    "ur": "ڈھاکہ کی بارش میں سکینہ بیگم"
+   },
+   "dek": {
+    "hi": "नलबाड़ी की सकीना बेगम, 69, ढाका के मीरपुर में बारिश में रोती हुई मिली थीं। वे सिर्फ़ असमिया बोलती हैं। 2012 में उनकी ग़ैरहाज़िरी में उन्हें विदेशी ठहरा दिया गया था और पिछले साल सरहद पार भेज दिया गया। वहां ज़किया बेगम और उनकी बेटी ने उन्हें घर में रखा। साल भर बाद भी वे वहीं अटकी थीं।",
+    "en": "Sakina Begum, 69, from Nalbari was found weeping in the rain in Mirpur, Dhaka. She speaks only Assamese. In 2012 she was declared a foreigner in her absence, and last year she was pushed across the border. Jakia Begum and her daughter took her in. A year later she was still stuck there.",
+    "ur": "نلباڑی کی سکینہ بیگم، 69، ڈھاکہ کے میرپور میں بارش میں روتی ہوئی ملی تھیں۔ وہ صرف آسامی بولتی ہیں۔ 2012 میں ان کی غیر حاضری میں انہیں غیر ملکی ٹھہرا دیا گیا تھا اور پچھلے سال سرحد پار بھیج دیا گیا۔ وہاں ذکیہ بیگم اور ان کی بیٹی نے انہیں گھر میں رکھا۔ سال بھر بعد بھی وہ وہیں اٹکی تھیں۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-06-04",
+   "url": "https://scroll.in/article/1093314/an-indigenous-assamese-woman-was-pushed-into-bangladesh-a-year-later-she-is-still-stuck-there",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "लिटान",
+    "en": "Litan",
+    "ur": "لیٹان"
+   },
+   "sub": {
+    "hi": "उखरुल, मणिपुर",
+    "en": "Ukhrul, Manipur",
+    "ur": "اکھرول، منی پور"
+   },
+   "ank": {
+    "hi": "7 फ़रवरी, चार आदमी",
+    "en": "7 February, four men",
+    "ur": "7 فروری، چار آدمی"
+   },
+   "h": {
+    "hi": "टॉर्च की एक रोशनी से 74 जले घर",
+    "en": "From a torch beam to 74 burnt homes",
+    "ur": "ٹارچ کی ایک روشنی سے 74 جلے گھر"
+   },
+   "dek": {
+    "hi": "7 फ़रवरी को मणिपुर के लिटान में चार आदमियों की झड़प एक टॉर्च की रोशनी पर शुरू हुई। फिर 74 घर जले, और पांच महीने में नगा-कुकी टकराव में कम से कम 25 लोग मारे गये। रिपोर्ट झड़प के नीचे दबी असल वजह तक जाती है: ज़मीन किसकी है।",
+    "en": "On 7 February, in Litan in Manipur, a brawl among four men began over the beam of a torch. Then 74 homes were burnt, and in five months at least 25 people were killed in the Naga-Kuki conflict. The report goes to what lay beneath the brawl: whose land this is.",
+    "ur": "7 فروری کو منی پور کے لیٹان میں چار آدمیوں کی جھڑپ ایک ٹارچ کی روشنی پر شروع ہوئی۔ پھر 74 گھر جلے، اور پانچ مہینے میں ناگا کوکی ٹکراؤ میں کم سے کم 25 لوگ مارے گئے۔ رپورٹ جھڑپ کے نیچے دبی اصل وجہ تک جاتی ہے: زمین کس کی ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-07-07",
+   "url": "https://scroll.in/article/1094055/naga-kuki-strife-began-with-a-drunken-brawl-but-five-months-later-manipur-faultlines-run-deeper",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "मुर्शिदाबाद",
+    "en": "Murshidabad",
+    "ur": "مرشد آباد"
+   },
+   "sub": {
+    "hi": "पश्चिम बंगाल",
+    "en": "West Bengal",
+    "ur": "مغربی بنگال"
+   },
+   "ank": {
+    "hi": "नौ मर्द, दो बच्चे",
+    "en": "Nine men, two children",
+    "ur": "نو مرد، دو بچے"
+   },
+   "h": {
+    "hi": "रात साढ़े बारह बजे की दस्तक",
+    "en": "A knock at half past twelve",
+    "ur": "رات ساڑھے بارہ بجے کی دستک"
+   },
+   "dek": {
+    "hi": "मुर्शिदाबाद के इब्राहिम शेख़, 61, को जुलाई के आख़िर में आधी रात के बाद घर से उठाया गया। जून से तब तक कम से कम नौ मुसलमान मर्द और दो बच्चे इसी तरह ले जाये गये थे, और इनमें से चार मतदाता सूची की जांच पार कर चुके थे। इब्राहिम की 81 साल की मां हनीफ़ा बेवा हाई कोर्ट पहुंचीं। सरकार इस पर भी सवाल उठाती है कि वे उनकी मां हैं।",
+    "en": "Ibrahim Sheikh, 61, was taken from his home in Murshidabad after midnight in late July. Since June at least nine Muslim men and two children had been picked up this way, and four of them had cleared the voter roll revision. His mother Hanifa Bewa, 81, went to the high court. The state disputes that she is his mother.",
+    "ur": "مرشد آباد کے ابراہیم شیخ، 61، کو جولائی کے آخر میں آدھی رات کے بعد گھر سے اٹھایا گیا۔ جون سے تب تک کم سے کم نو مسلمان مرد اور دو بچے اسی طرح لے جائے گئے تھے، اور ان میں سے چار ووٹر لسٹ کی جانچ پار کر چکے تھے۔ ابراہیم کی 81 سال کی ماں حنیفہ بیوہ ہائی کورٹ پہنچیں۔ سرکار اس پر بھی سوال اٹھاتی ہے کہ وہ ان کی ماں ہیں۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-09-14",
+   "url": "https://scroll.in/article/1095707/disappeared-in-bengal-muslims-picked-up-from-homes-in-midnight-raids-sent-to-detention-centres",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "पासीघाट",
+    "en": "Pasighat",
+    "ur": "پاسی گھاٹ"
+   },
+   "sub": {
+    "hi": "सियांग घाटी, अरुणाचल",
+    "en": "Siang valley, Arunachal",
+    "ur": "سیانگ وادی، اروناچل"
+   },
+   "ank": {
+    "hi": "11,000 मेगावाट का बांध",
+    "en": "An 11,000 megawatt dam",
+    "ur": "11,000 میگاواٹ کا باندھ"
+   },
+   "h": {
+    "hi": "नाई की दुकान से गिरफ़्तारी",
+    "en": "Arrested at the barber's",
+    "ur": "نائی کی دکان سے گرفتاری"
+   },
+   "dek": {
+    "hi": "अरुणाचल की सियांग घाटी में 11,000 मेगावाट के बांध का विरोध कर रहे आदूम तायोम और तीन साथियों को 9 अक्टूबर को पासीघाट की एक नाई की दुकान से उठा लिया गया। एहतियाती हिरासत छह महीने तक खिंच सकती है। मुख्यमंत्री पेमा खांडू कार्रवाई को सही ठहराते हैं और कहते हैं कि गांववालों को गुमराह किया गया है।",
+    "en": "Adum Tayom and three others opposing an 11,000 megawatt dam in Arunachal's Siang valley were picked up from a barber shop in Pasighat on 9 October. Preventive detention can run to six months. Chief Minister Pema Khandu defends the action and says the villagers have been misinformed.",
+    "ur": "اروناچل کی سیانگ وادی میں 11,000 میگاواٹ کے باندھ کی مخالفت کر رہے آدوم تایوم اور تین ساتھیوں کو 9 اکتوبر کو پاسی گھاٹ کی ایک نائی کی دکان سے اٹھا لیا گیا۔ احتیاطی حراست چھ مہینے تک کھنچ سکتی ہے۔ وزیر اعلیٰ پیما کھانڈو کارروائی کو صحیح ٹھہراتے ہیں اور کہتے ہیں کہ گاؤں والوں کو گمراہ کیا گیا ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-10-24",
+   "url": "https://scroll.in/article/1096598/threats-detentions-militarisation-how-arunachal-government-is-choking-anti-dam-protests",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "एंटाली",
+    "en": "Entally",
+    "ur": "اینٹالی"
+   },
+   "sub": {
+    "hi": "कोलकाता",
+    "en": "Kolkata",
+    "ur": "کولکاتا"
+   },
+   "ank": {
+    "hi": "अपील अप्रैल से लटकी",
+    "en": "An appeal pending since April",
+    "ur": "اپیل اپریل سے لٹکی"
+   },
+   "h": {
+    "hi": "नाम कटा तो इलाज रुका",
+    "en": "The name went, then the treatment",
+    "ur": "نام کٹا تو علاج رکا"
+   },
+   "dek": {
+    "hi": "कोलकाता के एंटाली की ख़ुशनुदा बीबी, 55, को स्तन कैंसर है और इंजेक्शनों का ख़र्च क़रीब छह लाख रुपये। बीमे का फ़ॉर्म इसलिए लौटा कि मतदाता सूची से नाम कटने के बाद उनका पहचान पत्र बेकार हो गया। 2002 की सूची में वे जहांआरा ख़ातून हैं। उनकी अपील अप्रैल से लटकी है।",
+    "en": "Khusnuda Bibi, 55, of Entally in Kolkata has breast cancer, and her injections cost about six lakh rupees. Her insurance form was rejected because her voter card became invalid once her name was struck off the roll. In the 2002 list she is Jahanara Khatoon. Her appeal has been pending since April.",
+    "ur": "کولکاتا کے اینٹالی کی خوشنودہ بی بی، 55، کو چھاتی کا کینسر ہے اور انجکشنوں کا خرچ قریب چھ لاکھ روپے۔ بیمے کا فارم اس لیے لوٹا کہ ووٹر لسٹ سے نام کٹنے کے بعد ان کا شناختی کارڈ بیکار ہو گیا۔ 2002 کی لسٹ میں وہ جہاں آرا خاتون ہیں۔ ان کی اپیل اپریل سے لٹکی ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-12-10",
+   "url": "https://scroll.in/article/1097624/how-sir-could-cost-a-bengal-woman-lifesaving-cancer-treatment",
+   "lang": "en"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "मालिनी सुब्रमण्यम",
+  "en": "Malini Subramaniam",
+  "ur": "مالنی سبرامنیم"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "title": {
+  "hi": "बंदूक़ चली गयी, कैंप रह गये",
+  "en": "The guns left, the camps stayed",
+  "ur": "بندوق چلی گئی، کیمپ رہ گئے"
+ },
+ "count": "2/7",
+ "ank": {
+  "hi": "बस्तर: 2026 की चार रपटें",
+  "en": "Bastar: four reports from 2026",
+  "ur": "بستر: 2026 کی چار رپورٹیں"
+ },
+ "intro": {
+  "hi": "31 मार्च 2026, सरकार ने माओवाद के ख़ात्मे के लिए यही तारीख़ तय कर रखी थी। मालिनी सुब्रमण्यम उस तारीख़ के आगे-पीछे बस्तर के गांवों में गयीं और एक सीधा सवाल पूछा: अब यहां जीना कैसा है? जवाब घर की दीवार पर लिखे नंबरों में मिला, एक ख़ाली खाट में, और एक बूढ़े आदमी के धक्के में। मालिनी सुब्रमण्यम बस्तर से स्क्रोल के लिए लगातार लिखती हैं। उनकी रिपोर्टों में बयान से पहले गांव आता है: कितने घर, कौन-सा रास्ता, कौन बोला और कौन चुप रह गया।",
+  "en": "31 March 2026 was the date the government had set for the end of Maoism. Malini Subramaniam went into the villages of Bastar on both sides of that date with a plain question: what is it like to live here now? The answers lay in numbers painted on walls, in an empty cot, and in an old man's shove. Malini Subramaniam writes regularly for Scroll from Bastar. In her reports the village comes before the statement: how many homes, which road, who spoke and who stayed silent.",
+  "ur": "31 مارچ 2026، سرکار نے ماؤ واد کے خاتمے کے لیے یہی تاریخ طے کر رکھی تھی۔ مالنی سبرامنیم اس تاریخ کے آگے پیچھے بستر کے گاؤوں میں گئیں اور ایک سیدھا سوال پوچھا: اب یہاں جینا کیسا ہے؟ جواب گھر کی دیوار پر لکھے نمبروں میں ملا، ایک خالی کھاٹ میں، اور ایک بوڑھے آدمی کے دھکے میں۔ مالنی سبرامنیم بستر سے اسکرول کے لیے مسلسل لکھتی ہیں۔ ان کی رپورٹوں میں بیان سے پہلے گاؤں آتا ہے: کتنے گھر، کون سا راستہ، کون بولا اور کون چپ رہ گیا۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "चयन और सार देशकाल के हैं। पूरी रपटें उन्हें छापने वाले संस्थानों की साइट पर हैं और उनके सारे अधिकार उन्हीं के पास हैं।",
+  "en": "Selection and summaries by Deshkaal. The full reports are on the sites of the publications that carried them, which hold all rights.",
+  "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "रेखापल्ली",
+    "en": "Rekhapalli",
+    "ur": "ریکھاپلی"
+   },
+   "sub": {
+    "hi": "बीजापुर, छत्तीसगढ़",
+    "en": "Bijapur, Chhattisgarh",
+    "ur": "بیجاپور، چھتیس گڑھ"
+   },
+   "ank": {
+    "hi": "2025 में बस्तर में 52 नये कैंप",
+    "en": "52 new camps in Bastar in 2025",
+    "ur": "2025 میں بستر میں 52 نئے کیمپ"
+   },
+   "h": {
+    "hi": "कैंप की खाट पर भीमा माडवी",
+    "en": "Bhima Madvi, on a cot in the camp",
+    "ur": "کیمپ کی کھاٹ پر بھیما ماڈوی"
+   },
+   "dek": {
+    "hi": "बीजापुर के रेखापल्ली से 46 साल के भीमा माडवी को सुरक्षाबल 4 दिसंबर 2025 को ले गये। तीन दिन बाद वे वट्टेवागु कैंप में एक खाट पर मरे मिले। पुलिस इसे ख़ुदकुशी कहती है, परिवार को मारपीट का शक है और पत्नी ने राज्यपाल से जांच मांगी है। 2025 में बस्तर में 52 नये कैंप खुले, और रिपोर्ट गांवों पर चल रहे इस नये हुक्म को दर्ज करती है।",
+    "en": "Security forces took Bhima Madvi, 46, from Rekhapalli in Bijapur on 4 December 2025. Three days later he was found dead on a cot in the Wattewagu camp. The police call it suicide; the family suspects a beating, and his wife has asked the governor for an inquiry. Bastar got 52 new camps in 2025, and the report records the new command the villages live under.",
+    "ur": "بیجاپور کے ریکھاپلی سے 46 سال کے بھیما ماڈوی کو سکیورٹی فورسز 4 دسمبر 2025 کو لے گئیں۔ تین دن بعد وہ وٹے واگو کیمپ میں ایک کھاٹ پر مردہ ملے۔ پولیس اسے خودکشی کہتی ہے، خاندان کو مارپیٹ کا شک ہے اور بیوی نے گورنر سے جانچ مانگی ہے۔ 2025 میں بستر میں 52 نئے کیمپ کھلے، اور رپورٹ گاؤوں پر چل رہے اس نئے حکم کو درج کرتی ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-01-26",
+   "url": "https://scroll.in/article/1090115/as-maoists-retreat-why-many-fear-security-forces-in-chhattisgarh-villages",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "छुटवाही",
+    "en": "Chutvahi",
+    "ur": "چھٹواہی"
+   },
+   "sub": {
+    "hi": "बस्तर, छत्तीसगढ़",
+    "en": "Bastar, Chhattisgarh",
+    "ur": "بستر، چھتیس گڑھ"
+   },
+   "ank": {
+    "hi": "हर दीवार पर एक नंबर",
+    "en": "A number on every wall",
+    "ur": "ہر دیوار پر ایک نمبر"
+   },
+   "h": {
+    "hi": "मैं 12 नंबर से हूं",
+    "en": "I'm from number 12",
+    "ur": "میں 12 نمبر سے ہوں"
+   },
+   "dek": {
+    "hi": "छुटवाही गांव में हर घर की दीवार पर बड़ा-सा नंबर लिखा है, ताकि ड्रोन को दिखे। लोग हंसकर अपना नंबर बताते हैं; जो भूल जाए, उसे पहचान पक्की होने तक कैंप में बैठना पड़ता है। बच्चों समेत पूरे परिवार की तस्वीरें ली गयी हैं। कैंप के अफ़सर घरों पर ड्रोन की नज़र से इनकार करते हैं, बीजापुर के एसपी कड़ी निगरानी को ज़रूरी बताते हैं।",
+    "en": "In Chutvahi every house carries a large painted number, so that a drone can read it. People laugh as they give theirs; anyone who forgets waits in the camp until verified. Whole families, children included, have been photographed. The camp's commandant denies that drones watch individual homes, while the Bijapur police chief calls close vigil necessary.",
+    "ur": "چھٹواہی گاؤں میں ہر گھر کی دیوار پر بڑا سا نمبر لکھا ہے، تاکہ ڈرون کو دکھے۔ لوگ ہنس کر اپنا نمبر بتاتے ہیں؛ جو بھول جائے، اسے پہچان پکی ہونے تک کیمپ میں بیٹھنا پڑتا ہے۔ بچوں سمیت پورے خاندان کی تصویریں لی گئی ہیں۔ کیمپ کے افسر گھروں پر ڈرون کی نظر سے انکار کرتے ہیں، بیجاپور کے ایس پی کڑی نگرانی کو ضروری بتاتے ہیں۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-02-26",
+   "url": "https://scroll.in/article/1090988/house-numbers-drones-family-registers-bastar-villages-under-web-of-surveillance",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "छिनारी",
+    "en": "Chhinari",
+    "ur": "چھناری"
+   },
+   "sub": {
+    "hi": "नारायणपुर, छत्तीसगढ़",
+    "en": "Narayanpur, Chhattisgarh",
+    "ur": "نارائن پور، چھتیس گڑھ"
+   },
+   "ank": {
+    "hi": "क़रीब 80 घरों का गांव",
+    "en": "A village of about 80 homes",
+    "ur": "قریب 80 گھروں کا گاؤں"
+   },
+   "h": {
+    "hi": "दो मौतें, एक गांव, पंद्रह साल",
+    "en": "Two deaths, one village, fifteen years",
+    "ur": "دو موتیں، ایک گاؤں، پندرہ سال"
+   },
+   "dek": {
+    "hi": "नारायणपुर के छिनारी में अक्टूबर 2011 में पुलिस ने सुक्कानंद यादव को मारा। महीने भर के भीतर माओवादियों की जन अदालत ने मुख़बिरी के इल्ज़ाम में पल्ली यादव को दोषी ठहराया। कई यादव परिवार गांव छोड़ गये। अब लौटने की बात उठी है तो गांव की बैठक में सवाल है: क्या वे ऐसे लौट सकते हैं, जैसे कुछ हुआ ही न हो?",
+    "en": "In Chhinari, Narayanpur, police killed Sukkanand Yadav in October 2011. Within a month a Maoist people's court found Palli Yadav guilty of informing. Many Yadav families left. Now that a return is being discussed, the village meeting has a question: can they simply come back as if nothing ever happened?",
+    "ur": "نارائن پور کے چھناری میں اکتوبر 2011 میں پولیس نے سکانند یادو کو مارا۔ مہینے بھر کے اندر ماؤ وادیوں کی جن عدالت نے مخبری کے الزام میں پلی یادو کو قصوروار ٹھہرایا۔ کئی یادو خاندان گاؤں چھوڑ گئے۔ اب لوٹنے کی بات اٹھی ہے تو گاؤں کی بیٹھک میں سوال ہے: کیا وہ ایسے لوٹ سکتے ہیں، جیسے کچھ ہوا ہی نہ ہو؟"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-09-28",
+   "url": "https://scroll.in/article/1096042/bastar-village-looks-for-truth-and-reconciliation-as-maoist-police-strife-ends",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "पेद्दा कोरमा",
+    "en": "Pedda Korma",
+    "ur": "پیدا کورما"
+   },
+   "sub": {
+    "hi": "बीजापुर, छत्तीसगढ़",
+    "en": "Bijapur, Chhattisgarh",
+    "ur": "بیجاپور، چھتیس گڑھ"
+   },
+   "ank": {
+    "hi": "178 घर, एक जवाब",
+    "en": "178 homes, one answer",
+    "ur": "178 گھر، ایک جواب"
+   },
+   "h": {
+    "hi": "यहां दोबारा मत आना",
+    "en": "Do not come here again",
+    "ur": "یہاں دوبارہ مت آنا"
+   },
+   "dek": {
+    "hi": "अप्रैल में दो आत्मसमर्पित माओवादी नेता, दिनेश मोडियम और पापा राव, अफ़सरों के साथ बीजापुर के पेद्दा कोरमा पहुंचे। एक बूढ़े आदमी ने राव को धक्का दिया और दोनों से कहा कि फिर न आएं। मोडियम के रिश्तेदार तक उनकी वापसी नहीं चाहते। गांव पूछता है: हथियार डालने से पहले उन्होंने जन अदालत क्यों नहीं लगायी?",
+    "en": "In April two surrendered Maoist leaders, Dinesh Modiam and Papa Rao, arrived with officials in Pedda Korma, Bijapur. An old man pushed Rao away and told them both never to return. Even Modiam's relatives do not want him back. The village asks why they held no people's court before they laid down arms.",
+    "ur": "اپریل میں ہتھیار ڈال چکے دو ماؤ وادی لیڈر، دنیش موڈیم اور پاپا راؤ، افسروں کے ساتھ بیجاپور کے پیدا کورما پہنچے۔ ایک بوڑھے آدمی نے راؤ کو دھکا دیا اور دونوں سے کہا کہ پھر نہ آئیں۔ موڈیم کے رشتے دار تک ان کی واپسی نہیں چاہتے۔ گاؤں پوچھتا ہے: ہتھیار ڈالنے سے پہلے انہوں نے جن عدالت کیوں نہیں لگائی؟"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-11-11",
+   "url": "https://scroll.in/article/1096970/why-a-surrendered-maoist-leader-is-not-welcome-in-his-village",
+   "lang": "en"
+  }
+ ]
+}

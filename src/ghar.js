@@ -104,7 +104,7 @@ function rapat(c) {
   const { LG, esc } = c, t = X[LG], LS = ["hi", "en", "ur"];
   const v = o => !o ? "" : typeof o === "string" ? o : o[LG] || o.hi || "";
   const href = u => u.startsWith("/") ? c.PRE + u : u, bahar = u => u.startsWith("/") ? "" : ` target="_blank" rel="noopener"`;
-  const R = (D.reports || []).filter(r => { const ok = v(r.h) && v(r.dek) && /^(https?:\/\/|\/)/.test(r.url || "") && (v(r.place) || v(r.pub)); if (!ok) console.warn(`चेतावनी: ${f} में अधूरी रपट छोड़ी गयी: ${v(r.h) || r.url || "?"}`); return ok; });
+  const R = (D.reports || []).map(r => ({ ...r, url: v(r.url), lang: v(r.lang) })).filter(r => { const ok = v(r.h) && v(r.dek) && /^(https?:\/\/|\/)/.test(r.url || "") && (v(r.place) || v(r.pub)); if (!ok) console.warn(`चेतावनी: ${f} में अधूरी रपट छोड़ी गयी: ${v(r.h) || r.url || "?"}`); return ok; });
   if (!R.length) return "";
   const kab = d => { const m = /^(\d{4})-(\d\d)(?:-(\d\d))?$/.exec(d || ""); return m ? new Intl.DateTimeFormat({ hi: "hi-IN-u-nu-latn", en: "en-IN", ur: "ur-PK-u-nu-latn" }[LG], { ...(m[3] ? { day: "numeric" } : {}), month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(+m[1], +m[2] - 1, +(m[3] || 1)))) : v(d); };
   /* बोर्ड पर पन्ने की ज़ुबान बड़ी, बाक़ी दो छोटी, जैसे स्टेशन पर */
@@ -117,7 +117,7 @@ function rapat(c) {
   const sir = `<header class="g-rsir${D.reporter ? "" : " g-bina"}"><div class="g-rh">${upar ? `<p>${esc(upar)}</p>` : ""}<h2>${esc(h2)}${D.count ? ` <small>${esc(D.count)}</small>` : ""}</h2></div>
 ${D.reporter ? `<div class="g-rnaam${D.photo ? "" : " g-akela"}"><p class="g-patt">${naam(D.reporter)}${v(D.ank) ? `<em>${esc(v(D.ank))}</em>` : ""}</p>${D.photo ? `<img src="${esc(D.photo)}" alt="${esc(v(D.alt))}"${D.pos ? ` style="object-position:${esc(D.pos)}"` : ""} loading="lazy" decoding="async">` : ""}</div>` : ""}
 <div class="g-rintro"><p>${esc(v(D.intro))}</p>${(D.links || []).length ? `<p class="g-rlink">${D.links.map(l => `<a href="${esc(href(l.url))}"${bahar(l.url)}>${esc(v(l.t))}</a>`).join("")}</p>` : ""}</div></header>`;
-  return `<section class="g-room g-rapat" id="r-rapat">${sir}
+  return `<section class="g-room g-rapat${D.roop === "meel" ? " g-meel" : ""}" id="r-rapat">${sir}
 <div class="g-rail${ghana ? " g-ghana" : ""}" tabindex="0" role="group" aria-label="${esc(h2)}">${R.map((r, i) => `<article style="--s:${S[i]}" data-n="${i + 1}/${n}"><p class="g-patt">${naam(v(r.place) ? r.place : r.pub)}${v(r.sub) ? `<small>${esc(v(r.sub))}</small>` : ""}${v(r.ank) ? `<em>${esc(v(r.ank))}</em>` : ""}</p>
 <h3><a href="${esc(href(r.url))}"${bahar(r.url)}>${esc(v(r.h))}</a></h3><p class="g-rsaar">${esc(v(r.dek))}</p>
 <p class="g-rpub"><a href="${esc(href(r.url))}"${bahar(r.url)}>${v(r.cta) ? esc(v(r.cta)) : `${t.puri}: ${esc(v(r.pub))}`}</a><span>${[kab(r.date), r.lang && r.lang !== LG ? t.bhasha[r.lang] : ""].filter(Boolean).map(esc).join(" · ")}</span></p></article>`).join("")}</div>

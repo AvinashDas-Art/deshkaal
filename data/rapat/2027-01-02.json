@@ -1,0 +1,173 @@
+{
+ "active": true,
+ "roop": "meel",
+ "series": {
+  "hi": "साल बदला, मांग नहीं",
+  "en": "New year, same demand",
+  "ur": "سال بدلا، مانگ نہیں"
+ },
+ "title": {
+  "hi": "महीने की पहली तारीख़",
+  "en": "The first of the month",
+  "ur": "مہینے کی پہلی تاریخ"
+ },
+ "count": "2/7",
+ "intro": {
+  "hi": "जनवरी की तनख़्वाह का सवाल दिसंबर से चला आ रहा है। बच्चों का वज़न, टीके, प्रसव, अस्पताल का पहरा, यह सब जिनके कंधों पर है, उनके हाथ में मानदेय आता है, वेतन नहीं। बेंगलुरु में बात आधी बनी। बाक़ी चार जगहों की मांग यहां उसी रक़म के साथ लिखी है जो उन्होंने मांगी थी।",
+  "en": "January's pay is a question carried over from December. Those who weigh the babies, give the vaccines, attend the births and guard the hospital are handed an honorarium or a promise, not a proper wage. In Bengaluru the talks got halfway. The other demands are written here just as they were made.",
+  "ur": "جنوری کی تنخواہ کا سوال دسمبر سے چلا آ رہا ہے۔ بچوں کا وزن، ٹیکے، زچگی، ہسپتال کا پہرہ، یہ سب جن کے کندھوں پر ہے، ان کے ہاتھ میں اعزازیہ آتا ہے یا وعدہ، پوری تنخواہ نہیں۔ بنگلورو میں بات آدھی بنی۔ باقی چار جگہوں کی مانگ یہاں ویسے ہی لکھی ہے جیسے انہوں نے رکھی تھی۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "हर पत्थर के नीचे वह मांग है जो नीचे लिखी तारीख़ को देशकाल के जन-आंदोलन पन्ने पर दर्ज हुई थी।",
+  "en": "Under each milestone is a demand as recorded on Deshkaal's people's movements page on the date shown.",
+  "ur": "ہر پتھر کے نیچے وہ مانگ ہے جو نیچے لکھی تاریخ کو دیش کال کے عوامی تحریک کے صفحے پر درج ہوئی تھی۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "बेंगलुरु",
+    "en": "Bengaluru",
+    "ur": "بنگلورو"
+   },
+   "sub": {
+    "hi": "फ़्रीडम पार्क, कर्नाटक",
+    "en": "Freedom Park, Karnataka",
+    "ur": "فریڈم پارک، کرناٹک"
+   },
+   "h": {
+    "hi": "आशा कार्यकर्ताओं को 15,000 रुपये महीना तय मानदेय",
+    "en": "A fixed honorarium of 15,000 rupees a month for ASHA workers",
+    "ur": "آشا کارکنوں کو 15,000 روپے مہینہ مقررہ اعزازیہ"
+   },
+   "dek": {
+    "hi": "मुख्यमंत्री डी.के. शिवकुमार से बातचीत के बाद मानदेय में बढ़ोतरी पर सहमति बनी, पर 15,000 रुपये महीने की मांग अब भी अधूरी है।",
+    "en": "After talks with Chief Minister D.K. Shivakumar, there was agreement on a rise in their honorarium, but the demand for 15,000 rupees a month is still not met.",
+    "ur": "وزیر اعلیٰ ڈی کے شیوکمار سے بات چیت کے بعد اعزازیے میں اضافے پر اتفاق ہوا، پر 15,000 روپے مہینے کی مانگ اب بھی ادھوری ہے۔"
+   },
+   "date": "2026-11-29",
+   "url": "/lekh/2026-11-29-19/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "भुवनेश्वर",
+    "en": "Bhubaneswar",
+    "ur": "بھونیشور"
+   },
+   "sub": {
+    "hi": "महात्मा गांधी मार्ग, ओडिशा",
+    "en": "Mahatma Gandhi Marg, Odisha",
+    "ur": "مہاتما گاندھی مارگ، اڈیشہ"
+   },
+   "h": {
+    "hi": "सरकारी कर्मचारी का दर्जा, आंगनवाड़ी कार्यकर्ता को 30 हज़ार, सहायिका को 15 हज़ार",
+    "en": "Government employee status, Rs 30,000 for anganwadi workers, Rs 15,000 for helpers",
+    "ur": "سرکاری ملازم کا درجہ، آنگن واڑی کارکن کو 30 ہزار، معاونہ کو 15 ہزار"
+   },
+   "dek": {
+    "hi": "धरने के दिनों में ओडिशा के 74 हज़ार आंगनवाड़ी केंद्र बंद रहे। विधानसभा में सत्ता और विपक्ष, दोनों ने यह मुद्दा उठाया था।",
+    "en": "While the sit-in lasted, 74,000 anganwadi centres across Odisha stayed shut. Both the ruling side and the opposition had raised the issue in the assembly.",
+    "ur": "دھرنے کے دنوں میں اڈیشہ کے 74 ہزار آنگن واڑی مرکز بند رہے۔ اسمبلی میں حکومت اور اپوزیشن، دونوں نے یہ مسئلہ اٹھایا تھا۔"
+   },
+   "date": "2026-11-27",
+   "url": "/lekh/2026-11-27-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "बेलगावी",
+    "en": "Belagavi",
+    "ur": "بیلگاوی"
+   },
+   "sub": {
+    "hi": "सुवर्ण विधान सौध, कर्नाटक",
+    "en": "Suvarna Vidhana Soudha, Karnataka",
+    "ur": "سوورنا ودھان سودھا، کرناٹک"
+   },
+   "h": {
+    "hi": "आंगनवाड़ी कार्यकर्ता को 26,000 और सहायिका को 19,000 रुपये महीना",
+    "en": "Rs 26,000 a month for anganwadi workers, Rs 19,000 for helpers",
+    "ur": "آنگن واڑی کارکن کو 26,000 اور معاونہ کو 19,000 روپے مہینہ"
+   },
+   "dek": {
+    "hi": "कर्नाटक विधानसभा का शीतकालीन सत्र चल रहा था और सुवर्ण विधान सौध के पास आंगनवाड़ी कार्यकर्ता, शिक्षक और किसान अपनी-अपनी मांग लेकर बैठे थे।",
+    "en": "The winter session of the Karnataka assembly was on, and near the Suvarna Vidhana Soudha anganwadi workers, teachers and farmers sat with their demands.",
+    "ur": "کرناٹک اسمبلی کا سرمائی اجلاس چل رہا تھا اور سوورنا ودھان سودھا کے پاس آنگن واڑی کارکن، استاد اور کسان اپنی اپنی مانگ لے کر بیٹھے تھے۔"
+   },
+   "date": "2026-12-12",
+   "url": "/lekh/2026-12-12-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "हैदराबाद",
+    "en": "Hyderabad",
+    "ur": "حیدرآباد"
+   },
+   "sub": {
+    "hi": "हिमायतनगर, तेलंगाना",
+    "en": "Himayatnagar, Telangana",
+    "ur": "حمایت نگر، تلنگانہ"
+   },
+   "h": {
+    "hi": "18 हज़ार रुपये महीना पक्की तनख़्वाह और नौकरी की सुरक्षा",
+    "en": "A fixed salary of Rs 18,000 a month and job security",
+    "ur": "18 ہزار روپے مہینہ پکی تنخواہ اور نوکری کی حفاظت"
+   },
+   "dek": {
+    "hi": "पक्की तनख़्वाह और नौकरी की सुरक्षा मांगने गयीं आशा कार्यकर्ताओं ने स्वास्थ्य मंत्री का पुतला जलाने की कोशिश की थी और 15 दिसंबर से हड़ताल की चेतावनी दी थी।",
+    "en": "ASHA workers who had gone to ask for a fixed salary and job security tried to burn an effigy of the health minister, and warned of a strike from 15 December.",
+    "ur": "پکی تنخواہ اور نوکری کی حفاظت مانگنے گئیں آشا کارکنوں نے وزیر صحت کا پتلا جلانے کی کوشش کی تھی اور 15 دسمبر سے ہڑتال کی وارننگ دی تھی۔"
+   },
+   "date": "2026-12-13",
+   "url": "/lekh/2026-12-13-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "मुज़फ़्फ़रपुर",
+    "en": "Muzaffarpur",
+    "ur": "مظفر پور"
+   },
+   "sub": {
+    "hi": "सदर अस्पताल, बिहार",
+    "en": "Sadar hospital, Bihar",
+    "ur": "صدر ہسپتال، بہار"
+   },
+   "h": {
+    "hi": "4 महीने की रुकी तनख़्वाह मिले",
+    "en": "Pay four months’ wage arrears",
+    "ur": "4 ماہ کی رکی اجرت ملے"
+   },
+   "dek": {
+    "hi": "सदर अस्पताल के सुरक्षा गार्डों को चार महीने से तनख़्वाह नहीं मिली थी। उन्होंने काम रोकने की चेतावनी दी थी।",
+    "en": "The security guards at the Sadar hospital had not been paid for four months. They had warned that they would stop work.",
+    "ur": "صدر ہسپتال کے سکیورٹی گارڈوں کو چار مہینے سے تنخواہ نہیں ملی تھی۔ انہوں نے کام روکنے کی وارننگ دی تھی۔"
+   },
+   "date": "2026-12-15",
+   "url": "/lekh/2026-12-15-14/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  }
+ ]
+}

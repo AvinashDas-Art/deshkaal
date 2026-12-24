@@ -1,0 +1,173 @@
+{
+ "active": true,
+ "roop": "meel",
+ "series": {
+  "hi": "साल बदला, मांग नहीं",
+  "en": "New year, same demand",
+  "ur": "سال بدلا، مانگ نہیں"
+ },
+ "title": {
+  "hi": "पानी किसका है",
+  "en": "Whose water is it",
+  "ur": "پانی کس کا ہے"
+ },
+ "count": "4/7",
+ "intro": {
+  "hi": "सियांग घाटी में लोग नदी को रोके जाने के ख़िलाफ़ बैठे थे। नागदा और हराना में इसलिए कि नदी और नहर तक पानी पहुंचा ही नहीं। चित्रदुर्ग में औरतें ख़ाली घड़े लेकर दफ़्तर गयीं और बीड में मटके फोड़े गये। पांचों जगह फ़ैसला कहीं और हुआ था, प्यास यहां थी।",
+  "en": "In the Siang valley people sat to stop a river from being dammed. In Nagda and Harana they sat because the water never reached the river or the canal. In Chitradurga villagers carried empty pots to the district office, and in Beed pots were smashed. In all five places the decision was taken elsewhere; the thirst was here.",
+  "ur": "سیانگ وادی میں لوگ ندی کو روکے جانے کے خلاف بیٹھے تھے۔ ناگدا اور ہرانا میں اس لیے کہ ندی اور نہر تک پانی پہنچا ہی نہیں۔ چتردرگ میں لوگ خالی گھڑے لے کر دفتر گئے اور بیڑ میں مٹکے پھوڑے گئے۔ پانچوں جگہ فیصلہ کہیں اور ہوا تھا، پیاس یہاں تھی۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "हर पत्थर के नीचे वह मांग है जो नीचे लिखी तारीख़ को देशकाल के जन-आंदोलन पन्ने पर दर्ज हुई थी।",
+  "en": "Under each milestone is a demand as recorded on Deshkaal's people's movements page on the date shown.",
+  "ur": "ہر پتھر کے نیچے وہ مانگ ہے جو نیچے لکھی تاریخ کو دیش کال کے عوامی تحریک کے صفحے پر درج ہوئی تھی۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "पारोंग",
+    "en": "Parong",
+    "ur": "پارونگ"
+   },
+   "sub": {
+    "hi": "पूर्वी सियांग, अरुणाचल",
+    "en": "East Siang, Arunachal",
+    "ur": "مشرقی سیانگ، اروناچل"
+   },
+   "h": {
+    "hi": "सियांग नदी पर कोई बांध नहीं, पीएफ़आर का काम बंद",
+    "en": "No dam on the Siang river, stop the PFR work",
+    "ur": "سیانگ ندی پر کوئی باندھ نہیں، پی ایف آر کا کام بند"
+   },
+   "dek": {
+    "hi": "आदि समुदाय के लोगों ने 11,200 मेगावाट की परियोजना और उसकी तैयारी रिपोर्ट के विरोध में 36 घंटे के धरने का ऐलान किया था।",
+    "en": "People of the Adi community had announced a 36-hour sit-in against the 11,200 megawatt project and its preparatory report.",
+    "ur": "آدی برادری کے لوگوں نے 11,200 میگاواٹ کے منصوبے اور اس کی تیاری رپورٹ کی مخالفت میں 36 گھنٹے کے دھرنے کا اعلان کیا تھا۔"
+   },
+   "date": "2026-12-23",
+   "url": "/lekh/2026-12-23-14/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "नागदा",
+    "en": "Nagda",
+    "ur": "ناگدا"
+   },
+   "sub": {
+    "hi": "उज्जैन, मध्य प्रदेश",
+    "en": "Ujjain, Madhya Pradesh",
+    "ur": "اجین، مدھیہ پردیش"
+   },
+   "h": {
+    "hi": "नर्मदा का पानी चंबल में तुरंत छोड़ा जाए",
+    "en": "Release Narmada water into the Chambal immediately",
+    "ur": "نرمدا کا پانی چمبل میں فوراً چھوڑا جائے"
+   },
+   "dek": {
+    "hi": "क़रीब 22 गांवों के किसान नदी के सूखे पाट में बैठे थे, दस किसान अनशन पर थे। वे चाहते थे कि नर्मदा का पानी चंबल में छोड़ा जाए।",
+    "en": "Farmers from about 22 villages sat in the dry riverbed, ten of them on a fast. They wanted Narmada water released into the Chambal.",
+    "ur": "قریب 22 گاؤوں کے کسان ندی کے سوکھے پاٹ میں بیٹھے تھے، دس کسان انشن پر تھے۔ وہ چاہتے تھے کہ نرمدا کا پانی چمبل میں چھوڑا جائے۔"
+   },
+   "date": "2026-12-04",
+   "url": "/lekh/2026-12-04-17/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "हराना",
+    "en": "Harana",
+    "ur": "ہرانا"
+   },
+   "sub": {
+    "hi": "सारंगपुर, मध्य प्रदेश",
+    "en": "Sarangpur, Madhya Pradesh",
+    "ur": "سارنگ پور، مدھیہ پردیش"
+   },
+   "h": {
+    "hi": "मोहनपुरा का पानी पांडा-हराना नाले और खैरासी तालाब में छोड़ो",
+    "en": "Release Mohanpura water into the Panda-Harana drain and Khairasi pond",
+    "ur": "موہن پورہ کا پانی پانڈا ہرانا نالے اور کھیراسی تالاب میں چھوڑو"
+   },
+   "dek": {
+    "hi": "वादे के बावजूद नहर का पानी न छोड़े जाने पर सारंगपुर के किसानों ने अनिश्चितकालीन धरना शुरू किया।",
+    "en": "Farmers in Sarangpur began an indefinite sit-in after canal water was not released despite a promise.",
+    "ur": "وعدے کے باوجود نہر کا پانی نہ چھوڑے جانے پر سارنگ پور کے کسانوں نے غیر معینہ دھرنا شروع کیا۔"
+   },
+   "date": "2026-12-16",
+   "url": "/lekh/2026-12-16-16/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "सोंडेकोला",
+    "en": "Sondekola",
+    "ur": "سونڈیکولا"
+   },
+   "sub": {
+    "hi": "चित्रदुर्ग, कर्नाटक",
+    "en": "Chitradurga, Karnataka",
+    "ur": "چتردرگ، کرناٹک"
+   },
+   "h": {
+    "hi": "पीने का पानी बहाल करो, स्थायी इंतज़ाम की तारीख़ बताओ",
+    "en": "Restore drinking water and give a date for a permanent arrangement",
+    "ur": "پینے کا پانی بحال کرو، مستقل انتظام کی تاریخ بتاؤ"
+   },
+   "dek": {
+    "hi": "टैंकर का बिल बाक़ी होने से पानी रुका तो क़रीब छह सौ परिवारों वाले गांव के लोगों ने ज़िला दफ़्तर घेर लिया।",
+    "en": "When water stopped because of an unpaid tanker bill, people from a village of about six hundred families surrounded the district office.",
+    "ur": "ٹینکر کا بل باقی ہونے سے پانی رکا تو قریب چھ سو خاندانوں والے گاؤں کے لوگوں نے ضلع دفتر گھیر لیا۔"
+   },
+   "date": "2026-12-18",
+   "url": "/lekh/2026-12-18-18/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  },
+  {
+   "place": {
+    "hi": "बीड",
+    "en": "Beed",
+    "ur": "بیڑ"
+   },
+   "sub": {
+    "hi": "महाराष्ट्र",
+    "en": "Maharashtra",
+    "ur": "مہاراشٹر"
+   },
+   "h": {
+    "hi": "जल जीवन मिशन के कामों की जांच और स्वतंत्र ऑडिट",
+    "en": "A probe and independent audit of Jal Jeevan Mission works",
+    "ur": "جل جیون مشن کے کاموں کی جانچ اور آزاد آڈٹ"
+   },
+   "dek": {
+    "hi": "जल जीवन मिशन पर भारी ख़र्च के दावे के बावजूद ज़िले के 268 गांव टैंकरों पर हैं, आरटीआई कार्यकर्ताओं ने स्वतंत्र ऑडिट मांगा।",
+    "en": "Despite claims of heavy spending on the Jal Jeevan Mission, 268 villages in the district depend on tankers, and RTI activists have demanded an independent audit.",
+    "ur": "جل جیون مشن پر بھاری خرچ کے دعوے کے باوجود ضلع کے 268 گاؤں ٹینکروں پر ہیں، آر ٹی آئی کارکنوں نے آزاد آڈٹ مانگا۔"
+   },
+   "date": "2026-11-25",
+   "url": "/lekh/2026-11-25-19/",
+   "cta": {
+    "hi": "तब की पूरी ख़बर",
+    "en": "The full story from then",
+    "ur": "تب کی پوری خبر"
+   }
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "active": true,
+ "reporter": {
+  "hi": "बसंत कुमार",
+  "en": "Basant Kumar",
+  "ur": "بسنت کمار"
+ },
+ "series": {
+  "hi": "एक रिपोर्टर, एक साल",
+  "en": "One reporter, one year",
+  "ur": "ایک رپورٹر، ایک سال"
+ },
+ "title": {
+  "hi": "सरकार का बिल, जनता की रसीद",
+  "en": "The government's bill, the public's receipt",
+  "ur": "سرکار کا بل، عوام کی رسید"
+ },
+ "count": "3/7",
+ "ank": {
+  "hi": "सत्ता का हिसाब: 2026 की छह रपटें",
+  "en": "The accounts of power: six reports from 2026",
+  "ur": "اقتدار کا حساب: 2026 کی چھ رپورٹیں"
+ },
+ "intro": {
+  "hi": "बसंत कुमार की रिपोर्टें अक्सर एक अर्ज़ी से शुरू होती हैं: सूचना के अधिकार की अर्ज़ी, संसद का जवाब, बजट का कोई पन्ना। फिर उस काग़ज़ को लेकर वे दरवाज़े खटखटाते हैं। इस साल उन्होंने इश्तिहारों, जलसों और निवेश के दावों का हिसाब जोड़ा, और मतदाता सूची से नाम कटवाने वालों का भी। बसंत कुमार न्यूज़लॉन्ड्री के रिपोर्टर हैं और एक दशक से ज़्यादा समय से रिपोर्टिंग कर रहे हैं। उन्हें दो बार रामनाथ गोयनका सम्मान मिल चुका है।",
+  "en": "Basant Kumar's reports often begin with an application: a right to information request, a reply in Parliament, a page of a budget. Then he takes that paper and knocks on doors. This year he added up the advertisements, the celebrations and the investment claims, and looked at who was trying to strike names off the voter list. Basant Kumar is a reporter with Newslaundry and has been reporting for more than a decade. He has won the Ramnath Goenka award twice.",
+  "ur": "بسنت کمار کی رپورٹیں اکثر ایک عرضی سے شروع ہوتی ہیں: اطلاع کے حق کی عرضی، پارلیمنٹ کا جواب، بجٹ کا کوئی صفحہ۔ پھر اس کاغذ کو لے کر وہ دروازے کھٹکھٹاتے ہیں۔ اس سال انہوں نے اشتہاروں، جلسوں اور سرمایہ کاری کے دعووں کا حساب جوڑا، اور ووٹر لسٹ سے نام کٹوانے والوں کا بھی۔ بسنت کمار نیوز لانڈری کے رپورٹر ہیں اور ایک دہائی سے زیادہ عرصے سے رپورٹنگ کر رہے ہیں۔ انہیں دو بار رام ناتھ گوئنکا اعزاز مل چکا ہے۔"
+ },
+ "links": [],
+ "fine": {
+  "hi": "चयन और सार देशकाल के हैं। पूरी रपटें उन्हें छापने वाले संस्थानों की साइट पर हैं और उनके सारे अधिकार उन्हीं के पास हैं।",
+  "en": "Selection and summaries by Deshkaal. The full reports are on the sites of the publications that carried them, which hold all rights.",
+  "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
+ },
+ "reports": [
+  {
+   "place": {
+    "hi": "दिल्ली",
+    "en": "Delhi",
+    "ur": "دہلی"
+   },
+   "sub": {
+    "hi": "केंद्र सरकार",
+    "en": "The central government",
+    "ur": "مرکزی سرکار"
+   },
+   "ank": {
+    "hi": "11 साल: 5,987.46 करोड़",
+    "en": "11 years: Rs 5,987.46 crore",
+    "ur": "11 سال: 5,987.46 کروڑ"
+   },
+   "h": {
+    "hi": "रोज़ डेढ़ करोड़ का इश्तिहार",
+    "en": "A crore and a half a day",
+    "ur": "روز ڈیڑھ کروڑ کا اشتہار"
+   },
+   "dek": {
+    "hi": "लोकसभा में दिये गये जवाब से निकला हिसाब: 2014-15 से 2024-25 तक केंद्र सरकार ने इश्तिहारों पर 5,987.46 करोड़ रुपये ख़र्च किये, यानी रोज़ क़रीब डेढ़ करोड़। अख़बार और टीवी के साथ अब गूगल, यूट्यूब और मेटा भी इस ख़र्च के बड़े पते हैं।",
+    "en": "The sum comes from a reply in the Lok Sabha: between 2014-15 and 2024-25 the central government spent 5,987.46 crore rupees on advertisements, about a crore and a half every day. Alongside newspapers and television, Google, YouTube and Meta are now major addresses for that money.",
+    "ur": "لوک سبھا میں دیے گئے جواب سے نکلا حساب: 2014-15 سے 2024-25 تک مرکزی سرکار نے اشتہاروں پر 5,987.46 کروڑ روپے خرچ کیے، یعنی روز قریب ڈیڑھ کروڑ۔ اخبار اور ٹی وی کے ساتھ اب گوگل، یوٹیوب اور میٹا بھی اس خرچ کے بڑے پتے ہیں۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-03-31",
+   "url": "https://hindi.newslaundry.com/2026/03/31/modi-government-spent-more-than-5987-crore-on-advertisements-over-11-years",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "देहरादून",
+    "en": "Dehradun",
+    "ur": "دہرادون"
+   },
+   "sub": {
+    "hi": "उत्तराखंड",
+    "en": "Uttarakhand",
+    "ur": "اتراکھنڈ"
+   },
+   "ank": {
+    "hi": "सूची में 3,300 से ज़्यादा नाम",
+    "en": "Over 3,300 names on the list",
+    "ur": "فہرست میں 3,300 سے زیادہ نام"
+   },
+   "h": {
+    "hi": "निवेश की सूची में आटा चक्की",
+    "en": "A flour mill on the investment list",
+    "ur": "سرمایہ کاری کی فہرست میں آٹا چکی"
+   },
+   "dek": {
+    "hi": "उत्तराखंड ने 2023 के निवेश सम्मेलन में 3,56,889 करोड़ रुपये के 1,779 क़रार किये थे। सूचना के अधिकार से मिली सूची में ज़मीन पर उतरे निवेश के 3,300 से ज़्यादा नाम हैं। इनमें आटा चक्कियां और खाद-बीज की दुकानें भी हैं, और सबसे बड़े निवेशक सरकारी कंपनियां हैं।",
+    "en": "At its 2023 investors' summit Uttarakhand signed 1,779 agreements worth 3,56,889 crore rupees. A list obtained under the right to information carries more than 3,300 names of investments said to have reached the ground. Among them are flour mills and fertiliser and seed shops, and the biggest investors are government companies.",
+    "ur": "اتراکھنڈ نے 2023 کے سرمایہ کاری اجلاس میں 3,56,889 کروڑ روپے کے 1,779 قرار کیے تھے۔ اطلاع کے حق سے ملی فہرست میں زمین پر اتری سرمایہ کاری کے 3,300 سے زیادہ نام ہیں۔ ان میں آٹا چکیاں اور کھاد بیج کی دکانیں بھی ہیں، اور سب سے بڑی سرمایہ کار سرکاری کمپنیاں ہیں۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-07-08",
+   "url": "https://hindi.newslaundry.com/2026/07/08/uttarakhand-flour-mills-and-fertilizer-seed-shops-counted-as-investments-in-uttarakhand",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "लखनऊ",
+    "en": "Lucknow",
+    "ur": "لکھنؤ"
+   },
+   "sub": {
+    "hi": "उत्तर प्रदेश",
+    "en": "Uttar Pradesh",
+    "ur": "اتر پردیش"
+   },
+   "ank": {
+    "hi": "8 साल: 6,811.94 करोड़",
+    "en": "8 years: Rs 6,811.94 crore",
+    "ur": "8 سال: 6,811.94 کروڑ"
+   },
+   "h": {
+    "hi": "लखनऊ दिल्ली से आगे",
+    "en": "Lucknow overtakes Delhi",
+    "ur": "لکھنؤ دہلی سے آگے"
+   },
+   "dek": {
+    "hi": "बजट के दस्तावेज़ों से निकाला गया आंकड़ा: उत्तर प्रदेश सरकार ने 2017-18 से 2024-25 के बीच इश्तिहारों पर 6,811.94 करोड़ रुपये ख़र्च किये, रोज़ क़रीब 2.32 करोड़। पहले साल यह ख़र्च 294.86 करोड़ था, 2022-23 में 1,420.03 करोड़ हो गया।",
+    "en": "The figure is drawn from budget documents: the Uttar Pradesh government spent 6,811.94 crore rupees on advertisements between 2017-18 and 2024-25, about 2.32 crore a day. It was 294.86 crore in the first year and 1,420.03 crore in 2022-23.",
+    "ur": "بجٹ کی دستاویزوں سے نکالا گیا آنکڑا: اتر پردیش سرکار نے 2017-18 سے 2024-25 کے بیچ اشتہاروں پر 6,811.94 کروڑ روپے خرچ کیے، روز قریب 2.32 کروڑ۔ پہلے سال یہ خرچ 294.86 کروڑ تھا، 2022-23 میں 1,420.03 کروڑ ہو گیا۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-08-05",
+   "url": "https://hindi.newslaundry.com/2026/08/05/up-cm-yogi-overtakes-pm-narendra-modi-in-ad-spending-up-government-spent-6812-crore-in-eight-years",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "किच्छा",
+    "en": "Kichha",
+    "ur": "کچھا"
+   },
+   "sub": {
+    "hi": "ऊधम सिंह नगर, उत्तराखंड",
+    "en": "Udham Singh Nagar, Uttarakhand",
+    "ur": "اودھم سنگھ نگر، اتراکھنڈ"
+   },
+   "ank": {
+    "hi": "4,857 में 4,855 एक ही नाम से",
+    "en": "4,855 of 4,857 from one man",
+    "ur": "4,857 میں 4,855 ایک ہی نام سے"
+   },
+   "h": {
+    "hi": "एक आदमी, 4,855 आपत्तियां",
+    "en": "One man, 4,855 objections",
+    "ur": "ایک آدمی، 4,855 اعتراض"
+   },
+   "dek": {
+    "hi": "उत्तराखंड की पांच सीटों पर मतदाता सूची से नाम हटाने की सबसे ज़्यादा अर्ज़ियां देने वाले पांचों लोग बीजेपी से जुड़े निकले। चार सीटों पर जिनके नाम पर आपत्ति हुई, वे सब मुसलमान थे। किच्छा में 4,857 में से 4,855 आपत्तियां अकेले राजेश तिवारी की थीं, उनसे बात नहीं हो सकी। बीजेपी के एक पूर्व विधायक का कहना है कि सूची में हज़ारों नाम दोहरे हैं।",
+    "en": "On five seats in Uttarakhand, the five people who filed the most applications to strike off voters all turned out to be linked to the BJP. On four of those seats every name objected to was Muslim. In Kichha, 4,855 of 4,857 objections came from one man, Rajesh Tiwari, who could not be reached. A former BJP legislator says the rolls hold thousands of duplicate names.",
+    "ur": "اتراکھنڈ کی پانچ سیٹوں پر ووٹر لسٹ سے نام ہٹانے کی سب سے زیادہ عرضیاں دینے والے پانچوں لوگ بی جے پی سے جڑے نکلے۔ چار سیٹوں پر جن کے نام پر اعتراض ہوا، وہ سب مسلمان تھے۔ کچھا میں 4,857 میں سے 4,855 اعتراض اکیلے راجیش تیواری کے تھے، ان سے بات نہیں ہو سکی۔ بی جے پی کے ایک سابق ایم ایل اے کا کہنا ہے کہ لسٹ میں ہزاروں نام دہرے ہیں۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री, अश्वनी कुमार सिंह के साथ",
+    "en": "Newslaundry, with Ashwani Kumar Singh",
+    "ur": "نیوز لانڈری، اشونی کمار سنگھ کے ساتھ"
+   },
+   "date": "2026-08-21",
+   "url": "https://hindi.newslaundry.com/2026/08/21/uttarakhand-bjp-leaders-submit-thousands-of-applications-to-remove-muslim-voters-from-the-electoral-rolls-in-sir-exercise",
+   "lang": "hi"
+  },
+  {
+   "place": {
+    "hi": "गांधीनगर",
+    "en": "Gandhinagar",
+    "ur": "گاندھی نگر"
+   },
+   "sub": {
+    "hi": "गुजरात",
+    "en": "Gujarat",
+    "ur": "گجرات"
+   },
+   "ank": {
+    "hi": "9 दिन: 14.05 करोड़",
+    "en": "9 days: Rs 14.05 crore",
+    "ur": "9 دن: 14.05 کروڑ"
+   },
+   "h": {
+    "hi": "नौ दिन का जश्न, 14 करोड़",
+    "en": "Nine days of celebration, 14 crore",
+    "ur": "نو دن کا جشن، 14 کروڑ"
+   },
+   "dek": {
+    "hi": "गुजरात सरकार ने अक्टूबर 2025 में नौ दिन का विकास सप्ताह मनाया। विधायक जिग्नेश मेवाणी के सवाल पर विधानसभा में जो जवाब मिला, उसके मुताबिक़ इस पर 14.05 करोड़ रुपये लगे। रिपोर्ट उस मशीन को खोलती है जो एक नेता की सालगिरहों को सरकारी त्योहार बना देती है।",
+    "en": "In October 2025 the Gujarat government held a nine-day Vikas Saptah. According to a reply given in the assembly to legislator Jignesh Mevani, it cost 14.05 crore rupees. The report opens up the machine that turns one leader's anniversaries into state festivals.",
+    "ur": "گجرات سرکار نے اکتوبر 2025 میں نو دن کا وکاس سپتاہ منایا۔ ایم ایل اے جگنیش میوانی کے سوال پر اسمبلی میں جو جواب ملا، اس کے مطابق اس پر 14.05 کروڑ روپے لگے۔ رپورٹ اس مشین کو کھولتی ہے جو ایک لیڈر کی سالگرہوں کو سرکاری تہوار بنا دیتی ہے۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-09-17",
+   "url": "https://www.newslaundry.com/2026/09/17/rs-14-cr-in-9-days-in-just-1-state-the-ever-expanding-modi-celebration-machine",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "संसद",
+    "en": "Parliament",
+    "ur": "پارلیمنٹ"
+   },
+   "sub": {
+    "hi": "नयी दिल्ली",
+    "en": "New Delhi",
+    "ur": "نئی دہلی"
+   },
+   "ank": {
+    "hi": "15 दिन, 52 घंटे",
+    "en": "15 days, 52 hours",
+    "ur": "15 دن، 52 گھنٹے"
+   },
+   "h": {
+    "hi": "चार महीने, 15 बैठकें, 280 करोड़",
+    "en": "Four months, 15 sittings, 280 crore",
+    "ur": "چار مہینے، 15 بیٹھکیں، 280 کروڑ"
+   },
+   "dek": {
+    "hi": "अप्रैल से जुलाई 2026 के बीच लोकसभा 15 दिन बैठी, कुल 52 घंटे, और ख़र्च हुए क़रीब 280 करोड़ रुपये। यह हिसाब सूचना के अधिकार से निकला है। रिपोर्ट याद दिलाती है कि पहली लोकसभा साल में औसतन 135 दिन बैठती थी, सत्रहवीं 55 दिन।",
+    "en": "Between April and July 2026 the Lok Sabha sat on 15 days for a total of 52 hours, and spent about 280 crore rupees. The numbers came through the right to information. The report recalls that the first Lok Sabha sat for an average of 135 days a year, and the seventeenth for 55.",
+    "ur": "اپریل سے جولائی 2026 کے بیچ لوک سبھا 15 دن بیٹھی، کل 52 گھنٹے، اور خرچ ہوئے قریب 280 کروڑ روپے۔ یہ حساب اطلاع کے حق سے نکلا ہے۔ رپورٹ یاد دلاتی ہے کہ پہلی لوک سبھا سال میں اوسطاً 135 دن بیٹھتی تھی، سترہویں 55 دن۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-11-29",
+   "url": "https://www.newslaundry.com/2026/11/29/lok-sabha-spent-rs-280-crore-in-first-4-months-of-fy27-but-sat-for-just-15-days",
+   "lang": "en"
+  }
+ ]
+}
