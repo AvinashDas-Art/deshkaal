@@ -133,3 +133,35 @@ bh.addEventListener('pointermove',e=>{if(calm.matches)return;const q=bh.getBound
 }
 document.addEventListener("click",e=>document.querySelectorAll(".g-ctl details[open]").forEach(d=>{if(!d.contains(e.target))d.open=false}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".g-ctl details[open]").forEach(d=>{d.open=false;d.querySelector("summary").focus()})});
+/* रपट के बोर्ड: दो क़तारें पन्ना खिसकने के साथ आमने-सामने से आकर ठहरती हैं। पाठक क़तार छू ले तो वह उसी के हाथ में। */
+{
+const S=document.getElementById('r-rapat'),P=S?[...S.querySelectorAll('.g-patri')]:[];
+if(P.length){
+ const L=[...S.querySelectorAll('.g-saar')],B=[...S.querySelectorAll('.g-patri .g-patt')],M=S.querySelector('.g-manch'),gin=M.querySelector('.g-rnav span');
+ const rtl=document.documentElement.dir==='rtl'?-1:1,thir=matchMedia('(prefers-reduced-motion:reduce)');let ab=0,raf=0;
+ const had=p=>p.scrollWidth-p.clientWidth,meri=p=>{p.apni=true};
+ function chuno(i,laao){
+  i=(i+L.length)%L.length;ab=i;
+  L.forEach((a,k)=>{a.classList.toggle('on',k===i);a.classList.toggle('baad',k<i)});B.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));gin.textContent=i+1;
+  if(laao){const b=B[i],p=b.parentNode;meri(p);const q=p.getBoundingClientRect(),r=b.getBoundingClientRect();p.scrollBy({left:r.left+r.width/2-q.left-q.width/2,behavior:thir.matches?'auto':'smooth'})}
+ }
+ // क़तार जब परदे के नीचे से उठकर बीच तक आती है, तब तक चलती है; फिर ठहर जाती है ताकि पढ़ा जा सके
+ function chaal(){raf=0;const h=innerHeight;for(const p of P){if(p.apni)continue;const m=had(p);if(m<2)continue;
+  const t=thir.matches?1:Math.min(1,Math.max(0,(h-p.getBoundingClientRect().top)/(h*.48))),d=Math.min(m,p.clientWidth*.9)*(1-t)**2;
+  p.scrollLeft=rtl*(p.classList.contains('g-ulti')?m-d:d)}}
+ const bulao=()=>{raf=raf||requestAnimationFrame(chaal)};
+ addEventListener('scroll',bulao,{passive:true});addEventListener('resize',bulao);bulao();
+ for(const p of P){let x0=null,s0=0,khincha=false;
+  p.addEventListener('pointerdown',e=>{meri(p);khincha=false;if(e.pointerType==='mouse'&&!e.button){x0=e.clientX;s0=p.scrollLeft}});
+  p.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY))meri(p)},{passive:true});
+  addEventListener('pointermove',e=>{if(x0===null)return;const d=e.clientX-x0;if(Math.abs(d)>5)khincha=true;if(khincha)p.scrollLeft=s0-d});
+  addEventListener('pointerup',()=>{x0=null});addEventListener('pointercancel',()=>{x0=null});
+  p.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))meri(p)});
+  p.addEventListener('click',e=>{const b=e.target.closest('.g-patt');if(khincha){khincha=false;return}if(b)chuno(+b.dataset.i,true)});
+ }
+ M.querySelectorAll('.g-rnav button').forEach(b=>b.addEventListener('click',()=>chuno(ab+ +b.dataset.d,true)));
+ // सार पर उंगली बाएं या दाएं: अगली या पिछली रपट
+ let t0=null;M.addEventListener('touchstart',e=>{t0=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});
+ M.addEventListener('touchend',e=>{if(!t0)return;const c=e.changedTouches[0],x=c.clientX-t0[0],y=c.clientY-t0[1];t0=null;if(Math.abs(x)>48&&Math.abs(x)>Math.abs(y)*1.6)chuno(ab+(x*rtl<0?1:-1),true)},{passive:true});
+}
+}

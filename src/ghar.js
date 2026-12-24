@@ -22,7 +22,7 @@ const X = {
     khT: "आपकी तस्वीर", khH: "अगला कार्ड आपका हो सकता है", khP: "लेख, कविता, कहानी, कार्टून या तस्वीरें। हिंदी, उर्दू या अंग्रेज़ी में।", hamAll: "हमसफ़र की सारी रचनाएं",
     morche: n => { const w = ["", "एक", "दो", "तीन", "चार", "पांच", "छह", "सात", "आठ", "नौ", "दस"][n] || n; return n > 1 ? `${w[0].toUpperCase() + w.slice(1)} जगहें, ${w} मांगें। हर तख़्ती पर वही लिखा है जो वहां के लोग मांग रहे हैं।` : ""; },
     se: (by, h) => `${by} की रचना ‘${h}’ से, हमसफ़र में`, min: "मिनट", dekho: "वहीं देखिए",
-    puri: "पूरी रपट", bhasha: { hi: "हिंदी में", en: "अंग्रेज़ी में", ur: "उर्दू में" },
+    puri: "पूरी रपट", patri: "बोर्ड चुनिए, सार खुलेगा", pichhli: "पिछली रपट", agli: "अगली रपट", bhasha: { hi: "हिंदी में", en: "अंग्रेज़ी में", ur: "उर्दू में" },
     moh: { h: "मोहल्ला लाइव", p: "हिंदी की सबसे खुली बहसों का मोहल्ला, 2006 से 2017 तक। 4,508 लेख और 20,014 टिप्पणियां फिर से पढ़ी जा सकती हैं।", gin: "टिप्पणियां इस बहस पर", aur: "और बहसें, टिप्पणियों की गिनती से चुनिए", tip: "टिप्पणियां", cta: "मोहल्ले में चलिए" }
   },
   en: {
@@ -32,7 +32,7 @@ const X = {
     khT: "Your photo", khH: "The next card could be yours", khP: "Essays, poems, stories, cartoons or photographs. In Hindi, Urdu or English.", hamAll: "Everything in Hamsafar",
     morche: n => n > 1 ? `${n} places, ${n} demands. Every placard says what people there are asking for.` : "",
     se: (by, h) => `From ‘${h}’ by ${by}, in Hamsafar`, min: "min", dekho: "Watch",
-    puri: "Full report", bhasha: { hi: "in Hindi", en: "in English", ur: "in Urdu" },
+    puri: "Full report", patri: "Pick a board to open its summary", pichhli: "Previous report", agli: "Next report", bhasha: { hi: "in Hindi", en: "in English", ur: "in Urdu" },
     moh: { h: "Mohalla Live", p: "Home to the most open debates in Hindi, from 2006 to 2017. Its 4,508 articles and 20,014 comments can be read again.", gin: "comments on this debate", aur: "More debates, picked by number of comments", tip: "comments", cta: "Step into the mohalla" }
   },
   ur: {
@@ -42,7 +42,7 @@ const X = {
     khT: "آپ کی تصویر", khH: "اگلا کارڈ آپ کا ہو سکتا ہے", khP: "مضمون، نظم، کہانی، کارٹون یا تصویریں۔ ہندی، اردو یا انگریزی میں۔", hamAll: "ہم سفر کی ساری تحریریں",
     morche: n => n > 1 ? `${n} جگہیں، ${n} مطالبے۔ ہر تختی پر وہی لکھا ہے جو وہاں کے لوگ مانگ رہے ہیں۔` : "",
     se: (by, h) => `${by} کی تحریر ’${h}‘ سے، ہم سفر میں`, min: "منٹ", dekho: "وہیں دیکھیے",
-    puri: "پوری رپورٹ", bhasha: { hi: "ہندی میں", en: "انگریزی میں", ur: "اردو میں" },
+    puri: "پوری رپورٹ", patri: "بورڈ چنیے، خلاصہ کھلے گا", pichhli: "پچھلی رپورٹ", agli: "اگلی رپورٹ", bhasha: { hi: "ہندی میں", en: "انگریزی میں", ur: "اردو میں" },
     moh: { h: "محلہ لائیو", p: "ہندی کی سب سے کھلی بحثوں کا محلہ، 2006 سے 2017 تک۔ 4,508 مضامین اور 20,014 تبصرے پھر سے پڑھے جا سکتے ہیں۔", gin: "تبصرے اس بحث پر", aur: "اور بحثیں، تبصروں کی گنتی سے چنیے", tip: "تبصرے", cta: "محلے میں چلیے" }
   }
 };
@@ -109,18 +109,20 @@ function rapat(c) {
   const kab = d => { const m = /^(\d{4})-(\d\d)(?:-(\d\d))?$/.exec(d || ""); return m ? new Intl.DateTimeFormat({ hi: "hi-IN-u-nu-latn", en: "en-IN", ur: "ur-PK-u-nu-latn" }[LG], { ...(m[3] ? { day: "numeric" } : {}), month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(+m[1], +m[2] - 1, +(m[3] || 1)))) : v(d); };
   /* बोर्ड पर पन्ने की ज़ुबान बड़ी, बाक़ी दो छोटी, जैसे स्टेशन पर */
   const naam = o => `<b>${esc(v(o))}</b>${o && typeof o === "object" ? `<span class="g-do" aria-hidden="true">${LS.filter(l => l !== LG && o[l]).map(l => `<i lang="${l}">${esc(o[l])}</i>`).join("")}</span>` : ""}`;
-  /* बारह खानों की जाली, कोई खाना ख़ाली नहीं: बारह से कम रपटें हों तो दो और तीन की क़तारें, ज़्यादा हों तो तीन और चार की */
-  const n = R.length, ghana = n >= 12, bade = ghana ? [0, 3, 2, 1][n % 4] : n === 1 ? 0 : n > 3 && n % 3 === 0 ? 3 : [0, 2, 1][n % 3];
-  const [bk, ck] = ghana ? [3, 4] : [2, 3], chhote = n === 1 ? 0 : (n - bade * bk) / ck, S = n === 1 ? [12] : [], har = bade ? Math.ceil(chhote / bade) : chhote;
-  for (let i = 0, j = 0; i < bade || j < chhote; i++) { if (i < bade) S.push(...Array(bk).fill(12 / bk)); for (let k = 0; k < har && j < chhote; k++, j++) S.push(...Array(ck).fill(12 / ck)); }
+  /* दस या ज़्यादा रपटें: बोर्डों की दो क़तारें, आमने-सामने से आती हुई, बीच में प्लेटफ़ॉर्म पर चुनी हुई रपट। कम हों तो एक क़तार। चाल ghar-client.js में। */
+  const n = R.length, adha = n >= 10 ? Math.ceil(n / 2) : n;
   const h2 = v(D.title) || v(D.series), upar = v(D.title) && v(D.series) ? v(D.series) : "";
-  const sir = `<header class="g-rsir${D.reporter ? "" : " g-bina"}"><div class="g-rh">${upar ? `<p>${esc(upar)}</p>` : ""}<h2>${esc(h2)}${D.count ? ` <small>${esc(D.count)}</small>` : ""}</h2></div>
-${D.reporter ? `<div class="g-rnaam${D.photo ? "" : " g-akela"}"><p class="g-patt">${naam(D.reporter)}${v(D.ank) ? `<em>${esc(v(D.ank))}</em>` : ""}</p>${D.photo ? `<img src="${esc(D.photo)}" alt="${esc(v(D.alt))}"${D.pos ? ` style="object-position:${esc(D.pos)}"` : ""} loading="lazy" decoding="async">` : ""}</div>` : ""}
-<div class="g-rintro"><p>${esc(v(D.intro))}</p>${(D.links || []).length ? `<p class="g-rlink">${D.links.map(l => `<a href="${esc(href(l.url))}"${bahar(l.url)}>${esc(v(l.t))}</a>`).join("")}</p>` : ""}</div></header>`;
+  const sir = `<header class="g-rsir${D.reporter ? "" : " g-bina"}">${D.reporter ? `<div class="g-rnaam${D.photo ? "" : " g-akela"}"><p class="g-patt">${naam(D.reporter)}${v(D.ank) ? `<em>${esc(v(D.ank))}</em>` : ""}</p>${D.photo ? `<img src="${esc(D.photo)}" alt="${esc(v(D.alt))}"${D.pos ? ` style="object-position:${esc(D.pos)}"` : ""} loading="lazy" decoding="async">` : ""}</div>` : ""}
+<div class="g-rintro">${upar ? `<p class="g-rupar">${esc(upar)}${D.count ? ` <small>${esc(D.count)}</small>` : ""}</p>` : ""}<h2>${esc(h2)}${D.count && !upar ? ` <small>${esc(D.count)}</small>` : ""}</h2><p>${esc(v(D.intro))}</p>${(D.links || []).length ? `<p class="g-rlink">${D.links.map(l => `<a href="${esc(href(l.url))}"${bahar(l.url)}>${esc(v(l.t))}</a>`).join("")}</p>` : ""}</div></header>`;
+  const teer = d => `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+  const patri = (a, b) => `<div class="g-patri${a ? " g-ulti" : ""}" role="group" aria-label="${t.patri}">${R.slice(a, b).map((r, k) => `<button type="button" class="g-patt" data-i="${a + k}" aria-controls="rp-${a + k}" aria-pressed="${!(a + k)}">${naam(v(r.place) ? r.place : r.pub)}${v(r.ank) ? `<em>${esc(v(r.ank))}</em>` : ""}</button>`).join("")}</div>`;
   return `<section class="g-room g-rapat${D.roop === "meel" ? " g-meel" : ""}" id="r-rapat">${sir}
-<div class="g-rail${ghana ? " g-ghana" : ""}" tabindex="0" role="group" aria-label="${esc(h2)}">${R.map((r, i) => `<article style="--s:${S[i]}" data-n="${i + 1}/${n}"><p class="g-patt">${naam(v(r.place) ? r.place : r.pub)}${v(r.sub) ? `<small>${esc(v(r.sub))}</small>` : ""}${v(r.ank) ? `<em>${esc(v(r.ank))}</em>` : ""}</p>
-<h3><a href="${esc(href(r.url))}"${bahar(r.url)}>${esc(v(r.h))}</a></h3><p class="g-rsaar">${esc(v(r.dek))}</p>
-<p class="g-rpub"><a href="${esc(href(r.url))}"${bahar(r.url)}>${v(r.cta) ? esc(v(r.cta)) : `${t.puri}: ${esc(v(r.pub))}`}</a><span>${[kab(r.date), r.lang && r.lang !== LG ? t.bhasha[r.lang] : ""].filter(Boolean).map(esc).join(" · ")}</span></p></article>`).join("")}</div>
+${n > 1 ? patri(0, adha) : ""}
+<div class="g-manch" aria-live="polite">${R.map((r, i) => `<article class="g-saar${i ? "" : " on"}" id="rp-${i}"><div><p class="g-rthik">${[v(r.place), v(r.sub)].filter(Boolean).map(esc).join(t.sep)}</p>
+<h3><a href="${esc(href(r.url))}"${bahar(r.url)}>${esc(v(r.h))}</a></h3></div><div><p class="g-rsaar">${esc(v(r.dek))}</p>
+<p class="g-rpub"><a href="${esc(href(r.url))}"${bahar(r.url)}>${v(r.cta) ? esc(v(r.cta)) : `${t.puri}: ${esc(v(r.pub))}`}</a><span>${[kab(r.date), r.lang && r.lang !== LG ? t.bhasha[r.lang] : ""].filter(Boolean).map(esc).join(" · ")}</span></p></div></article>`).join("")}
+${n > 1 ? `<p class="g-rnav"><button type="button" data-d="-1" aria-label="${t.pichhli}">${teer("M15 5 8 12l7 7")}</button><b><span>1</span>/${n}</b><button type="button" data-d="1" aria-label="${t.agli}">${teer("m9 5 7 7-7 7")}</button></p>` : ""}</div>
+${adha < n ? patri(adha, n) : ""}
 ${v(D.fine) ? `<p class="g-rfine">${esc(v(D.fine))}</p>` : ""}</section>`;
 }
 
