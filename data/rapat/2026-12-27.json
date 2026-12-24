@@ -17,9 +17,9 @@
  },
  "count": "3/7",
  "ank": {
-  "hi": "सत्ता का हिसाब: 2026 की छह रपटें",
-  "en": "The accounts of power: six reports from 2026",
-  "ur": "اقتدار کا حساب: 2026 کی چھ رپورٹیں"
+  "hi": "सत्ता का हिसाब: 2026 की ग्यारह रपटें",
+  "en": "The accounts of power: eleven reports from 2026",
+  "ur": "اقتدار کا حساب: 2026 کی گیارہ رپورٹیں"
  },
  "intro": {
   "hi": "बसंत कुमार की रिपोर्टें अक्सर एक काग़ज़ से शुरू होती हैं: आरटीआई का जवाब, बजट का पन्ना। दो बार रामनाथ गोयनका सम्मान पा चुके न्यूज़लॉन्ड्री के इस रिपोर्टर ने इस साल इश्तिहारों, जलसों और निवेश के दावों का हिसाब जोड़ा।",
@@ -175,6 +175,49 @@
   },
   {
    "place": {
+    "hi": "प्रसार भारती",
+    "en": "Prasar Bharati",
+    "ur": "پرسار بھارتی"
+   },
+   "sub": {
+    "hi": "नयी दिल्ली",
+    "en": "New Delhi",
+    "ur": "نئی دہلی"
+   },
+   "ank": {
+    "hi": "3.87 करोड़, वर्क ऑर्डर नहीं",
+    "en": "Rs 3.87 crore, no work order",
+    "ur": "3.87 کروڑ، ورک آرڈر نہیں"
+   },
+   "h": {
+    "hi": "काम किसी का, नाम किसी का",
+    "en": "One firm's name, another's work",
+    "ur": "کام کسی کا، نام کسی کا"
+   },
+   "dek": {
+    "hi": "सरकारी ओटीटी 'वेव्स' के थंबनेल और मेटाडेटा का काम पांच चुनी हुई एजेंसियों को मिलना था। काग़ज़ बताते हैं कि सबसे बड़ा हिस्सा जिस एजेंसी के नाम था, वह काम एक ऐसी कंपनी ने किया जो उन पांच में थी ही नहीं। वर्क ऑर्डर कभी नहीं बना। रिपोर्ट छपने तक भुगतान नहीं हुआ था। प्रसार भारती ने जवाब नहीं दिया।",
+    "en": "Thumbnails and metadata for the public broadcaster's streaming platform, Waves, were meant for five chosen agencies. Documents show that the biggest share, marked for one of them, was done by a company not among the five. No work order was ever issued. When the report appeared no payment had been made, and Prasar Bharati had not answered questions.",
+    "ur": "سرکاری او ٹی ٹی 'ویوز' کے تھمب نیل اور میٹا ڈیٹا کا کام پانچ چنی ہوئی ایجنسیوں کو ملنا تھا۔ کاغذ بتاتے ہیں کہ سب سے بڑا حصہ جس ایجنسی کے نام تھا، وہ کام ایک ایسی کمپنی نے کیا جو ان پانچ میں تھی ہی نہیں۔ ورک آرڈر کبھی نہیں بنا۔ رپورٹ چھپنے تک ادائیگی نہیں ہوئی تھی۔ پرسار بھارتی نے جواب نہیں دیا۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-09-15",
+   "url": {
+    "hi": "https://hindi.newslaundry.com/2026/09/15/prasar-bharti-ott-waves-launched-post-facto-approval-of-raises-questions-about-work",
+    "en": "https://www.newslaundry.com/2026/09/15/a-thumbnail-assignment-rs-387-cr-and-no-work-order-the-questions-around-prasar-bharatis-waves",
+    "ur": "https://hindi.newslaundry.com/2026/09/15/prasar-bharti-ott-waves-launched-post-facto-approval-of-raises-questions-about-work"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "hi"
+   }
+  },
+  {
+   "place": {
     "hi": "गांधीनगर",
     "en": "Gandhinagar",
     "ur": "گاندھی نگر"
@@ -210,6 +253,41 @@
   },
   {
    "place": {
+    "hi": "आख़िरी सवाल",
+    "en": "Aakhri Sawal",
+    "ur": "آخری سوال"
+   },
+   "sub": {
+    "hi": "एक फ़िल्म, सरकारी पैसा",
+    "en": "A film, public money",
+    "ur": "ایک فلم، سرکاری پیسہ"
+   },
+   "ank": {
+    "hi": "कुल ख़र्च 8.93 करोड़",
+    "en": "An outlay of Rs 8.93 crore",
+    "ur": "کل خرچ 8.93 کروڑ"
+   },
+   "h": {
+    "hi": "फ़्लॉप फ़िल्म, सरकारी साझेदार",
+    "en": "A flop with a public partner",
+    "ur": "فلاپ فلم، سرکاری ساجھے دار"
+   },
+   "dek": {
+    "hi": "आरएसएस पर बनी संजय दत्त की फ़िल्म 'आख़िरी सवाल' ने सिनेमाघरों में क़रीब 2.45 करोड़ कमाये। प्रसार भारती के काग़ज़ों में इस पर 8.93 करोड़ का हिसाब है: 4.28 करोड़ जून तक ख़र्च, बाक़ी मार्च 2027 तक का अनुमान। बदले में क्या मिला, यह साफ़ नहीं। फ़िल्म एक निजी ओटीटी पर चली और प्रसार भारती ने जवाब नहीं दिया।",
+    "en": "Aakhri Sawal, a Sanjay Dutt film about the RSS, reportedly earned Rs 2.45 crore in cinemas. Prasar Bharati's papers put Rs 8.93 crore against it: 4.28 crore spent by June, the rest projected up to March 2027. What it got in return is unclear. The film went to a private streaming service, and the broadcaster did not respond.",
+    "ur": "آر ایس ایس پر بنی سنجے دت کی فلم 'آخری سوال' نے سنیما گھروں میں قریب 2.45 کروڑ کمائے۔ پرسار بھارتی کے کاغذوں میں اس پر 8.93 کروڑ کا حساب ہے: 4.28 کروڑ جون تک خرچ، باقی مارچ 2027 تک کا اندازہ۔ بدلے میں کیا ملا، یہ صاف نہیں۔ فلم ایک نجی او ٹی ٹی پر چلی اور پرسار بھارتی نے جواب نہیں دیا۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-09-30",
+   "url": "https://www.newslaundry.com/2026/09/30/rs-9-crore-for-sanjay-dutt-starrer-on-rss-the-state-broadcasters-favourite-box-office-flop",
+   "lang": "en"
+  },
+  {
+   "place": {
     "hi": "संसद",
     "en": "Parliament",
     "ur": "پارلیمنٹ"
@@ -241,6 +319,127 @@
    },
    "date": "2026-11-29",
    "url": "https://www.newslaundry.com/2026/11/29/lok-sabha-spent-rs-280-crore-in-first-4-months-of-fy27-but-sat-for-just-15-days",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "दिल्ली-एनसीआर",
+    "en": "Delhi-NCR",
+    "ur": "دہلی این سی آر"
+   },
+   "sub": {
+    "hi": "दीवाली की हवा",
+    "en": "Diwali air",
+    "ur": "دیوالی کی ہوا"
+   },
+   "ank": {
+    "hi": "55 एफ़आईआर, चार जांच रिपोर्ट",
+    "en": "55 FIRs, four lab reports",
+    "ur": "55 ایف آئی آر، چار جانچ رپورٹ"
+   },
+   "h": {
+    "hi": "हरा पटाखा, हरा है भी?",
+    "en": "Is the green cracker green?",
+    "ur": "ہرا پٹاخہ، ہرا ہے بھی؟"
+   },
+   "dek": {
+    "hi": "दीवाली पर 'ग्रीन' पटाखों को छूट मिलती है। आरटीआई से मिली सरकारी रिपोर्ट कहती है कि बाज़ार से नमूने उठाकर जांचने का कोई नियमित इंतज़ाम नहीं है। कुछ कंपनियों ने अपने क्यूआर कोड दूसरों को बेच दिये। दिल्ली और हरियाणा के एनसीआर ज़िलों में 2022 से 2025 के बीच 55 एफ़आईआर हुईं, फ़ॉरेंसिक रिपोर्ट सिर्फ़ चार में मिली।",
+    "en": "'Green' crackers get an exemption at Diwali. An official report obtained under RTI says there is no regular system for picking samples off the market and testing them. Some manufacturers sold their QR codes to others. In the NCR districts of Delhi and Haryana 55 FIRs were filed between 2022 and 2025; forensic reports were available in only four.",
+    "ur": "دیوالی پر 'گرین' پٹاخوں کو چھوٹ ملتی ہے۔ آر ٹی آئی سے ملی سرکاری رپورٹ کہتی ہے کہ بازار سے نمونے اٹھا کر جانچنے کا کوئی باقاعدہ انتظام نہیں ہے۔ کچھ کمپنیوں نے اپنے کیو آر کوڈ دوسروں کو بیچ دیے۔ دہلی اور ہریانہ کے این سی آر ضلعوں میں 2022 سے 2025 کے بیچ 55 ایف آئی آر ہوئیں، فورینسک رپورٹ صرف چار میں ملی۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-12-08",
+   "url": {
+    "hi": "https://hindi.newslaundry.com/2026/12/08/rti-reveals-no-regular-pollution-testing-mechanism-for-green-crackers",
+    "en": "https://www.newslaundry.com/2026/12/08/green-firecrackers-got-diwali-exemptions-but-caqm-report-said-no-one-checked-what-was-sold",
+    "ur": "https://hindi.newslaundry.com/2026/12/08/rti-reveals-no-regular-pollution-testing-mechanism-for-green-crackers"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "hi"
+   }
+  },
+  {
+   "place": {
+    "hi": "साउथ एवेन्यू",
+    "en": "South Avenue",
+    "ur": "ساؤتھ ایونیو"
+   },
+   "sub": {
+    "hi": "लुटियंस दिल्ली",
+    "en": "Lutyens' Delhi",
+    "ur": "لٹینز دہلی"
+   },
+   "ank": {
+    "hi": "मकान नंबर 173",
+    "en": "House number 173",
+    "ur": "مکان نمبر 173"
+   },
+   "h": {
+    "hi": "सांसद का घर, चैनल मालिक की तख़्ती",
+    "en": "An MP's house, a channel owner's nameplate",
+    "ur": "رکن پارلیمان کا گھر، چینل مالک کی تختی"
+   },
+   "dek": {
+    "hi": "सांसदों के इस मोहल्ले में एक घर के बाहर सुदर्शन न्यूज़ के सुरेश चव्हाणके का नाम लिखा है। वह किसी सदन के सदस्य नहीं हैं। मकान शिवसेना (यूबीटी) के सांसद राजाभाऊ वाजे के नाम पर है। वाजे के सहायक ने बताया कि इसे मेहमानों के लिए लिया गया है। चव्हाणके ने टिप्पणी से इनकार किया और फ़ोन काट दिया।",
+    "en": "In a street of MPs' homes, one nameplate reads Suresh Chavhanke, of Sudarshan News. He is a member of neither House. The house is allotted to the Shiv Sena (UBT) MP Rajabhau Waje, whose assistant said it had been taken as guest accommodation. Chavhanke declined to comment and cut the call.",
+    "ur": "ارکان پارلیمان کے اس محلے میں ایک گھر کے باہر سدرشن نیوز کے سریش چوہانکے کا نام لکھا ہے۔ وہ کسی ایوان کے رکن نہیں ہیں۔ مکان شیو سینا (یو بی ٹی) کے رکن پارلیمان راجا بھاؤ واجے کے نام پر ہے۔ واجے کے معاون نے بتایا کہ اسے مہمانوں کے لیے لیا گیا ہے۔ چوہانکے نے تبصرے سے انکار کیا اور فون کاٹ دیا۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-12-09",
+   "url": {
+    "hi": "https://hindi.newslaundry.com/2026/12/09/sudarshan-tv-owner-suresh-chavhanke-living-in-a-government-residence-meant-for-members-of-parliament-in-lutyens-delhi",
+    "en": "https://www.newslaundry.com/2026/12/09/how-did-tv-hate-monger-suresh-chavhanke-get-a-house-meant-for-mps-in-lutyens-delhi",
+    "ur": "https://hindi.newslaundry.com/2026/12/09/sudarshan-tv-owner-suresh-chavhanke-living-in-a-government-residence-meant-for-members-of-parliament-in-lutyens-delhi"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "hi"
+   }
+  },
+  {
+   "place": {
+    "hi": "विधानसभा",
+    "en": "The assembly",
+    "ur": "اسمبلی"
+   },
+   "sub": {
+    "hi": "देहरादून, उत्तराखंड",
+    "en": "Dehradun, Uttarakhand",
+    "ur": "دہرادون، اتراکھنڈ"
+   },
+   "ank": {
+    "hi": "45 दिन में पांच सोमवार",
+    "en": "Five Mondays in 45 days",
+    "ur": "45 دن میں پانچ سوموار"
+   },
+   "h": {
+    "hi": "जहां सोमवार नहीं आता",
+    "en": "Where Monday never comes",
+    "ur": "جہاں سوموار نہیں آتا"
+   },
+   "dek": {
+    "hi": "उत्तराखंड विधानसभा में सोमवार मुख्यमंत्री के विभागों से सवाल का दिन है। 2022 से सदन 45 दिन बैठा, सोमवार सिर्फ़ पांच थे। पांच साल के रिकॉर्ड में 835 लिखित सवाल मिले, मुख्यमंत्री से चार, जवाब दो के। कांग्रेस कहती है कि यह जान-बूझकर होता है। मुख्यमंत्री दफ़्तर को सवाल भेजे गये, रिपोर्ट छपने तक जवाब नहीं आया था।",
+    "en": "In the Uttarakhand assembly Monday is the day for questions on the chief minister's departments. Since 2022 the house has sat for 45 days; five were Mondays. Five years of records hold 835 written questions, four of them to the chief minister, two answered. The Congress calls it deliberate. His office had not replied when the report appeared.",
+    "ur": "اتراکھنڈ اسمبلی میں سوموار وزیر اعلیٰ کے محکموں سے سوال کا دن ہے۔ 2022 سے ایوان 45 دن بیٹھا، سوموار صرف پانچ تھے۔ پانچ سال کے ریکارڈ میں 835 تحریری سوال ملے، وزیر اعلیٰ سے چار، جواب دو کے۔ کانگریس کہتی ہے کہ یہ جان بوجھ کر ہوتا ہے۔ وزیر اعلیٰ دفتر کو سوال بھیجے گئے، رپورٹ چھپنے تک جواب نہیں آیا تھا۔"
+   },
+   "pub": {
+    "hi": "न्यूज़लॉन्ड्री",
+    "en": "Newslaundry",
+    "ur": "نیوز لانڈری"
+   },
+   "date": "2026-12-23",
+   "url": "https://www.newslaundry.com/2026/12/23/the-curious-case-of-uttarakhand-assemblys-missing-mondays-few-questions-for-cm",
    "lang": "en"
   }
  ]

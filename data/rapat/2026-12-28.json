@@ -17,9 +17,9 @@
  },
  "count": "4/7",
  "ank": {
-  "hi": "पूर्वोत्तर और बंगाल: 2026 की छह रपटें",
-  "en": "The Northeast and Bengal: six reports from 2026",
-  "ur": "شمال مشرق اور بنگال: 2026 کی چھ رپورٹیں"
+  "hi": "पूर्वोत्तर, बंगाल, बिहार: 2026 की ग्यारह रपटें",
+  "en": "The Northeast, Bengal, Bihar: eleven reports from 2026",
+  "ur": "شمال مشرق، بنگال، بہار: 2026 کی گیارہ رپورٹیں"
  },
  "intro": {
   "hi": "पहले घर गया, फिर वोट, फिर मुल्क। पूर्वोत्तर और बंगाल से स्क्रोल के लिए लिखने वाले रोकिबुज़ ज़मान की रिपोर्टें एक ही लंबी क़तार की तस्वीरें हैं। हर बार काग़ज़ है, और हर बार काग़ज़ कम पड़ जाता है।",
@@ -33,6 +33,111 @@
   "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
  },
  "reports": [
+  {
+   "place": {
+    "hi": "जगतसिंहपुर",
+    "en": "Jagatsinghpur",
+    "ur": "جگت سنگھ پور"
+   },
+   "sub": {
+    "hi": "ओडिशा",
+    "en": "Odisha",
+    "ur": "اوڈیشہ"
+   },
+   "ank": {
+    "hi": "14 लोग, एक 90 साल की",
+    "en": "Fourteen people, one aged 90",
+    "ur": "14 لوگ، ایک 90 سال کی"
+   },
+   "h": {
+    "hi": "सरहद पर चार बार धकेले गये",
+    "en": "Pushed across four times",
+    "ur": "سرحد پر چار بار دھکیلے گئے"
+   },
+   "dek": {
+    "hi": "ओडिशा में सत्तर साल से बसे एक बंगाली मुस्लिम परिवार के 14 लोग दिसंबर में बांग्लादेश भेज दिये गये। रिश्तेदार का कहना है कि दोनों मुल्कों के सिपाहियों ने उन्हें चार बार इधर से उधर किया। बांग्लादेश पुलिस ने उनके वहां पहुंचने और लौटाये जाने की पुष्टि की। बीएसएफ़ ने जवाब नहीं दिया, ज़िले के एसपी ने मामला गोपनीय बताया।",
+    "en": "Fourteen members of a Bengali Muslim family settled in Odisha for seventy years were sent into Bangladesh in December. A relative says guards of the two countries shunted them back and forth four times. Bangladeshi police confirmed that they arrived and were returned. The BSF did not reply; the district police chief called the matter confidential.",
+    "ur": "اوڈیشہ میں ستر سال سے بسے ایک بنگالی مسلم خاندان کے 14 لوگ دسمبر میں بنگلہ دیش بھیج دیے گئے۔ رشتے دار کا کہنا ہے کہ دونوں ملکوں کے سپاہیوں نے انہیں چار بار ادھر سے ادھر کیا۔ بنگلہ دیش پولیس نے ان کے وہاں پہنچنے اور لوٹائے جانے کی تصدیق کی۔ بی ایس ایف نے جواب نہیں دیا، ضلع کے ایس پی نے معاملہ خفیہ بتایا۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-01-09",
+   "url": "https://scroll.in/article/1089871/india-repeatedly-forced-14-members-of-bengali-muslim-family-from-odisha-into-bangladesh-says-kin",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "श्रीभूमि",
+    "en": "Sribhumi",
+    "ur": "شری بھومی"
+   },
+   "sub": {
+    "hi": "असम",
+    "en": "Assam",
+    "ur": "آسام"
+   },
+   "ank": {
+    "hi": "133 वोटर, एक शिकायती",
+    "en": "133 voters, one objector",
+    "ur": "133 ووٹر، ایک شکایتی"
+   },
+   "h": {
+    "hi": "अपने ही ख़िलाफ़ अर्ज़ी",
+    "en": "An objection against himself",
+    "ur": "اپنے ہی خلاف عرضی"
+   },
+   "dek": {
+    "hi": "बूथ अफ़सर सुमोना रहमान चौधरी को 133 मुस्लिम वोटरों के नाम काटने के फ़ॉर्म थमाये गये, सब सलीम अहमद के नाम से। सूची में सलीम का अपना नाम भी था। उन्होंने कहा, मैंने कोई अर्ज़ी नहीं दी। सुमोना ने फ़ॉर्म लौटा दिये। ज़िला प्रशासन का कहना है कि सब नियम से हुआ। स्क्रोल को ऐसे छह और मामले मिले।",
+    "en": "Booth officer Sumona Rahman Choudhury was handed forms to strike off 133 Muslim voters, all in the name of Salim Ahmed. His own name was on the list. He said he had filed nothing. She returned the forms. The district administration says procedure was followed. Scroll found six more such cases.",
+    "ur": "بوتھ افسر سمونا رحمان چودھری کو 133 مسلم ووٹروں کے نام کاٹنے کے فارم تھمائے گئے، سب سلیم احمد کے نام سے۔ فہرست میں سلیم کا اپنا نام بھی تھا۔ انہوں نے کہا، میں نے کوئی عرضی نہیں دی۔ سمونا نے فارم لوٹا دیے۔ ضلع انتظامیہ کا کہنا ہے کہ سب قاعدے سے ہوا۔ اسکرول کو ایسے چھ اور معاملے ملے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-01-23",
+   "url": "https://scroll.in/article/1090187/in-assam-forged-forms-aimed-at-deleting-thousands-of-muslim-voters-ring-alarm-bells",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "थांग्स्को",
+    "en": "Thangsko",
+    "ur": "تھانگسکو"
+   },
+   "sub": {
+    "hi": "पूर्वी जयंतिया हिल्स, मेघालय",
+    "en": "East Jaintia Hills, Meghalaya",
+    "ur": "مشرقی جینتیا ہلز، میگھالیہ"
+   },
+   "ank": {
+    "hi": "तीसरा धमाका, 23 मौतें",
+    "en": "Third blast, 23 dead",
+    "ur": "تیسرا دھماکہ، 23 موتیں"
+   },
+   "h": {
+    "hi": "चेतावनी पहले आ चुकी थी",
+    "en": "The warning had already come",
+    "ur": "خبرداری پہلے آ چکی تھی"
+   },
+   "dek": {
+    "hi": "5 फ़रवरी को कोयले की एक अवैध खदान में धमाका हुआ और 23 लोग मारे गये। इससे हफ़्तों पहले कार्यकर्ता एग्नेस खारशींग सीबीआई को लिख चुकी थीं, और हाईकोर्ट के नियुक्त किये पूर्व जज बी पी काटके अपनी रिपोर्ट में इसी इलाक़े का नाम ले चुके थे। ऐसी खदानों पर 2014 से रोक है। हाईकोर्ट ने अफ़सरों को तलब किया।",
+    "en": "On 5 February a blast in an illegal coal mine killed 23 people. Weeks earlier the activist Agnes Kharshiing had written to the CBI, and B P Katakey, a former judge appointed by the High Court, had named this very area in his report. Such mining has been banned since 2014. The High Court summoned the district's officials.",
+    "ur": "5 فروری کو کوئلے کی ایک غیر قانونی کان میں دھماکہ ہوا اور 23 لوگ مارے گئے۔ اس سے ہفتوں پہلے کارکن ایگنیس کھارشینگ سی بی آئی کو لکھ چکی تھیں، اور ہائی کورٹ کے مقرر کیے سابق جج بی پی کاٹکے اپنی رپورٹ میں اسی علاقے کا نام لے چکے تھے۔ ایسی کانوں پر 2014 سے روک ہے۔ ہائی کورٹ نے افسروں کو طلب کیا۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-02-06",
+   "url": "https://scroll.in/article/1090549/judge-activist-blew-whistle-on-deaths-in-meghalaya-mines-days-before-third-explosion-killed-19",
+   "lang": "en"
+  },
   {
    "place": {
     "hi": "धुबरी",
@@ -66,6 +171,41 @@
    },
    "date": "2026-02-21",
    "url": "https://scroll.in/article/1090844/home-was-razed-now-vote-gone-in-assam-hundreds-of-evicted-find-names-struck-off-electoral-roll",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "चिरांग",
+    "en": "Chirang",
+    "ur": "چرانگ"
+   },
+   "sub": {
+    "hi": "असम से बेंगलुरु",
+    "en": "Assam to Bengaluru",
+    "ur": "آسام سے بنگلورو"
+   },
+   "ank": {
+    "hi": "छह महीने, 162 मज़दूर",
+    "en": "Six months, 162 workers",
+    "ur": "چھ مہینے، 162 مزدور"
+   },
+   "h": {
+    "hi": "दूसरा ज़ुबीन",
+    "en": "The other Zubeen",
+    "ur": "دوسرا زوبین"
+   },
+   "dek": {
+    "hi": "26 साल के ज़ुबीन नाथ को बिहू पर घर आना था। 13 फ़रवरी को बेंगलुरु की टाइल फ़ैक्ट्री से उनकी मौत का फ़ोन आया। मुख्यमंत्री के मुताबिक़ क़रीब छह महीने में असम के 162 मज़दूर बाहर मारे गये। गायक ज़ुबीन गर्ग के जाने पर पूरा असम रोया था। इन मौतों का ज़िक्र चुनाव में भी मुश्किल से हुआ।",
+    "en": "Zubeen Nath, 26, was to come home for Bihu. On 13 February a call from a tile factory in Bengaluru said he was dead. By the chief minister's count 162 workers from Assam died outside the state in about six months. All Assam had wept for the singer Zubeen Garg. These deaths barely figured even in the election.",
+    "ur": "26 سال کے زوبین ناتھ کو بیہو پر گھر آنا تھا۔ 13 فروری کو بنگلورو کی ٹائل فیکٹری سے ان کی موت کا فون آیا۔ وزیر اعلیٰ کے مطابق قریب چھ مہینے میں آسام کے 162 مزدور باہر مارے گئے۔ گلوکار زوبین گرگ کے جانے پر پورا آسام رویا تھا۔ ان موتوں کا ذکر چناؤ میں بھی مشکل سے ہوا۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-03-18",
+   "url": "https://scroll.in/article/1091409/the-other-zubeen-why-deaths-of-assams-migrant-workers-have-not-stirred-election-debate",
    "lang": "en"
   },
   {
@@ -136,6 +276,41 @@
    },
    "date": "2026-07-07",
    "url": "https://scroll.in/article/1094055/naga-kuki-strife-began-with-a-drunken-brawl-but-five-months-later-manipur-faultlines-run-deeper",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "सीवान",
+    "en": "Siwan",
+    "ur": "سیوان"
+   },
+   "sub": {
+    "hi": "बिहार",
+    "en": "Bihar",
+    "ur": "بہار"
+   },
+   "ank": {
+    "hi": "25 जुलाई, तीन को गोली",
+    "en": "25 July, three shot",
+    "ur": "25 جولائی، تین کو گولی"
+   },
+   "h": {
+    "hi": "जाति प्रमाणपत्र लेने निकला था",
+    "en": "He had gone for a certificate",
+    "ur": "ذات کا سرٹیفکیٹ لینے نکلا تھا"
+   },
+   "dek": {
+    "hi": "20 साल के बुलेट कुमार गोंड काग़ज़ बनवाने कलेक्ट्रेट जा रहे थे। छात्रों के प्रदर्शन पर पुलिस ने गोली चलायी और एक गोली उनके पैर में लगी। उनका आरोप है कि इसके बाद भी लाठियां चलती रहीं और उन्हें एक पैर पर थाने तक चलाया गया। गोली से तीन नौजवान घायल हुए। एक सिपाही निलंबित हुआ, तीन एफ़आईआर दर्ज हुईं।",
+    "en": "Bulet Kumar Gond, 20, was on his way to the district office for his papers. Police opened fire during a student protest and a bullet hit his leg. He alleges that the beating went on even then and that he was made to hop to the police station. Three young men were shot. One constable was suspended and three FIRs were registered.",
+    "ur": "20 سال کے بلیٹ کمار گونڈ کاغذ بنوانے کلکٹریٹ جا رہے تھے۔ طلبہ کے مظاہرے پر پولیس نے گولی چلائی اور ایک گولی ان کے پیر میں لگی۔ ان کا الزام ہے کہ اس کے بعد بھی لاٹھیاں چلتی رہیں اور انہیں ایک پیر پر تھانے تک چلایا گیا۔ گولی سے تین نوجوان زخمی ہوئے۔ ایک سپاہی معطل ہوا، تین ایف آئی آر درج ہوئیں۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-07-28",
+   "url": "https://scroll.in/article/1094588/i-was-shot-but-the-police-kept-beating-me-bihar-youth-recount-police-brutality-in-siwan",
    "lang": "en"
   },
   {

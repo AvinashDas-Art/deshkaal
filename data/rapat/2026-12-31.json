@@ -17,9 +17,9 @@
  },
  "count": "7/7",
  "ank": {
-  "hi": "जेल, पुलिस, जाति: 2026 की सात रपटें",
-  "en": "Prison, police, caste: seven reports from 2026",
-  "ur": "جیل، پولیس، ذات: 2026 کی سات رپورٹیں"
+  "hi": "जेल, पुलिस, जाति: 2026 की ग्यारह रपटें",
+  "en": "Prison, police, caste: eleven reports from 2026",
+  "ur": "جیل، پولیس، ذات: 2026 کی گیارہ رپورٹیں"
  },
  "intro": {
   "hi": "द वायर की सुकन्या शांता वहां जाती हैं जहां क़ानून बंद दरवाज़े के पीछे काम करता है। इस साल उनकी रपटों में डर बहुत है, पर एक गांव भी है जिसने जाति छोड़ी, और एक लड़की जो पुलिस वैन के सामने खड़ी हो गयी।",
@@ -101,6 +101,146 @@
    },
    "date": "2026-02-12",
    "url": "https://thewire.in/caste/in-maharashtra-a-village-came-together-to-declare-itself-caste-free",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "नबरंगपुर",
+    "en": "Nabarangpur",
+    "ur": "نبرنگ پور"
+   },
+   "sub": {
+    "hi": "ओडिशा",
+    "en": "Odisha",
+    "ur": "اوڈیشہ"
+   },
+   "ank": {
+    "hi": "दफ़नाने में तीन दिन",
+    "en": "Three days to a burial",
+    "ur": "دفنانے میں تین دن"
+   },
+   "h": {
+    "hi": "दो गज़ ज़मीन की शर्त",
+    "en": "The price of a grave",
+    "ur": "دو گز زمین کی شرط"
+   },
+   "dek": {
+    "hi": "13 अप्रैल को 65 साल की रायमती गोंड नहीं रहीं। परिवार ईसाई है। घर वालों का कहना है कि गांव में दफ़नाने की जगह के बदले हिंदू बनने की शर्त रखी गयी। तीन दिन की बातचीत के बाद उन्हें अपनी ही ज़मीन में दफ़नाया गया। उसी दिन पास के आंडरी गांव में भी यही हुआ। प्रशासन कहता है, मामला सुलझ गया।",
+    "en": "Raimati Gond, 65, died on 13 April. Her family is Christian. They say burial space in the village was offered on one condition: become Hindu. After three days of talks she was buried on the family's own land. The same day it happened in Andri village nearby too. The administration says the issue has been resolved.",
+    "ur": "13 اپریل کو 65 سال کی رائے متی گونڈ نہیں رہیں۔ خاندان عیسائی ہے۔ گھر والوں کا کہنا ہے کہ گاؤں میں دفنانے کی جگہ کے بدلے ہندو بننے کی شرط رکھی گئی۔ تین دن کی بات چیت کے بعد انہیں اپنی ہی زمین میں دفنایا گیا۔ اسی دن پاس کے آنڈری گاؤں میں بھی یہی ہوا۔ انتظامیہ کہتی ہے، معاملہ سلجھ گیا۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-04-18",
+   "url": "https://thewire.in/communalism/odisha-two-christian-families-prevented-from-burying-pressure-hinduism",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "नारेगांव",
+    "en": "Naregaon",
+    "ur": "نارے گاؤں"
+   },
+   "sub": {
+    "hi": "छत्रपति संभाजीनगर, महाराष्ट्र",
+    "en": "Chhatrapati Sambhajinagar, Maharashtra",
+    "ur": "چھترپتی سنبھاجی نگر، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "मोहलत से पहले बुलडोज़र",
+    "en": "The bulldozer came early",
+    "ur": "مہلت سے پہلے بلڈوزر"
+   },
+   "h": {
+    "hi": "घर दो भाइयों का, नोटिस एक के नाम",
+    "en": "Two brothers' house, one name on the notice",
+    "ur": "گھر دو بھائیوں کا، نوٹس ایک کے نام"
+   },
+   "dek": {
+    "hi": "एआईएमआईएम के पार्षद मतीन पटेल का घर मई की एक रात ढहा दिया गया, जबकि नगर निगम हाईकोर्ट से कह चुका था कि 18 मई तक कुछ नहीं करेगा। घर में भाई मोहसिन का भी हिस्सा था, नोटिस में उनका नाम नहीं था। हाईकोर्ट ने कार्रवाई को मनमाना कहा: महाराष्ट्र में बुलडोज़र संस्कृति मत आने दीजिए।",
+    "en": "The house of AIMIM corporator Mateen Patel was razed one night in May, though the municipal corporation had told the High Court it would do nothing until the 18th. His brother Mohsin owned a share; the notice did not name him. The High Court called the action arbitrary: do not let bulldozer culture enter Maharashtra.",
+    "ur": "اے آئی ایم آئی ایم کے پارشد متین پٹیل کا گھر مئی کی ایک رات ڈھا دیا گیا، جبکہ نگر نگم ہائی کورٹ سے کہہ چکا تھا کہ 18 مئی تک کچھ نہیں کرے گا۔ گھر میں بھائی محسن کا بھی حصہ تھا، نوٹس میں ان کا نام نہیں تھا۔ ہائی کورٹ نے کارروائی کو من مانا کہا: مہاراشٹر میں بلڈوزر کلچر مت آنے دیجیے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-05-21",
+   "url": "https://thewire.in/communalism/false-assertions-wrong-names-behind-the-demolition-of-the-maharashtra-aimim-corporators-house",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "एमएनएलयू",
+    "en": "MNLU",
+    "ur": "ایم این ایل یو"
+   },
+   "sub": {
+    "hi": "नागपुर, महाराष्ट्र",
+    "en": "Nagpur, Maharashtra",
+    "ur": "ناگپور، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "आरक्षित 23, दाख़िला चार",
+    "en": "23 reserved, four admitted",
+    "ur": "محفوظ 23، داخلہ چار"
+   },
+   "h": {
+    "hi": "क़ानून की पढ़ाई, क़ानून से बाहर",
+    "en": "A law school outside the law",
+    "ur": "قانون کی پڑھائی، قانون سے باہر"
+   },
+   "dek": {
+    "hi": "नागपुर के सरकारी क़ानून विश्वविद्यालय में पीएचडी की 35 सीटें थीं, 23 आरक्षित। दाख़िला मिला सामान्य वर्ग के 22 लोगों को, ओबीसी के तीन और घुमंतू समुदाय के एक को। शिकायत अनुसूचित जाति आयोग तक गयी। रिपोर्ट के अगले दिन उसने आरक्षित वर्गों के लिए अलग दाख़िला निकाला, द वायर ने उस पर भी सवाल उठाये।",
+    "en": "The state law university in Nagpur had 35 PhD seats, 23 of them reserved. It admitted 22 general candidates, three from the OBCs and one from a nomadic community. A complaint went to the Scheduled Castes commission. A day after the report it announced separate admissions for reserved groups, which The Wire questioned too.",
+    "ur": "ناگپور کی سرکاری قانون یونیورسٹی میں پی ایچ ڈی کی 35 سیٹیں تھیں، 23 محفوظ۔ داخلہ ملا عام زمرے کے 22 لوگوں کو، او بی سی کے تین اور خانہ بدوش برادری کے ایک کو۔ شکایت شیڈولڈ کاسٹ کمیشن تک گئی۔ رپورٹ کے اگلے دن اس نے محفوظ زمروں کے لیے الگ داخلہ نکالا، دی وائر نے اس پر بھی سوال اٹھائے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-06-03",
+   "url": "https://thewire.in/education/how-maharashtra-law-university-fills-reserved-phd-seats-with-general-category-students",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "परप्पना अग्रहारा",
+    "en": "Parappana Agrahara",
+    "ur": "پرپنا اگرہارا"
+   },
+   "sub": {
+    "hi": "बेंगलुरु की जेल",
+    "en": "Bengaluru's prison",
+    "ur": "بنگلورو کی جیل"
+   },
+   "ank": {
+    "hi": "1,960 मौतें, 1,737 'क़ुदरती'",
+    "en": "1,960 deaths, 1,737 'natural'",
+    "ur": "1,960 موتیں، 1,737 'قدرتی'"
+   },
+   "h": {
+    "hi": "क़ुदरती मौत किसे कहते हैं",
+    "en": "What is a natural death?",
+    "ur": "قدرتی موت کسے کہتے ہیں"
+   },
+   "dek": {
+    "hi": "48 साल के सादिक़ बाशा जेल से फ़ोन पर पत्नी से एक ही बात कहते थे: बाहर के अस्पताल में इलाज करा दो। जेल ने अदालत से कहा, इलाज ठीक चल रहा है। ज़मानत नहीं मिली, वह नहीं रहे। 2024 में भारत की जेलों में 1,960 मौतें हुईं, 1,737 'क़ुदरती' दर्ज हैं। जेलों में इलाज के 3,827 पदों में 2,049 ही भरे थे।",
+    "en": "On the phone from jail Sadiq Basha, 48, asked his wife for one thing: treatment in a hospital outside. The prison told the court he was being treated. Bail was refused, and he died. India's jails recorded 1,960 deaths in 2024, 1,737 of them as 'natural'. Of 3,827 sanctioned medical posts in prisons, 2,049 were filled.",
+    "ur": "48 سال کے صادق باشا جیل سے فون پر بیوی سے ایک ہی بات کہتے تھے: باہر کے ہسپتال میں علاج کرا دو۔ جیل نے عدالت سے کہا، علاج ٹھیک چل رہا ہے۔ ضمانت نہیں ملی، وہ نہیں رہے۔ 2024 میں بھارت کی جیلوں میں 1,960 موتیں ہوئیں، 1,737 'قدرتی' درج ہیں۔ جیلوں میں علاج کے 3,827 عہدوں میں 2,049 ہی بھرے تھے۔"
+   },
+   "pub": {
+    "hi": "द वायर",
+    "en": "The Wire",
+    "ur": "دی وائر"
+   },
+   "date": "2026-06-27",
+   "url": "https://thewire.in/rights/the-natural-death-problem-in-indian-jails",
    "lang": "en"
   },
   {

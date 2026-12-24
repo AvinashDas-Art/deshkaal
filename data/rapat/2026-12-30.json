@@ -17,9 +17,9 @@
  },
  "count": "6/7",
  "ank": {
-  "hi": "कश्मीर और पंजाब: 2026 की सात रपटें",
-  "en": "Kashmir and Punjab: seven reports from 2026",
-  "ur": "کشمیر اور پنجاب: 2026 کی سات رپورٹیں"
+  "hi": "कश्मीर, पंजाब, हिमाचल: 2026 की दस रपटें",
+  "en": "Kashmir, Punjab, Himachal: ten reports from 2026",
+  "ur": "کشمیر، پنجاب، ہماچل: 2026 کی دس رپورٹیں"
  },
  "intro": {
   "hi": "घटना एक दिन की होती है, इंतज़ार बरसों का। स्क्रोल के सफ़वत ज़रगर उस घर में तब पहुंचते हैं जब कैमरे जा चुके होते हैं। वहां कोई बेटे की वापसी के काग़ज़ संभाले बैठा है, कोई 24 साल से इंसाफ़ मांग रहा है।",
@@ -33,6 +33,41 @@
   "ur": "انتخاب اور خلاصے دیش کال کے ہیں۔ پوری رپورٹیں انہیں چھاپنے والے اداروں کی سائٹ پر ہیں اور ان کے سارے حقوق انہی کے پاس ہیں۔"
  },
  "reports": [
+  {
+   "place": {
+    "hi": "दित्तूपुर",
+    "en": "Dittupur",
+    "ur": "دتوپور"
+   },
+   "sub": {
+    "hi": "पटियाला, पंजाब",
+    "en": "Patiala, Punjab",
+    "ur": "پٹیالہ، پنجاب"
+   },
+   "ank": {
+    "hi": "हर साल तीन फ़ुट नीचे",
+    "en": "Three feet lower every year",
+    "ur": "ہر سال تین فٹ نیچے"
+   },
+   "h": {
+    "hi": "जिस दिन पंजाब में पानी न होगा",
+    "en": "The day Punjab has no water",
+    "ur": "جس دن پنجاب میں پانی نہ ہوگا"
+   },
+   "dek": {
+    "hi": "नरिंदर तिवाना के पिता तीन हॉर्सपावर की मोटर से पानी खींचते थे, अब 20-25 की भी कम पड़ती है। पिछले साल उन्होंने दो एकड़ में धान मेड़ों पर बोया। उनका कहना है कि पानी आधा लगा, पैदावार उतनी ही रही। कृषि विश्वविद्यालय के वैज्ञानिक कहते हैं कि पानी कम लगता है, मगर आधे का दावा अभी और जांच मांगता है।",
+    "en": "Narinder Tiwana's father drew water with a three horsepower motor; now 20 to 25 is not enough. Last year he sowed two acres of paddy on raised beds. He says it took half the water and yielded as much. Scientists at the agricultural university agree that it needs less water, but say the claim of half needs more research.",
+    "ur": "نرندر تیوانا کے والد تین ہارس پاور کی موٹر سے پانی کھینچتے تھے، اب 20-25 کی بھی کم پڑتی ہے۔ پچھلے سال انہوں نے دو ایکڑ میں دھان مینڈوں پر بویا۔ ان کا کہنا ہے کہ پانی آدھا لگا، پیداوار اتنی ہی رہی۔ زرعی یونیورسٹی کے سائنس داں کہتے ہیں کہ پانی کم لگتا ہے، مگر آدھے کا دعویٰ ابھی اور جانچ مانگتا ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-03-12",
+   "url": "https://scroll.in/article/1091157/the-farmers-preparing-for-the-day-punjab-runs-out-of-water",
+   "lang": "en"
+  },
   {
    "place": {
     "hi": "राजौरी",
@@ -140,6 +175,41 @@
   },
   {
    "place": {
+    "hi": "अटल सुरंग",
+    "en": "Atal Tunnel",
+    "ur": "اٹل سرنگ"
+   },
+   "sub": {
+    "hi": "मनाली, हिमाचल प्रदेश",
+    "en": "Manali, Himachal Pradesh",
+    "ur": "منالی، ہماچل پردیش"
+   },
+   "ank": {
+    "hi": "क्षमता 4,500, गाड़ियां 11,000",
+    "en": "Built for 4,500, facing 11,000",
+    "ur": "گنجائش 4,500، گاڑیاں 11,000"
+   },
+   "h": {
+    "hi": "पहाड़ पर तीन करोड़ मेहमान",
+    "en": "Three crore guests on the mountain",
+    "ur": "پہاڑ پر تین کروڑ مہمان"
+   },
+   "dek": {
+    "hi": "2025 में पहली बार तीन करोड़ से ज़्यादा सैलानी हिमाचल पहुंचे। अटल सुरंग रोज़ 4,500 गाड़ियों के लिए है, इस मौसम में क़रीब 11,000 तक पहुंचीं। मई में शिमला के रास्तों पर आठ लाख गाड़ियां आयीं। लोग अब घर से निकलने का वक़्त जाम देखकर तय करते हैं। सैलानियों से रोज़ी भी है, और कूड़ा, सीवर, झगड़े भी।",
+    "en": "In 2025, for the first time, more than three crore tourists came to Himachal. The Atal Tunnel can take 4,500 vehicles a day; this season it saw nearly 11,000. In May some eight lakh vehicles entered Shimla. People now plan their day around the jams. The visitors bring a living, and also garbage, sewage and quarrels.",
+    "ur": "2025 میں پہلی بار تین کروڑ سے زیادہ سیاح ہماچل پہنچے۔ اٹل سرنگ روز 4,500 گاڑیوں کے لیے ہے، اس موسم میں قریب 11,000 تک پہنچیں۔ مئی میں شملہ کے راستوں پر آٹھ لاکھ گاڑیاں آئیں۔ لوگ اب گھر سے نکلنے کا وقت جام دیکھ کر طے کرتے ہیں۔ سیاحوں سے روزی بھی ہے، اور کوڑا، سیور، جھگڑے بھی۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-06-11",
+   "url": "https://scroll.in/article/1093446/a-tourist-rush-is-swamping-himachal-pradesh-and-the-environmental-cost-is-heavy",
+   "lang": "en"
+  },
+  {
+   "place": {
     "hi": "श्रीनगर",
     "en": "Srinagar",
     "ur": "سری نگر"
@@ -241,6 +311,41 @@
    },
    "date": "2026-09-17",
    "url": "https://scroll.in/article/1095775/a-journalist-exposing-rape-claims-against-dera-chief-was-killed-his-son-awaits-justice-24-years-on",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "पंजाब की जेलें",
+    "en": "Punjab's prisons",
+    "ur": "پنجاب کی جیلیں"
+   },
+   "sub": {
+    "hi": "मानसा से शुरू हुई बात",
+    "en": "It began in Mansa",
+    "ur": "مانسا سے شروع ہوئی بات"
+   },
+   "ank": {
+    "hi": "46 लाख से 80 लाख गोलियां",
+    "en": "From 46 to 80 lakh pills",
+    "ur": "46 لاکھ سے 80 لاکھ گولیاں"
+   },
+   "h": {
+    "hi": "नशा छुड़ाने की गोली का सवाल",
+    "en": "The question of the cure",
+    "ur": "نشہ چھڑانے کی گولی کا سوال"
+   },
+   "dek": {
+    "hi": "एक जज ने हाईकोर्ट को लिखा कि मानसा जेल के क़रीब 70 फ़ीसदी क़ैदी नशा छुड़ाने वाली दवाओं पर निर्भर हैं। पूरे पंजाब में यह इलाज क़रीब 45 फ़ीसदी क़ैदियों का चल रहा है। 2022 में जेलों को 46 लाख गोलियां गयीं, 2025 में 80 लाख से ज़्यादा। कुछ जानकार इसे ज़रूरी इलाज मानते हैं, कुछ को इसमें नयी लत दिखती है।",
+    "en": "A judge wrote to the High Court that nearly 70 per cent of inmates in Mansa jail depended on de-addiction drugs. Across Punjab about 45 per cent of prisoners are on this treatment. Jails got 46 lakh pills in 2022 and over 80 lakh in 2025. Some experts call it a necessary therapy; others see a new addiction in it.",
+    "ur": "ایک جج نے ہائی کورٹ کو لکھا کہ مانسا جیل کے قریب 70 فیصد قیدی نشہ چھڑانے والی دواؤں پر منحصر ہیں۔ پورے پنجاب میں یہ علاج قریب 45 فیصد قیدیوں کا چل رہا ہے۔ 2022 میں جیلوں کو 46 لاکھ گولیاں گئیں، 2025 میں 80 لاکھ سے زیادہ۔ کچھ جانکار اسے ضروری علاج مانتے ہیں، کچھ کو اس میں نئی لت دکھتی ہے۔"
+   },
+   "pub": {
+    "hi": "स्क्रोल",
+    "en": "Scroll",
+    "ur": "اسکرول"
+   },
+   "date": "2026-10-08",
+   "url": "https://scroll.in/article/1096232/punjabs-prisons-are-awash-with-de-addiction-pills-but-is-that-good-news",
    "lang": "en"
   },
   {

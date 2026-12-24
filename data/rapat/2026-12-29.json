@@ -17,9 +17,9 @@
  },
  "count": "5/7",
  "ank": {
-  "hi": "महाराष्ट्र के खेत: 2026 की सात रपटें",
-  "en": "The farms of Maharashtra: seven reports from 2026",
-  "ur": "مہاراشٹر کے کھیت: 2026 کی سات رپورٹیں"
+  "hi": "महाराष्ट्र: 2026 की बारह रपटें",
+  "en": "Maharashtra: twelve reports from 2026",
+  "ur": "مہاراشٹر: 2026 کی بارہ رپورٹیں"
  },
  "intro": {
   "hi": "एक किसान ने बीमार गायों के लिए एक लाख रुपये उधार लिये। वह क़र्ज़ उसे कंबोडिया के ऑपरेशन थिएटर और लाओस के ठगी के अड्डे तक ले गया। 'रामराव' के लेखक जयदीप हार्डीकर ने पारी के लिए यह रास्ता नापा।",
@@ -207,6 +207,119 @@
   },
   {
    "place": {
+    "hi": "भूम",
+    "en": "Bhoom",
+    "ur": "بھوم"
+   },
+   "sub": {
+    "hi": "धाराशिव, महाराष्ट्र",
+    "en": "Dharashiv, Maharashtra",
+    "ur": "دھاراشیو، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "650 से ज़्यादा हिस्सेदार",
+    "en": "Over 650 shareholders",
+    "ur": "650 سے زیادہ حصے دار"
+   },
+   "h": {
+    "hi": "अकेली औरतों की कंपनी",
+    "en": "A company of single women",
+    "ur": "اکیلی عورتوں کی کمپنی"
+   },
+   "dek": {
+    "hi": "2013 में पति नहीं रहे तो वृंदावनी यादव ने बचत समूह से क़र्ज़ लेकर दुकान खोली। आज वह 650 से ज़्यादा किसानों की कंपनी चलाती हैं, जिनमें ज़्यादातर अकेली औरतें हैं। दस में से छह निदेशक विधवा हैं। हार्डीकर इस साल लौटे तो उम्मीद कम मिली: सरकारी योजना का वादा किया पैसा नहीं पहुंचा और कंपनी क़र्ज़ में है।",
+    "en": "When her husband died in 2013, Vrindavani Yadav took a loan from a savings group and opened a shop. Today she heads a company of more than 650 farmers, most of them single women; six of its ten directors are widows. When Hardikar went back, hope had thinned: money promised under a state scheme never came, and the company is in debt.",
+    "ur": "2013 میں شوہر نہیں رہے تو ورنداونی یادو نے بچت گروپ سے قرض لے کر دکان کھولی۔ آج وہ 650 سے زیادہ کسانوں کی کمپنی چلاتی ہیں، جن میں زیادہ تر اکیلی عورتیں ہیں۔ دس میں سے چھ ڈائریکٹر بیوہ ہیں۔ ہارڈیکر اس سال لوٹے تو امید کم ملی: سرکاری اسکیم کا وعدہ کیا پیسہ نہیں پہنچا اور کمپنی قرض میں ہے۔"
+   },
+   "pub": {
+    "hi": "द टेलीग्राफ़",
+    "en": "The Telegraph",
+    "ur": "دی ٹیلی گراف"
+   },
+   "date": "2026-06-12",
+   "url": "https://www.telegraphindia.com/opinion/rural-resolve-how-valimeshwar-in-maharashtra-has-empowered-single-women-prnt/cid/2165117",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "चामोर्शी",
+    "en": "Chamorshi",
+    "ur": "چامورشی"
+   },
+   "sub": {
+    "hi": "गढ़चिरौली, महाराष्ट्र",
+    "en": "Gadchiroli, Maharashtra",
+    "ur": "گڑھ چرولی، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "14 गांव, 3,000 हेक्टेयर",
+    "en": "14 villages, 3,000 hectares",
+    "ur": "14 گاؤں، 3,000 ہیکٹیئر"
+   },
+   "h": {
+    "hi": "बंदूक़ के बाद खदान",
+    "en": "After the guns, the mines",
+    "ur": "بندوق کے بعد کان"
+   },
+   "dek": {
+    "hi": "हज़ारों आदिवासी किसान तीन दिन धरने पर बैठे: हमारी ज़मीन मत लो। 14 गांवों की क़रीब 3,000 हेक्टेयर ज़मीन इस्पात कारख़ाने के लिए और 311 हेक्टेयर हवाई अड्डे के लिए मांगी गयी है। सरकार 70 हज़ार नौकरियों का वादा करती है। विरोध के बाद कुछ अधिग्रहण फ़िलहाल रुका है। लोग कहते हैं, यह रुकना टिकेगा नहीं।",
+    "en": "Thousands of Adivasi farmers sat in protest for three days: do not take our land. Nearly 3,000 hectares in 14 villages are wanted for a steel plant and 311 for an airport. The government promises 70,000 jobs. After the resistance some of the acquisition is on hold. People say the pause will not last.",
+    "ur": "ہزاروں آدیواسی کسان تین دن دھرنے پر بیٹھے: ہماری زمین مت لو۔ 14 گاؤوں کی قریب 3,000 ہیکٹیئر زمین اسٹیل کارخانے کے لیے اور 311 ہیکٹیئر ہوائی اڈے کے لیے مانگی گئی ہے۔ سرکار 70 ہزار نوکریوں کا وعدہ کرتی ہے۔ مخالفت کے بعد کچھ زمین لینے کا کام فی الحال رکا ہے۔ لوگ کہتے ہیں، یہ رکنا ٹکے گا نہیں۔"
+   },
+   "pub": {
+    "hi": "नेशनल हेराल्ड",
+    "en": "National Herald",
+    "ur": "نیشنل ہیرالڈ"
+   },
+   "date": "2026-06-14",
+   "url": "https://www.nationalheraldindia.com/opinion/after-maoism-the-mines-gadchiroli-forest-rights-tribal-land-grab-bjp-forest-cover",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "सारणी सांगवी",
+    "en": "Sarni Sangvi",
+    "ur": "سارنی سانگوی"
+   },
+   "sub": {
+    "hi": "बीड, महाराष्ट्र",
+    "en": "Beed, Maharashtra",
+    "ur": "بیڑ، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "1,460 लोग, 400 ट्रक",
+    "en": "1,460 people, 400 trucks",
+    "ur": "1,460 لوگ، 400 ٹرک"
+   },
+   "h": {
+    "hi": "जिस गांव ने ट्रकों की पूजा की",
+    "en": "The village that worshipped its trucks",
+    "ur": "جس گاؤں نے ٹرکوں کی پوجا کی"
+   },
+   "dek": {
+    "hi": "गन्ना काटने वालों के इस गांव से 80 नौजवान ट्रक मालिक बने। पिछली दीवाली पर खेतों में सारे ट्रकों की पूजा हुई थी। फिर ईरान की जंग आयी, डीज़ल महंगा हुआ और मुश्किल से मिलने लगा। संभाजीनगर से बेंगलुरु आने-जाने का भाड़ा 55 हज़ार है, ख़र्च 60 से 70 हज़ार। कई ट्रक रास्तों में खड़े रह गये।",
+    "en": "From this village of cane cutters, 80 young men became truck owners. Last Diwali every truck was worshipped in the fields. Then came the war on Iran; diesel grew dear and scarce. The round trip from Sambhajinagar to Bengaluru pays Rs 55,000 and costs 60,000 to 70,000. Many trucks were left stranded on the way.",
+    "ur": "گنا کاٹنے والوں کے اس گاؤں سے 80 نوجوان ٹرک مالک بنے۔ پچھلی دیوالی پر کھیتوں میں سارے ٹرکوں کی پوجا ہوئی تھی۔ پھر ایران کی جنگ آئی، ڈیزل مہنگا ہوا اور مشکل سے ملنے لگا۔ سنبھاجی نگر سے بنگلورو آنے جانے کا بھاڑا 55 ہزار ہے، خرچ 60 سے 70 ہزار۔ کئی ٹرک راستوں میں کھڑے رہ گئے۔"
+   },
+   "pub": {
+    "hi": "पारी",
+    "en": "PARI",
+    "ur": "پاری"
+   },
+   "date": "2026-07-01",
+   "url": {
+    "hi": "https://ruralindiaonline.org/article/iran-war-bombs-sangvi-village-s-prosperity-hi",
+    "en": "https://ruralindiaonline.org/article/iran-war-bombs-sangvi-village-s-prosperity",
+    "ur": "https://ruralindiaonline.org/article/iran-war-bombs-sangvi-village-s-prosperity"
+   },
+   "lang": {
+    "hi": "hi",
+    "en": "en",
+    "ur": "en"
+   }
+  },
+  {
+   "place": {
     "hi": "मिंथुर",
     "en": "Minthur",
     "ur": "منتھر"
@@ -333,6 +446,76 @@
     "en": "en",
     "ur": "en"
    }
+  },
+  {
+   "place": {
+    "hi": "एस एम जोशी पुल",
+    "en": "S.M. Joshi Bridge",
+    "ur": "ایس ایم جوشی پل"
+   },
+   "sub": {
+    "hi": "पुणे, महाराष्ट्र",
+    "en": "Pune, Maharashtra",
+    "ur": "پونے، مہاراشٹر"
+   },
+   "ank": {
+    "hi": "नक़ल के 203 लंबित मुक़दमे",
+    "en": "203 exam cases pending",
+    "ur": "نقل کے 203 زیر التوا مقدمے"
+   },
+   "h": {
+    "hi": "हमारे कल को बाज़ार मत बनाओ",
+    "en": "Don't make a market of our future",
+    "ur": "ہمارے کل کو بازار مت بناؤ"
+   },
+   "dek": {
+    "hi": "गांधी जयंती पर पुणे के एक पुल पर सैकड़ों नौजवान जमा हुए। पर्चा लीक हुआ था और पूरी भर्ती रद्द हो गयी थी। इनमें कोल्हापुर के किसान के बेटे विवेकानंद पाटिल भी हैं: हमारे पास नौकरी ख़रीदने के पैसे नहीं हैं। सरकार ने कमेटी बनायी और ऑफ़लाइन इम्तिहान का एलान किया। छात्रों को भरोसा नहीं हुआ, वे लौट आये।",
+    "en": "On Gandhi Jayanti hundreds of young people gathered on a bridge in Pune. A paper had leaked and a whole recruitment had been scrapped. Among them was Vivekanand Patil, a farmer's son from Kolhapur: we have no money to buy jobs. The government set up a committee and announced offline exams. Unconvinced, the students came back.",
+    "ur": "گاندھی جینتی پر پونے کے ایک پل پر سینکڑوں نوجوان جمع ہوئے۔ پرچہ لیک ہوا تھا اور پوری بھرتی رد ہو گئی تھی۔ ان میں کولہاپور کے کسان کے بیٹے وویکانند پاٹل بھی ہیں: ہمارے پاس نوکری خریدنے کے پیسے نہیں ہیں۔ سرکار نے کمیٹی بنائی اور آف لائن امتحان کا اعلان کیا۔ طلبہ کو بھروسہ نہیں ہوا، وہ لوٹ آئے۔"
+   },
+   "pub": {
+    "hi": "नेशनल हेराल्ड",
+    "en": "National Herald",
+    "ur": "نیشنل ہیرالڈ"
+   },
+   "date": "2026-10-11",
+   "url": "https://www.nationalheraldindia.com/national/mpsc-protest-pune-exam-scam-neet-student-suicide-india",
+   "lang": "en"
+  },
+  {
+   "place": {
+    "hi": "अमरावती",
+    "en": "Amravati",
+    "ur": "امراوتی"
+   },
+   "sub": {
+    "hi": "महाराष्ट्र",
+    "en": "Maharashtra",
+    "ur": "مہاراشٹر"
+   },
+   "ank": {
+    "hi": "बक़ाया 90,000 करोड़ का दावा",
+    "en": "Rs 90,000 crore due, they say",
+    "ur": "بقایا 90,000 کروڑ کا دعویٰ"
+   },
+   "h": {
+    "hi": "सरकार की तेरहवीं",
+    "en": "Last rites for a government",
+    "ur": "سرکار کی تیرہویں"
+   },
+   "dek": {
+    "hi": "अमरावती के ठेकेदारों ने 19 अक्टूबर को सरकार की नक़ली अर्थी निकाली, 2 नवंबर को तेरहवीं की। काम दो-तीन साल पहले हो चुका, पैसा नहीं मिला। संगठन 90 हज़ार करोड़ से ज़्यादा का बक़ाया बताता है। लोक निर्माण मंत्री अपने विभाग के 17 हज़ार करोड़ मानते हैं, जिनमें 6,200 करोड़ चुकाये जा चुके। दोनों आंकड़ों का फ़ासला कोई नहीं समझाता।",
+    "en": "Contractors in Amravati held a mock funeral of the government on 19 October and its thirteenth-day rites on 2 November. Their work was done two or three years ago; the money has not come. Their association claims over Rs 90,000 crore is due. The public works minister admits 17,000 crore for his department, 6,200 of it cleared. Nobody explains the gap.",
+    "ur": "امراوتی کے ٹھیکے داروں نے 19 اکتوبر کو سرکار کی نقلی ارتھی نکالی، 2 نومبر کو تیرہویں کی۔ کام دو تین سال پہلے ہو چکا، پیسہ نہیں ملا۔ تنظیم 90 ہزار کروڑ سے زیادہ کا بقایا بتاتی ہے۔ تعمیرات عامہ کے وزیر اپنے محکمے کے 17 ہزار کروڑ مانتے ہیں، جن میں 6,200 کروڑ چکائے جا چکے۔ دونوں اعداد کا فاصلہ کوئی نہیں سمجھاتا۔"
+   },
+   "pub": {
+    "hi": "नेशनल हेराल्ड",
+    "en": "National Herald",
+    "ur": "نیشنل ہیرالڈ"
+   },
+   "date": "2026-11-15",
+   "url": "https://www.nationalheraldindia.com/national/maharashtra-contractors-unpaid-bills-government-contracts-devendra-fadnavis",
+   "lang": "en"
   }
  ]
 }
