@@ -1,4 +1,5 @@
 {
+ "slug": "pushyamitra",
  "active": true,
  "reporter": {
   "hi": "पुष्यमित्र",
@@ -85,7 +86,8 @@
    },
    "date": "2026-12-08",
    "url": "https://thewirehindi.com/342374/two-muslim-children-found-dead-in-bihar-questions-remain-over-what-happened/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "ganna"
   },
   {
    "place": {
@@ -120,7 +122,8 @@
    },
    "date": "2026-10",
    "url": "https://biharchronicle.com/warnings-remained-buried-in-files-embankments-washed-awaythe-true-picture-of-the-2026-bihar-floods/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "tatbandh"
   },
   {
    "place": {
@@ -155,7 +158,8 @@
    },
    "date": "2026-09-24",
    "url": "https://hindi.mongabay.com/2026/09/24/bihar-flood-relief-camps-community-kitchens-cash-transfer/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "tambu"
   },
   {
    "place": {
@@ -190,7 +194,8 @@
    },
    "date": "2026-10-05",
    "url": "https://hindi.newslaundry.com/2026/10/05/battling-a-flood-lasting-over-three-months-on-a-diet-of-khichdi-twice-a-day",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "chauki"
   },
   {
    "place": {
@@ -225,7 +230,8 @@
    },
    "date": "2026-12-11",
    "url": "https://themigrationstory.com/post/our-mobile-phone-is-our-home-we-cant-give-it-up-even-if-it-means-losing-our-jobs/",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "phone"
   },
   {
    "place": {
@@ -260,7 +266,8 @@
    },
    "date": "2026-12",
    "url": "https://www.chintan-india.org/wp-content/uploads/2026/12/ON-AIR-DEC-2026-WEB.pdf",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "pual"
   },
   {
    "place": {
@@ -295,7 +302,8 @@
    },
    "date": "2026-10-14",
    "url": "https://biharchronicle.com/who-will-ensure-that-safety-helmets-are-worn-on-the-7000-boats-operating-daily-from-bihars-1550-ferry-ghats/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "naav"
   },
   {
    "place": {
@@ -330,7 +338,8 @@
    },
    "date": "2026-10-15",
    "url": "https://hindi.downtoearth.org.in/economy/gaon-chalo-abhiyan-back-to-village-campaign-by-migrant-workers-in-surat",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "ghadi"
   },
   {
    "place": {
@@ -365,7 +374,8 @@
    },
    "date": "2026-11",
    "url": "https://biharchronicle.com/why-does-surats-textile-industry-prefer-to-operate-based-on-a-family-business-system-rather-than-by-law/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "parivar"
   },
   {
    "place": {
@@ -400,7 +410,8 @@
    },
    "date": "2026-08-14",
    "url": "https://hindi.mongabay.com/2026/08/14/gharial-conservation-gandak-river-bihar/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "gharial"
   },
   {
    "place": {
@@ -435,7 +446,8 @@
    },
    "date": "2026-10",
    "url": "https://biharchronicle.com/two-deaths-dozens-jump-into-the-river-why-are-questions-being-raised-about-the-police-action-in-beharawan-chakiya/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "lehrein"
   },
   {
    "place": {
@@ -470,7 +482,8 @@
    },
    "date": "2026-10",
    "url": "https://biharchronicle.com/the-legislative-councils-elite-club-how-open-are-the-doors-for-dalits-the-extremely-backward-and-women/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "parishad"
   },
   {
    "place": {
@@ -505,7 +518,8 @@
    },
    "date": "2026-11-12",
    "url": "https://biharchronicle.com/how-anant-singh-accused-in-28-serious-criminal-cases-became-medias-darling/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "camera"
   },
   {
    "place": {
@@ -540,7 +554,8 @@
    },
    "date": "2026-07-03",
    "url": "https://hindi.mongabay.com/2026/07/03/vikramshila-ganga-dolphin-sanctuary-construction-navigation-pollution/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "dolphin"
   },
   {
    "place": {
@@ -575,7 +590,8 @@
    },
    "date": "2026-05-27",
    "url": "https://www.indiatodayhindi.com/magazine/state/story/20260527-bihar-bhagalpur-ganga-bridge-vikramshila-setu-pul-collapsed-1393570-2026-05-27",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "setu"
   },
   {
    "place": {
@@ -610,7 +626,125 @@
    },
    "date": "2026-10-15",
    "url": "https://biharchronicle.com/a-hunger-for-viewsshe-came-to-help-but-we-turned-her-into-a-russian-bride/",
-   "lang": "hi"
+   "lang": "hi",
+   "drishya": "viral"
   }
- ]
+ ],
+ "panna": {
+  "h": {
+   "hi": "एक साल, सोलह रपटें",
+   "en": "One year, sixteen reports",
+   "ur": "ایک سال، سولہ رپورٹیں"
+  },
+  "lekh": [
+   {
+    "hi": "मई में विक्रमशिला सेतु टूटा। जून के आख़िर से पश्चिमी चंपारण के गांव पानी में घिरे रहे। अगस्त से सूरत के मज़दूर हफ़्ते में एक छुट्टी मांग रहे थे। पुष्यमित्र ने इन सबको एक ही साल में दर्ज किया।",
+    "en": "In May the Vikramshila bridge broke. From the end of June, villages in West Champaran stood in water. From August, workers in Surat were asking for one day off a week. Pushyamitra recorded all of it in a single year.",
+    "ur": "مئی میں وکرم شلا پل ٹوٹا۔ جون کے آخر سے مغربی چمپارن کے گاؤں پانی میں گھرے رہے۔ اگست سے سورت کے مزدور ہفتے میں ایک چھٹی مانگ رہے تھے۔ پشیہ متر نے ان سب کو ایک ہی سال میں درج کیا۔"
+   },
+   {
+    "hi": "उनकी रपटों में सरकारी काग़ज़ भी है और पानी के ऊपर चौकी पर जलता चूल्हा भी। वे पूछते हैं कि चेतावनी किस फ़ाइल में दबी रह गयी, नाव में लाइफ़ जैकेट क्यों नहीं है, और 1,238 राहत शिविर घटकर 13 कैसे रह गये।",
+    "en": "His reports hold government papers, and also a stove burning on a cot above the water. He asks which file a warning was buried in, why a boat carries no life jackets, and how 1,238 relief camps came down to 13.",
+    "ur": "ان کی رپورٹوں میں سرکاری کاغذ بھی ہے اور پانی کے اوپر چوکی پر جلتا چولہا بھی۔ وہ پوچھتے ہیں کہ وارننگ کس فائل میں دبی رہ گئی، ناؤ میں لائف جیکٹ کیوں نہیں ہے، اور 1,238 راحت کیمپ گھٹ کر 13 کیسے رہ گئے۔"
+   }
+  ],
+  "adhyay": [
+   {
+    "t": {
+     "hi": "पानी",
+     "en": "Water",
+     "ur": "پانی"
+    },
+    "p": {
+     "hi": "तटबंध टूटे, शिविर घटे, नावें चलती रहीं।",
+     "en": "Embankments broke, camps dwindled, the boats kept running.",
+     "ur": "پشتے ٹوٹے، کیمپ گھٹے، ناویں چلتی رہیں۔"
+    },
+    "rang": "neel",
+    "r": [
+     4,
+     2,
+     3,
+     7
+    ]
+   },
+   {
+    "t": {
+     "hi": "नदी",
+     "en": "River",
+     "ur": "ندی"
+    },
+    "p": {
+     "hi": "पुल टूटता है तो डॉल्फ़िन का रास्ता भी बदल जाता है।",
+     "en": "When a bridge breaks, the dolphin's path changes too.",
+     "ur": "پل ٹوٹتا ہے تو ڈولفن کا راستہ بھی بدل جاتا ہے۔"
+    },
+    "rang": "kagaz",
+    "r": [
+     15,
+     14,
+     10
+    ]
+   },
+   {
+    "t": {
+     "hi": "गांव",
+     "en": "Village",
+     "ur": "گاؤں"
+    },
+    "p": {
+     "hi": "एक खेत, एक नदी का किनारा, एक खलिहान।",
+     "en": "A field, a river bank, a threshing floor.",
+     "ur": "ایک کھیت، ایک ندی کا کنارہ، ایک کھلیان۔"
+    },
+    "rang": "khaki",
+    "r": [
+     1,
+     11,
+     6
+    ]
+   },
+   {
+    "t": {
+     "hi": "सूरत",
+     "en": "Surat",
+     "ur": "سورت"
+    },
+    "p": {
+     "hi": "प्रवासी मज़दूरों की मांग: आठ घंटे का काम और हफ़्ते में एक छुट्टी।",
+     "en": "What migrant workers want: an eight-hour shift and one day off a week.",
+     "ur": "مہاجر مزدوروں کی مانگ: آٹھ گھنٹے کا کام اور ہفتے میں ایک چھٹی۔"
+    },
+    "rang": "raat",
+    "r": [
+     5,
+     8,
+     9
+    ]
+   },
+   {
+    "t": {
+     "hi": "कुर्सी और कैमरा",
+     "en": "The chair and the camera",
+     "ur": "کرسی اور کیمرا"
+    },
+    "p": {
+     "hi": "सदन में कौन पहुंच पाता है, और कैमरा किस पर टिकता है।",
+     "en": "Who gets into the House, and where the camera lingers.",
+     "ur": "ایوان میں کون پہنچ پاتا ہے، اور کیمرا کس پر ٹکتا ہے۔"
+    },
+    "rang": "lal",
+    "r": [
+     13,
+     12,
+     16
+    ]
+   }
+  ],
+  "parichay": {
+   "hi": "मुंगेर में जन्मे पुष्यमित्र अपना पैतृक घर बिहार के पूर्णिया ज़िले के धमदाहा गांव को बताते हैं। नवोदय विद्यालय से निकलकर भोपाल के पत्रकारिता विश्वविद्यालय पहुंचे, फिर भोपाल, दिल्ली, हैदराबाद और चंडीगढ़ की अख़बारी दुनिया, और आज बिहार-झारखंड में घुमंतू पत्रकारिता। 'नवभारत', 'अमर उजाला', 'हिंदुस्तान', 'प्रभात ख़बर' और 'इंडिया टुडे' से जुड़े रहे। 'रुकतापुर', 'जब नील का दाग़ मिटा: चंपारण-1917', 'कोसी के वटवृक्ष', 'सुन्नैर नैका' और 'फणीश्वरनाथ रेणु: एक अप्रतिम कथाकार, एक जन्मजात विद्रोही' उनकी प्रकाशित किताबें हैं; 'रेडियो कोसी' पहला उपन्यास।",
+   "en": "Pushyamitra was born in Munger and calls Dhamdaha, a village in Bihar's Purnia district, his ancestral home. From a Navodaya school he went to the journalism university in Bhopal, then into the newspaper world of Bhopal, Delhi, Hyderabad and Chandigarh; today he is a wandering reporter and writer in Bihar and Jharkhand. He has worked with Navbharat, Amar Ujala, Hindustan, Prabhat Khabar and India Today. His books include Ruktapur, Jab Neel ka Daag Mita: Champaran-1917, Kosi ke Vatvriksh, Sunnair Naika and Phanishwarnath Renu: Ek Apratim Kathakar, Ek Janmajat Vidrohi. Radio Kosi is his first novel.",
+   "ur": "پشیہ متر کی پیدائش منگیر میں ہوئی، مگر اپنا آبائی گاؤں وہ پورنیہ ضلع (بہار) کے گاؤں دھمداہا کو بتاتے ہیں۔ نوودے اسکول سے بھوپال کی صحافت کی یونیورسٹی تک، پھر بھوپال، دہلی، حیدرآباد اور چنڈی گڑھ کی اخباری دنیا، اور آج بہار-جھارکھنڈ میں گھومتی صحافت۔ 'نو بھارت'، 'امر اجالا'، 'ہندوستان'، 'پربھات خبر' اور 'انڈیا ٹوڈے' سے جڑے رہے۔ 'رکتاپور'، 'جب نیل کا داغ مٹا: چمپارن 1917'، 'کوسی کے وٹ ورکش'، 'سنیر نیکا' اور 'پھنیشورناتھ رینو: ایک اپرتِم کتھاکار، ایک جنم جات ودروہی' اُن کی چھپی کتابیں ہیں؛ 'ریڈیو کوسی' پہلا ناول ہے۔"
+  }
+ }
 }

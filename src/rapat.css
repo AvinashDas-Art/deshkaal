@@ -1,0 +1,69 @@
+/* "एक रिपोर्टर, एक साल" का अपना पन्ना (src/rapat.js)। रंग हर अध्याय के अपने हैं, रात-दिन के बटन से नहीं बदलते; लकीरें नहीं, रंग ही अध्याय अलग करते हैं। */
+html{overflow-x:clip}
+.rp-panna{--b:#E3B341;--in:max(20px,calc(50vw - 600px));width:100vw;margin-inline:calc(50% - 50vw);margin-top:24px;font-family:var(--f-ui);overflow:clip}
+.rp-panna *{min-width:0}.rp-panna :is(h1,h2,h3,p){margin:0;color:inherit}
+.rp-patt{background:var(--b);color:#17181B!important;border-radius:6px;padding:12px 24px 16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 -6px 0 #0000001f,0 6px 14px -4px #0006}
+.rp-patt b{font:400 34px/1.25 var(--f-paint)}.rp-patt em{font:600 16px/1.45 var(--f-ui);font-style:normal;margin-top:2px;text-wrap:balance}
+.rp-do{display:flex;flex-wrap:wrap;justify-content:center;gap:0 16px;font:500 17px/1.5 var(--f-ui)}.rp-do i{font-style:normal}
+.rp-do [lang=hi]{font-family:"Yatra One","Noto Sans Devanagari",sans-serif}.rp-do [lang=en]{letter-spacing:.04em;text-transform:uppercase;font-size:15px;line-height:1.7}.rp-do [lang=ur]{font-family:"Noto Naskh Arabic","Geeza Pro",sans-serif}
+/* रात, आधा डूबा लाल सूरज और गुज़रती रेल */
+.rp-sir{position:relative;background:#1F2126;color:#F7F4EA;padding-top:64px;overflow:clip}
+.rp-suraj{position:absolute;width:min(620px,96vw);aspect-ratio:1;border-radius:50%;background:#CF3A2E;inset-inline-start:calc(var(--in) - 130px);bottom:-150px}
+.rp-sir-in{position:relative;display:grid;grid-template-columns:5fr 7fr;gap:32px 64px;align-items:center;padding-inline:var(--in);margin-bottom:56px}
+.rp-naam{padding:28px 24px 34px;position:relative}.rp-naam::before,.rp-naam::after{content:"";position:absolute;top:100%;width:14px;height:420px;background:#B98423;z-index:-1}.rp-naam::before{left:16%}.rp-naam::after{right:16%}
+.rp-sir .rp-naam b{font-size:clamp(48px,6.2vw,84px);line-height:1.2;text-wrap:balance}.rp-naam .rp-do{font-size:25px}.rp-naam .rp-do [lang=en]{font-size:21px}
+.rp-shr{font:500 19px/1.5 var(--f-ui);color:var(--b)!important}.rp-sir h1{font:400 clamp(38px,5vw,64px)/1.2 var(--f-paint);text-wrap:balance;margin-bottom:16px}
+.rp-sir-in p:not(.rp-shr,.rp-patt){font-size:18px;line-height:1.8;max-width:62ch;margin-top:12px}
+.rp-panna .share{margin:24px 0 0}.rp-panna .share-l{font-size:16px;color:inherit;width:100%;margin:0}.rp-panna .sh{border:0;background:#ffffff1f;color:inherit;font-size:16px;min-height:44px;padding:12px 18px;display:inline-flex;align-items:center}.rp-panna .sh[hidden]{display:none}.rp-panna .sh:hover{background:var(--b);color:#17181B}.rp-panna .sh-native{background:var(--b);color:#17181B}
+.rp-rail{position:relative;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab;padding-bottom:0}.rp-rail::-webkit-scrollbar{display:none}.rp-rail:focus-visible{outline:3px solid var(--b);outline-offset:-3px}
+.rp-dibba{position:relative;display:flex;gap:32px;--pb:74px;width:max-content;margin-inline-start:var(--in);padding:30px 40px var(--pb);background:linear-gradient(#24327A 0 14px,#2E3F8F 14px calc(100% - var(--pb) - 48px),#D9C7A6 calc(100% - var(--pb) - 48px) calc(100% - var(--pb) + 10px),#121316 calc(100% - var(--pb) + 10px));border-start-start-radius:34px;border-start-end-radius:34px;animation:rp-aayi 2.6s cubic-bezier(.12,.7,.2,1) both;-webkit-user-select:none;user-select:none}
+.rp-dibba::after{content:"";position:absolute;inset-inline-start:100%;width:var(--in);height:1px}
+@keyframes rp-aayi{from{transform:translateX(70vw)}}[dir=rtl] .rp-dibba{animation-name:rp-aayi-r}@keyframes rp-aayi-r{from{transform:translateX(-70vw)}}
+.rp-khidki{flex:none;min-width:172px;display:block;text-align:center;color:#17181B}.rp-woh{width:270px}
+.rp-sheesha{position:relative;display:grid;place-items:center;height:186px;border-radius:14px;overflow:hidden;background:var(--b);box-shadow:0 0 0 7px #C5CDEB,0 10px 0 7px #1B2559}
+.rp-sheesha :is(svg,img){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale .4s}.rp-khidki:hover svg{scale:1.08}
+.rp-sheesha::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 34px,#C5CDEB 34px 38px)}.rp-woh .rp-sheesha::after{content:none}
+.rp-sheesha em{font:600 76px/1 var(--f-poster);font-style:normal}
+.rp-khidki b{display:block;font:400 23px/44px var(--f-paint);margin-top:25px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}a.rp-khidki:hover b{color:#A8281E}a.rp-khidki:focus-visible{outline:3px solid #fff;outline-offset:8px;border-radius:14px}
+.rp-pahiye{position:absolute;inset-inline:60px;bottom:0;height:54px;background:radial-gradient(circle at 50% 50%,#8C93B8 0 8px,#3B3E46 9px 23px,#5B5E68 24px 27px,#0000 28px) 0 0/76px 54px repeat-x}
+/* अध्याय */
+.rp-adhyay{padding:88px var(--in) 96px;color:#F7F4EA;--ink-2:#D8DCEF;--link:#F0CC72}
+.rp-neel{background:#2E3F8F}.rp-raat{background:#1F2126;--ink-2:#C3C4BD}.rp-lal{background:#A8281E;--ink-2:#F5D9CF}
+.rp-kagaz{background:#F7F4EA;color:#1F2126;--ink-2:#555963;--link:#2E3F8F}.rp-khaki{background:#D9C7A6;color:#1F2126;--ink-2:#4A3D26;--link:#2E3F8F}
+.rp-adhyay header{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 32px;margin-bottom:48px}.rp-adhyay h2{font:400 clamp(60px,10vw,136px)/1.15 var(--f-paint)}.rp-adhyay header p{font-size:20px;line-height:1.6;max-width:30em}
+.rp-r{scroll-margin-top:24px}
+.rp-badi{display:grid;grid-template-columns:7fr 5fr;gap:32px 56px;align-items:center}.rp-badi .rp-chitra{margin-inline-start:calc(var(--in)*-1)}.rp-ulta .rp-badi{grid-template-columns:5fr 7fr}.rp-ulta .rp-badi .rp-chitra{order:2;margin-inline:0 calc(var(--in)*-1)}
+.rp-chitra{position:relative;padding-bottom:68px}.rp-chitra svg{display:block;width:100%;aspect-ratio:32/21;border-radius:10px}
+.rp-badi .rp-chitra svg{border-start-start-radius:0;border-end-start-radius:0;aspect-ratio:auto;height:clamp(380px,41vw,600px)}.rp-ulta .rp-badi .rp-chitra svg{border-radius:10px;border-start-end-radius:0;border-end-end-radius:0}
+.rp-chitra .rp-patt{position:absolute;bottom:0;inset-inline-start:24px;max-width:calc(100% - 48px)}.rp-badi .rp-chitra .rp-patt{inset-inline:auto 40px}.rp-ulta .rp-badi .rp-chitra .rp-patt{inset-inline:40px auto}
+.rp-kat{filter:drop-shadow(0 3px 2px #0003)}
+.rp-tathya{display:grid;place-items:center;text-align:center;min-height:300px;padding:32px 32px 88px;border-radius:10px;background:#CF3A2E;color:#fff!important;font:400 clamp(30px,3.4vw,50px)/1.35 var(--f-paint);text-wrap:balance}.rp-badi .rp-tathya{min-height:400px;font-size:clamp(34px,5vw,76px);border-start-start-radius:0;border-end-start-radius:0}.rp-ulta .rp-badi .rp-tathya{border-radius:10px 0 0 10px}.rp-lal .rp-tathya{background:#1F2126}.rp-khaki .rp-tathya{background:#2E3F8F}
+.rp-jodi{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:64px 40px;margin-top:80px;align-items:start}
+.rp-baat h3{font:500 25px/1.5 var(--f-head);text-wrap:balance}.rp-badi h3{font-size:clamp(27px,2.7vw,36px);line-height:1.42}.rp-baat h3 a:hover{color:var(--link)}
+.rp-baat p{font-size:18px;line-height:1.8;margin-top:12px}.rp-jodi .rp-baat{padding-top:20px}
+.rp-baat .rp-pub{display:flex;flex-direction:column;font-size:16px;line-height:1.6}.rp-pub a{color:var(--link);font-weight:600;font-size:17px;padding:4px 0}.rp-pub a:hover{color:inherit}.rp-pub span{color:var(--ink-2)}
+/* आख़िर में: वह ख़ुद */
+.rp-ant{background:var(--b);color:#1F2126;padding:80px var(--in) 72px;display:grid;grid-template-columns:4fr 8fr;gap:40px 56px;align-items:center}.rp-ant>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}.rp-ant>div:first-child{grid-column:1/-1}
+.rp-ant h2{font:400 clamp(38px,5vw,60px)/1.3 var(--f-paint)}.rp-ant p{font-size:18px;line-height:1.85;max-width:68ch;margin-top:12px}.rp-links{display:flex;flex-wrap:wrap;gap:4px 28px}.rp-links a{color:#24327A;font-weight:600;padding:6px 0}.rp-links a:hover{color:#8E241B}
+.rp-ant .sh{background:#1F2126;color:#F7F4EA}.rp-ant .sh:hover{background:#2E3F8F;color:#fff}.rp-ant .rp-fine{font-size:15px;line-height:1.7;margin-top:28px}
+.rp-aur{grid-column:1/-1}.rp-aur h2{font-size:32px}.rp-aur div{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}.rp-aur .rp-patt{background:#1F2126;color:#F7F4EA!important}
+html[lang=ur] .rp-panna :is(h1,h2,.rp-patt b,.rp-khidki b,.rp-tathya){font-family:"Lalezar","Yatra One",serif}html[lang=ur] .rp-panna :is(h1,h2){line-height:1.5}html[lang=ur] .rp-patt b{line-height:1.5}html[lang=ur] .rp-baat h3{line-height:2.1}
+html[lang=en] .rp-patt b{font-size:29px}html[lang=en] .rp-sir .rp-naam b{font-size:clamp(38px,4.4vw,60px)}html[lang=en] .rp-khidki b{font-size:20px}
+@media(max-width:1000px){.rp-jodi{grid-template-columns:repeat(min(var(--n),2),1fr)}}
+@media(max-width:760px){.rp-panna{margin-top:12px}.rp-sir{padding-top:36px}.rp-sir-in,.rp-badi,.rp-ulta .rp-badi,.rp-ant{grid-template-columns:1fr}.rp-sir-in{gap:28px;margin-bottom:40px}.rp-naam::before,.rp-naam::after{height:30px}.rp-naam{padding:18px 16px 24px}
+.rp-sir-in p:not(.rp-shr,.rp-patt),.rp-baat p,.rp-ant p{font-size:17px}.rp-dibba{padding:24px 24px var(--pb);--pb:68px;gap:28px}.rp-khidki{min-width:136px}.rp-woh{width:204px}.rp-sheesha{height:154px}.rp-khidki b{font-size:20px;margin-top:22px}
+.rp-adhyay{padding-block:56px 64px}.rp-adhyay header{margin-bottom:28px}.rp-adhyay header p{font-size:18px}.rp-jodi{grid-template-columns:1fr;margin-top:56px;gap:56px}
+.rp-badi .rp-chitra,.rp-ulta .rp-badi .rp-chitra{order:0;margin-inline:-20px}.rp-badi .rp-chitra svg,.rp-ulta .rp-badi .rp-chitra svg{border-radius:0;height:auto;aspect-ratio:32/23}.rp-badi .rp-tathya,.rp-ulta .rp-badi .rp-tathya{border-radius:0;min-height:300px}.rp-chitra .rp-patt,.rp-ulta .rp-badi .rp-chitra .rp-patt,.rp-badi .rp-chitra .rp-patt{inset-inline:20px auto}.rp-badi{gap:20px}.rp-patt b{font-size:30px}
+.rp-ant{padding-block:56px}.rp-ant>img{max-width:240px}}
+@media(prefers-reduced-motion:no-preference){
+.rp-leh{animation:rp-leh 7s ease-in-out calc(var(--i)*-1.3s) infinite alternate}@keyframes rp-leh{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
+.rp-naav{transform-origin:320px 300px;animation:rp-naav 5s ease-in-out infinite alternate}@keyframes rp-naav{from{transform:rotate(-1.4deg)}to{transform:translateY(7px) rotate(1.4deg)}}
+.rp-jhoom{animation:rp-jhoom 4s ease-in-out calc(var(--i)*-.6s) infinite alternate}@keyframes rp-jhoom{from{transform:rotate(-1.2deg)}to{transform:rotate(1.6deg)}}
+.rp-goonj{animation:rp-goonj 2.4s ease-out calc(var(--i)*.35s) infinite}@keyframes rp-goonj{0%{opacity:0}30%{opacity:1}100%{opacity:.15}}
+.rp-chhalla{transform-box:fill-box;transform-origin:center;animation:rp-chhalla 4.5s ease-out calc(var(--i)*-.8s) infinite}@keyframes rp-chhalla{0%{transform:scale(.5);opacity:0}30%{opacity:1}100%{transform:scale(1.25);opacity:0}}
+.rp-tair{animation:rp-tair 6s ease-in-out infinite alternate}@keyframes rp-tair{to{transform:translate(-14px,10px)}}
+.rp-lau{transform-origin:378px 196px;animation:rp-lau .7s ease-in-out infinite alternate}@keyframes rp-lau{to{transform:scale(.9,1.12)}}
+.rp-sui{animation:rp-sui 16s linear infinite}@keyframes rp-sui{to{transform:rotate(360deg)}}}
+@media(prefers-reduced-motion:reduce){.rp-dibba{animation:none}}
+/* शेयर की तस्वीर (scripts/rapat-og.js): 1200x630 */
+.rp-og .rp-sir{width:1200px;height:630px;padding-top:44px}.rp-og .rp-panna{width:1200px;margin:0;--in:48px}.rp-og .rp-sir-in{gap:48px;margin-bottom:40px;grid-template-columns:1fr 1fr}.rp-og .rp-sir-in p:not(.rp-shr,.rp-patt),.rp-og .share{display:none}.rp-og .rp-shr{font-size:32px}.rp-og .rp-sir h1{font-size:72px;margin:0}.rp-og .rp-dibba{animation:none}.rp-og .rp-sir .rp-naam b{font-size:84px}.rp-og .rp-sheesha{height:210px}.rp-og .rp-khidki b{font-size:27px}

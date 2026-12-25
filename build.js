@@ -236,7 +236,7 @@ ${ghar ? `<div class="wrap">` : ""}
 </html>`;
 }
 
-const AV = require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/akhbar.css", "src/charcha-client.js", "src/ghar.css", "src/ghar-client.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8);
+const AV = require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/akhbar.css", "src/charcha-client.js", "src/ghar.css", "src/ghar-client.js", "src/rapat.css"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8);
 const SHOW_PAPER = false; // ईपेपर बंद (मालिक का फ़ैसला, 11 नवंबर 2026): पुराने अंक /akhbar/<date>/ पर बने रहते हैं, लिंक और नयी PDF नहीं
 const SR = {
   hi: { ph: "कोई ख़बर, लेखक, जगह या मुद्दा खोजिए", t: "खोज", close: "बंद करें", hint: "जैसे: मज़दूर, बिहार, PARI, ग़ज़ा, किसान" },
@@ -797,6 +797,7 @@ function archivePage() {
     const meta = [by, src, dayLabel(w.date)].filter(Boolean).join(" · ");
     return `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${PRE}/vishesh/${w.id}/"><h4>${esc(h)}</h4><span class="src" style="display:block;margin-top:4px">${esc(meta)}</span></a></div>`;
   }).join("");
+  const rpRows = RP.ALL.map(w => `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${RP.url(w, LG)}"><h4>${esc(RP.shirshak(w, LG))}</h4><span class="src" style="display:block;margin-top:4px">${esc([RP.v(w.series, LG), dayLabel(w.date)].join(" · "))}</span></a></div>`).join("");
   const VJL = { hi: "विज्ञप्ति", en: "Press releases", ur: "اعلانات" }[LG];
   const vjRows = (VJ.ALL || []).map(w => {
     const h = (w.h && (w.h[LG] || w.h.hi)) || w.id;
@@ -808,7 +809,7 @@ function archivePage() {
     <div class="sub" style="margin-top:20px"><input class="search" id="aq" type="search" placeholder="${T.archSearch}" aria-label="${T.archSearch}"></div>
     <div class="chips">${["सब", ...CATS].map(c => `<button class="chip" data-ac="${c}" aria-pressed="${c === "सब"}">${c === "सब" ? T.all : cn(c)}</button>`).join("")}</div>
     <p class="src" id="acount"></p>
-    ${vhRows ? `<div class="aday" id="vishesh-arch"><h4>${AR}</h4>${vhRows}</div>` : ""}
+    ${vhRows || rpRows ? `<div class="aday" id="vishesh-arch"><h4>${AR}</h4>${rpRows}${vhRows}</div>` : ""}
     ${vjRows ? `<div class="aday" id="vijnipti-arch"><h4>${VJL}</h4>${vjRows}</div>` : ""}
     ${days.map(d => `<div class="aday"><h4>${dayLabel(d.date)} · ${T.count(d.items.length)}</h4>${d.items.map(a => `<div class="arow" data-cat="${a.cat}"><span class="k">${cn(a.cat)}</span><a href="${href(a)}"><h4>${esc(a.h)}</h4><span class="src" style="display:block;margin-top:4px">${esc(a.by)} · ${esc(a.pub)} · ${esc(a.date)}</span></a></div>`).join("")}</div>`).join("")}
     ${LIVE_ARCHIVE ? `<div class="lv-note"><p class="lv-ak">${(LA[LG] || LA.hi).k}</p><a href="${PRE}/live/">${esc((LA[LG] || LA.hi).t)} →</a></div>` : ""}
@@ -855,6 +856,8 @@ const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), charch
 /* विशेष भी अंक के साथ ही छपता है, कार्टूनों की तरह: रात में अगली तारीख़ की फ़ाइल
    जुड़ जाए तो भी वह अंतिम अंक के बनने तक साइट पर नहीं आती (मालिक का निर्देश, 18 नवंबर 2026)। */
 const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
+/* "एक रिपोर्टर, एक साल" के अपने पन्ने: /rapat/<slug>/ */
+const RP = require("./src/rapat.js")({ layout: (...a) => layout(...a), esc, SITE, LATEST: LATEST_DAY });
 const NI = require("./src/newissue.js")({ esc, IST_TODAY });
 const GH = require("./src/ghar.js"); // होमपेज "चार पहर"
 const ML = require("./src/mohalla.js")({ esc, IST_TODAY });
@@ -1013,6 +1016,7 @@ for (const l of LANGS) {
   if (WEEKLY) out(P + "weekly/index.html", weeklyPage());
   if (T100) out(P + "time100/index.html", time100Page());
   VH.ALL.forEach(w => out(`${P}vishesh/${w.id}/index.html`, VH.page(w, l)));
+  RP.ALL.forEach(w => out(`${P}rapat/${w.slug}/index.html`, RP.page(w, l)));
   VJ.ALL.forEach(w => out(`${P}vijnipti/${w.id}/index.html`, VJ.page(w, l)));
   if (morchaAll().length) out(P + "morcha/index.html", morchaPage());
   out(P + "mera/index.html", minePage());
@@ -1062,6 +1066,7 @@ out("art.js", fs.readFileSync("src/art.js", "utf8"));
 out("client.js", fs.readFileSync("src/client.js", "utf8"));
 out("ghar.css", fs.readFileSync("src/ghar.css", "utf8"));
 out("ghar.js", fs.readFileSync("src/ghar-client.js", "utf8"));
+out("rapat.css", fs.readFileSync("src/rapat.css", "utf8"));
 out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
 (function copyDir(from, to) {
   for (const f of fs.readdirSync(from)) {
@@ -1069,7 +1074,7 @@ out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
     if (fs.statSync(src).isDirectory()) copyDir(src, dst); else { fs.mkdirSync(to, { recursive: true }); fs.copyFileSync(src, dst); }
   }
 })("public", "dist");
-out("sw.js", fs.readFileSync("public/sw.js", "utf8").replace("__VERSION__", today.date + "-" + all.length + "-" + require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/ghar.css", "src/ghar-client.js"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8)));
+out("sw.js", fs.readFileSync("public/sw.js", "utf8").replace("__VERSION__", today.date + "-" + all.length + "-" + require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/ghar.css", "src/ghar-client.js", "src/rapat.css"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8)));
 console.log(`बन गयी: ${days.length} दिन, ${all.length} टिप्पणियां, ${CATS.length} श्रेणियां · English ${HAS.en.size}, اردو ${HAS.ur.size}`);
 
 // support ribbon polish

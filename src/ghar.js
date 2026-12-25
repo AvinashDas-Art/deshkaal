@@ -22,7 +22,7 @@ const X = {
     khT: "आपकी तस्वीर", khH: "अगला कार्ड आपका हो सकता है", khP: "लेख, कविता, कहानी, कार्टून या तस्वीरें। हिंदी, उर्दू या अंग्रेज़ी में।", hamAll: "हमसफ़र की सारी रचनाएं",
     morche: n => { const w = ["", "एक", "दो", "तीन", "चार", "पांच", "छह", "सात", "आठ", "नौ", "दस"][n] || n; return n > 1 ? `${w[0].toUpperCase() + w.slice(1)} जगहें, ${w} मांगें। हर तख़्ती पर वही लिखा है जो वहां के लोग मांग रहे हैं।` : ""; },
     se: (by, h) => `${by} की रचना ‘${h}’ से, हमसफ़र में`, min: "मिनट", dekho: "वहीं देखिए",
-    puri: "पूरी रपट", patri: "बोर्ड चुनिए, सार खुलेगा", pichhli: "पिछली रपट", agli: "अगली रपट", bhasha: { hi: "हिंदी में", en: "अंग्रेज़ी में", ur: "उर्दू में" },
+    puri: "पूरी रपट", patri: "बोर्ड चुनिए, सार खुलेगा", panna: "पूरा पन्ना खोलिए", pichhli: "पिछली रपट", agli: "अगली रपट", bhasha: { hi: "हिंदी में", en: "अंग्रेज़ी में", ur: "उर्दू में" },
     moh: { h: "मोहल्ला लाइव", p: "हिंदी की सबसे खुली बहसों का मोहल्ला, 2006 से 2017 तक। 4,508 लेख और 20,014 टिप्पणियां फिर से पढ़ी जा सकती हैं।", gin: "टिप्पणियां इस बहस पर", aur: "और बहसें, टिप्पणियों की गिनती से चुनिए", tip: "टिप्पणियां", cta: "मोहल्ले में चलिए" }
   },
   en: {
@@ -32,7 +32,7 @@ const X = {
     khT: "Your photo", khH: "The next card could be yours", khP: "Essays, poems, stories, cartoons or photographs. In Hindi, Urdu or English.", hamAll: "Everything in Hamsafar",
     morche: n => n > 1 ? `${n} places, ${n} demands. Every placard says what people there are asking for.` : "",
     se: (by, h) => `From ‘${h}’ by ${by}, in Hamsafar`, min: "min", dekho: "Watch",
-    puri: "Full report", patri: "Pick a board to open its summary", pichhli: "Previous report", agli: "Next report", bhasha: { hi: "in Hindi", en: "in English", ur: "in Urdu" },
+    puri: "Full report", patri: "Pick a board to open its summary", panna: "Open the full page", pichhli: "Previous report", agli: "Next report", bhasha: { hi: "in Hindi", en: "in English", ur: "in Urdu" },
     moh: { h: "Mohalla Live", p: "Home to the most open debates in Hindi, from 2006 to 2017. Its 4,508 articles and 20,014 comments can be read again.", gin: "comments on this debate", aur: "More debates, picked by number of comments", tip: "comments", cta: "Step into the mohalla" }
   },
   ur: {
@@ -42,7 +42,7 @@ const X = {
     khT: "آپ کی تصویر", khH: "اگلا کارڈ آپ کا ہو سکتا ہے", khP: "مضمون، نظم، کہانی، کارٹون یا تصویریں۔ ہندی، اردو یا انگریزی میں۔", hamAll: "ہم سفر کی ساری تحریریں",
     morche: n => n > 1 ? `${n} جگہیں، ${n} مطالبے۔ ہر تختی پر وہی لکھا ہے جو وہاں کے لوگ مانگ رہے ہیں۔` : "",
     se: (by, h) => `${by} کی تحریر ’${h}‘ سے، ہم سفر میں`, min: "منٹ", dekho: "وہیں دیکھیے",
-    puri: "پوری رپورٹ", patri: "بورڈ چنیے، خلاصہ کھلے گا", pichhli: "پچھلی رپورٹ", agli: "اگلی رپورٹ", bhasha: { hi: "ہندی میں", en: "انگریزی میں", ur: "اردو میں" },
+    puri: "پوری رپورٹ", patri: "بورڈ چنیے، خلاصہ کھلے گا", panna: "پورا صفحہ کھولیے", pichhli: "پچھلی رپورٹ", agli: "اگلی رپورٹ", bhasha: { hi: "ہندی میں", en: "انگریزی میں", ur: "اردو میں" },
     moh: { h: "محلہ لائیو", p: "ہندی کی سب سے کھلی بحثوں کا محلہ، 2006 سے 2017 تک۔ 4,508 مضامین اور 20,014 تبصرے پھر سے پڑھے جا سکتے ہیں۔", gin: "تبصرے اس بحث پر", aur: "اور بحثیں، تبصروں کی گنتی سے چنیے", tip: "تبصرے", cta: "محلے میں چلیے" }
   }
 };
@@ -112,9 +112,11 @@ function rapat(c) {
   /* दस या ज़्यादा रपटें: बोर्डों की दो क़तारें, आमने-सामने से आती हुई, बीच में प्लेटफ़ॉर्म पर चुनी हुई रपट। कम हों तो एक क़तार। चाल ghar-client.js में। */
   const n = R.length, adha = n >= 10 ? Math.ceil(n / 2) : n;
   const h2 = v(D.title) || v(D.series), upar = v(D.title) && v(D.series) ? v(D.series) : "";
-  const sir = `<header class="g-rsir${D.reporter ? "" : " g-bina"}">${D.reporter ? `<div class="g-rnaam${D.photo ? "" : " g-akela"}"><p class="g-patt">${naam(D.reporter)}${v(D.ank) ? `<em>${esc(v(D.ank))}</em>` : ""}</p>${D.photo ? `<img src="${esc(D.photo)}" alt="${esc(v(D.alt))}"${D.pos ? ` style="object-position:${esc(D.pos)}"` : ""} loading="lazy" decoding="async">` : ""}</div>` : ""}
-<div class="g-rintro">${upar ? `<p class="g-rupar">${esc(upar)}${D.count ? ` <small>${esc(D.count)}</small>` : ""}</p>` : ""}<h2>${esc(h2)}${D.count && !upar ? ` <small>${esc(D.count)}</small>` : ""}</h2><p>${esc(v(D.intro))}</p>${(D.links || []).length ? `<p class="g-rlink">${D.links.map(l => `<a href="${esc(href(l.url))}"${bahar(l.url)}>${esc(v(l.t))}</a>`).join("")}</p>` : ""}</div></header>`;
+  /* `slug` हो तो इस प्रस्तुति का अपना पन्ना है: src/rapat.js */
+  const panna = D.slug ? `${c.PRE}/rapat/${D.slug}/` : "";
   const teer = d => `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+  const sir = `<header class="g-rsir${D.reporter ? "" : " g-bina"}">${D.reporter ? `<${panna ? `a href="${panna}"` : "div"} class="g-rnaam${D.photo ? "" : " g-akela"}"><p class="g-patt">${naam(D.reporter)}${v(D.ank) ? `<em>${esc(v(D.ank))}</em>` : ""}</p>${D.photo ? `<img src="${esc(D.photo)}" alt="${esc(v(D.alt))}"${D.pos ? ` style="object-position:${esc(D.pos)}"` : ""} loading="lazy" decoding="async">` : ""}</${panna ? "a" : "div"}>` : ""}
+<div class="g-rintro">${upar ? `<p class="g-rupar">${esc(upar)}${D.count ? ` <small>${esc(D.count)}</small>` : ""}</p>` : ""}<h2>${esc(h2)}${D.count && !upar ? ` <small>${esc(D.count)}</small>` : ""}</h2><p>${esc(v(D.intro))}</p>${panna ? `<a class="g-rpanna" href="${panna}">${t.panna} ${teer(LG === "ur" ? "M15 5 8 12l7 7" : "m9 5 7 7-7 7")}</a>` : ""}${(D.links || []).length ? `<p class="g-rlink">${D.links.map(l => `<a href="${esc(href(l.url))}"${bahar(l.url)}>${esc(v(l.t))}</a>`).join("")}</p>` : ""}</div></header>`;
   const patri = (a, b) => `<div class="g-patri${a ? " g-ulti" : ""}" role="group" aria-label="${t.patri}">${R.slice(a, b).map((r, k) => `<button type="button" class="g-patt" data-i="${a + k}" aria-controls="rp-${a + k}" aria-pressed="${!(a + k)}">${naam(v(r.place) ? r.place : r.pub)}${v(r.ank) ? `<em>${esc(v(r.ank))}</em>` : ""}</button>`).join("")}</div>`;
   return `<section class="g-room g-rapat${D.roop === "meel" ? " g-meel" : ""}" id="r-rapat">${sir}
 ${n > 1 ? patri(0, adha) : ""}
