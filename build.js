@@ -741,6 +741,10 @@ const shareBlock = a => { const u = encodeURIComponent(SITE + href(a)), t = enco
 /* चौपाल: हर लेख के नीचे पाठकों की राय (src/charcha.js, functions/api/charcha.js) */
 const CHARCHA = require("./src/charcha.js");
 const charcha = (thread, prompt = "") => CHARCHA({ thread, lg: LG, prompt, v: AV });
+/* लंबे साहित्यिक लेख: heads [[N, "उपशीर्षक"]] N-वें अनुच्छेद के ऊपर, verse [[N, "पंक्ति\\nपंक्ति"]] उसके नीचे (N शून्य से)।
+   body सादा रहता है, ताकि खोज, आवाज़ और ई-पेपर में कोई निशान न दिखे। */
+const bodyHtml = a => { const at = k => new Map(a[k] || []), H = at("heads"), V = at("verse");
+  return a.body.map((p, i) => `${H.has(i) ? `<h2 class="b-head">${esc(H.get(i))}</h2>` : ""}<p>${esc(p)}</p>${V.has(i) ? `<blockquote class="b-verse">${esc(V.get(i)).replace(/\n/g, "<br>")}</blockquote>` : ""}`).join(""); };
 function articlePage(a) {
   const others = all.filter(x => x.id !== a.id && x.cat === a.cat).concat(today.items.filter(x => x.id !== a.id && x.cat !== a.cat)).slice(0, 6);
   const data = { id: a.id, h: a.h, dek: a.dek, body: a.body };
@@ -753,7 +757,7 @@ function articlePage(a) {
       <span class="tools"><button class="ctl" id="listen">${T.listenBtn(listenMin(a))}</button>${saveBtn(a)}</span></div>
     ${shareBlock(a)}
     <figure class="figure" style="margin-inline:0">${art(a)}<figcaption class="cap">${T.collage}${a.photo && a.photo.kind !== "collage" ? " · " + credit(a) : ""}</figcaption></figure>
-    ${a.intro && a.intro.length ? `<div class="body intro">${a.intro.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}<div class="body">${a.body.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    ${a.intro && a.intro.length ? `<div class="body intro">${a.intro.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}<div class="body">${bodyHtml(a)}</div>
     <aside class="box"><h5>${T.nazar}</h5>${a.nazar.map(p => `<p>${esc(p)}</p>`).join("")}</aside>
     <aside class="sawal"><small>${T.think}</small><p>${esc(a.sawal)}</p></aside>
     ${isVid(a) ? `<h5 class="ythead">${T.watch}</h5>${ytEmbed(a)}` : ""}

@@ -267,7 +267,7 @@ Snippets are enough for discovery, for a `khabar` or live-wall line, and for che
    - `pari` (गांव-जवार, ग्रामीण पत्रकारिता): rural ground reports and analysis from any credible source in SOURCES.md, not only PARI or खबर लहरिया: also Himal Southasian (South Asia), Prachatai (Thailand), Mongabay, Gaon Connection and similar rural journalism from South and South-East Asia. Select by rural subject and reporting, set explicit `sec: "pari"`, preserve actual publisher in `pub`. Never literature, unrelated general opinion or video. Do not force three cards or fill gaps with off-topic pieces. For PARI: every PARI (ruralindiaonline.org) story published in the **last 3 months** that is not already on the site, newest first, at most 4 a day (keep the rest for the next days). **Never anything older than 3 months.** If there is none, the section is skipped that day.
    - `jan` (**ज़मीन के मोर्चे, every day, 6 items; see "ज़मीन के मोर्चे" below**): the day's news of people's and human-rights movements from across India.
    - `video` (exactly 1, every day, never repeated): see "रोशनदान" below.
-   - `sahitya` (exactly 6): literature, as before.
+   - `sahitya` (exactly 6): literature, written as criticism. **Read `SAHITYA.md` first and follow it** (owner's order, 25 Dec 2026): one long critical essay, five shorter ones, every piece read in full.
    PARI pieces do not count towards `vichar` or `khabar`. Never select paywalled pieces. At most 2 pieces from one source in a day (PARI excepted).
 3b. **ज़मीन के मोर्चे, every day (see the section below):** six news items of people's movements from six places, `sec: "jan"`, with `place`, `state`, `ask`.
 3c. **Cartoons, every day (see "तिरछी नज़र" below):** first check Tanmay Tyagi's email for today's cartoon (Gmail commands in that section) and add it with साभार; then add Satish Acharya's cartoon of the day as the second. The band order is Tanmay first, Satish second.
@@ -406,6 +406,8 @@ The owner liked the poster-style collages of Hindwi Bela and asked (23 Oct 2026)
 Think like an experimental, creative editor. Each issue should feel considered: a lead that sets the day's argument, commentary that disagrees with itself where useful, news that would otherwise be buried, rural reporting, one good film a week, and literature. When a pattern repeats for several days (one subject dominating, one source over-used), correct it.
 
 ## Literature: always six
+How to write them: `SAHITYA.md` (it overrides the usual summary length for `sahitya`).
+
 jankipul.com and samalochan.com often refuse the cloud fetcher (robots.txt time-outs). Try each once (homepage, then /feed). If blocked, use WebSearch for the site name plus this week to find new posts and their URLs, and WebFetch the post URL directly. If a source still cannot be read, take more pieces from sammukh.com and hindwi.org (homepage lists the newest बेला posts). Never summarise a piece you could not read. Literature pieces may be up to 3 weeks old.
 
 ## तिरछी नज़र: तन्मय त्यागी की "मोहब्बत की दुकान", और सतीश आचार्य (owner's instruction, 4 December 2026)

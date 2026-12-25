@@ -137,6 +137,9 @@ footer{border-top:1px solid var(--rule);padding-block:28px 40px;font-family:var(
 .figure .art{aspect-ratio:16/9}
 .cap{font-family:var(--f-ui);font-size:13.5px;color:var(--ink-2);margin-top:6px}
 .body p{font-size:var(--read);line-height:1.95;margin:0 0 1.15em}
+.b-head{font-family:var(--f-head);font-weight:600;font-size:clamp(24px,3vw,30px);line-height:1.4;margin:var(--s6) 0 var(--s2);text-wrap:balance}
+.b-verse{font-family:var(--f-head);font-weight:300;font-size:calc(var(--read) + 3px);line-height:1.9;color:var(--neel);margin:var(--s3) 0 var(--s4);padding-inline-start:var(--s4)}
+html[lang="ur"] .b-head,html[lang="ur"] .b-verse{line-height:2.2}
 .box{margin:30px 0;padding:20px 24px;background:var(--neel-soft)}
 .box.ref{background:var(--haldi-soft)}
 .box h5{font-family:var(--f-ui);font-size:13.5px;font-weight:500;letter-spacing:.6px;margin:0 0 8px;color:var(--neel)}
