@@ -67,7 +67,8 @@
    },
    "date": "2026-03-12",
    "url": "https://scroll.in/article/1091157/the-farmers-preparing-for-the-day-punjab-runs-out-of-water",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "tubewell"
   },
   {
    "place": {
@@ -102,7 +103,8 @@
    },
    "date": "2026-04-14",
    "url": "https://scroll.in/article/1091986/how-a-kashmiri-father-fought-to-bring-back-deported-son-from-pakistan",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "wagah"
   },
   {
    "place": {
@@ -137,7 +139,8 @@
    },
    "date": "2026-04-17",
    "url": "https://scroll.in/article/1092152/in-2000-kashmir-family-lost-son-to-militants-26-years-later-another-son-to-army-encounter",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "pherane"
   },
   {
    "place": {
@@ -172,7 +175,8 @@
    },
    "date": "2026-04-22",
    "url": "https://scroll.in/article/1092253/one-year-after-terror-attack-pahalgam-remains-off-the-tourist-map",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "pahalgam"
   },
   {
    "place": {
@@ -207,7 +211,8 @@
    },
    "date": "2026-06-11",
    "url": "https://scroll.in/article/1093446/a-tourist-rush-is-swamping-himachal-pradesh-and-the-environmental-cost-is-heavy",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "surang"
   },
   {
    "place": {
@@ -242,7 +247,8 @@
    },
    "date": "2026-08-06",
    "url": "https://scroll.in/article/1094803/in-kashmir-most-pellet-gun-victims-wait-for-compensation-even-a-decade-later",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "chashma"
   },
   {
    "place": {
@@ -277,7 +283,8 @@
    },
    "date": "2026-08-25",
    "url": "https://scroll.in/article/1095228/the-desperate-wait-of-families-of-indian-men-tricked-into-fighting-russias-war",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "awaaz"
   },
   {
    "place": {
@@ -312,7 +319,8 @@
    },
    "date": "2026-09-17",
    "url": "https://scroll.in/article/1095775/a-journalist-exposing-rape-claims-against-dera-chief-was-killed-his-son-awaits-justice-24-years-on",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "akhbar"
   },
   {
    "place": {
@@ -347,7 +355,8 @@
    },
    "date": "2026-10-08",
    "url": "https://scroll.in/article/1096232/punjabs-prisons-are-awash-with-de-addiction-pills-but-is-that-good-news",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "goliyan"
   },
   {
    "place": {
@@ -382,7 +391,89 @@
    },
    "date": "2026-10-29",
    "url": "https://scroll.in/article/1096710/a-murder-live-streamed-spotlights-the-desperation-and-limits-of-punjabs-anti-drug-crusaders",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "seedha"
   }
- ]
+ ],
+ "photo": "/media/rapat/safwat-zargar.jpg",
+ "pos": "50% 35%",
+ "alt": {
+  "hi": "सफ़वत ज़रगर",
+  "en": "Safwat Zargar",
+  "ur": "صفوت زرگر"
+ },
+ "panna": {
+  "adhyay": [
+   {
+    "t": {
+     "hi": "इंतज़ार",
+     "en": "The wait",
+     "ur": "انتظار"
+    },
+    "p": {
+     "hi": "एक बेटे का, एक मुआवज़े का, एक आवाज़ का, एक फ़ैसले का।",
+     "en": "For a son, for compensation, for a voice, for a verdict.",
+     "ur": "ایک بیٹے کا، ایک معاوضے کا، ایک آواز کا، ایک فیصلے کا۔"
+    },
+    "rang": "neel",
+    "r": [
+     2,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "t": {
+     "hi": "कश्मीर",
+     "en": "Kashmir",
+     "ur": "کشمیر"
+    },
+    "p": {
+     "hi": "एक घर जिसने दो बेटे खोये, और एक घाटी जहां सैलानी नहीं लौटे।",
+     "en": "A home that has lost two sons, and a valley the tourists have not come back to.",
+     "ur": "ایک گھر جس نے دو بیٹے کھوئے، اور ایک وادی جہاں سیاح نہیں لوٹے۔"
+    },
+    "rang": "raat",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "t": {
+     "hi": "पानी और पहाड़",
+     "en": "Water and mountains",
+     "ur": "پانی اور پہاڑ"
+    },
+    "p": {
+     "hi": "पंजाब में पानी नीचे जा रहा है, हिमाचल में गाड़ियां ऊपर।",
+     "en": "In Punjab the water is going down, in Himachal the cars are going up.",
+     "ur": "پنجاب میں پانی نیچے جا رہا ہے، ہماچل میں گاڑیاں اوپر۔"
+    },
+    "rang": "khaki",
+    "r": [
+     1,
+     5
+    ]
+   },
+   {
+    "t": {
+     "hi": "नशा",
+     "en": "Addiction",
+     "ur": "نشہ"
+    },
+    "p": {
+     "hi": "पंजाब में गोली दवा भी है, सवाल भी।",
+     "en": "In Punjab a pill is a medicine, and also a question.",
+     "ur": "پنجاب میں گولی دوا بھی ہے، سوال بھی۔"
+    },
+    "rang": "lal",
+    "r": [
+     9,
+     10
+    ]
+   }
+  ]
+ }
 }

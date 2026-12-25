@@ -67,7 +67,8 @@
    },
    "date": "2026-01-27",
    "url": "https://thewire.in/government/sagar-gorkhe-ramesh-gaichor-walk-out-of-taloja-jail",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "daf"
   },
   {
    "place": {
@@ -102,7 +103,8 @@
    },
    "date": "2026-02-12",
    "url": "https://thewire.in/caste/in-maharashtra-a-village-came-together-to-declare-itself-caste-free",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "raktdaan"
   },
   {
    "place": {
@@ -137,7 +139,8 @@
    },
    "date": "2026-04-18",
    "url": "https://thewire.in/communalism/odisha-two-christian-families-prevented-from-burying-pressure-hinduism",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "qabr"
   },
   {
    "place": {
@@ -172,7 +175,8 @@
    },
    "date": "2026-05-21",
    "url": "https://thewire.in/communalism/false-assertions-wrong-names-behind-the-demolition-of-the-maharashtra-aimim-corporators-house",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "ghar"
   },
   {
    "place": {
@@ -207,7 +211,8 @@
    },
    "date": "2026-06-03",
    "url": "https://thewire.in/education/how-maharashtra-law-university-fills-reserved-phd-seats-with-general-category-students",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "kursiyan"
   },
   {
    "place": {
@@ -242,7 +247,8 @@
    },
    "date": "2026-06-27",
    "url": "https://thewire.in/rights/the-natural-death-problem-in-indian-jails",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "phoneJail"
   },
   {
    "place": {
@@ -277,7 +283,8 @@
    },
    "date": "2026-07-15",
    "url": "https://thewire.in/rights/muslim-schoolboys-tied-to-pole-beaten-by-maratha-men-latur-police-file-fir-against-victims-first",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "baste"
   },
   {
    "place": {
@@ -312,7 +319,8 @@
    },
    "date": "2026-07-23",
    "url": "https://thewire.in/government/mumbai-police-illegally-detain-children-minor-rights-activists-comedians-cjp-protest-youth",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "bench"
   },
   {
    "place": {
@@ -347,7 +355,8 @@
    },
    "date": "2026-08-14",
    "url": "https://thewire.in/rights/questions-on-imo-app-sir-bengaluru-police-targets-beats-and-detains-bengali-speaking-migrants",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "bhor"
   },
   {
    "place": {
@@ -382,7 +391,8 @@
    },
    "date": "2026-09-23",
    "url": "https://thewire.in/education/harsh-punishments-humiliation-berating-parents-the-tyranny-of-professor-doolla-at-the-heart-of-iit-bombay-student-suicide",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "maafi"
   },
   {
    "place": {
@@ -417,7 +427,90 @@
    },
    "date": "2026-07-24",
    "url": "https://thewire.in/rights/rhiya-yadav-woman-who-stopped-mumbai-police-van-freed-protesters",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "khadi"
   }
- ]
+ ],
+ "photo": "/media/rapat/sukanya-shantha.jpg",
+ "pos": "50% 35%",
+ "alt": {
+  "hi": "सुकन्या शांता",
+  "en": "Sukanya Shantha",
+  "ur": "سکنیا شانتا"
+ },
+ "panna": {
+  "adhyay": [
+   {
+    "t": {
+     "hi": "जेल",
+     "en": "The prison",
+     "ur": "جیل"
+    },
+    "p": {
+     "hi": "एक तरफ़ बिना मुक़दमे के गुज़रे साल, दूसरी तरफ़ इलाज का इंतज़ार।",
+     "en": "On one side years spent without a trial, on the other a wait for treatment.",
+     "ur": "ایک طرف بغیر مقدمے کے گزرے سال، دوسری طرف علاج کا انتظار۔"
+    },
+    "rang": "khaki",
+    "r": [
+     1,
+     6
+    ]
+   },
+   {
+    "t": {
+     "hi": "पुलिस",
+     "en": "The police",
+     "ur": "پولیس"
+    },
+    "p": {
+     "hi": "एक वैन, एक खंभा, एक थाना और एक ज़ुबान।",
+     "en": "A van, a pole, a police station and a language.",
+     "ur": "ایک وین، ایک کھمبا، ایک تھانہ اور ایک زبان۔"
+    },
+    "rang": "neel",
+    "r": [
+     11,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "t": {
+     "hi": "जाति",
+     "en": "Caste",
+     "ur": "ذات"
+    },
+    "p": {
+     "hi": "एक गांव ने उसे छोड़ने का ऐलान किया। कैंपस में वह दाख़िले से मेज़ तक साथ चलती है।",
+     "en": "One village has declared it is giving it up. On campus it follows from admission to the desk.",
+     "ur": "ایک گاؤں نے اسے چھوڑنے کا اعلان کیا۔ کیمپس میں وہ داخلے سے میز تک ساتھ چلتی ہے۔"
+    },
+    "rang": "kagaz",
+    "r": [
+     2,
+     5,
+     10
+    ]
+   },
+   {
+    "t": {
+     "hi": "दो गज़ ज़मीन",
+     "en": "Two yards of land",
+     "ur": "دو گز زمین"
+    },
+    "p": {
+     "hi": "रहने का घर हो या आख़िरी जगह, दोनों पर सवाल खड़ा कर दिया गया।",
+     "en": "A home to live in or a last resting place, both were put in question.",
+     "ur": "رہنے کا گھر ہو یا آخری جگہ، دونوں پر سوال کھڑا کر دیا گیا۔"
+    },
+    "rang": "raat",
+    "r": [
+     3,
+     4
+    ]
+   }
+  ]
+ }
 }

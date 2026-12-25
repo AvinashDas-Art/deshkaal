@@ -75,7 +75,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "helpline"
   },
   {
    "place": {
@@ -118,7 +119,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "angoor"
   },
   {
    "place": {
@@ -161,7 +163,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "karwan"
   },
   {
    "place": {
@@ -204,7 +207,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "diesel"
   },
   {
    "place": {
@@ -239,7 +243,8 @@
    },
    "date": "2026-06-12",
    "url": "https://www.telegraphindia.com/opinion/rural-resolve-how-valimeshwar-in-maharashtra-has-empowered-single-women-prnt/cid/2165117",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "dukan"
   },
   {
    "place": {
@@ -274,7 +279,8 @@
    },
    "date": "2026-06-14",
    "url": "https://www.nationalheraldindia.com/opinion/after-maoism-the-mines-gadchiroli-forest-rights-tribal-land-grab-bjp-forest-cover",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "khadanZameen"
   },
   {
    "place": {
@@ -317,7 +323,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "truck"
   },
   {
    "place": {
@@ -360,7 +367,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "qarz"
   },
   {
    "place": {
@@ -403,7 +411,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "kidney"
   },
   {
    "place": {
@@ -446,7 +455,8 @@
     "hi": "hi",
     "en": "en",
     "ur": "en"
-   }
+   },
+   "drishya": "adda"
   },
   {
    "place": {
@@ -481,7 +491,8 @@
    },
    "date": "2026-10-11",
    "url": "https://www.nationalheraldindia.com/national/mpsc-protest-pune-exam-scam-neet-student-suicide-india",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "pul"
   },
   {
    "place": {
@@ -516,7 +527,99 @@
    },
    "date": "2026-11-15",
    "url": "https://www.nationalheraldindia.com/national/maharashtra-contractors-unpaid-bills-government-contracts-devendra-fadnavis",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "arthi"
   }
- ]
+ ],
+ "panna": {
+  "adhyay": [
+   {
+    "t": {
+     "hi": "क़र्ज़",
+     "en": "The debt",
+     "ur": "قرض"
+    },
+    "p": {
+     "hi": "एक किसान, एक लाख रुपये और तीन कड़ियां।",
+     "en": "One farmer, one lakh rupees and three parts.",
+     "ur": "ایک کسان، ایک لاکھ روپے اور تین کڑیاں۔"
+    },
+    "rang": "lal",
+    "r": [
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "t": {
+     "hi": "खेत",
+     "en": "The field",
+     "ur": "کھیت"
+    },
+    "p": {
+     "hi": "कोई बीज मांगता है, कोई बेल छूता है, कोई भेड़ों के साथ चलता है।",
+     "en": "One asks for seeds, one touches the vines, one walks with the sheep.",
+     "ur": "کوئی بیج مانگتا ہے، کوئی بیل چھوتا ہے، کوئی بھیڑوں کے ساتھ چلتا ہے۔"
+    },
+    "rang": "kagaz",
+    "r": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": {
+     "hi": "डीज़ल",
+     "en": "Diesel",
+     "ur": "ڈیزل"
+    },
+    "p": {
+     "hi": "जंग ईरान में है, और हिसाब महाराष्ट्र के गांव में बिगड़ता है।",
+     "en": "The war is in Iran, and the sums go wrong in a village in Maharashtra.",
+     "ur": "جنگ ایران میں ہے، اور حساب مہاراشٹر کے گاؤں میں بگڑتا ہے۔"
+    },
+    "rang": "khaki",
+    "r": [
+     4,
+     7
+    ]
+   },
+   {
+    "t": {
+     "hi": "गांव",
+     "en": "The village",
+     "ur": "گاؤں"
+    },
+    "p": {
+     "hi": "एक गांव ज़मीन बचा रहा है, एक जगह औरतें कंपनी चला रही हैं।",
+     "en": "In one place people are holding on to their land, in another women are running a company.",
+     "ur": "ایک گاؤں زمین بچا رہا ہے، ایک جگہ عورتیں کمپنی چلا رہی ہیں۔"
+    },
+    "rang": "neel",
+    "r": [
+     6,
+     5
+    ]
+   },
+   {
+    "t": {
+     "hi": "सड़क पर",
+     "en": "On the road",
+     "ur": "سڑک پر"
+    },
+    "p": {
+     "hi": "एक पुल पर नौजवान हैं, एक अर्थी के पीछे ठेकेदार।",
+     "en": "Young people on a bridge, contractors behind a bier.",
+     "ur": "ایک پل پر نوجوان ہیں، ایک ارتھی کے پیچھے ٹھیکیدار۔"
+    },
+    "rang": "raat",
+    "r": [
+     11,
+     12
+    ]
+   }
+  ]
+ }
 }

@@ -67,7 +67,8 @@
    },
    "date": "2026-01-09",
    "url": "https://scroll.in/article/1089871/india-repeatedly-forced-14-members-of-bengali-muslim-family-from-odisha-into-bangladesh-says-kin",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "sarhad"
   },
   {
    "place": {
@@ -102,7 +103,8 @@
    },
    "date": "2026-01-23",
    "url": "https://scroll.in/article/1090187/in-assam-forged-forms-aimed-at-deleting-thousands-of-muslim-voters-ring-alarm-bells",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "arzi"
   },
   {
    "place": {
@@ -137,7 +139,8 @@
    },
    "date": "2026-02-06",
    "url": "https://scroll.in/article/1090549/judge-activist-blew-whistle-on-deaths-in-meghalaya-mines-days-before-third-explosion-killed-19",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "khadan"
   },
   {
    "place": {
@@ -172,7 +175,8 @@
    },
    "date": "2026-02-21",
    "url": "https://scroll.in/article/1090844/home-was-razed-now-vote-gone-in-assam-hundreds-of-evicted-find-names-struck-off-electoral-roll",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "tirpal"
   },
   {
    "place": {
@@ -207,7 +211,8 @@
    },
    "date": "2026-03-18",
    "url": "https://scroll.in/article/1091409/the-other-zubeen-why-deaths-of-assams-migrant-workers-have-not-stirred-election-debate",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "phoneBajta"
   },
   {
    "place": {
@@ -242,7 +247,8 @@
    },
    "date": "2026-06-04",
    "url": "https://scroll.in/article/1093314/an-indigenous-assamese-woman-was-pushed-into-bangladesh-a-year-later-she-is-still-stuck-there",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "barish"
   },
   {
    "place": {
@@ -277,7 +283,8 @@
    },
    "date": "2026-07-07",
    "url": "https://scroll.in/article/1094055/naga-kuki-strife-began-with-a-drunken-brawl-but-five-months-later-manipur-faultlines-run-deeper",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "torch"
   },
   {
    "place": {
@@ -312,7 +319,8 @@
    },
    "date": "2026-07-28",
    "url": "https://scroll.in/article/1094588/i-was-shot-but-the-police-kept-beating-me-bihar-youth-recount-police-brutality-in-siwan",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "praman"
   },
   {
    "place": {
@@ -347,7 +355,8 @@
    },
    "date": "2026-09-14",
    "url": "https://scroll.in/article/1095707/disappeared-in-bengal-muslims-picked-up-from-homes-in-midnight-raids-sent-to-detention-centres",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "dastak"
   },
   {
    "place": {
@@ -382,7 +391,8 @@
    },
    "date": "2026-10-24",
    "url": "https://scroll.in/article/1096598/threats-detentions-militarisation-how-arunachal-government-is-choking-anti-dam-protests",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "siyang"
   },
   {
    "place": {
@@ -417,7 +427,90 @@
    },
    "date": "2026-12-10",
    "url": "https://scroll.in/article/1097624/how-sir-could-cost-a-bengal-woman-lifesaving-cancer-treatment",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "ilaj"
   }
- ]
+ ],
+ "photo": "/media/rapat/rokibuz-zaman.jpg",
+ "pos": "50% 35%",
+ "alt": {
+  "hi": "रोकिबुज़ ज़मान, मंच के आगे",
+  "en": "Rokibuz Zaman in front of a stage",
+  "ur": "رقیب الزماں، اسٹیج کے آگے"
+ },
+ "panna": {
+  "adhyay": [
+   {
+    "t": {
+     "hi": "सरहद",
+     "en": "The border",
+     "ur": "سرحد"
+    },
+    "p": {
+     "hi": "जिन्हें घर से उठाकर दूसरे मुल्क की तरफ़ भेज दिया गया।",
+     "en": "People taken from their homes and sent towards another country.",
+     "ur": "جنہیں گھر سے اٹھا کر دوسرے ملک کی طرف بھیج دیا گیا۔"
+    },
+    "rang": "raat",
+    "r": [
+     6,
+     1,
+     9
+    ]
+   },
+   {
+    "t": {
+     "hi": "काग़ज़",
+     "en": "The paper",
+     "ur": "کاغذ"
+    },
+    "p": {
+     "hi": "एक नाम कटता है, तो उसके साथ घर, इलाज और भरोसा भी कटने लगता है।",
+     "en": "When a name is struck off, home, treatment and trust begin to go with it.",
+     "ur": "ایک نام کٹتا ہے، تو اس کے ساتھ گھر، علاج اور بھروسا بھی کٹنے لگتا ہے۔"
+    },
+    "rang": "kagaz",
+    "r": [
+     2,
+     4,
+     8,
+     11
+    ]
+   },
+   {
+    "t": {
+     "hi": "काम",
+     "en": "Work",
+     "ur": "کام"
+    },
+    "p": {
+     "hi": "रोज़ी के लिए निकले लोग, और वह फ़ोन जो घर पर बजता है।",
+     "en": "People who left to earn a living, and the phone that rings at home.",
+     "ur": "روزی کے لیے نکلے لوگ، اور وہ فون جو گھر پر بجتا ہے۔"
+    },
+    "rang": "khaki",
+    "r": [
+     5,
+     3
+    ]
+   },
+   {
+    "t": {
+     "hi": "ज़मीन",
+     "en": "The land",
+     "ur": "زمین"
+    },
+    "p": {
+     "hi": "एक तरफ़ जले हुए घर हैं, दूसरी तरफ़ एक नदी जिस पर बांध बनना है।",
+     "en": "On one side burnt homes, on the other a river waiting for its dam.",
+     "ur": "ایک طرف جلے ہوئے گھر ہیں، دوسری طرف ایک ندی جس پر بند بننا ہے۔"
+    },
+    "rang": "neel",
+    "r": [
+     7,
+     10
+    ]
+   }
+  ]
+ }
 }
