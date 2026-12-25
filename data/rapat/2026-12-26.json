@@ -67,7 +67,8 @@
    },
    "date": "2026-01-26",
    "url": "https://scroll.in/article/1090115/as-maoists-retreat-why-many-fear-security-forces-in-chhattisgarh-villages",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "khaat"
   },
   {
    "place": {
@@ -102,7 +103,8 @@
    },
    "date": "2026-02-26",
    "url": "https://scroll.in/article/1090988/house-numbers-drones-family-registers-bastar-villages-under-web-of-surveillance",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "number"
   },
   {
    "place": {
@@ -137,7 +139,8 @@
    },
    "date": "2026-09-28",
    "url": "https://scroll.in/article/1096042/bastar-village-looks-for-truth-and-reconciliation-as-maoist-police-strife-ends",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "wapsi"
   },
   {
    "place": {
@@ -172,7 +175,53 @@
    },
    "date": "2026-11-11",
    "url": "https://scroll.in/article/1096970/why-a-surrendered-maoist-leader-is-not-welcome-in-his-village",
-   "lang": "en"
+   "lang": "en",
+   "drishya": "hatheli"
   }
- ]
+ ],
+ "photo": "/media/rapat/malini-subramaniam.jpg",
+ "pos": "50% 40%",
+ "alt": {
+  "hi": "मुस्कुराती हुई मालिनी सुब्रमण्यम, पीछे किताबें",
+  "en": "Malini Subramaniam smiling, books behind her",
+  "ur": "مسکراتی ہوئی مالنی سبرامنیم، پیچھے کتابیں"
+ },
+ "panna": {
+  "adhyay": [
+   {
+    "t": {
+     "hi": "कैंप",
+     "en": "The camp",
+     "ur": "کیمپ"
+    },
+    "p": {
+     "hi": "गांव के पास कैंप है, और कैंप के पास हर घर का नंबर।",
+     "en": "The camp stands near the village, and it has a number for every house.",
+     "ur": "گاؤں کے پاس کیمپ ہے، اور کیمپ کے پاس ہر گھر کا نمبر۔"
+    },
+    "rang": "khaki",
+    "r": [
+     2,
+     1
+    ]
+   },
+   {
+    "t": {
+     "hi": "वापसी",
+     "en": "The return",
+     "ur": "واپسی"
+    },
+    "p": {
+     "hi": "जो चले गये थे, वे लौटना चाहते हैं। गांव के पास अपने सवाल हैं।",
+     "en": "Those who left want to come back. The village has questions of its own.",
+     "ur": "جو چلے گئے تھے، وہ لوٹنا چاہتے ہیں۔ گاؤں کے پاس اپنے سوال ہیں۔"
+    },
+    "rang": "neel",
+    "r": [
+     3,
+     4
+    ]
+   }
+  ]
+ }
 }

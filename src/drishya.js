@@ -111,4 +111,8 @@ const ALT = {
   viral: { hi: "दुल्हन की लाल चुनरी ओढ़े एक मोबाइल फ़ोन और चारों तरफ़ उड़ते दिल", en: "A mobile phone draped in a bride's red veil, hearts flying around it", ur: "دلہن کی لال چنری اوڑھے ایک موبائل فون اور چاروں طرف اڑتے دل" }
 };
 const CHITRA = { ganna, tatbandh, tambu: tambuGinti, chauki, naav, phone: phoneGhar, pual, ghadi, parivar, gharial, lehrein, parishad, camera, dolphin, setu, viral };
+/* बाक़ी रिपोर्टरों के चित्र: src/drishya/<slug>.js, हर एक { नाम: [svg, {hi, en, ur}] } लौटाती है */
+const aujar = { N, R, J, H, L, K, P, I, T, G, D, range, bg, c, b, p, s, pani, chaya };
+for (const f of require("fs").readdirSync(require("path").join(__dirname, "drishya")).filter(f => f.endsWith(".js")))
+  for (const [k, [svg, alt]] of Object.entries(require("./drishya/" + f)(aujar))) { CHITRA[k] = svg; ALT[k] = alt; }
 module.exports = { CHITRA, ALT };

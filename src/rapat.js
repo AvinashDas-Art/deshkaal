@@ -36,9 +36,9 @@ module.exports = function ({ layout, esc, SITE, LATEST }) {
     const khidki = r => `<a class="rp-khidki" href="#r${r.n}" draggable="false"><span class="rp-sheesha">${CHITRA[r.drishya] ? `<svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#c${r.n}"/></svg>` : `<em>${r.n}</em>`}</span><b>${esc(V(jagah(r)))}</b></a>`;
     const rail = `<div class="rp-rail" role="navigation" aria-label="${t.rail}" tabindex="0"><div class="rp-dibba">${D.photo ? `<div class="rp-khidki rp-woh"><span class="rp-sheesha"><img src="${esc(D.photo)}" alt="${esc(V(D.alt))}"${D.pos ? ` style="object-position:${esc(D.pos)}"` : ""} draggable="false"></span><b>${esc(V(D.reporter))}</b></div>` : ""}${R.map(khidki).join("")}<i class="rp-pahiye" aria-hidden="true"></i></div></div>`;
 
-    const rapat = (r, badi) => {
+    const rapat = (r, badi, ulta) => {
       const chitra = CHITRA[r.drishya], alt = chitra && ALT[r.drishya];
-      return `<article class="rp-r${badi ? " rp-badi" : ""}" id="r${r.n}"><div class="rp-chitra">${chitra ? `<svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(V(alt))}"><g id="c${r.n}">${chitra}</g></svg>` : `<p class="rp-tathya">${esc(V(r.ank) || V(jagah(r)))}</p>`}<p class="rp-patt">${naam(jagah(r), lg)}${chitra && V(r.ank) ? `<em>${esc(V(r.ank))}</em>` : ""}</p></div>
+      return `<article class="rp-r${badi ? " rp-badi" : ""}${ulta ? " rp-ulta" : ""}" id="r${r.n}"><div class="rp-chitra">${chitra ? `<svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(V(alt))}"><g id="c${r.n}">${chitra}</g></svg>` : `<p class="rp-tathya">${esc(V(r.ank) || V(jagah(r)))}</p>`}<p class="rp-patt">${naam(jagah(r), lg)}${chitra && V(r.ank) ? `<em>${esc(V(r.ank))}</em>` : ""}</p></div>
 <div class="rp-baat"><h3><a href="${esc(href(r.url))}"${bahar(r.url)}>${esc(V(r.h))}</a></h3><p>${esc(V(r.dek))}</p>
 <p class="rp-pub"><a href="${esc(href(r.url))}"${bahar(r.url)}>${V(r.cta) ? esc(V(r.cta)) : `${t.puri}: ${esc(V(r.pub))}`}</a><span>${[V(r.sub), kab(r.date, lg), r.lang && r.lang !== lg ? t.bhasha[r.lang] : ""].filter(Boolean).map(esc).join(" · ")}</span></p></div></article>`;
     };
@@ -48,7 +48,7 @@ module.exports = function ({ layout, esc, SITE, LATEST }) {
     for (let i = 0; i < baki.length; i += 3) A.push({ rang: RANG[(i / 3) % RANG.length], R: baki.slice(i, i + 3) });
     const z = A[A.length - 1]; if (A.length > 1 && z.R.length === 1 && !z.t) { A.pop(); A[A.length - 1].R.push(z.R[0]); }
     A = A.filter(a => a.R.length);
-    const adhyay = (a, i) => `<section class="rp-adhyay rp-${a.rang || RANG[i % RANG.length]}${i % 2 ? " rp-ulta" : ""}">${V(a.t) ? `<header><h2>${esc(V(a.t))}</h2><p>${esc(V(a.p))}</p></header>` : ""}${rapat(a.R[0], true)}${a.R.length > 1 ? `<div class="rp-jodi" style="--n:${a.R.length - 1}">${a.R.slice(1).map(r => rapat(r)).join("")}</div>` : ""}</section>`;
+    const adhyay = (a, i) => `<section class="rp-adhyay rp-${a.rang || RANG[i % RANG.length]}">${V(a.t) ? `<header><h2>${esc(V(a.t))}</h2><p>${esc(V(a.p))}</p></header>` : ""}${rapat(a.R[0], true, i % 2)}${a.R.length === 2 ? rapat(a.R[1], true, !(i % 2)) : a.R.length > 1 ? `<div class="rp-jodi" style="--n:${a.R.length - 1}">${a.R.slice(1).map(r => rapat(r)).join("")}</div>` : ""}</section>`;
 
     const pata = SITE + url(D, lg), th = shirshak(D, lg), u = encodeURIComponent(pata), th2 = encodeURIComponent(th);
     const share = `<div class="share" data-url="${pata}" data-title="${esc(th)}"><span class="share-l">${t.share}</span><button class="sh sh-native" type="button" hidden>${t.native}</button><a class="sh" href="https://wa.me/?text=${th2}%0A${u}" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a><a class="sh" href="https://twitter.com/intent/tweet?text=${th2}&url=${u}" target="_blank" rel="noopener">X</a><button class="sh sh-copy" type="button">${t.copy}</button></div>`;
