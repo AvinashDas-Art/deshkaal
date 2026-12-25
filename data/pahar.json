@@ -9,7 +9,9 @@
   { "src": "/media/shailesh/hari-pahadiyan.jpg", "pos": "50% 60%", "alt": { "hi": "हरी पहाड़ियों पर चरते मवेशी", "en": "Cattle grazing on green hills", "ur": "ہری پہاڑیوں پر چرتے مویشی" } },
   { "src": "/media/shailesh/dhan-khet-ped.jpg", "pos": "50% 50%", "alt": { "hi": "धान के खेत में अकेला पेड़, पीछे पहाड़", "en": "A lone tree in a paddy field, hills behind", "ur": "دھان کے کھیت میں اکیلا پیڑ، پیچھے پہاڑ" } },
   { "src": "/media/shailesh/pani-par-jhopdi.jpg", "pos": "50% 50%", "alt": { "hi": "पानी पर तैरती एक झोपड़ी", "en": "A hut floating on water", "ur": "پانی پر تیرتی ایک جھونپڑی" } },
-  { "src": "/media/shailesh/naya-165.jpg", "pos": "60% 85%", "alt": { "hi": "नारंगी बादलों के नीचे पेड़ों के पीछे सूरज", "en": "The sun behind trees under orange clouds", "ur": "نارنجی بادلوں کے نیچے پیڑوں کے پیچھے سورج" } }
+  { "src": "/media/shailesh/naya-165.jpg", "pos": "60% 85%", "alt": { "hi": "नारंगी बादलों के नीचे पेड़ों के पीछे सूरज", "en": "The sun behind trees under orange clouds", "ur": "نارنجی بادلوں کے نیچے پیڑوں کے پیچھے سورج" } },
+  { "src": "/media/shailesh/naya-171.jpg", "pos": "55% 60%", "alt": { "hi": "नारंगी आसमान में पेड़ों के ऊपर सुनहरा सूरज", "en": "A golden sun above trees in an orange sky", "ur": "نارنجی آسمان میں پیڑوں کے اوپر سنہرا سورج" } },
+  { "src": "/media/shailesh/naya-179.jpg", "pos": "40% 60%", "alt": { "hi": "हरे मैदान में सफ़ेद बत्तखों की टोली", "en": "A flock of white ducks on a green field", "ur": "ہرے میدان میں سفید بطخوں کی ٹولی" } }
  ],
  "shaam": [
   { "src": "/media/shailesh/maidan-dhalta-suraj.jpg", "pos": "50% 88%", "alt": { "hi": "मैदान पर ढलता सूरज", "en": "The sun setting over an open field", "ur": "میدان پر ڈھلتا سورج" } },
@@ -21,7 +23,9 @@
   { "src": "/media/shailesh/narangi-aasman-suraj.jpg", "pos": "50% 62%", "alt": { "hi": "नारंगी आसमान में पेड़ों के पीछे डूबता सूरज", "en": "The sun setting behind trees in an orange sky", "ur": "نارنجی آسمان میں پیڑوں کے پیچھے ڈوبتا سورج" } },
   { "src": "/media/shailesh/naya-16.jpg", "pos": "50% 60%", "alt": { "hi": "झील के किनारे पेड़ों के पीछे सूर्यास्त", "en": "Sunset behind trees by a lake", "ur": "جھیل کے کنارے پیڑوں کے پیچھے غروب آفتاب" } },
   { "src": "/media/shailesh/naya-160.jpg", "pos": "50% 62%", "alt": { "hi": "पेड़ों के पीछे बैंगनी-लाल होता सांझ का आसमान", "en": "The evening sky turning purple and red behind trees", "ur": "پیڑوں کے پیچھے بینگنی اور لال ہوتا شام کا آسمان" } },
-  { "src": "/media/shailesh/naya-163.jpg", "pos": "50% 40%", "alt": { "hi": "धुंधले गुलाबी आसमान में सूरज और उड़ता पक्षी", "en": "A bird in flight against the sun in a hazy pink sky", "ur": "دھندلے گلابی آسمان میں سورج اور اڑتا پرندہ" } }
+  { "src": "/media/shailesh/naya-163.jpg", "pos": "50% 40%", "alt": { "hi": "धुंधले गुलाबी आसमान में सूरज और उड़ता पक्षी", "en": "A bird in flight against the sun in a hazy pink sky", "ur": "دھندلے گلابی آسمان میں سورج اور اڑتا پرندہ" } },
+  { "src": "/media/shailesh/naya-173.jpg", "pos": "45% 35%", "alt": { "hi": "छत की मुंडेर पर गिलास, पीछे सांझ और शहर की रोशनियां", "en": "A glass on a rooftop ledge, dusk and city lights behind", "ur": "چھت کی منڈیر پر گلاس، پیچھے شام اور شہر کی روشنیاں" } },
+  { "src": "/media/shailesh/naya-182.jpg", "pos": "50% 55%", "alt": { "hi": "पहाड़ों पर घिरते काले-गुलाबी बादल", "en": "Dark and pink clouds gathering over the hills", "ur": "پہاڑوں پر گھرتے کالے گلابی بادل" } }
  ],
  "raat": [
   { "src": "/media/shailesh/pura-chand-jhopdi.jpg", "pos": "50% 82%", "alt": { "hi": "पूरे चांद के नीचे एक झोपड़ी", "en": "A hut under a full moon", "ur": "پورے چاند کے نیچے ایک جھونپڑی" } },
@@ -34,6 +38,9 @@
   { "src": "/media/shailesh/raat-ped-parchhai.jpg", "pos": "50% 60%", "alt": { "hi": "रात के नीले आसमान में पेड़ों की परछाइयां", "en": "Silhouettes of trees against a blue night sky", "ur": "رات کے نیلے آسمان میں پیڑوں کی پرچھائیاں" } },
   { "src": "/media/shailesh/naya-157.jpg", "pos": "55% 30%", "alt": { "hi": "चांदनी रात में गुलाबी फूल, ऊपर धुंधला चांद", "en": "Pink flowers on a moonlit night, a hazy moon above", "ur": "چاندنی رات میں گلابی پھول، اوپر دھندلا چاند" } },
   { "src": "/media/shailesh/naya-158.jpg", "pos": "50% 45%", "alt": { "hi": "नंगी टहनियों के बीच से झांकता पूरा चांद", "en": "A full moon peering through bare branches", "ur": "ننگی ٹہنیوں کے بیچ سے جھانکتا پورا چاند" } },
-  { "src": "/media/shailesh/naya-159.jpg", "pos": "45% 48%", "alt": { "hi": "पेड़ों की परछाइयों के बीच नारंगी चांद", "en": "An orange moon among the shadows of trees", "ur": "پیڑوں کی پرچھائیوں کے بیچ نارنجی چاند" } }
+  { "src": "/media/shailesh/naya-159.jpg", "pos": "45% 48%", "alt": { "hi": "पेड़ों की परछाइयों के बीच नारंगी चांद", "en": "An orange moon among the shadows of trees", "ur": "پیڑوں کی پرچھائیوں کے بیچ نارنجی چاند" } },
+  { "src": "/media/shailesh/naya-172.jpg", "pos": "55% 30%", "alt": { "hi": "रात में पूरा चांद और आगे लाल पत्तियां", "en": "A full moon at night behind red leaves", "ur": "رات میں پورا چاند اور آگے لال پتیاں" } },
+  { "src": "/media/shailesh/naya-189.jpg", "pos": "50% 50%", "alt": { "hi": "काले आसमान में नारंगी पूरा चांद", "en": "An orange full moon in a black sky", "ur": "کالے آسمان میں نارنجی پورا چاند" } },
+  { "src": "/media/shailesh/naya-190.jpg", "pos": "50% 65%", "alt": { "hi": "नारंगी चांद के ऊपर से गुज़रता हवाई जहाज़", "en": "A plane passing above an orange moon", "ur": "نارنجی چاند کے اوپر سے گزرتا ہوائی جہاز" } }
  ]
 }
