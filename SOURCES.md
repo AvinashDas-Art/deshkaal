@@ -106,6 +106,7 @@ Many fine independent writers publish on Substack (for example Dilip Khan / द�
 Besides the list, keep a sharp watch on the world every day: before choosing, scan the day's biggest world developments (wars and ceasefires, elections, coups, climate disasters, migration, labour and protest movements, big rulings). If something major happened, the issue must carry at least one strong piece of analysis on it from the sources above (or another free, credible, independent outlet if none of them has covered it yet).
 
 ## साहित्य (3-4 pieces daily; try every source, use what opens)
+- **आलोचना (अनिवार्य, हर दिन एक लेख, समय की कोई सीमा नहीं; मालिक का आदेश, 26 दिसंबर 2026):** https://aalochanamagazine.com (राजकमल प्रकाशन की त्रैमासिक; पहले पन्ने पर नये लेख तारीख़ के साथ)। नियम `AUTOMATION.md` के "आलोचना पत्रिका" खंड में।
 - सम्मुख: https://sammukh.com (homepage lists newest posts; reliable)
 - हिंदवी (बेला): https://www.hindwi.org (use the HOMEPAGE, it lists the latest बेला posts with links; /blog returns errors)
 - समालोचन: https://samalochan.com (often times out for the run's tools; try once, then try a WebSearch for "समालोचन" + this week)
