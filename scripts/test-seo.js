@@ -17,6 +17,10 @@ const map=fs.readFileSync('dist/sitemap.xml','utf8');
 const urls=[...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 assert.equal(new Set(urls).size,urls.length);
 assert.deepEqual([...urls].sort(),pages.filter(p=>p.indexable).map(p=>p.url).sort());
+const lastmods=new Map([...map.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
+const latest=[...byURL.values()].filter(p=>p.indexable&&p.published&&/\/lekh\//.test(p.url)).map(p=>p.published).sort().pop();
+for(const home of ['/','/en/','/ur/'])assert(lastmods.get(site+home)>=latest,'Stale homepage lastmod '+home);
+for(const fixed of ['/niti/','/nijta/','/judiye/','/bhejiye/'])assert(!lastmods.has(site+fixed),'Invented lastmod '+fixed);
 for(const lang of ['hi','en','ur']){
   const prefix=lang==='hi'?'':'/'+lang;
   for(const path of ['/live/','/cartoon/2026-10-13/','/niti/','/nijta/','/judiye/','/hamsafar/','/shreni/desh/']){
