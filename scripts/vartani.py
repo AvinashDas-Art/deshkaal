@@ -76,10 +76,28 @@ def fix_text(s, names=False, log=None, where=""):
         out = re.sub(r",\s*,", ",", out).replace(" ,", ",").replace(",.", ".").replace(",।", "।")
     return out
 
+# "देशकाल की नज़र" का शीर्षक डिब्बा ख़ुद लगाता है; nazar के पाठ की शुरुआत में वह दोबारा न रहे।
+# यही नियम src/nazar.js में भी है, जो साइट बनाते समय पकड़ता है।
+NAZAR_LABEL = re.compile(
+    r"^\s*(?:देशकाल की (?:नज़र|नज\u093Cर|नजर)(?:\s*[:：]|\s+में(?=[\s,]),?)"
+    r"|دیش ?کال کی نظر(?:\s*[:：]|\s+میں(?=[\s،])،?)"
+    r"|(?:In )?Deshkaal['’]s view\s*[:：,])\s*", re.I)
+
+def strip_nazar_label(s, log=None, where=""):
+    m = NAZAR_LABEL.match(s)
+    out = s[m.end():] if m else ""
+    if not out:
+        return s
+    if log is not None:
+        log.append((where, "नज़र का दोहराव", s[:m.end() + 25], m.group(0), ""))
+    return out[0].upper() + out[1:]
+
 def walk(v, key="", log=None, where=""):
     if isinstance(v, str):
         if key in SKIP_KEYS or v.startswith(("http", "/", "#")):
             return v
+        if key == "nazar":
+            v = strip_nazar_label(v, log, f"{where}:{key}")
         return fix_text(v, key in NAME_KEYS, log, f"{where}:{key}")
     if isinstance(v, list):
         return [walk(x, key, log, where) for x in v]

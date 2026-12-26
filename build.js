@@ -55,8 +55,10 @@ if (!DAYS_HI.length) throw new Error("data/days में कोई दिन �
 require("./src/validate-days.js").validateDays(DAYS_HI);
 /* हर टिप्पणी का खंड (sec): amukh आमुख, vichar संपादकीय टिप्पणियां, khabar कल की ख़बरें, pari देहात की ख़बरें, video रोशनदान, sahitya साहित्य. */
 const { normalizeSection, isRuralReport } = require("./src/sections.js");
+const { cleanNazar } = require("./src/nazar.js");
 DAYS_HI.forEach(d => d.items.forEach((a, i) => {
   a.sec = normalizeSection(a, i);
+  cleanNazar(a);
 }));
 /* विशेष खंड "सड़क की संसद" (sec: morcha): data/special.json से चालू/बंद */
 const SPECIAL = fs.existsSync("data/special.json") ? JSON.parse(fs.readFileSync("data/special.json", "utf8")) : { active: false };
@@ -70,7 +72,7 @@ function daysFor(l) {
   return DAYS_HI.map(d => {
     const f = path.join("data/i18n", l, d.date + ".json");
     if (!fs.existsSync(f)) return null;
-    const tr = Object.fromEntries(JSON.parse(fs.readFileSync(f, "utf8")).map(x => [x.id, x]));
+    const tr = Object.fromEntries(JSON.parse(fs.readFileSync(f, "utf8")).map(x => [x.id, cleanNazar(x)]));
     const items = d.items.filter(a => tr[a.id]).map(a => { const t = tr[a.id], m = { ...a, ...t, sec: a.sec, pub: t.pub || a.pub };
       if (a.photo) m.photo = { ...a.photo, note: t.photo_note || "", credit: t.photo_credit || (CREDIT_TR[l] || {})[a.photo.credit] || a.photo.credit };
       if (a.chart && t.chart) m.chart = { ...a.chart, ...t.chart };

@@ -23,6 +23,7 @@ Output is a JSON array with one object per input item, same order, same `id`. Tr
 }
 ```
 Do not copy any other field. Keep every number, name and fact exactly as in the Hindi. Do not add facts, do not drop sentences.
+`nazar`: never begin with "Deshkaal's view:" or "دیش کال کی نظر:"; the page prints that heading above the text by itself.
 
 ## English
 - Plain, warm, clear English that an ordinary reader in India or abroad reads at one go. Short sentences. No jargon, no stiff officialese, no flourish.
