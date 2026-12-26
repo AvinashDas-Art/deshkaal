@@ -194,7 +194,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".ytlite");if(!b)
 f.src=b.dataset.ia?`https://archive.org/embed/${encodeURIComponent(b.dataset.ia)}?autoplay=1`:`https://www.youtube.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&playsinline=1&rel=0`;f.referrerPolicy="strict-origin-when-cross-origin";f.setAttribute("frameborder","0");f.allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"video";b.replaceWith(f)});
 
 /* पाठकों की गिनती: बिना कुकी, सिर्फ़ इस ब्राउज़र की याद (localStorage) से पहली बार और रोज़ की पहली बार तय होती है.
-   गिनती सबकी, पर पट्टी सिर्फ़ साइन इन पाठकों को: सर्वर बाक़ियों को आंकड़े लौटाता ही नहीं */
+   गिनती सबकी, पर पट्टी सिर्फ़ संपादक को: सर्वर बाक़ी किसी को आंकड़े लौटाता ही नहीं */
 (function(){const el=$("#ginti");if(!el||!window.fetch)return;
   const d=new Date(Date.now()+5.5*3600e3).toISOString().slice(0,10);
   const first=!store.get("dk-seen"),newday=store.get("dk-seen-day")!==d;
