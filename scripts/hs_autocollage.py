@@ -157,7 +157,7 @@ def choose_motif(d, prev):
             if re.search(rx, text):
                 m = name
                 break
-        if not m and d.get("kind") in ("sansmaran", "kahani"):
+        if not m and d.get("kind") in ("sansmaran", "kahani", "rekhachitra"):
             m = "window"
     if not m:
         m = ROTATE[hid(d["id"]) % len(ROTATE)]
