@@ -130,6 +130,21 @@ def check_parity(rep, f, d):
         pull = (d[lg].get("pull") or "").strip()
         if pull and pull not in " ".join(body):
             rep.add("error", f, f"{lg}.pull", "यह वाक्य अनुवाद के पाठ में शब्दश: नहीं है")
+    # कवि की टिप्पणी (वैकल्पिक): हिंदी में हो तो उसके en/ur अनुवाद भी उतने ही अनुच्छेदों में हों
+    note = d.get("author_note")
+    if note:
+        if not isinstance(note, list):
+            rep.add("error", f, "author_note", "यह अनुच्छेदों की सूची होनी चाहिए")
+        else:
+            for lg in ("en", "ur"):
+                tr_note = (d.get(lg) or {}).get("author_note") or []
+                if not tr_note:
+                    rep.add("error", f, f"{lg}.author_note", "कवि की टिप्पणी का अनुवाद नहीं है")
+                elif not isinstance(tr_note, list) or len(tr_note) != len(note):
+                    rep.add("error", f, f"{lg}.author_note", f"अनुच्छेद {len(tr_note) if isinstance(tr_note, list) else '?'}, हिंदी में {len(note)}")
+            for n, p in enumerate(note, 1):
+                if not (isinstance(p, str) and p.strip()):
+                    rep.add("error", f, f"author_note[{n}]", "ख़ाली अनुच्छेद")
     pull_hi = (d.get("pull") or "").strip()
     if pull_hi and pull_hi not in " ".join(hi):
         rep.add("error", f, "pull", "यह वाक्य पाठ में शब्दश: नहीं है")

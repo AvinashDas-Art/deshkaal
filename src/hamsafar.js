@@ -15,7 +15,7 @@ function load() {
     for (const k of Object.keys(w)) if (BANNED_KEYS.includes(k.toLowerCase())) throw new Error(`hamsafar/${f}: "${k}" फ़ील्ड पब्लिक रिपॉज़िटरी में नहीं रखी जा सकती`);
     const txt = JSON.stringify(w).replace(new RegExp(MAIL.replace(".", "\\."), "g"), "");
     if (EMAIL_RE.test(txt)) throw new Error(`hamsafar/${f}: इसमें कोई ईमेल पता है, हटाइए`);
-    const prose = [w.h, w.dek, w.by, w.place, w.bio, w.pull, w.note, ...(w.body || []), ...((w.original || {}).body || []), ...(w.images || []).map(i => (i.cap || "") + " " + (i.alt || ""))].join(" ");
+    const prose = [w.h, w.dek, w.by, w.place, w.bio, w.pull, w.note, ...(w.body || []), ...(w.author_note || []), ...((w.en || {}).author_note || []), ...((w.ur || {}).author_note || []), ...((w.original || {}).body || []), ...(w.images || []).map(i => (i.cap || "") + " " + (i.alt || ""))].join(" ");
     if (PHONE_RE.test(prose)) throw new Error(`hamsafar/${f}: इसमें फ़ोन नंबर जैसा कुछ है, हटाइए`);
     if (!w.id || !w.date || !w.h || !w.by || !KIND[w.kind]) throw new Error(`hamsafar/${f}: id, date, h, by और सही kind ज़रूरी हैं`);
     return w;
@@ -37,17 +37,17 @@ module.exports = function (H) {
   const para = p => /^\*$/.test(p) ? `<p class="hw-sep" aria-hidden="true">*</p>` : /^\d+\.$/.test(p) ? `<p class="hw-part">${esc(p)}</p>` : /^## /.test(p) ? `<h2 class="hw-sub">${esc(p.slice(3))}</h2>` : `<p>${esc(p)}</p>`;
   const loc = (w, lg) => lg === "hi" || !w[lg] ? w : { ...w, ...w[lg], images: (w.images || []).map((im, i) => ({ ...im, ...((w[lg].images || [])[i] || {}) })) };
   const TX = {
-    hi: { sec: "हमसफ़र", kind: KIND, back: "← हमसफ़र", ed: "संपादक की बात", author: "रचनाकार", seriesK: "इस बहस के हिस्से", seriesNow: "यह हिस्सा", seriesRead: "पढ़िए →", share: "आगे भेजिए", native: "शेयर करें", copy: "लिंक कॉपी",
+    hi: { sec: "हमसफ़र", kind: KIND, back: "← हमसफ़र", ed: "संपादक की बात", author: "रचनाकार", seriesK: "इस बहस के हिस्से", seriesNow: "यह हिस्सा", seriesRead: "पढ़िए →", share: "आगे भेजिए", native: "शेयर करें", copy: "लिंक कॉपी", poetnote: "कवि की टिप्पणी",
       fine: by => `इस रचना के सारे अधिकार ${by} के पास हैं।`, invK: "आप भी हमसफ़र बनिए", invB: "अपनी रचना देशकाल को भेजिए →", more: "हमसफ़र में और",
       bandSub: "लेखकों-पत्रकारों की रचनाएं, कार्टून और तस्वीरें", all: "सारी रचनाएं →", send: "अपनी रचना भेजिए", galK: "लेखकों-पत्रकारों की रचनाएं",
       galI: "हमसफ़र में लेखकों-पत्रकारों की रचनाएं, उनकी अनुमति के साथ।", first: "पहली रचना आपकी हो सकती है।",
       galT: "हमसफ़र: लेखकों-पत्रकारों की रचनाएं", galD: "लेखकों-पत्रकारों की रचनाएं, कार्टून और तस्वीरें, उनकी अनुमति के साथ।", also: "यह रचना इन भाषाओं में भी:", orig: "", origEn: "", origUr: "", origMr: "मूल मराठी में", biOrig: "मूल मराठी", biTrans: "हिंदी अनुवाद", desc: (w, k) => `${w.by} की ${k}, हमसफ़र में` },
-    en: { sec: "Hamsafar", kind: { lekh: "Essay", tipanni: "Comment", reportaj: "Report", kahani: "Story", kavita: "Poem", cartoon: "Cartoon", photo: "Photographs", sansmaran: "Memoir", rekhachitra: "Sketch", diary: "Diary" }, back: "← Hamsafar", ed: "Editor's note", author: "The writer", seriesK: "This debate, in parts", seriesNow: "You are here", seriesRead: "Read →", share: "Share", native: "Share", copy: "Copy link",
+    en: { sec: "Hamsafar", kind: { lekh: "Essay", tipanni: "Comment", reportaj: "Report", kahani: "Story", kavita: "Poem", cartoon: "Cartoon", photo: "Photographs", sansmaran: "Memoir", rekhachitra: "Sketch", diary: "Diary" }, back: "← Hamsafar", ed: "Editor's note", author: "The writer", seriesK: "This debate, in parts", seriesNow: "You are here", seriesRead: "Read →", share: "Share", native: "Share", copy: "Copy link", poetnote: "The poet's note",
       fine: by => `All rights to this work remain with ${by}.`, invK: "Walk with us", invB: "Send your own work to Deshkaal →", more: "More from Hamsafar",
       bandSub: "Writers' and journalists' work, cartoons and photographs", all: "All pieces →", send: "Send your work", galK: "Writers and journalists",
       galI: "Hamsafar means fellow traveller. Work by writers and journalists, published with their permission.", first: "The first piece could be yours.",
       galT: "Hamsafar: writers' and journalists' work", galD: "Essays, poems, stories, cartoons and photographs, published with their creators' permission.", also: "Read this piece in:", orig: "Original in Hindi", origEn: "Original in English", origUr: "Original in Urdu", origMr: "Original in Marathi", biOrig: "Marathi original", biTrans: "Hindi translation", desc: (w, k) => `${k} by ${w.by}, in Hamsafar` },
-    ur: { sec: "ہم سفر", kind: { lekh: "مضمون", tipanni: "تبصرہ", reportaj: "رپورتاژ", kahani: "کہانی", kavita: "نظم", cartoon: "کارٹون", photo: "تصویریں", sansmaran: "یادداشت", rekhachitra: "خاکہ", diary: "ڈائری" }, back: "→ ہم سفر", ed: "مدیر کی بات", author: "قلم کار", seriesK: "اس بحث کے حصے", seriesNow: "یہ حصہ", seriesRead: "پڑھیں ←", share: "آگے بھیجیے", native: "شیئر کریں", copy: "لنک کاپی",
+    ur: { sec: "ہم سفر", kind: { lekh: "مضمون", tipanni: "تبصرہ", reportaj: "رپورتاژ", kahani: "کہانی", kavita: "نظم", cartoon: "کارٹون", photo: "تصویریں", sansmaran: "یادداشت", rekhachitra: "خاکہ", diary: "ڈائری" }, back: "→ ہم سفر", ed: "مدیر کی بات", author: "قلم کار", seriesK: "اس بحث کے حصے", seriesNow: "یہ حصہ", seriesRead: "پڑھیں ←", share: "آگے بھیجیے", native: "شیئر کریں", copy: "لنک کاپی", poetnote: "شاعر کا نوٹ",
       fine: by => `اس تحریر کے تمام حقوق ${by} کے پاس ہیں۔`, invK: "آپ بھی ہم سفر بنیے", invB: "اپنی تحریر دیش کال کو بھیجیے ←", more: "ہم سفر میں اور",
       bandSub: "لکھنے والوں اور صحافیوں کی تحریریں، کارٹون اور تصویریں", all: "ساری تحریریں ←", send: "اپنی تحریر بھیجیے", galK: "لکھنے والوں اور صحافیوں کی تحریریں",
       galI: "ہم سفر میں لکھنے والوں اور صحافیوں کی تحریریں، ان کی اجازت کے ساتھ۔", first: "پہلی تحریر آپ کی ہو سکتی ہے۔",
@@ -607,6 +607,11 @@ module.exports = function (H) {
     }
     const others = ALL.filter(has(lg)).filter(x => x.id !== w.id).slice(0, 3);
     const pic = !!(w.photo && (w.pic || !(imgs[0] && w.kind !== "kavita")));
+    const poetNote = (w.author_note || []).length ? `<aside class="hw-poetnote" aria-label="${esc(X.poetnote)}">
+      <p class="hwp-k">${esc(X.poetnote)}</p>
+      <div class="hwp-body">${w.author_note.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+      <p class="hwp-sign">— ${esc(w.by)}</p>
+    </aside>` : "";
     const page = `<article class="hw k-${w.kind}">
       <a class="back" href="${P(lg)}/hamsafar/">${X.back}</a>
       <header class="hw-head${pic ? " has-pic" : ""}">
@@ -617,6 +622,7 @@ module.exports = function (H) {
         ${langs.length > 1 ? `<p class="hw-langs"><span>${X.also}</span>${langs.filter(l => l !== lg).map(l => `<a href="${url(w0, l)}" lang="${l}"${l === "ur" ? ' dir="rtl"' : ""}>${LN[l]}</a>`).join("")}</p>` : ""}
       </header>
       ${main}
+      ${poetNote}
       ${(w.series || []).length ? `<nav class="hw-series" aria-label="${esc(X.seriesK)}"><p class="hw-series-k">${esc(X.seriesK)}</p><ol>${w.series.map(s => `<li${s.id === w0.id ? ' class="cur"' : ""}>${s.id === w0.id ? `<span><i>${s.no}</i><b>${esc(s.h[lg] || s.h.hi)}</b><em>${X.seriesNow}</em></span>` : `<a href="${url({ id: s.id }, lg)}"><i>${s.no}</i><b>${esc(s.h[lg] || s.h.hi)}</b><em>${X.seriesRead}</em></a>`}</li>`).join("")}</ol></nav>` : ""}
       ${w.source_url ? `<p class="orig"><a href="${esc(w.source_url)}" target="_blank" rel="noopener">${lg === "en" ? "Read the original" : lg === "ur" ? "اصل مضمون پڑھیے" : "मूल लेख पढ़िए"}: ${esc(w.source_name || "")} →</a></p>` : ""}
       ${w.note ? `<aside class="hw-ed"><small>${X.ed}</small><p>${mdLink(w.note, lg)}</p></aside>` : ""}
