@@ -13,6 +13,8 @@ A daily Hindi website that summarises left-leaning editorials from around the wo
 ## Hosting
 Cloudflare Pages, connected to this repo. Build command `node build.js`, output directory `dist`.
 
+The free plan allows 20,000 files per site, so dated photos older than 10 days in `public/og` and `public/media` are served from the R2 bucket (binding `PHOTOS`, `functions/api/_photos.js`). Never delete them from `public/`: R2 fills itself from this repo.
+
 ## चौपाल (लेखों पर पाठकों की राय)
 - हर लेख, हमसफ़र, विशेष और विज्ञप्ति के पन्ने के नीचे: `src/charcha.js` (HTML), `src/charcha-client.js` (ब्राउज़र), `functions/api/charcha.js` (API), डेटा Cloudflare D1 की `charcha` तालिका में।
 - पाठक को खाता नहीं चाहिए: नाम, शहर (चाहें तो) और बात। जवाब एक स्तर तक, "सहमत" बटन, "संपादक की पसंद"।
