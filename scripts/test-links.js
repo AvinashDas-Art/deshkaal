@@ -19,7 +19,7 @@ const files = [];
 
 const exists = new Map();
 function fileExists(p) {
-  /* पुरानी तस्वीरें dist में नहीं, R2 से आती हैं; उनका मूल public/ में होना ज़रूरी है */
+  /* पुरानी तस्वीरें dist में नहीं, तस्वीरों वाले प्रोजेक्ट से आती हैं; उनका मूल public/ में होना ज़रूरी है */
   if (!exists.has(p)) exists.set(p, fs.existsSync(path.join(ROOT, p.slice(1))) || (/^\/(?:og|media)\/[A-Za-z0-9_-]+\.(?:png|jpe?g|webp)$/.test(p) && fs.existsSync(path.join('public', p.slice(1)))));
   return exists.get(p);
 }

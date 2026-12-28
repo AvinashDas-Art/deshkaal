@@ -1083,11 +1083,11 @@ out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
    (public/ig) सिर्फ़ उसी दिन की पोस्ट के काम आते हैं, इसलिए साइट पर पिछले 14 दिन के ही जाते हैं; रिपॉज़िटरी में सब रहते हैं। */
 { const dir = path.join("dist", "ig"), cut = new Date(Date.now() + 5.5 * 36e5 - 14 * 864e5).toISOString().slice(0, 10);
   if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (/^\d{4}-\d{2}-\d{2}/.test(f) && f.slice(0, 10) < cut) fs.unlinkSync(path.join(dir, f));
-  /* तारीख़ वाली पुरानी तस्वीरें R2 से आती हैं (functions/api/_photos.js), साइट में सिर्फ़ पिछले 10 दिन की रहती हैं।
-     public/ से इन्हें कभी न मिटाएं: R2 पहली बार वहीं से (GitHub से) लेता है। */
-  const PHOTOS_ON_R2 = false, old = new Date(Date.now() + 5.5 * 36e5 - 10 * 864e5).toISOString().slice(0, 10);
-  if (PHOTOS_ON_R2) for (const sub of ["og", "media"]) for (const f of fs.readdirSync(path.join("dist", sub))) {
-    const day = f.match(/^(?:hs-)?(\d{4}-\d{2}-\d{2})[A-Za-z0-9_-]*\.(?:png|jpe?g|webp)$/)?.[1];
+  /* तारीख़ वाली पुरानी तस्वीरें deshkaal-photos प्रोजेक्ट से आती हैं (functions/api/_photos.js, photos/build.js), साइट में सिर्फ़ पिछले 10 दिन की रहती हैं।
+     public/ से इन्हें कभी न मिटाएं: तस्वीरों वाला प्रोजेक्ट वहीं से बनता है। */
+  const PHOTOS_APART = false, old = new Date(Date.now() + 5.5 * 36e5 - 10 * 864e5).toISOString().slice(0, 10);
+  if (PHOTOS_APART) for (const sub of ["og", "media"]) for (const f of fs.readdirSync(path.join("dist", sub))) {
+    const day = require("./photos/dated.js").day(f);
     if (day && day < old) fs.unlinkSync(path.join("dist", sub, f));
   }
   const count = d => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0), total = count("dist");
