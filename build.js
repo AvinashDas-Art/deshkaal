@@ -1085,7 +1085,7 @@ out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
   if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (/^\d{4}-\d{2}-\d{2}/.test(f) && f.slice(0, 10) < cut) fs.unlinkSync(path.join(dir, f));
   /* तारीख़ वाली पुरानी तस्वीरें deshkaal-photos प्रोजेक्ट से आती हैं (functions/api/_photos.js, photos/build.js), साइट में सिर्फ़ पिछले 10 दिन की रहती हैं।
      public/ से इन्हें कभी न मिटाएं: तस्वीरों वाला प्रोजेक्ट वहीं से बनता है। */
-  const PHOTOS_APART = false, old = new Date(Date.now() + 5.5 * 36e5 - 10 * 864e5).toISOString().slice(0, 10);
+  const PHOTOS_APART = true, old = new Date(Date.now() + 5.5 * 36e5 - 10 * 864e5).toISOString().slice(0, 10);
   if (PHOTOS_APART) for (const sub of ["og", "media"]) for (const f of fs.readdirSync(path.join("dist", sub))) {
     const day = require("./photos/dated.js").day(f);
     if (day && day < old) fs.unlinkSync(path.join("dist", sub, f));
