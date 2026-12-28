@@ -1079,6 +1079,13 @@ out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
     if (fs.statSync(src).isDirectory()) copyDir(src, dst); else { fs.mkdirSync(to, { recursive: true }); fs.copyFileSync(src, dst); }
   }
 })("public", "dist");
+/* Cloudflare Pages (मुफ़्त) पर एक साइट में 20,000 फ़ाइलों की हद है और रोज़ क़रीब 180 जुड़ती हैं। इंस्टाग्राम के कार्ड
+   (public/ig) सिर्फ़ उसी दिन की पोस्ट के काम आते हैं, इसलिए साइट पर पिछले 14 दिन के ही जाते हैं; रिपॉज़िटरी में सब रहते हैं। */
+{ const dir = path.join("dist", "ig"), cut = new Date(Date.now() + 5.5 * 36e5 - 14 * 864e5).toISOString().slice(0, 10);
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (/^\d{4}-\d{2}-\d{2}/.test(f) && f.slice(0, 10) < cut) fs.unlinkSync(path.join(dir, f));
+  const count = d => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0), total = count("dist");
+  console.log(`साइट में ${total} फ़ाइलें (हद 20,000)`);
+  if (total > 18500) console.warn(`चेतावनी: Cloudflare की 20,000 फ़ाइलों की हद पास है (${total})। मालिक को बताइए।`); }
 out("sw.js", fs.readFileSync("public/sw.js", "utf8").replace("__VERSION__", today.date + "-" + all.length + "-" + require("crypto").createHash("md5").update(["src/styles.css", "src/client.js", "src/art.js", "src/ghar.css", "src/ghar-client.js", "src/rapat.css"].map(f => fs.readFileSync(f, "utf8")).join("")).digest("hex").slice(0, 8)));
 console.log(`बन गयी: ${days.length} दिन, ${all.length} टिप्पणियां, ${CATS.length} श्रेणियां · English ${HAS.en.size}, اردو ${HAS.ur.size}`);
 
