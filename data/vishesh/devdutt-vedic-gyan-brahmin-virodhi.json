@@ -1,0 +1,188 @@
+{
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "id": "devdutt-vedic-gyan-brahmin-virodhi",
+ "date": "2026-12-29",
+ "pub": "2026-12-29T06:00:00+05:30",
+ "active": true,
+ "h": "जो वैदिक ज्ञान फैलाता है, वही ब्राह्मण-विरोधी क्यों?",
+ "dek": "देवदत्त पटनायक कहते हैं कि आज वैदिक ज्ञान के प्रचार को ‘ब्राह्मण-विरोधी’ कहा जाता है, जबकि एआई की मदद से शूद्र भी वेद पढ़ सकते हैं और ब्राह्मण लॉबी इससे नाराज़ है। वे 15 बिंदुओं में अपना आरोप-पत्र लिखते हैं: घोड़ों के साथ आना, स्थानीय स्त्रियों से विवाह, जनेऊ और जाति, धन-सत्ता के पीछे दौड़ना, बौद्ध-जैन प्रभाव, पुराणों में सती और लक्ष्मी की जाति बदलना, बुद्ध-जिन को अवतार बनाना, पशु-मांस और शाकाहार पर दोहरे मानदंड, और कलयुग में संन्यास पर रोक।",
+ "by": "देवदत्त पटनायक",
+ "src": "देवदत्त पटनायक",
+ "srcDate": null,
+ "srcUrl": null,
+ "photo": "/media/vishesh/devdutt-vedic-gyan-brahmin-virodhi.jpg",
+ "photoW": 1536,
+ "photoH": 1024,
+ "photoCap": "चित्र: लेखक की ओर से",
+ "bandCap": "देवदत्त पटनायक",
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "photoAlt": "रेखांकन: बाएं बैलगाड़ी पर सफ़ेद वस्त्र, जटा और जनेऊ वाले पुरुष हाथ उठाकर बात कर रहे हैं; आगे दो घोड़े, पीछे बर्फ़ीले पहाड़ और कच्चे घरों का गांव। दाएं सफ़ेद चूड़ियों और लाल-सफ़ेद पारंपरिक परिधान में खड़ी स्त्रियां उन्हें घेरे हुए हैं।",
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "note": "यह देवदत्त पटनायक की टिप्पणी है। वे वैदिक ज्ञान के प्रचार को ‘ब्राह्मण-विरोधी’ कहने की प्रवृत्ति से शुरू करते हैं और 15 बिंदुओं में इतिहास, जाति, धन, धर्म और शास्त्रों पर अपने आरोप गिनाते हैं। इसमें ज़ेड-93 जीन, घोड़ों के आगमन, राखीगढ़ी, बौद्ध-जैन प्रभाव और ब्रह्मवैवर्त पुराण जैसे दावे हैं। ये लेखक के शब्द और व्याख्या हैं; देशकाल इन दावों की स्वतंत्र पुष्टि नहीं करता।",
+ "pull": "हमें ख़ुद को याद दिलाना चाहिए कि कैसे ब्राह्मणों ने पैसों के लालच में वेदों के साथ विश्वासघात किया और भारत को निराश किया…",
+ "sawal": "वेदों का द्वार सबके लिए खुला करने वाले आज ‘ब्राह्मण-विरोधी’ क्यों ठहराये जाते हैं?",
+ "homePoints": [
+  "देवदत्त पटनायक का आरोप: ब्राह्मणों ने पैसों के लालच में वेदों के साथ विश्वासघात किया और भारत को निराश किया।",
+  "उनके मुताबिक़ एआई ने शूद्रों के लिए वैदिक ग्रंथ पढ़ना आसान कर दिया है, और इसी से ‘ब्राह्मण लॉबी’ नाराज़ है।",
+  "लेख 15 बिंदुओं में घोड़ों, ज़ेड-93 जीन, जाति-जनेऊ, धन-सत्ता, मांस-शाकाहार और संन्यास तक अपने आरोप गिनाता है।"
+ ],
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "firstPub": {
+  "hi": "यह लेख देवदत्त पटनायक का है।",
+  "en": "This piece is by Devdutt Pattanaik.",
+  "ur": "یہ مضمون دیودت پٹنایک کا ہے۔"
+ },
+ "translationNote": "हिंदी पाठ: देवदत्त पटनायक",
+ "body": [
+  "आज जो कोई भी वैदिक ज्ञान का प्रचार करता है, उसे 'ब्राह्मण-विरोधी' कहा जाता है…",
+  "ब्राह्मण लॉबी इस बात से बहुत ग़ुस्से में है कि अब शूद्र AI (आर्टिफिशियल इंटेलिजेंस) की मदद से आसानी से वैदिक ग्रंथों को पढ़ सकते हैं…",
+  "हमें ख़ुद को याद दिलाना चाहिए कि कैसे ब्राह्मणों ने पैसों के लालच में वेदों के साथ विश्वासघात किया और भारत को निराश किया…",
+  "1. ब्राह्मण 3500 साल पहले घोड़ों के साथ भारत आए थे (उनमें रूस का Z-93 जीन पाया जाता है, जो भारत का मूल जीन नहीं है)।",
+  "2. उन्होंने स्थानीय भारतीय महिलाओं से विवाह किया; राखीगढ़ी में ऐसी महिलाओं के साक्ष्य मिले हैं जो चूड़ियां पहनती थीं और गोमांस व सूअर का मांस खाती थीं।",
+  "3. इन महिलाओं ने उन्हें 'आत्मा' का रहस्य सिखाया - कि बायां हाथ, दाएं हाथ से कमतर नहीं होता।",
+  "4. इसके बजाय, ब्राह्मण पुरुषों ने 'जाति' का रास्ता चुना ताकि वे ख़ुद को और अपने बेटों को श्रेष्ठ बता सकें - इसलिए उन्होंने 'जनेऊ' धारण किया, जो शरीर को असमान हिस्सों में बांटता है।",
+  "5. उन्होंने आत्म-ज्ञान के बजाय धन और सत्ता को चुना; वे ज़मींदारों और व्यापारियों के पीछे भागे और अपने प्रायोजकों (फंड देने वालों) के इशारों पर काम किया… जबकि उनका असली काम अमीरों और सत्ताधारियों को 'आत्म-ज्ञान' देकर सही राह दिखाना था… वे अपना मुख्य कर्तव्य ही भूल गये।",
+  "6. बौद्धों से ब्राह्मणों ने सीखा कि महिलाओं का शरीर 'अपवित्र' है और आध्यात्मिक विकास के लिए अनुपयुक्त है, क्योंकि उनमें मासिक धर्म (रक्तस्राव) होता है।",
+  "7. जैनियों से उन्होंने सीखा कि जानवरों के मांस की तुलना में पौधों (वनस्पतियों) का सेवन बेहतर है, क्योंकि पेड़ों को दर्द नहीं होता और उनसे ख़ून नहीं निकलता… ये दोनों ही 'अपरिग्रह' (संग्रह न करने) के बारे में कम और 'अहिंसा' के बारे में ज़्यादा बात करते हैं… इस तरह, 'शाकाहारी कैंटीनों' के ज़रिए लालच को बढ़ावा दिया गया।",
+  "8. ब्राह्मणों ने शिव की पत्नी सती को एक ब्राह्मण (दक्ष) की बेटी बना दिया।",
+  "9. ब्राह्मणों ने विष्णु की पत्नी लक्ष्मी को एक ब्राह्मण (भार्गव) की बेटी बना दिया।",
+  "10. ब्राह्मणों ने बुद्ध और जिन (जैन धर्म के तीर्थंकर) को विष्णु का 9वां अवतार बना दिया…",
+  "11. ब्राह्मणों ने कहा कि परशुराम ने अपने पिता के आदेश पर अपनी ही मां का सिर काट दिया, क्योंकि उसने किसी दूसरे पुरुष के बारे में \"सोचा\" था। उन्होंने यह भी बताया कि कैसे ब्राह्मण गौतम ने अहिल्या को पत्थर बना दिया और वैदिक देवताओं के राजा इंद्र को नपुंसक बना दिया।",
+  "12. ब्राह्मणों ने भारत को 'शुद्ध' हिंदुओं (जो उन्हें पैसा देते हैं) और 'अशुद्ध' हिंदुओं (जो इतने ग़रीब हैं कि उन्हें पैसा नहीं दे सकते) में बांट दिया… आज सभी कैंटीन और मंदिरों में 'शुद्ध' (अमीर) भक्तों के लिए भोजन परोसा जाता है… जबकि ग़रीब लोग वहां साफ़-सफाई का काम करते हैं।",
+  "13. आज ब्राह्मण इतिहास के ख़िलाफ़ हैं - क्योंकि इतिहास उनके उस झूठ को बेनकाब कर देगा कि 7000 साल पहले भारत में घोड़े मौजूद थे (विज्ञान साफ़ तौर पर कहता है कि घोड़े और ब्राह्मणों का Z-93 जीन 3500 साल पहले रूस से आए थे)।",
+  "14. आज ब्राह्मण विज्ञान के ख़िलाफ़ हैं - क्योंकि विज्ञान यह उजागर कर देगा कि वेद पशु मांस के रूप में प्रोटीन के सेवन को बढ़ावा देते हैं। हर धर्मशास्त्र में कहा गया है कि पूर्वजों को मांस पसंद था।",
+  "15. ब्राह्मण आपको यह नहीं बताएंगे कि ब्रह्मवैवर्त पुराण के अनुसार, कलयुग में संन्यासी बनना मना है… यह एक बहुत बड़ा पाप है… हर किसी को शादी करनी चाहिए और \"तीन बच्चे\" पैदा करने चाहिए।"
+ ],
+ "en": {
+  "h": "Why is anyone who spreads Vedic knowledge called anti-Brahmin?",
+  "dek": "Devdutt Pattanaik says that promoting Vedic knowledge today invites the label ‘anti-Brahmin’, even as AI makes Vedic scriptures easy for Shudras to read and the ‘Brahmin lobby’ is furious. He sets out his charge sheet in 15 points: coming with horses, marrying local women, the janeu and caste, the pursuit of money and power, Buddhist and Jain influence, making Sati and Lakshmi daughters of Brahmins, turning the Buddha and the Jina into avatars, double standards over animal flesh and vegetarianism, and a Puranic ban on sannyasa in the Kali Yuga.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "src": "Devdutt Pattanaik",
+  "srcDate": null,
+  "srcUrl": null,
+  "translationNote": "English text: Devdutt Pattanaik",
+  "photo": "/media/vishesh/devdutt-vedic-gyan-brahmin-virodhi.jpg",
+  "photoW": 1536,
+  "photoH": 1024,
+  "photoCap": "Illustration: courtesy of the author.",
+  "bandCap": "Devdutt Pattanaik",
+  "bandPhoto": null,
+  "bandPos": null,
+  "bandAlt": "Portrait of Devdutt Pattanaik",
+  "photoAlt": "Illustration: at left, men in white cloth, with topknots and sacred threads, sit on an ox-cart and speak with raised hands; two horses stand before them, with snow-covered mountains and a village of mud houses behind. At right, women in white bangles and red-and-white patterned garments stand around them.",
+  "note": "This is a comment by Devdutt Pattanaik. He begins with the tendency to call the spread of Vedic knowledge ‘anti-Brahmin’ and lists, in 15 points, his accusations about history, caste, money, religion and scripture. They include claims about the Z-93 gene, the arrival of horses, Rakhigarhi, Buddhist and Jain influence and the Brahmavaivarta Purana. These are the author’s words and interpretation; Deshkaal does not independently verify these claims.",
+  "pull": "We must remind ourselves how Brahmins betrayed Vedas and failed Bharat in their lust for money…",
+  "sawal": "Why are those who open the Vedas to everyone today called ‘anti-Brahmin’?",
+  "homePoints": [
+   "Devdutt Pattanaik’s charge: in their lust for money, Brahmins betrayed the Vedas and failed Bharat.",
+   "He says AI has made Vedic scriptures easy for Shudras to read, and that this is why the ‘Brahmin lobby’ is angry.",
+   "The piece lists 15 accusations, from horses and the Z-93 gene to caste, money, meat and vegetarianism, and sannyasa."
+  ],
+  "body": [
+   "Anyone who promotes Vedic knowledge today is called anti-Brahmin…",
+   "Brahmin lobby is furious that Shudras can now easily read Vedic scriptures using AI…",
+   "We must remind ourselves how Brahmins betrayed Vedas and failed Bharat in their lust for money…",
+   "1. Brahmins came to Bharat with horses 3500 years ago (they carry Z-93 gene from Russia which is not native to India)",
+   "2. They married local Bharatiya women who wore bangles and ate beef and pork at Rakhigarhi",
+   "3. These women taught them the secret of \"atma\" - that left hand is not inferior to right hand",
+   "4. The Brahmin men chose \"jati\" instead to say they and their sons are superior - so they wore janeu thread that divides body unequally",
+   "5. They chose money and power over self-knowledge and chased landlords and merchants and did whatever their funders told them to do … their job was to temper the rich and power with \"atma-gyan\" …they forgot their primary job",
+   "6. From Buddhists, Brahmins learnt that female flesh is filthy and unsuitable for spiritual growth as they bleed",
+   "7. From Jains, Brahmins learnt that plant flesh is better than animal flesh as trees do not feel pain and do no bleed …both talk less about \"Aparigraha\"…and more about \"Ahimsa\"…thus promoting greed enabled by \"vegetarian canteens\".",
+   "8. Brahmins turned Sati, the wife of Shiva into daughter of a Brahmin (Daksha)",
+   "9. Brahmins turned Lakshmi, the wife of Vishnu into daughter of a Brahmin (Bhargava)",
+   "10. Brahmins turned Buddha and Jina into 9th avatar of Vishnu…",
+   "11. Brahmins said Parashuram beheaded his own mother on his father's orders because she \"thought\" of another man and they told how Brahmin Gautam turned Ahalya into stone and even castrated Indra, king of Vedic gods",
+   "12. Brahmins divided Bharat into pure Hindus (who fund them) and impure Hindus (who are too poor to fund them)…today all canteens and temples serve food of the \"pure\" patrons of Brahmins… the poor are cleaning staff",
+   "13. Today Brahmins are against history - because history will expose the lies they tell that horses existed 7000 years ago in Bharat (science clearly says horses and Z-93 gene of Brahmins comes from Russia, 3500 years ago)",
+   "14. Today Brahmins are against science - because it will expose that vedas promote consumption of protein in the form of animal flesh. Every Dharma-shastra says ancestors love meat.",
+   "15. Brahmins will not tell you that as per Brahmavaivarta Purana in Kali Yuga to be a sanyasi is forbidden…it is a terrible sin … everyone must marry and produce \"three children\" ."
+  ],
+  "tr": "English text: Devdutt Pattanaik.",
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator. He reads myth through stories, symbols and rituals. He has written over fifty books and over a thousand columns, translated into fifteen languages."
+ },
+ "ur": {
+  "h": "جو ویدک علم پھیلاتا ہے، وہی برہمن دشمن کیوں؟",
+  "dek": "دیودت پٹنائک کہتے ہیں کہ آج ویدک علم کی تبلیغ کو 'برہمن دشمن' کہا جاتا ہے، جبکہ مصنوعی ذہانت (AI) کی مدد سے شودر بھی وید پڑھ سکتے ہیں اور برہمن لابی اس سے ناراض ہے۔ وہ 15 نکات میں اپنا الزام نامہ لکھتے ہیں: گھوڑوں کے ساتھ آنا، مقامی عورتوں سے شادی، جنیو اور ذات، دولت و اقتدار کے پیچھے بھاگنا، بدھ مت اور جین مت کا اثر، پرانوں میں ستی اور لکشمی کی ذات بدلنا، بدھ اور جین کو اوتار بنانا، گوشت اور سبزی خوری کے دوہرے معیار، اور کل یوگ میں سنیاس پر پابندی۔",
+  "by": "دیودت پٹنایک",
+  "tag": "ہم سفر خصوصی",
+  "src": "دیودت پٹنایک",
+  "srcDate": null,
+  "srcUrl": null,
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "photo": "/media/vishesh/devdutt-vedic-gyan-brahmin-virodhi.jpg",
+  "photoW": 1536,
+  "photoH": 1024,
+  "photoCap": "تصویر: بشکریہ مصنف",
+  "bandCap": "دیودت پٹنایک",
+  "bandPhoto": null,
+  "bandPos": null,
+  "bandAlt": "دیودت پٹنایک کی تصویر",
+  "photoAlt": "خاکہ: بائیں طرف بیل گاڑی پر سفید کپڑے، جٹا اور جنیو والے مرد ہاتھ اٹھا کر بات کر رہے ہیں؛ آگے دو گھوڑے، پیچھے برفیلے پہاڑ اور کچے گھروں کا گاؤں۔ دائیں طرف سفید چوڑیاں اور سرخ و سفید روایتی لباس میں کھڑی عورتیں انہیں گھیرے ہوئے ہیں۔",
+  "note": "یہ دیودت پٹنائک کا تبصرہ ہے۔ وہ ویدک علم کی تبلیغ کو 'برہمن دشمن' کہنے کے رجحان سے شروع کرتے ہیں اور 15 نکات میں تاریخ، ذات، دولت، مذہب اور شاستروں پر اپنے الزامات گنتے ہیں۔ اس میں Z-93 جین، گھوڑوں کی آمد، راکھی گڑھی، بدھ مت اور جین مت کے اثرات اور برہماویورت پران جیسے دعوے ہیں۔ یہ مصنف کے الفاظ اور تشریح ہیں؛ دیش کال ان دعووں کی آزادانہ تصدیق نہیں کرتا۔",
+  "pull": "ہمیں خود کو یاد دلانا چاہیے کہ برہمنوں نے پیسے کی لالچ میں ویدوں سے کیسے غداری کی اور بھارت کو مایوس کیا…",
+  "sawal": "ویدوں کا دروازہ سب کے لیے کھولنے والے آج 'برہمن دشمن' کیوں ٹھہرائے جاتے ہیں؟",
+  "homePoints": [
+   "دیودت پٹنائک کا الزام: برہمنوں نے پیسے کی لالچ میں ویدوں سے غداری کی اور بھارت کو مایوس کیا۔",
+   "ان کے مطابق مصنوعی ذہانت نے شودروں کے لیے ویدک کتابیں پڑھنا آسان کر دیا ہے، اور اسی سے 'برہمن لابی' ناراض ہے۔",
+   "مضمون 15 نکات میں گھوڑوں، Z-93 جین، ذات اور جنیو، دولت و اقتدار، گوشت اور سبزی خوری سے لے کر سنیاس تک اپنے الزامات گنتا ہے۔"
+  ],
+  "body": [
+   "آج جو بھی ویدک علم کی تبلیغ کرتا ہے، اسے 'برہمن دشمن' کہا جاتا ہے…",
+   "برہمن لابی اس بات سے بہت ناراض ہے کہ اب شودر مصنوعی ذہانت (AI) کی مدد سے آسانی سے ویدک کتابیں پڑھ سکتے ہیں…",
+   "ہمیں خود کو یاد دلانا چاہیے کہ برہمنوں نے پیسے کی لالچ میں ویدوں سے کیسے غداری کی اور بھارت کو مایوس کیا…",
+   "1. برہمن 3500 سال پہلے گھوڑوں کے ساتھ بھارت آئے تھے (ان میں روس کا Z-93 جین پایا جاتا ہے، جو بھارت کا اصل جین نہیں ہے)۔",
+   "2. انہوں نے مقامی بھارتی عورتوں سے شادی کی؛ راکھی گڑھی میں ایسی عورتوں کے شواہد ملے ہیں جو چوڑیاں پہنتی تھیں اور گائے کا گوشت اور سور کا گوشت کھاتی تھیں۔",
+   "3. ان عورتوں نے انہیں 'آتما' کا راز سکھایا — کہ بایاں ہاتھ دائیں ہاتھ سے کم نہیں ہوتا۔",
+   "4. اس کے بجائے، برہمن مردوں نے 'جات' کا راستہ چنا تاکہ وہ خود کو اور اپنے بیٹوں کو اعلیٰ بتا سکیں — اسی لیے انہوں نے 'جنیو' پہنا، جو جسم کو نابرابر حصوں میں بانٹتا ہے۔",
+   "5. انہوں نے آتما گیان کے بجائے دولت اور اقتدار چنا؛ وہ زمینداروں اور تاجروں کے پیچھے بھاگے اور اپنے اسپانسرز (پیسہ دینے والوں) کے اشاروں پر کام کیا… جبکہ ان کا اصل کام امیروں اور اقتدار والوں کو 'آتما گیان' دے کر صحیح راہ دکھانا تھا… وہ اپنا بنیادی فرض ہی بھول گئے۔",
+   "6. برہمنوں نے بدھوں سے سیکھا کہ عورت کا جسم 'ناپاک' ہے اور روحانی ترقی کے لیے نامناسب ہے، کیونکہ انہیں ماہواری (خون بہنا) ہوتی ہے۔",
+   "7. جینیوں سے انہوں نے سیکھا کہ جانوروں کے گوشت کے مقابلے میں پودوں (نباتات) کا کھانا بہتر ہے، کیونکہ درختوں کو درد نہیں ہوتا اور ان سے خون نہیں نکلتا… یہ دونوں 'اپری گرہ' (جمع نہ کرنا) کے بارے میں کم اور 'اہنسا' کے بارے میں زیادہ بات کرتے ہیں… اس طرح، 'سبزی خور کینٹینوں' کے ذریعے لالچ کو بڑھایا گیا۔",
+   "8. برہمنوں نے شیو کی بیوی ستی کو ایک برہمن (دکش) کی بیٹی بنا دیا۔",
+   "9. برہمنوں نے وشنو کی بیوی لکشمی کو ایک برہمن (بھارگو) کی بیٹی بنا دیا۔",
+   "10. برہمنوں نے بدھ اور جین (جین مذہب کے تیرتھنکر) کو وشنو کا 9واں اوتار بنا دیا…",
+   "11. برہمنوں نے کہا کہ پرشورام نے اپنے باپ کے حکم پر اپنی ہی ماں کا سر قلم کر دیا، کیونکہ اس نے کسی دوسرے مرد کے بارے میں \"سوچا\" تھا۔ انہوں نے یہ بھی بتایا کہ برہمن گوتم نے اہلیا کو پتھر بنا دیا اور ویدک دیوتاؤں کے راجہ اندر کو نامرد بنا دیا۔",
+   "12. برہمنوں نے بھارت کو 'پاک' ہندوؤں (جو انہیں پیسہ دیتے ہیں) اور 'ناپاک' ہندوؤں (جو اتنے غریب ہیں کہ انہیں پیسہ نہیں دے سکتے) میں تقسیم کر دیا… آج تمام کینٹینوں اور مندروں میں 'پاک' (امیر) عقیدت مندوں کے لیے کھانا پیش کیا جاتا ہے… جبکہ غریب لوگ وہاں صفائی کا کام کرتے ہیں۔",
+   "13. آج برہمن تاریخ کے خلاف ہیں — کیونکہ تاریخ ان کے اس جھوٹ کو بے نقاب کر دے گی کہ 7000 سال پہلے بھارت میں گھوڑے موجود تھے (سائنس واضح طور پر کہتی ہے کہ گھوڑے اور برہمنوں کا Z-93 جین 3500 سال پہلے روس سے آئے تھے)۔",
+   "14. آج برہمن سائنس کے خلاف ہیں — کیونکہ سائنس یہ آشکار کر دے گی کہ وید جانوری گوشت کی صورت میں پروٹین کے استعمال کو فروغ دیتے ہیں۔ ہر دھرم شاستر میں کہا گیا ہے کہ آبا و اجداد کو گوشت پسند تھا۔",
+   "15. برہمن آپ کو یہ نہیں بتائیں گے کہ برہماویورت پران کے مطابق، کل یوگ میں سنیاسی بننا منع ہے… یہ بہت بڑا گناہ ہے… ہر کسی کو شادی کرنی چاہیے اور \"تین بچے\" پیدا کرنے چاہئیں۔"
+  ],
+  "tr": "اردو ترجمہ: دیش کال ڈیسک",
+  "bio": "دیودت پٹنایک اساطیر کے ماہر، مصنف اور مصور ہیں۔ وہ کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھتے ہیں۔ انھوں نے پچاس سے زیادہ کتابیں اور ایک ہزار سے زیادہ کالم لکھے ہیں، جن کے پندرہ زبانوں میں ترجمے ہوئے ہیں۔"
+ }
+}
