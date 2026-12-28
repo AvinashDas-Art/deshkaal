@@ -750,7 +750,8 @@ const bodyHtml = a => { const at = k => new Map(a[k] || []), H = at("heads"), V 
 function articlePage(a) {
   const others = all.filter(x => x.id !== a.id && x.cat === a.cat).concat(today.items.filter(x => x.id !== a.id && x.cat !== a.cat)).slice(0, 6);
   const data = { id: a.id, h: a.h, dek: a.dek, body: a.body };
-  const ld = { "@context": "https://schema.org", "@type": "Article", headline: a.h, description: a.dek, datePublished: a.day, inLanguage: LG, publisher: { "@type": "Organization", name: BRAND[LG] }, isBasedOn: a.url };
+  const ogImage = fs.existsSync(path.join("public", "og", a.id + ".png")) ? `/og/${a.id}.png` : "/og.png";
+  const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: a.h, description: a.dek, image: [SITE + ogImage], datePublished: a.day + "T06:00:00+05:30", inLanguage: LG, mainEntityOfPage: SITE + href(a), author: { "@type": "Organization", name: BRAND[LG], url: SITE + PRE + "/" }, publisher: { "@type": "Organization", name: BRAND[LG], url: SITE + "/", logo: { "@type": "ImageObject", url: SITE + "/icons/icon-512.png" } }, isBasedOn: a.url };
   const body = `<article class="read">
     <a class="back" href="${PRE}/">${T.back}</a>
     <p class="kicker" style="margin-top:22px">${catKicker(a.cat)}</p>
@@ -774,7 +775,7 @@ function articlePage(a) {
   <script type="application/json" id="article-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
   const alt = Object.fromEntries(LANGS.filter(l => HAS[l].has(a.id)).map(l => [l, hrefL(a, l)]));
-  return layout({ title: a.h, desc: a.dek, url: href(a), body, catOn: a.cat, published: a.day, alt, image: fs.existsSync(path.join("public", "og", a.id + ".png")) ? `/og/${a.id}.png` : "/og.png" });
+  return layout({ title: a.h, desc: a.dek, url: href(a), body, catOn: a.cat, published: a.day, alt, image: ogImage });
 }
 const LA = {
   hi: { k: "आंदोलन का संग्रह", t: "दिल्ली में SIR के ख़िलाफ़ चले मूवमेंट का लाइव आर्काइव", s: "घंटे-दर-घंटे दर्ज हुई दीवारें: ख़बरें, वीडियो, पोस्ट और रीलें, जैसे उस दिन आयीं। तारीख़ पर क्लिक करके उस दिन की दीवार खोलिए।", open: "दीवार खोलिए →", empty: "अभी कोई दीवार नहीं।", liveNow: "आज की दीवार →" },
@@ -1050,8 +1051,10 @@ for (const l of ["en", "ur"]) {
 setLang("hi"); days = DAYS_HI; all = days.flatMap(d => d.items); today = days[0];
 out("feed.xml", feed());
 { const asc = [...DAYS_HI].sort((a, b) => a.date.localeCompare(b.date)), desc = [...asc].reverse();
-  asc.forEach((d, i) => out(`akhbar/${d.date}/index.html`, akhbarPage(d, i + 1, desc)));
-  out("akhbar/index.html", akhbarPage(desc[0], asc.length, desc).replace('<link rel="canonical"', `<meta name="robots" content="noindex"><link rel="canonical"`)); }
+  /* ई-पेपर में उसी दिन के लेख पूरे के पूरे दोहराए जाते हैं, इसलिए Google के लिए हर अंक noindex है (28 दिसंबर 2026) */
+  const hideFromSearch = h => h.replace('<link rel="canonical"', `<meta name="robots" content="noindex,follow"><link rel="canonical"`);
+  asc.forEach((d, i) => out(`akhbar/${d.date}/index.html`, hideFromSearch(akhbarPage(d, i + 1, desc))));
+  out("akhbar/index.html", hideFromSearch(akhbarPage(desc[0], asc.length, desc))); }
 out("akhbar.css", fs.readFileSync("src/akhbar.css", "utf8"));
 PUB_TOONS.forEach(c => out(cartoonURL(c).slice(1) + "index.html", cartoonPage(c)));
 LIVE_ARTISTS.forEach(slug => out(`cartoon/${slug}/index.html`, artistPage(slug)));

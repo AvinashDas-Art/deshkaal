@@ -37,8 +37,12 @@ function lastmod(page,site) {
   /* राजेंद्र धोड़पकर के कार्टून सीधे /cartoon/तारीख़/ पर हैं, कलाकार के नाम वाले पते पर नहीं */
   return newest(section)||(/\/cartoon\//.test(p)?newest(lang+'/cartoon/2'):'');
 }
+/* साइटमैप में सिर्फ़ वे पन्ने जिन्हें Google पहले पढ़े (28 दिसंबर 2026): Google रोज़ गिने-चुने नये पन्ने ही पढ़ता है और
+   7,000 से ज़्यादा क़तार में थे। उर्दू टिप्पणियां और कार्टूनों के अंग्रेज़ी-उर्दू पन्ने खोज में आ सकते हैं (noindex नहीं हैं,
+   hreflang और भाषा के मेन्यू से जुड़े हैं), बस साइटमैप में आगे नहीं किये जाते। */
+const inSitemap=(page,site)=>page.indexable&&!/^\/(?:ur\/lekh|(?:en|ur)\/cartoon)\/./.test(page.url.slice(site.length));
 function sitemap(root,site) {
-  const pages=pagesIn(root,site).filter(p=>p.indexable);
+  const pages=pagesIn(root,site).filter(p=>inSitemap(p,site));
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p=>{const d=lastmod(p,site);return `<url><loc>${xml(p.url)}</loc>${d?`<lastmod>${d}</lastmod>`:''}</url>`}).join('\n')}\n</urlset>\n`;
 }
 function newsSitemap(root,site){
@@ -48,4 +52,4 @@ function newsSitemap(root,site){
   const title=h=>(h.match(/<meta property="og:title" content="([^"]*)"/i)||[])[1]||(h.match(/<title>([^<]*)<\/title>/i)||[])[1]||'';
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${pages.map(p=>`<url><loc>${xml(p.url)}</loc><news:news><news:publication><news:name>देशकाल</news:name><news:language>hi</news:language></news:publication><news:publication_date>${p.published}</news:publication_date><news:title>${xml(title(p.html).replace(/&quot;/g,'"').replace(/&amp;/g,'&'))}</news:title></news:news></url>`).join('\n')}\n</urlset>\n`;
 }
-module.exports={pagesIn,lastmod,sitemap,newsSitemap};
+module.exports={pagesIn,inSitemap,lastmod,sitemap,newsSitemap};
