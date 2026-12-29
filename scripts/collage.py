@@ -940,7 +940,72 @@ def motif_museum_tunnel(canvas, rnd, size):
         shadow_paste(canvas, lay, (x - 17, gy - h - 6), blur=2, off=(1, 2), alpha=60)
 
 
-MOTIFS = {"pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash, "museum-tunnel": motif_museum_tunnel}
+def motif_baarish_kamra(canvas, rnd, size):
+    """बारिश की रात, नदी किनारे टीन की छत वाला छोटा कमरा, दरवाज़े की रोशनी में दो दोस्त, ऊपर बचपन की पतंग."""
+    W, H = size
+    # पीछे दूर की पहाड़ी और नदी
+    paper_poly(canvas, rnd, [(-20, 560), (210, 470), (430, 540), (700, 455), (960, 530), (W + 20, 470), (W + 20, H + 20), (-20, H + 20)], (30, 58, 86))
+    paper_poly(canvas, rnd, [(-20, 655), (W + 20, 628), (W + 20, H + 20), (-20, H + 20)], (18, 30, 48))
+    paper_poly(canvas, rnd, [(-20, 742), (W + 20, 716), (W + 20, H + 20), (-20, H + 20)], (58, 104, 128))
+    # दरवाज़े की रोशनी ज़मीन पर
+    x0, x1, top, bot = 560, 1010, 330, 672
+    glow = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    ImageDraw.Draw(glow).polygon([(v(660), v(bot)), (v(910), v(bot)), (v(1040), v(H)), (v(530), v(H))], fill=(255, 206, 104, 120))
+    canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(v(9))))
+    # कमरा
+    paper_poly(canvas, rnd, [(x0, top), (x1, top - 6), (x1, bot), (x0, bot)], (150, 92, 64))
+    paper_poly(canvas, rnd, [(652, 388), (918, 386), (918, bot), (652, bot)], (252, 206, 104), off=(0, 0), blur=2, alpha=60)
+    d = ImageDraw.Draw(canvas)
+    # लटका बल्ब
+    d.line((v(785), v(388), v(785), v(424)), fill=(60, 34, 24, 255), width=v(3))
+    halo = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    ImageDraw.Draw(halo).ellipse((v(735), v(388), v(835), v(488)), fill=(255, 246, 206, 190))
+    canvas.alpha_composite(halo.filter(ImageFilter.GaussianBlur(v(12))))
+    d = ImageDraw.Draw(canvas)
+    d.ellipse((v(774), v(424), v(796), v(450)), fill=(255, 252, 232, 255))
+    # आमने-सामने बैठे दो दोस्त, बीच में थाली
+    for cx, m, col in ((716, 1, (30, 34, 52)), (854, -1, (150, 40, 34))):
+        X = lambda dx: cx + m * dx
+        paper_poly(canvas, rnd, [(X(-34), 664), (X(-36), 590), (X(-24), 552), (X(2), 540), (X(22), 560), (X(28), 610), (X(62), 640), (X(60), 664)], col, amp=1.2, off=(3, 4), blur=3, alpha=90)
+        paper_poly(canvas, rnd, [(X(16), 566), (X(46), 606), (X(60), 600), (X(63), 611), (X(42), 621), (X(8), 588)], col, amp=.8, off=(2, 3), blur=2, alpha=90)
+        head = [(X(4) + 23 * math.cos(k / 40 * 2 * math.pi), 514 + 27 * math.sin(k / 40 * 2 * math.pi)) for k in range(40)]
+        paper_poly(canvas, rnd, head, (112, 68, 46), amp=.6, step=30, off=(3, 4), blur=3, alpha=90)
+        paper_poly(canvas, rnd, [(X(-22), 516), (X(-20), 494), (X(-2), 482), (X(20), 488), (X(26), 502), (X(4), 503), (X(-8), 522)], (20, 16, 20), amp=.6, step=30, off=(0, 0), blur=1, alpha=0)
+    d = ImageDraw.Draw(canvas)
+    d.ellipse((v(752), v(640), v(818), v(660)), fill=(236, 236, 232, 255))
+    d.ellipse((v(762), v(643), v(808), v(655)), fill=(190, 120, 52, 255))
+    # टीन की छत: नालीदार चादर
+    rx0, rx1, ry0, ry1 = 508, 1062, 262, 352
+    paper_poly(canvas, rnd, [(rx0 + 44, ry0), (rx1 - 40, ry0 - 8), (rx1, ry1 - 8), (rx0, ry1)], (150, 160, 170))
+    d = ImageDraw.Draw(canvas)
+    n = 23
+    for i in range(1, n):
+        t = i / n
+        a, b = (rx0 + 44 + t * (rx1 - rx0 - 84), ry0 - 8 * t + 3), (rx0 + t * (rx1 - rx0), ry1 - 8 * t - 3)
+        d.line((v(a[0]), v(a[1]), v(b[0]), v(b[1])), fill=((108, 118, 130, 255) if i % 2 else (190, 198, 204, 255)), width=v(6))
+    for bx, by in ((640, 300), (900, 292)):          # छत दबाने की ईंटें
+        paper_poly(canvas, rnd, [(bx, by), (bx + 46, by - 3), (bx + 48, by + 18), (bx + 2, by + 21)], (176, 66, 44), amp=1, off=(3, 5), blur=3)
+    # पतंग और उसकी डोर
+    kx, ky = 330, 330
+    s_ = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    path = bezier((kx, ky + 60), (kx + 40, ky + 200), (kx + 170, ky + 60), (rx0 + 30, ry1 - 30), 80)
+    ImageDraw.Draw(s_).line([(v(x), v(y)) for x, y in path], fill=(240, 232, 214, 210), width=v(2.4), joint="curve")
+    canvas.alpha_composite(s_)
+    paper_poly(canvas, rnd, [(kx, ky - 84), (kx + 74, ky), (kx, ky + 62), (kx - 74, ky)], (214, 52, 40), amp=1.4)
+    paper_poly(canvas, rnd, [(kx, ky - 84), (kx + 74, ky), (kx, ky)], (240, 176, 52), amp=1, off=(0, 0), blur=1, alpha=0)
+    paper_poly(canvas, rnd, [(kx, ky + 54), (kx + 20, ky + 92), (kx - 20, ky + 92)], (240, 176, 52), amp=1, off=(3, 4), blur=3)
+    # मूसलाधार: दरवाज़े की रोशनी छोड़कर हर जगह
+    rain = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    rd = ImageDraw.Draw(rain)
+    for _ in range(430):
+        x, y, L = rnd.uniform(-20, W + 60), rnd.uniform(-40, H), rnd.uniform(26, 78)
+        if 640 < x < 930 and y + L > 372 and y < bot:
+            continue
+        rd.line((v(x), v(y), v(x - L * .24), v(y + L)), fill=(206, 224, 236, rnd.randint(70, 165)), width=v(rnd.uniform(1.2, 2.6)))
+    canvas.alpha_composite(rain)
+
+
+MOTIFS = {"baarish-kamra": motif_baarish_kamra, "pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash, "museum-tunnel": motif_museum_tunnel}
 
 
 def build(spec):

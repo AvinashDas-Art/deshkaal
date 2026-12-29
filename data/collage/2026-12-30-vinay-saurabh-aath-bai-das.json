@@ -1,0 +1,45 @@
+{
+  "out": "public/media/hamsafar/2026-12-30-vinay-saurabh-aath-bai-das-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 823,
+  "bg": [
+    24,
+    44,
+    74
+  ],
+  "dark": [
+    8,
+    14,
+    30
+  ],
+  "halftone": [
+    34,
+    62,
+    98
+  ],
+  "motif": "baarish-kamra",
+  "strips": [
+    {
+      "t": "कौन, विनय!",
+      "x": 170,
+      "y": 64,
+      "r": -4,
+      "style": "paper",
+      "px": 54,
+      "front": true
+    },
+    {
+      "t": "मुझे हमेशा लगता था कि हम मिलेंगे",
+      "x": 150,
+      "y": 716,
+      "r": 2,
+      "style": "paper",
+      "px": 40,
+      "front": true
+    }
+  ],
+  "manual": true
+}

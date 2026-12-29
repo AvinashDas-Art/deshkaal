@@ -538,6 +538,8 @@ module.exports = function (H) {
     const paraHtml = p => { const r = w.fn ? p.match(/^\[(\d{1,2})\] /) : null; return r ? `<p class="hw-ref" id="sandarbh-${r[1]}"><b>[${r[1]}]</b> ${linkify(p.slice(r[0].length))}</p>` : fnRef(paraHtml0(p)); };
     const linkify = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
     const fig = (im, cls = "") => `<figure class="hw-fig ${cls}"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.landscape === true ? ' style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 47%"' : ""}${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy">${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`;
+    /* कविता: हर पंक्ति अपनी; मोबाइल पर मुड़ी पंक्ति थोड़ा भीतर से शुरू होती है, ताकि नयी पंक्ति का धोखा न हो */
+    const stanza = s => `<p>${esc(s).split("\n").map(l => `<span class="hw-pl">${l.trim() ? l : "&nbsp;"}</span>`).join("")}</p>`;
     let main = "";
     if (w.kind === "cartoon") {
       main = `<figure class="toon-board big hw-toon"><a class="toon-frame" href="${esc(imgs[0].src)}" target="_blank" rel="noopener"><span class="toon-tape l"></span><span class="toon-tape r"></span><img src="${esc(imgs[0].src)}" alt="${esc(imgs[0].alt || w.h)}"${imgs[0].w ? ` width="${imgs[0].w}" height="${imgs[0].h}"` : ""}></a><figcaption><span class="toon-sig">${esc(w.by)}</span><span>${esc(imgs[0].cap || "")}</span></figcaption></figure>
@@ -547,8 +549,8 @@ module.exports = function (H) {
     } else if (w.kind === "kavita") {
       const intro = (w.intro || []).length ? `<div class="hw-body hw-intro">${w.intro.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : "";
       const verse = w.poems && w.poems.length
-        ? w.poems.map((p, i) => `<section class="hw-poem" aria-labelledby="poem-${i + 1}"><h2 id="poem-${i + 1}">${i + 1}. ${esc(p.h)}</h2>${p.stanzas.map(s => `<p>${esc(s)}</p>`).join("")}</section>`).join("")
-        : `<div class="hw-poem">${body.map(s => `<p>${esc(s)}</p>`).join("")}</div>`;
+        ? w.poems.map((p, i) => `<section class="hw-poem" aria-labelledby="poem-${i + 1}"><h2 id="poem-${i + 1}">${i + 1}. ${esc(p.h)}</h2>${p.stanzas.map(stanza).join("")}</section>`).join("")
+        : `<div class="hw-poem">${body.map(stanza).join("")}</div>`;
       const firstPublished = w.first_published ? `<p class="fine">${esc(w.first_published)}</p>` : "";
       /* मूल मराठी + हिंदी अनुवाद: सिर्फ़ हिंदी पन्ने पर, आमने-सामने दो कॉलम (w.original) */
       const orig = w.original || {};
@@ -571,9 +573,11 @@ module.exports = function (H) {
       const inl = body.some(p => /^\[\[img:\d+\]\]$/.test(p) || galRe.test(p)), used = new Set(body.map(p => (p.match(/^\[\[img:(\d+)\]\]$/) || [])[1]).filter(Boolean).map(Number));
       body.forEach(p => { const g = p.match(galRe); if (g) for (let n = +g[1]; n <= +g[2]; n++) used.add(n); });
       const gal = p => { const g = p.match(galRe); const set = imgs.slice(+g[1], +g[2] + 1); return `<div class="hw-gal${set.length === 1 ? " hw-gal-1" : ""}">${set.map(im => `<figure><a href="${esc(im.src)}" target="_blank" rel="noopener"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy"></a>${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`).join("")}</div>`; };
-      const isMark = p => p === "*" || /^\d+\.$/.test(p);
+      /* "[[kamra]]" ... "[[/kamra]]" = बीच के अनुच्छेद टीन की छत वाले रोशन कमरे के भीतर (30 दिसंबर 2026, विनय सौरभ) */
+      const isRoom = p => p === "[[kamra]]" || p === "[[/kamra]]";
+      const isMark = p => isRoom(p) || p === "*" || /^\d+\.$/.test(p);
       const isSub = p => /^## /.test(p);
-      const mark = p => p === "*" ? `<p class="hw-sep" aria-hidden="true">*</p>` : `<p class="hw-part">${esc(p)}</p>`;
+      const mark = p => p === "[[kamra]]" ? `<section class="hw-kamra">` : p === "[[/kamra]]" ? `</section>` : p === "*" ? `<p class="hw-sep" aria-hidden="true">*</p>` : `<p class="hw-part">${esc(p)}</p>`;
       const sub = p => `<h2 class="hw-sub">${esc(p.slice(3))}</h2>`;
       /* "[[kavita:शीर्षक]]\nपंक्ति\nपंक्ति" = रपट/लेख के भीतर उद्धृत कविता: तिरछे अक्षरों में, अलग पट्टी पर */
       const isVerse = p => /^\[\[kavita:[^\]]*\]\]\n/.test(p);

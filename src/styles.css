@@ -1057,8 +1057,15 @@ html[dir="rtl"] .hs-art{box-shadow:-22px 22px 0 var(--lal);margin:10px 0 22px 22
 .hw-body > p:first-child{font-size:1.1em}
 .hw-pull{margin:var(--s5) 0;padding:var(--s3) 0;border-block:2px solid var(--ink);font-family:var(--f-hand);font-size:clamp(25px,3vw,32px);line-height:1.45;color:var(--geru);text-align:center;text-wrap:balance}
 .hw-end{display:block;width:14px;height:14px;border-radius:50%;background:var(--lal);margin:var(--s3) auto 0}
-.hw-poem{margin:var(--s6) auto var(--s4);max-width:30em;font-family:var(--f-body);font-size:calc(var(--read) + 3px);line-height:1.95;text-align:center}
-.hw-poem p{white-space:pre-line;margin:0 0 1.5em}
+/* कविता बायें से, किनारे से थोड़ी जगह छोड़कर; उर्दू में दायें से (मालिक का आदेश, 30 दिसंबर 2026) */
+.hw-poem{margin:var(--s6) 0 var(--s4);padding-inline-start:clamp(18px,8vw,84px);font-family:var(--f-body);font-size:calc(var(--read) + 3px);line-height:1.95;text-align:start}
+.hw-poem p{margin:0 0 1.5em}
+.hw-poem .hw-pl{display:block;padding-inline-start:1.4em;text-indent:-1.4em}
+/* टीन की छत वाला कमरा: [[kamra]] ... [[/kamra]] */
+.hw-kamra{position:relative;margin:calc(var(--s6) + 26px) calc(-1*clamp(0px,3vw,36px)) var(--s6);padding:var(--s5) clamp(18px,3vw,36px) var(--s3);background:radial-gradient(120% 70% at 50% 0,color-mix(in srgb,var(--haldi) 34%,var(--paper)),color-mix(in srgb,var(--haldi) 13%,var(--paper)) 78%);border-radius:0 0 6px 6px}
+.hw-kamra::before{content:"";position:absolute;inset-inline:-12px;top:-26px;height:34px;background:linear-gradient(#0000 62%,#0003),repeating-linear-gradient(90deg,#7F8B97 0 5px,#A9B3BC 8px 11px,#7F8B97 16px);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 100%,0 100%);filter:drop-shadow(0 4px 3px #0004)}
+.hw-body .hw-kamra p:last-child{margin-bottom:.6em}
+@media (max-width:640px){.hw-kamra{margin-inline:-6px}.hw-kamra::before{inset-inline:-8px}}
 /* रपट के भीतर उद्धृत कविता */
 .hw-body .hw-verse{position:relative;margin:var(--s5) auto;max-width:31em;padding:var(--s4) var(--s5) var(--s4) calc(var(--s5) + 6px);background:var(--haldi-soft);border-inline-start:5px solid var(--geru);border-radius:2px 14px 14px 2px;box-shadow:0 1px 0 var(--rule)}
 .hw-body .hw-verse figcaption{margin:0 0 var(--s3);font-family:var(--f-poster);font-size:clamp(26px,3vw,32px);line-height:1;color:var(--geru);letter-spacing:.02em}
@@ -1963,6 +1970,10 @@ html[dir="rtl"] .hw-fig figcaption{padding:0;border:0}
 @media (max-width:860px){.hrl-main{grid-template-columns:1fr;gap:18px}.hrl-faces{order:-1}.hrl-ank{grid-template-columns:repeat(2,1fr)}.hrl-h{font-size:clamp(30px,8vw,44px)}}
 @media (max-width:520px){.hero-rally{margin:14px 0 24px}.hrl-main{padding:18px 15px 20px}.hrl-top{padding:12px 15px}}
 
+/* चार्ट या इन्फ़ोग्राफ़िक (cover: "chart"): बिना काटे, पूरी चौड़ाई; छूने पर बड़ी तस्वीर */
+.vh-page .vh-cover.vh-cover-chart{aspect-ratio:auto;overflow:visible;background:none}
+.vh-page .vh-cover.vh-cover-chart img{position:static;height:auto;object-fit:contain;border-radius:6px}
+.vh-page .vh-cover.vh-cover-chart figcaption{position:static;margin:10px 0 0;padding:0;background:none;color:var(--ink-2);text-shadow:none}
 /* किताब का खड़ा कवर: नीचे आए सामान्य .vh-cover (3:2, कटा हुआ) नियमों से ऊपर */
 .vh-page .vh-cover.vh-cover-portrait{position:static;aspect-ratio:auto;overflow:visible;background:none}
 .vh-page .vh-cover.vh-cover-portrait img{position:static;inset:auto;width:auto;max-width:min(420px,100%);max-height:74vh;margin-inline:auto;object-fit:contain;box-shadow:0 18px 40px rgba(31,33,38,.18)}

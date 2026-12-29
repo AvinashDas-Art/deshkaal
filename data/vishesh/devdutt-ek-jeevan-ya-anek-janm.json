@@ -1,0 +1,217 @@
+{
+ "kind": "hamsafar",
+ "tag": "विशेष हमसफ़र",
+ "id": "devdutt-ek-jeevan-ya-anek-janm",
+ "date": "2026-12-30",
+ "pub": "2026-12-30T06:00:00+05:30",
+ "active": true,
+ "h": "एक जीवन या अनेक जन्म: सब सही हैं, तो शांति कहां है?",
+ "dek": "ख़ुद को चार्वाक कहने वाले युवा इंजीनियरों से लेकर अद्वैत और द्वैत के गुरुओं तक, हर किसी के पास जीवन और मृत्यु का अपना जवाब है। देवदत्त पटनायक पूछते हैं कि इनमें से किस जवाब ने इंसान के मन की ईर्ष्या कम की।",
+ "by": "देवदत्त पटनायक",
+ "src": "देवदत्त पटनायक",
+ "srcDate": null,
+ "srcUrl": null,
+ "photo": "/media/vishesh/devdutt-ek-jeevan-ya-anek-janm-hi.jpg",
+ "photoW": 1236,
+ "photoH": 1272,
+ "photoCap": "चित्र: लेखक की ओर से",
+ "bandCap": "देवदत्त पटनायक",
+ "bandPhoto": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+ "bandPos": "center 24%",
+ "bandAlt": "देवदत्त पटनायक का चित्र",
+ "photoAlt": "रंगीन चार्ट: ‘विश्व की दार्शनिक परंपराएं और धर्म: एक जीवन या अनेक जन्म?’ पहला सवाल है, क्या पुनर्जन्म होता है। ‘नहीं’ वाली राह ईश्वर के सवाल से होकर चार्वाक और अब्राहमिक धर्मों (यहूदी, ईसाई, इस्लाम) तक जाती है। ‘हां’ वाली राह आत्मा के सवाल से होकर बौद्ध धर्म, जैन धर्म और सांख्य, और फिर वेदांत की तीन धाराओं अद्वैत, विशिष्टाद्वैत और द्वैत तक पहुंचती है। नीचे लिखा है: अलग-अलग उत्तर, अलग-अलग मार्ग, पर एक ही मानवीय जिज्ञासा।",
+ "rights": {
+  "hi": "मूल लेख के सारे अधिकार देवदत्त पटनायक के पास हैं। उनकी अनुमति से इसे देशकाल में प्रकाशित किया गया है।",
+  "en": "All rights in the original article belong to Devdutt Pattanaik. It is published on Deshkaal with his permission.",
+  "ur": "اصل مضمون کے تمام حقوق دیودت پٹنایک کے پاس ہیں۔ ان کی اجازت سے اسے دیش کال میں شائع کیا گیا ہے۔"
+ },
+ "note": "मरने के बाद क्या होता है, इस सवाल पर दुनिया सदियों से बंटी हुई है। देवदत्त पटनायक इस छोटे-से लेख में उस पूरे बंटवारे का नक़्शा खींच देते हैं। शुरुआत आज के उन युवा इंजीनियरों से होती है, जो ख़ुद को तर्कवादी और चार्वाक कहते हैं; पटनायक उनसे पूछते हैं कि सवाल से मुंह मोड़ लेना तर्क है या आलस्य। फिर वह एक ईश्वर और एक जीवन वाले धर्मों से होते हुए भारत पहुंचते हैं, जहां ऋग्वेद का एक सूक्त यह भी कह देता है कि शायद कोई नहीं जानता। बौद्ध, जैन और वेदांत की तीन धाराओं का फ़र्क़ वह दो-दो वाक्यों में समझा देते हैं, और यही इस लेख की ख़ूबी है। लेकिन असली चोट आख़िर में है: इतनी बहस के बाद भी किसी ने यह नहीं पूछा कि किस विश्वास से इंसान की ईर्ष्या कम हुई। साथ का चार्ट इस पूरी बहस को एक नज़र में दिखा देता है।",
+ "pull": "हर कोई यही दावा करता है कि वही सही है। उनकी मान्यताओं ने उन्हें शांति नहीं दी है।",
+ "body": [
+  "भारत में कई युवा इंजीनियर ख़ुद को नास्तिक और तर्कवादी बताते हैं, और ख़ुद को ‘चार्वाक’ कहते हैं। यह शब्द ‘चर’ से आया है, जिसका अर्थ है ‘चरना’। चार्वाक वह है जो किसी चरने वाले जानवर की तरह जीता है। वह खाता-पीता है, मज़े करता है और उपभोग करता है; उसका मानना है कि जीवन का कोई और उद्देश्य नहीं है।",
+  "जानवर इस तरह जीते हैं क्योंकि वे जीवन और मृत्यु के बारे में सोच नहीं सकते। इंसान सोच सकते हैं। जो इंसान ऐसा नहीं सोचना चाहता, वह तर्कवादी नहीं, आलसी है, या फिर बस डरा हुआ है, क्योंकि इसका कोई पक्का जवाब नहीं है। हर संस्कृति इसकी अलग-अलग व्याख्या देती है। तर्कवादी लोग विविधता को नहीं पचा पाते, वे एकरूपता की तलाश करते हैं।",
+  "ईसाई और मुसलमान मानते हैं कि एक ईश्वर ने दुनिया बनायी और अपने दूत के ज़रिए अपने नियम दिये। लेकिन वे इस बात पर असहमत हैं कि किस दूत का अनुसरण किया जाए। लगभग 2,500 साल पहले फ़ारसियों (ईरानियों) के पास भी एक सृष्टिकर्ता ईश्वर था। ये विचार व्यापार और विजय अभियानों के ज़रिए भारत आये।",
+  "भारत किसी एक ईश्वर या एक ही जवाब पर नहीं टिका। ऋग्वेद में दुनिया की शुरुआत को लेकर कई व्याख्याएं दी गयी हैं। एक सूक्त में कहा गया है कि शायद कोई नहीं जानता। भारतीय दर्शन की ज़्यादातर धाराएं पुनर्जन्म में विश्वास करती थीं। इसलिए उन्होंने सवाल उठाया कि जब कोई व्यक्ति मरता है, तो किसका पुनर्जन्म होता है?",
+  "बौद्धों का कहना था कि कोई स्थायी आत्मा नहीं होती। जैनियों का मानना था कि हर जीव में एक शाश्वत आत्मा होती है। कई हिंदुओं का कहना था कि लाखों आत्माएं हैं और एक परमात्मा (सर्वोच्च आत्मा) भी है। फिर उनके बीच इस बात पर मतभेद हुआ कि ये दोनों आपस में कैसे जुड़े हैं। अद्वैत कहता है कि वे एक ही हैं। विशिष्टाद्वैत कहता है कि व्यक्तिगत आत्माएं परमात्मा का ही हिस्सा हैं। द्वैत कहता है कि वे हमेशा अलग-अलग रहती हैं। इन विचारधाराओं के बीच सदियों तक बहस चलती रही। बच्चों की तरह, आज भी ‘गुरु’ लोग जीतने के लिए आपस में लड़ते रहते हैं!",
+  "लेकिन किसी ने यह नहीं पूछा कि किस विचारधारा से लोगों के मन में ईर्ष्या कम होती है। आज अपने चारों ओर देखिए। चार्वाक, ईसाई, मुसलमान, हिंदू, जैन, साधु-संत और राजनेता, सब एक-दूसरे से होड़ कर रहे हैं। हर कोई यही दावा करता है कि वही सही है। उनकी मान्यताओं ने उन्हें शांति नहीं दी है। हिंदू प्रार्थनाएं ‘शांति’ शब्द के तीन बार उच्चारण के साथ समाप्त होती हैं। बाहरी शांति से कहीं ज़्यादा मायने आंतरिक शांति रखती है। लेकिन आज लोग सिर्फ़ विकास और तरक़्क़ी की बात करते हैं। वे मान लेते हैं कि ये चीज़ें बिना ईर्ष्या और हिंसा के हासिल हो जाएंगी। क्या यह एक तर्कहीन सोच नहीं है?"
+ ],
+ "sawal": "आपके विश्वास ने आपके मन की ईर्ष्या कितनी कम की?",
+ "homePoints": [
+  "जो जीवन और मृत्यु पर सोचने से कतराता है, देवदत्त पटनायक उसे तर्कवादी नहीं मानते, आलसी या डरा हुआ कहते हैं।",
+  "भारत एक ईश्वर या एक जवाब पर नहीं टिका: बौद्ध, जैन, अद्वैत, विशिष्टाद्वैत और द्वैत, सबने अपना रास्ता निकाला।",
+  "सदियों की बहस में यह सवाल छूट गया कि किस विश्वास से लोगों की ईर्ष्या कम होती है।"
+ ],
+ "author": {
+  "photo": "/media/hamsafar/lekhak-devdutt-pattanaik.jpg",
+  "site": "https://devdutt.com",
+  "hi": {
+   "name": "देवदत्त पटनायक",
+   "role": "मिथकशास्त्री, लेखक, चित्रकार",
+   "bio": [
+    "मिथकों को कहानियों, प्रतीकों और रस्मों से पढ़ने वाले लेखक, चित्रकार और वक्ता। वह मिथक को किसी संस्कृति का व्यक्तिपरक सत्य मानते हैं, यानी वह तरीक़ा जिससे कोई समाज ज़िंदगी को कल्पना में देखता है।",
+    "पेशे से डॉक्टर रहे। क़रीब पंद्रह साल दवा और स्वास्थ्य उद्योग में काम किया, फिर कारोबारी सलाहकार बने और फ़्यूचर ग्रुप में चीफ़ बिलीफ़ ऑफ़िसर रहे। आख़िर में लिखना ही पेशा बन गया। पचास से ज़्यादा किताबें, एक हज़ार से ज़्यादा स्तंभ और पंद्रह भाषाओं में अनुवाद। टेलीविज़न पर देवलोक और बिज़नेस सूत्र जैसे कार्यक्रम भी उन्हीं के नाम हैं।"
+   ]
+  },
+  "en": {
+   "name": "Devdutt Pattanaik",
+   "role": "Mythologist, author, illustrator",
+   "bio": [
+    "A writer, illustrator and speaker who reads myth through stories, symbols and rituals. He treats myth as a culture's subjective truth, the way a society imagines life.",
+    "A doctor by training, he spent about fifteen years in the pharma and health industry, became a business consultant and served as Chief Belief Officer at the Future Group, before writing became his profession. He has written over fifty books and over a thousand columns, translated into fifteen languages, and television programmes such as Devlok and Business Sutra carry his name."
+   ]
+  },
+  "ur": {
+   "name": "دیودت پٹنایک",
+   "role": "اساطیر کے ماہر، مصنف، مصور",
+   "bio": [
+    "کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھنے والے مصنف، مصور اور مقرر۔ وہ اساطیر کو کسی تہذیب کا موضوعی سچ مانتے ہیں، یعنی وہ طریقہ جس سے کوئی سماج زندگی کو تخیل میں دیکھتا ہے۔",
+    "پیشے سے ڈاکٹر رہے۔ تقریباً پندرہ سال دوا اور صحت کی صنعت میں کام کیا، پھر کاروباری مشیر بنے اور فیوچر گروپ میں چیف بیلیف آفیسر رہے۔ آخر میں لکھنا ہی پیشہ بن گیا۔ پچاس سے زیادہ کتابیں، ایک ہزار سے زیادہ کالم اور پندرہ زبانوں میں ترجمے۔ ٹیلی ویژن پر دیولوک اور بزنس سوتر جیسے پروگرام بھی انہی کے نام ہیں۔"
+   ]
+  }
+ },
+ "allBooksUrl": "https://devdutt.com/category/translations/hindi/?tag=books/",
+ "midBook": 0,
+ "books": [
+  {
+   "url": "https://www.amazon.in/dp/9389915880",
+   "c": "#2E3F8F",
+   "hi": {
+    "t": "आस्था",
+    "s": "हिंदू धर्म पर चालीस विचार, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Aastha",
+    "s": "Forty insights into Hinduism, Hindi edition"
+   },
+   "ur": {
+    "t": "آستھا",
+    "s": "ہندو مت پر چالیس خیالات، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9391242677",
+   "c": "#A63E26",
+   "hi": {
+    "t": "पिलग्रिम नेशन",
+    "s": "भारतवर्ष के बनने की कहानी, हिंदी संस्करण"
+   },
+   "en": {
+    "t": "Pilgrim Nation",
+    "s": "The making of Bharatvarsh, Hindi edition"
+   },
+   "ur": {
+    "t": "پلگرم نیشن",
+    "s": "بھارت ورش کے بننے کی کہانی، ہندی ایڈیشن"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/014345613X",
+   "c": "#1F2126",
+   "hi": {
+    "t": "ईडन",
+    "s": "यहूदी, ईसाई और इस्लामिक कथाओं पर भारतीय दृष्टि"
+   },
+   "en": {
+    "t": "Eden",
+    "s": "Jewish, Christian and Islamic stories through an Indian lens"
+   },
+   "ur": {
+    "t": "عدن",
+    "s": "یہودی، عیسائی اور اسلامی کتھاؤں پر ہندوستانی نظر"
+   }
+  },
+  {
+   "url": "https://www.amazon.in/dp/9389373840",
+   "c": "#8A5E0F",
+   "hi": {
+    "t": "गरुड़ पुराण",
+    "s": "ग्यारह अध्यायों का सरल हिंदी सार"
+   },
+   "en": {
+    "t": "Garud Puran",
+    "s": "The Garuda Purana in simple Hindi"
+   },
+   "ur": {
+    "t": "گرُڑ پران",
+    "s": "گرُڑ پران کا آسان ہندی خلاصہ"
+   }
+  }
+ ],
+ "firstPub": {
+  "hi": "यह लेख देवदत्त पटनायक का है।",
+  "en": "This piece is by Devdutt Pattanaik.",
+  "ur": "یہ مضمون دیودت پٹنایک کا ہے۔"
+ },
+ "translationNote": "हिंदी पाठ: देवदत्त पटनायक",
+ "en": {
+  "h": "One life or many: if everyone is right, where is the peace?",
+  "dek": "From young engineers who call themselves Charvaka to the gurus of Advaita and Dvaita, everyone has an answer to life and death. Devdutt Pattanaik asks which of these answers has made anyone less jealous.",
+  "by": "Devdutt Pattanaik",
+  "tag": "Hamsafar Special",
+  "src": "Devdutt Pattanaik",
+  "srcDate": null,
+  "srcUrl": null,
+  "translationNote": "English text: Devdutt Pattanaik",
+  "photo": "/media/vishesh/devdutt-ek-jeevan-ya-anek-janm-en.jpg",
+  "photoW": 1236,
+  "photoH": 1272,
+  "photoCap": "Image: from the author",
+  "bandCap": "Devdutt Pattanaik",
+  "bandAlt": "Portrait of Devdutt Pattanaik",
+  "photoAlt": "A colourful chart titled ‘World Philosophies & Religions: One Life or Many Lives?’ It starts with the question, is there rebirth. The ‘no’ path runs through the question of God to Charvaka and the Abrahamic religions (Judaism, Christianity, Islam). The ‘yes’ path runs through the question of an atma to Buddhism, to Jainism and Samkhya, and then to the three schools of Vedanta: Advaita, Vishishtadvaita and Dvaita. A banner at the bottom reads: Different answers, different paths, a shared human question.",
+  "note": "What happens after we die has divided the world for centuries. In this short piece Devdutt Pattanaik draws a map of the whole division. He begins with today’s young engineers who call themselves rationalists and Charvaka, and asks whether turning away from the question is reason or laziness. From the religions of one God and one life he comes to India, where one hymn of the Rig Veda is willing to say that perhaps nobody knows. He sets out the difference between the Buddhists, the Jains and the three schools of Vedanta in a sentence or two each, and that is the pleasure of the piece. The real blow comes at the end: after all this debate, nobody asked which belief made people less jealous. The chart alongside shows the whole argument at a glance.",
+  "pull": "All of them say they are right. Their beliefs have not given them peace.",
+  "body": [
+   "Many young engineers in India say they are atheists and rationalists, and call themselves Charvaka. The word comes from chara, which means to graze. A Charvaka is someone who lives like a grazing animal. He eats, enjoys and consumes, and believes life has no other purpose.",
+   "Animals live this way because they cannot think about life and death. Humans can. A human who chooses not to is being lazy, not rational, or just scared because there is no definite answer. Every culture offers a different explanation. Rationalists cannot handle diversity - they seek singularity.",
+   "Christians and Muslims believe that one God created the world and gave his law through a messenger. They disagree about which messenger to follow. The Persians also had a creator God, about 2,500 years ago. These ideas came to India through trade and conquest.",
+   "India did not settle on one God or one answer. The Rig Veda has several explanations of how the world began. One hymn says that perhaps nobody knows. Most Indian schools believed in rebirth. So they asked what is reborn when a person dies.",
+   "Buddhists said there is no permanent soul. Jains said every being has an eternal soul. Many Hindus said there are millions of souls and also one supreme soul. They then disagreed about how the two are connected. Advaita says they are the same. Vishishtadvaita says individual souls are parts of the supreme soul. Dvaita says they are always separate. These schools debated for centuries. Like children, the ‘guru’ still fights to win!!!",
+   "But none asked which belief makes people less jealous. Look around today. Charvakas, Christians, Muslims, Hindus, Jains, monks and politicians all compete with each other. All of them say they are right. Their beliefs have not given them peace. Hindu prayers end with the word shanti, peace, said three times. Inner peace matters more than outer peace. But today people talk only about growth and development. They assume these will come without jealousy and violence. An irrational thought, wouldn’t you say?"
+  ],
+  "sawal": "How much less jealous has your belief made you?",
+  "homePoints": [
+   "Those who avoid thinking about life and death are not rational, says Devdutt Pattanaik; they are lazy, or scared.",
+   "India did not settle on one God or one answer: Buddhists, Jains, Advaita, Vishishtadvaita and Dvaita each found their own way.",
+   "In centuries of debate one question was left out: which belief makes people less jealous?"
+  ],
+  "bio": "Devdutt Pattanaik is a mythologist, author and illustrator. He reads myth through stories, symbols and rituals. He has written over fifty books and over a thousand columns, translated into fifteen languages.",
+  "tr": "English text: Devdutt Pattanaik."
+ },
+ "ur": {
+  "h": "ایک زندگی یا کئی جنم: سب صحیح ہیں، تو سکون کہاں ہے؟",
+  "dek": "خود کو چارواک کہنے والے نوجوان انجینئروں سے لے کر ادویت اور دویت کے گروؤں تک، ہر کسی کے پاس زندگی اور موت کا اپنا جواب ہے۔ دیودت پٹنایک پوچھتے ہیں کہ ان میں سے کس جواب نے انسان کے دل کا حسد کم کیا۔",
+  "by": "دیودت پٹنایک",
+  "tag": "ہم سفر خصوصی",
+  "src": "دیودت پٹنایک",
+  "srcDate": null,
+  "srcUrl": null,
+  "translationNote": "اردو ترجمہ: دیش کال",
+  "photo": "/media/vishesh/devdutt-ek-jeevan-ya-anek-janm-ur.jpg",
+  "photoW": 1236,
+  "photoH": 1272,
+  "photoCap": "تصویر: مصنف کی جانب سے",
+  "bandCap": "دیودت پٹنایک",
+  "bandAlt": "دیودت پٹنایک کی تصویر",
+  "photoAlt": "رنگین چارٹ: ’دنیا کے فلسفے اور مذاہب: ایک زندگی یا کئی جنم؟‘ پہلا سوال ہے، کیا دوبارہ جنم ہوتا ہے۔ ’نہیں‘ والا راستہ خدا کے سوال سے ہو کر چارواک اور ابراہیمی مذاہب (یہودیت، مسیحیت، اسلام) تک جاتا ہے۔ ’ہاں‘ والا راستہ آتما کے سوال سے ہو کر بدھ مت، جین مت اور سانکھیہ، اور پھر ویدانت کی تین شاخوں ادویت، وششٹادویت اور دویت تک پہنچتا ہے۔ نیچے لکھا ہے: الگ الگ جواب، الگ الگ راستے، مگر ایک ہی انسانی سوال۔",
+  "note": "مرنے کے بعد کیا ہوتا ہے، اس سوال پر دنیا صدیوں سے بٹی ہوئی ہے۔ دیودت پٹنایک اس چھوٹے سے مضمون میں اس پورے بٹوارے کا نقشہ کھینچ دیتے ہیں۔ شروعات آج کے ان نوجوان انجینئروں سے ہوتی ہے جو خود کو عقلیت پسند اور چارواک کہتے ہیں؛ پٹنایک ان سے پوچھتے ہیں کہ سوال سے منہ موڑ لینا عقل ہے یا سستی۔ پھر وہ ایک خدا اور ایک زندگی والے مذاہب سے ہوتے ہوئے ہندوستان پہنچتے ہیں، جہاں رگ وید کا ایک بھجن یہ بھی کہہ دیتا ہے کہ شاید کوئی نہیں جانتا۔ بدھ، جین اور ویدانت کی تین شاخوں کا فرق وہ دو دو جملوں میں سمجھا دیتے ہیں، اور یہی اس مضمون کی خوبی ہے۔ لیکن اصل چوٹ آخر میں ہے: اتنی بحث کے بعد بھی کسی نے یہ نہیں پوچھا کہ کس عقیدے سے انسان کا حسد کم ہوا۔ ساتھ کا چارٹ اس پوری بحث کو ایک نظر میں دکھا دیتا ہے۔",
+  "pull": "ہر کوئی یہی دعویٰ کرتا ہے کہ وہی صحیح ہے۔ ان کے عقیدوں نے انہیں سکون نہیں دیا۔",
+  "body": [
+   "ہندوستان میں کئی نوجوان انجینئر خود کو ملحد اور عقلیت پسند بتاتے ہیں، اور خود کو ’چارواک‘ کہتے ہیں۔ یہ لفظ ’چر‘ سے آیا ہے، جس کا مطلب ہے ’چرنا‘۔ چارواک وہ ہے جو کسی چرنے والے جانور کی طرح جیتا ہے۔ وہ کھاتا پیتا ہے، مزے کرتا ہے اور چیزیں برتتا ہے؛ اس کا ماننا ہے کہ زندگی کا کوئی اور مقصد نہیں ہے۔",
+   "جانور اس طرح جیتے ہیں کیونکہ وہ زندگی اور موت کے بارے میں سوچ نہیں سکتے۔ انسان سوچ سکتے ہیں۔ جو انسان ایسا نہیں سوچنا چاہتا، وہ عقلیت پسند نہیں، سست ہے، یا پھر بس ڈرا ہوا ہے، کیونکہ اس کا کوئی پکا جواب نہیں ہے۔ ہر تہذیب اس کی الگ الگ تشریح دیتی ہے۔ عقلیت پسند لوگ رنگا رنگی کو نہیں سہہ پاتے، وہ یکسانیت کی تلاش کرتے ہیں۔",
+   "عیسائی اور مسلمان مانتے ہیں کہ ایک خدا نے دنیا بنائی اور اپنے پیغمبر کے ذریعے اپنے قانون دیے۔ لیکن وہ اس بات پر متفق نہیں کہ کس پیغمبر کی پیروی کی جائے۔ تقریباً 2,500 سال پہلے فارس والوں (ایرانیوں) کے پاس بھی ایک خالق خدا تھا۔ یہ خیالات تجارت اور فتوحات کے ذریعے ہندوستان آئے۔",
+   "ہندوستان کسی ایک خدا یا ایک ہی جواب پر نہیں ٹکا۔ رگ وید میں دنیا کی شروعات کی کئی تشریحیں دی گئی ہیں۔ ایک بھجن میں کہا گیا ہے کہ شاید کوئی نہیں جانتا۔ ہندوستانی فلسفے کی زیادہ تر شاخیں دوبارہ جنم میں یقین رکھتی تھیں۔ اس لیے انہوں نے سوال اٹھایا کہ جب کوئی شخص مرتا ہے، تو دوبارہ جنم کس کا ہوتا ہے؟",
+   "بدھ مت والوں کا کہنا تھا کہ کوئی مستقل روح نہیں ہوتی۔ جینیوں کا ماننا تھا کہ ہر جاندار میں ایک ابدی روح ہوتی ہے۔ کئی ہندوؤں کا کہنا تھا کہ لاکھوں روحیں ہیں اور ایک پرماتما (سب سے اعلیٰ روح) بھی ہے۔ پھر ان کے بیچ اس بات پر اختلاف ہوا کہ یہ دونوں آپس میں کیسے جڑے ہیں۔ ادویت کہتا ہے کہ وہ ایک ہی ہیں۔ وششٹادویت کہتا ہے کہ انفرادی روحیں پرماتما ہی کا حصہ ہیں۔ دویت کہتا ہے کہ وہ ہمیشہ الگ الگ رہتی ہیں۔ ان مکاتبِ فکر کے بیچ صدیوں تک بحث چلتی رہی۔ بچوں کی طرح، آج بھی ’گرو‘ لوگ جیتنے کے لیے آپس میں لڑتے رہتے ہیں!",
+   "لیکن کسی نے یہ نہیں پوچھا کہ کس عقیدے سے لوگوں کے دل میں حسد کم ہوتا ہے۔ آج اپنے چاروں طرف دیکھیے۔ چارواک، عیسائی، مسلمان، ہندو، جین، سادھو سنت اور سیاست داں، سب ایک دوسرے سے ہوڑ کر رہے ہیں۔ ہر کوئی یہی دعویٰ کرتا ہے کہ وہی صحیح ہے۔ ان کے عقیدوں نے انہیں سکون نہیں دیا۔ ہندو پرارتھنائیں ’شانتی‘ کا لفظ تین بار کہنے کے ساتھ ختم ہوتی ہیں۔ باہر کے سکون سے کہیں زیادہ معنی اندر کا سکون رکھتا ہے۔ لیکن آج لوگ صرف ترقی اور خوش حالی کی بات کرتے ہیں۔ وہ مان لیتے ہیں کہ یہ چیزیں حسد اور تشدد کے بغیر حاصل ہو جائیں گی۔ کیا یہ ایک غیر عقلی سوچ نہیں ہے؟"
+  ],
+  "sawal": "آپ کے عقیدے نے آپ کے دل کا حسد کتنا کم کیا؟",
+  "homePoints": [
+   "جو زندگی اور موت پر سوچنے سے کتراتا ہے، دیودت پٹنایک اسے عقلیت پسند نہیں مانتے، سست یا ڈرا ہوا کہتے ہیں۔",
+   "ہندوستان ایک خدا یا ایک جواب پر نہیں ٹکا: بدھ، جین، ادویت، وششٹادویت اور دویت، سب نے اپنا راستہ نکالا۔",
+   "صدیوں کی بحث میں یہ سوال چھوٹ گیا کہ کس عقیدے سے لوگوں کا حسد کم ہوتا ہے۔"
+  ],
+  "bio": "دیودت پٹنایک اساطیر کے ماہر، مصنف اور مصور ہیں۔ وہ کہانیوں، علامتوں اور رسموں کے ذریعے اساطیر کو پڑھتے ہیں۔ انھوں نے پچاس سے زیادہ کتابیں اور ایک ہزار سے زیادہ کالم لکھے ہیں، جن کے پندرہ زبانوں میں ترجمے ہوئے ہیں۔",
+  "tr": "اردو ترجمہ: دیش کال ڈیسک"
+ },
+ "cover": "chart"
+}
