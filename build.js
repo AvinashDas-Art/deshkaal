@@ -710,8 +710,8 @@ function homePage() {
   ${VH.bandItem(LG) ? "" : weeklyBand()}
   ${vis.length ? `<section class="visesh-band"><div class="sechead sec-visesh"><h3>${LG === "en" ? "Special feature" : LG === "ur" ? "خصوصی تحریر" : "विशेष आलेख"}</h3><p>${LG === "en" ? "One piece worth a pause" : LG === "ur" ? "ایک تحریر جو ٹھہر کر پڑھنے کی ہے" : "एक टिप्पणी, जो ठहरकर पढ़ने लायक़ है"}</p></div>${vis.map(a => `<article class="visesh"><a href="${href(a)}">${art(a)}<div class="in"><p class="kicker">${cn(a.cat)} · ${esc(a.by)}</p><h3>${esc(a.h)}</h3><p class="dek">${esc(a.dek)}</p><span class="vmore">${LG === "en" ? "Read the piece →" : LG === "ur" ? "پوری تحریر پڑھیں ←" : "पूरा आलेख पढ़ें →"}</span></div></a></article>`).join("")}</section>` : ""}`;
   const ghar = { LG, PRE, T, esc, href, imgSrc, art, credit, saveBtn, splitHead, readMin, listenMin, dayLabel, dayNo, ytThumb, today, L, kick: M ? T.sec.morcha[0] : T.sec.amukh[0],
-    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, connect: connect() };
-  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
+    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, ghatak: RG.front(LG), connect: connect() };
+  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, extraHead: ghar.ghatak ? RG.head : "", tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
 }
 
 const isVid = a => !!(a.yt || a.ia);
@@ -801,6 +801,7 @@ function archivePage() {
     return `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${PRE}/vishesh/${w.id}/"><h4>${esc(h)}</h4><span class="src" style="display:block;margin-top:4px">${esc(meta)}</span></a></div>`;
   }).join("");
   const rpRows = RP.ALL.map(w => `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${RP.url(w, LG)}"><h4>${esc(RP.shirshak(w, LG))}</h4><span class="src" style="display:block;margin-top:4px">${esc([RP.v(w.series, LG), dayLabel(w.date)].join(" · "))}</span></a></div>`).join("");
+  const rgRow = RG.on ? `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${RG.url}"><h4>${esc(RG.D.naam)}: ${esc(RG.D.h)}</h4><span class="src" style="display:block;margin-top:4px">${esc([RG.D.anuvadak.naam, dayLabel(RG.D.date)].join(" · "))}</span></a></div>` : "";
   const VJL = { hi: "विज्ञप्ति", en: "Press releases", ur: "اعلانات" }[LG];
   const vjRows = (VJ.ALL || []).map(w => {
     const h = (w.h && (w.h[LG] || w.h.hi)) || w.id;
@@ -812,7 +813,7 @@ function archivePage() {
     <div class="sub" style="margin-top:20px"><input class="search" id="aq" type="search" placeholder="${T.archSearch}" aria-label="${T.archSearch}"></div>
     <div class="chips">${["सब", ...CATS].map(c => `<button class="chip" data-ac="${c}" aria-pressed="${c === "सब"}">${c === "सब" ? T.all : cn(c)}</button>`).join("")}</div>
     <p class="src" id="acount"></p>
-    ${vhRows || rpRows ? `<div class="aday" id="vishesh-arch"><h4>${AR}</h4>${rpRows}${vhRows}</div>` : ""}
+    ${vhRows || rpRows || rgRow ? `<div class="aday" id="vishesh-arch"><h4>${AR}</h4>${rgRow}${rpRows}${vhRows}</div>` : ""}
     ${vjRows ? `<div class="aday" id="vijnipti-arch"><h4>${VJL}</h4>${vjRows}</div>` : ""}
     ${days.map(d => `<div class="aday"><h4>${dayLabel(d.date)} · ${T.count(d.items.length)}</h4>${d.items.map(a => `<div class="arow" data-cat="${a.cat}"><span class="k">${cn(a.cat)}</span><a href="${href(a)}"><h4>${esc(a.h)}</h4><span class="src" style="display:block;margin-top:4px">${esc(a.by)} · ${esc(a.pub)} · ${esc(a.date)}</span></a></div>`).join("")}</div>`).join("")}
     ${LIVE_ARCHIVE ? `<div class="lv-note"><p class="lv-ak">${(LA[LG] || LA.hi).k}</p><a href="${PRE}/live/">${esc((LA[LG] || LA.hi).t)} →</a></div>` : ""}
@@ -861,6 +862,8 @@ const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), charch
 const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
 /* "एक रिपोर्टर, एक साल" के अपने पन्ने: /rapat/<slug>/ */
 const RP = require("./src/rapat.js")({ layout: (...a) => layout(...a), esc, SITE, LATEST: LATEST_DAY });
+/* ऋत्विक घटक से आमने-सामने: 30 दिसंबर 2026 के होमपेज पर आमुख से ऊपर, और अपना पन्ना /ritwik-ghatak/ */
+const RG = require("./src/ghatak.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, SITE, LATEST: LATEST_DAY, supportEnd });
 const NI = require("./src/newissue.js")({ esc, IST_TODAY });
 const GH = require("./src/ghar.js"); // होमपेज "चार पहर"
 const ML = require("./src/mohalla.js")({ esc, IST_TODAY });
@@ -1021,6 +1024,7 @@ for (const l of LANGS) {
   VH.ALL.forEach(w => out(`${P}vishesh/${w.id}/index.html`, VH.page(w, l)));
   RP.ALL.forEach(w => out(`${P}rapat/${w.slug}/index.html`, RP.page(w, l)));
   VJ.ALL.forEach(w => out(`${P}vijnipti/${w.id}/index.html`, VJ.page(w, l)));
+  if (l === "hi" && RG.on) out(RG.url.slice(1) + "index.html", RG.page());
   if (morchaAll().length) out(P + "morcha/index.html", morchaPage());
   out(P + "mera/index.html", minePage());
   out(P + "khoj.json", searchIndex());
@@ -1071,6 +1075,8 @@ out("art.js", fs.readFileSync("src/art.js", "utf8"));
 out("client.js", fs.readFileSync("src/client.js", "utf8"));
 out("ghar.css", fs.readFileSync("src/ghar.css", "utf8"));
 out("ghar.js", fs.readFileSync("src/ghar-client.js", "utf8"));
+out("ghatak.css", fs.readFileSync("src/ghatak.css", "utf8"));
+out("ghatak.js", fs.readFileSync("src/ghatak-client.js", "utf8"));
 out("rapat.css", fs.readFileSync("src/rapat.css", "utf8"));
 out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));
 (function copyDir(from, to) {

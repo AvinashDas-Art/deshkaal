@@ -1,0 +1,61 @@
+/* ऋत्विक घटक से आमने-सामने: होमपेज का सेक्शन (.rg-ghar) और अपना पन्ना (.rg-panna)। रंग किताब के आवरण से: काई-सा काला और हड्डी-सा सफ़ेद। लकीरें कहीं नहीं। */
+.rg{--k:#151b19;--h:#f1ead9;--h2:#b9b8a9;--l:#ff6a55;position:relative;background:var(--k);color:var(--h);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);align-items:center;overflow:hidden}
+.rg :is(h1,h2,p){margin:0}.rg a{color:inherit}
+.rg-chehra{position:relative;grid-column:2;grid-row:1;aspect-ratio:960/998;align-self:end;touch-action:pan-y}
+.rg-chehra :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;display:block}.rg-chehra img{opacity:.92}.rg-chehra canvas{opacity:0}
+.rg-on .rg-chehra img{opacity:0}.rg-on .rg-chehra canvas{opacity:1}
+.rg-chehra{mask-image:linear-gradient(90deg,transparent,#000 9%,#000 94%,transparent),linear-gradient(transparent,#000 9%);mask-composite:intersect}
+.rg-baat{grid-column:1;grid-row:1;padding:56px 24px 56px max(24px,calc((100vw - 1200px)/2 + 20px));display:grid;gap:24px;justify-items:start;position:relative;z-index:1}
+.rg .rg-k{font:500 17px/1.5 var(--f-ui);color:var(--h2)}
+.rg-ghar h2{font:400 clamp(26px,2.6vw,38px)/1.35 var(--f-paint);margin-top:-18px}.rg-ghar h2 a{text-decoration:none}
+.rg .rg-jawab{font:400 clamp(34px,4.3vw,62px)/1.32 var(--f-paint);text-wrap:balance;min-height:2.64em}
+.rg-ghar .rg-jawab.rg-lamba{font-size:clamp(25px,2.85vw,41px);min-height:calc(2.64em*4.3/2.85)}
+.rg-aaya{animation:rg-aaya .7s cubic-bezier(.2,.7,.2,1)}@keyframes rg-aaya{from{opacity:0;transform:translateY(14px)}}
+.rg-puchho{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:500 17px/1.4 var(--f-ui)}.rg-puchho span{color:var(--h2);margin-inline-end:8px}
+.rg-puchho button{font:inherit;color:var(--h);background:#2a3330;border:0;border-radius:999px;padding:9px 17px;cursor:pointer}.rg-puchho button:hover{background:#3a4642}.rg-puchho button[aria-pressed=true]{background:var(--l);color:#1b0d0a}
+.rg .rg-dek{font:400 18px/1.75 var(--f-ui);color:#d9d4c5;max-width:33em}
+.rg-neeche{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;font:500 18px/1.4 var(--f-ui)}
+.rg-btn{background:#f1ead9;color:#151b19!important;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:600}.rg-btn:hover{background:#fff}.rg-pdf{text-underline-offset:5px;text-decoration-thickness:1px}
+.rg-anu{display:flex;gap:14px;align-items:center;font:400 16px/1.55 var(--f-ui)!important;color:#d9d4c5}.rg-anu img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:55% 40%}.rg-anu b{color:var(--h);font-weight:600}
+.rg :is(a,button):focus-visible,.rg-panna a:focus-visible{outline:3px solid #ff6a55;outline-offset:3px}
+html[lang=en] .rg-ghar .rg-jawab{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.18;min-height:2.36em}html[lang=en] .rg-ghar h2{font-family:"Fraunces",Georgia,serif}
+html[lang=ur] .rg-ghar .rg-jawab{font-family:"Lalezar","Noto Nastaliq Urdu",serif;line-height:1.55}html[lang=ur] .rg-ghar h2{font-family:"Lalezar",serif}html[lang=ur] .rg-ghar .rg-baat{padding-inline:max(24px,calc((100vw - 1200px)/2 + 20px)) 24px}
+@media(max-width:820px){.rg{grid-template-columns:minmax(0,1fr)}.rg-chehra{grid-column:1;grid-row:1;width:100%;mask-image:linear-gradient(#000 82%,transparent)}
+.rg-baat,html[lang=ur] .rg-ghar .rg-baat{grid-row:2;padding:4px 20px 44px;gap:18px}.rg-ghar h2{margin-top:-14px}.rg .rg-jawab{font-size:clamp(30px,8.6vw,44px);min-height:2.64em}.rg-ghar .rg-jawab.rg-lamba{font-size:clamp(22px,6.2vw,32px);min-height:3.96em}.rg-puchho span{flex-basis:100%}}
+
+/* अपना पन्ना */
+.rg-panna{width:100vw;margin-left:calc(50% - 50vw);margin-top:24px;font-family:var(--f-body)}
+.rg-panna :is(h1,h2,h3,p,figure){margin:0}
+.rg-sir h1{font:400 clamp(46px,6.3vw,96px)/1.2 var(--f-paint);text-wrap:balance}
+.rg-sir .rg-jawab{font-size:clamp(22px,2vw,28px);line-height:1.5;min-height:3em;color:var(--l);font-family:var(--f-head);font-weight:500}
+.rg-sir .rg-k{font:400 clamp(20px,1.8vw,26px)/1.4 var(--f-paint);color:var(--h)}
+.rg-bhumika,.rg-woh,.rg-kitab,.rg-jyoti{max-width:1160px;margin:0 auto;padding:88px 20px;display:grid;gap:56px;align-items:start}
+.rg-panna section>div>h2{font:400 clamp(28px,3vw,42px)/1.35 var(--f-paint);margin-bottom:18px}
+.rg-bhumika{grid-template-columns:240px minmax(0,1fr)}.rg-bhumika figure img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:55% 40%;border-radius:50%;display:block}
+.rg-bhumika figcaption{text-align:center;font:400 16px/1.6 var(--f-ui);color:var(--ink-2);margin-top:14px}.rg-bhumika figcaption b{display:block;font:400 24px/1.4 var(--f-paint);color:var(--ink)}
+.rg-bhumika>div,.rg-woh>div{max-width:720px}.rg-bhumika p,.rg-woh p,.rg-j p{font-size:var(--read,20px);line-height:1.85}.rg-bhumika p+p,.rg-woh p+p,.rg-j p+p,.rg-jyoti p+p,.rg-tippani p+p{margin-top:.85em}
+.rg-soochi{background:#151b19;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.rg-soochi a{position:relative;aspect-ratio:3/4;color:#f1ead9;text-decoration:none;overflow:hidden;display:flex;align-items:end}.rg-soochi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72);transition:transform .8s,filter .4s}.rg-soochi a:hover img{transform:scale(1.05);filter:brightness(.95)}
+.rg-soochi a::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#0c100fe6)}.rg-soochi b{position:relative;z-index:1;font:400 clamp(19px,1.6vw,25px)/1.4 var(--f-paint);padding:18px}
+.rg-woh{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.rg-woh img{width:100%;height:auto;display:block;position:sticky;top:24px}
+.rg-reel>header{position:relative;background:#0c100f;color:#f1ead9;height:min(78vh,56vw);min-height:360px;display:flex;align-items:end;overflow:hidden}
+.rg-reel>header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos)}.rg-reel>header::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,#0c100fee)}
+.rg-reel>header div{position:relative;z-index:1;width:100%;max-width:1160px;margin:0 auto;padding:0 20px 44px}.rg-reel>header h2{font:400 clamp(38px,5.6vw,82px)/1.22 var(--f-paint);margin:0;text-wrap:balance}.rg-reel>header p{font:400 clamp(17px,1.5vw,21px)/1.6 var(--f-ui);color:#d9d4c5;margin-top:16px}
+.rg-reel{padding-bottom:40px}
+/* आमने-सामने: सवाल एक तरफ़ ठहरा रहता है, जवाब दूसरी तरफ़ चलता है */
+.rg-sj{max-width:1160px;margin:0 auto;padding:56px 20px 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:start}
+.rg-sj h3{position:sticky;top:32px;font:500 clamp(21px,1.8vw,25px)/1.6 var(--f-head);color:var(--geru)}
+.rg-j{max-width:700px}.rg-j .rg-byora{font-family:var(--f-ui);font-size:.88em;color:var(--ink-2)}
+.rg-sj:nth-of-type(even){--b:1}
+.rg-ant{max-width:760px;margin:0 auto;padding:40px 20px}.rg-tippani{background:var(--paper-2);padding:28px 32px;border-radius:4px}.rg-panna .rg-tippani h2{font:500 21px/1.5 var(--f-head);margin-bottom:8px}.rg-tippani p{font:400 17px/1.8 var(--f-ui)}
+.rg-kitab{grid-template-columns:300px minmax(0,1fr);align-items:center;color:var(--ink)}
+.rg-jild{background:#1d2623;color:#f1ead9;text-decoration:none;display:block;box-shadow:0 26px 50px -18px #0009,inset 9px 0 12px -8px #0009;transform:rotate(-2deg);transition:transform .5s}.rg-jild:hover{transform:none}.rg-jild img{width:100%;height:auto;display:block}
+.rg-jild span{display:block;padding:16px 18px 26px;text-align:center;font:500 25px/1.2 "Libre Baskerville","Source Serif 4",Georgia,serif}.rg-jild b{display:block;font-size:35px;font-weight:500}.rg-jild i{display:block;font-size:14px;font-style:normal;margin-top:8px}
+.rg-kitab p{font:400 18px/1.8 var(--f-ui)}.rg-kitab .rg-neeche{margin-top:24px}.rg-kitab .rg-btn{background:var(--ink);color:var(--paper)!important}.rg-pdf{color:inherit}
+.rg-kitab details{margin-top:24px;font:400 17px/1.7 var(--f-ui)}.rg-kitab summary{cursor:pointer;font-weight:500;color:var(--geru)}.rg-kitab ol{padding-left:26px;margin:14px 0 0}.rg-kitab li{margin-bottom:7px}.rg-kitab li a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}.rg-kitab li span{color:var(--ink-2);font-size:15px}
+.rg-jyoti{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;padding-top:40px}.rg-jyoti img{width:100%;height:auto;display:block;border-radius:4px}.rg-jyoti p{font-size:19px;line-height:1.8}.rg-links{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--f-ui)}.rg-links a{color:var(--geru);text-underline-offset:5px;text-decoration-thickness:1px}
+.rg-fine{font:400 15px/1.7 var(--f-ui);color:var(--ink-2);margin:20px 0 32px!important}
+@media(max-width:820px){.rg-bhumika,.rg-woh,.rg-kitab,.rg-jyoti{grid-template-columns:minmax(0,1fr);padding-block:56px;gap:32px}.rg-bhumika figure{width:170px;margin:0 auto}.rg-woh img{position:static}
+.rg-soochi{grid-template-columns:repeat(2,minmax(0,1fr))}.rg-soochi a{aspect-ratio:1}.rg-reel>header{height:92vw}.rg-reel>header div{padding-bottom:28px}
+.rg-sj{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:44px}.rg-sj h3{position:static}.rg-jild{width:250px;margin:0 auto}.rg-sir h1{font-size:clamp(42px,12.5vw,64px)}}
+@media(prefers-reduced-motion:reduce){.rg-aaya{animation:none}.rg-soochi img,.rg-jild{transition:none}}
