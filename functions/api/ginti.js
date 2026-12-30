@@ -16,9 +16,12 @@ const today = () => new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 1
 async function totals(db) {
   const t = await db.prepare("SELECT COALESCE(SUM(people),0) p, COALESCE(SUM(visitors),0) v, COALESCE(SUM(views),0) w FROM ginti").first();
   const d = await db.prepare("SELECT visitors FROM ginti WHERE day=?").bind(today()).first();
-  return { people: t.p, visits: t.v, views: t.w, today: d ? d.visitors : 0 };
+  const k = await db.prepare("SELECT COALESCE(SUM(clicks),0) c FROM khel").first();
+  return { people: t.p, visits: t.v, views: t.w, today: d ? d.visitors : 0, khel: k.c };
 }
-async function ensure(db) { await db.prepare("CREATE TABLE IF NOT EXISTS ginti(day TEXT PRIMARY KEY, people INTEGER DEFAULT 0, visitors INTEGER DEFAULT 0, views INTEGER DEFAULT 0)").run(); }
+async function ensure(db) { await db.prepare("CREATE TABLE IF NOT EXISTS ginti(day TEXT PRIMARY KEY, people INTEGER DEFAULT 0, visitors INTEGER DEFAULT 0, views INTEGER DEFAULT 0)").run();
+  // "फ़ुर्सत का कोना" (src/fursat.js) पर क्लिक: सिर्फ़ दिन और खेल की कुल संख्या
+  await db.prepare("CREATE TABLE IF NOT EXISTS khel(day TEXT, game TEXT, clicks INTEGER DEFAULT 0, PRIMARY KEY(day, game))").run(); }
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return j({ ok: false }, 503);
   if (!(await isOwner(env, request))) return j({ ok: false }, 401);
@@ -30,6 +33,11 @@ export async function onRequestPost({ request, env }) {
   await ensure(env.DB);
   const ua = request.headers.get("user-agent") || "";
   let b = {}; try { b = await request.json(); } catch {}
+  if (b.khel) {
+    if (ua && !BOT.test(ua) && /^(word|chess|sudoku|ludo|solitaire|carrom|satti|patang)$/.test(b.khel))
+      await env.DB.prepare("INSERT INTO khel(day,game,clicks) VALUES(?,?,1) ON CONFLICT(day,game) DO UPDATE SET clicks=clicks+1").bind(today(), b.khel).run();
+    return j({ ok: true });
+  }
   if (ua && !BOT.test(ua)) {
     const p = b.first ? 1 : 0, v = b.newday ? 1 : 0;
     await env.DB.prepare("INSERT INTO ginti(day,people,visitors,views) VALUES(?,?,?,1) ON CONFLICT(day) DO UPDATE SET people=people+?, visitors=visitors+?, views=views+1").bind(today(), p, v, p, v).run();

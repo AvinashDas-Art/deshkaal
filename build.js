@@ -747,6 +747,9 @@ const charcha = (thread, prompt = "") => CHARCHA({ thread, lg: LG, prompt, v: AV
    body सादा रहता है, ताकि खोज, आवाज़ और ई-पेपर में कोई निशान न दिखे। */
 const bodyHtml = a => { const at = k => new Map(a[k] || []), H = at("heads"), V = at("verse");
   return a.body.map((p, i) => `${H.has(i) ? `<h2 class="b-head">${esc(H.get(i))}</h2>` : ""}<p>${esc(p)}</p>${V.has(i) ? `<blockquote class="b-verse">${esc(V.get(i)).replace(/\n/g, "<br>")}</blockquote>` : ""}`).join(""); };
+/* फ़ुर्सत का कोना: खेलों का छोटा विज्ञापन, जांच हमेशा हिंदी वाली मूल रचना पर (src/fursat.js) */
+const { fursat } = require("./src/fursat.js");
+const HI_BY_ID = new Map(DAYS_HI.flatMap(d => d.items.map(x => [x.id, x])));
 function articlePage(a) {
   const others = all.filter(x => x.id !== a.id && x.cat === a.cat).concat(today.items.filter(x => x.id !== a.id && x.cat !== a.cat)).slice(0, 6);
   const data = { id: a.id, h: a.h, dek: a.dek, body: a.body };
@@ -770,6 +773,7 @@ function articlePage(a) {
     ${shareBlock(a)}
     ${supportEnd()}
     ${charcha("lekh:" + a.id, a.sawal || "")}
+    ${fursat({ ...(HI_BY_ID.get(a.id) || a), day: a.day }, LG)}
     <div class="more"><h6>${T.next}</h6>${others.map(o => `<a href="${href(o)}">${esc(o.h)}</a>`).join("")}</div>
   </article>
   <script type="application/json" id="article-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>

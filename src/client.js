@@ -202,8 +202,11 @@ f.src=b.dataset.ia?`https://archive.org/embed/${encodeURIComponent(b.dataset.ia)
   const L={hi:["अब तक","पाठक","बार पढ़ा गया","आज","पाठक"],en:["So far","readers","pages read","today","readers"],ur:["اب تک","قاری","بار پڑھا گیا","آج","قاری"]}[LG]||["अब तक","पाठक","बार पढ़ा गया","आज","पाठक"];
   const n=x=>Number(x||0).toLocaleString(LG==="en"?"en-IN":LG==="ur"?"ur-IN":"hi-IN");
   fetch("/api/ginti",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({first,newday})}).then(r=>r.ok?r.json():null).then(g=>{if(!g||!g.ok||g.people==null)return;
-    el.innerHTML=`<span><b>${n(g.people)}</b> ${L[1]} ${L[0]}</span><i></i><span><b>${n(g.views)}</b> ${L[2]}</span><i></i><span>${L[3]} <b>${n(g.today)}</b> ${L[4]}</span>`;el.hidden=false}).catch(()=>{});
+    el.innerHTML=`<span><b>${n(g.people)}</b> ${L[1]} ${L[0]}</span><i></i><span><b>${n(g.views)}</b> ${L[2]}</span><i></i><span>${L[3]} <b>${n(g.today)}</b> ${L[4]}</span>${g.khel==null?"":`<i></i><span>${{hi:"खेल पर क्लिक",en:"game clicks",ur:"کھیل پر کلک"}[LG]||"खेल पर क्लिक"} <b>${n(g.khel)}</b></span>`}`;el.hidden=false}).catch(()=>{});
 })();
+/* फ़ुर्सत का कोना: कौन-सा खेल कितनी बार खोला गया, बस इतनी गिनती */
+document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[data-khel]");if(!a||!navigator.sendBeacon)return;
+  navigator.sendBeacon("/api/ginti",new Blob([JSON.stringify({khel:a.dataset.khel})],{type:"application/json"}))});
 /* लाइव दीवार: छंटाई, और नये अपडेट की सूचना */
 (function(){const L=document.getElementById("live");if(!L)return;
 const bs=L.querySelectorAll(".lv-filter button");

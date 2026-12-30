@@ -2791,3 +2791,23 @@ html[lang="en"] .ml-stamp small{font-size:10px;max-width:86px}
 .hw-fig.hw-portrait{width:min(620px,100%);max-width:min(620px,100%)}
 .hw-fig.hw-portrait img{width:100%;height:auto;max-height:none;object-fit:contain}
 @media (max-width:760px){.hw-fig.hw-portrait{width:100%;max-width:100%}.hw-fig.hw-portrait img{max-height:none}}
+
+/* ---------- फ़ुर्सत का कोना: लेख के अंत में अख़बार की पहेली जैसा छोटा विज्ञापन (src/fursat.js) ---------- */
+.fursat{margin:var(--s6) 0;background:var(--paper-2);border-radius:4px;font-family:var(--f-ui);overflow:hidden}
+.fk-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0;padding:12px var(--s3) 0;line-height:1.5}
+.fk-top b{font-family:var(--f-hand);font-weight:700;font-size:17px;color:var(--geru)}
+.fk-top small{font-size:12px;color:var(--ink-2)}
+.fursat a{display:grid;grid-template-columns:190px minmax(0,1fr);gap:var(--s3);align-items:center;padding:10px var(--s3) var(--s3)}
+.fk-pic{display:grid;place-items:center;height:132px;background:#EFE3C6;border-radius:3px;overflow:hidden}
+.fk-pic img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;filter:contrast(1.12) sepia(.35)}
+.fk-tiles{display:flex;gap:6px}
+.fk-tiles i{display:grid;place-items:center;width:44px;height:50px;border-radius:5px;background:#FBF6E8;color:#2A2620;box-shadow:0 3px 0 #C9B78E;font:700 24px/1 var(--f-head)}
+.fk-tiles:has(i:nth-child(4)) i{width:36px;height:44px;font-size:21px}
+.fk-tiles .q{background:#A63E26;color:#fff;box-shadow:0 3px 0 #742917}
+.fk-txt{display:block;min-width:0}
+.fk-txt strong{display:block;font-family:var(--f-paint);font-weight:400;font-size:30px;line-height:1.3;color:var(--ink)}
+.fk-txt > span{display:block;margin-top:2px;font-size:16px;line-height:1.6;color:var(--ink-2)}
+.fk-txt em{display:block;margin-top:10px;font-style:normal;font-size:14.5px;color:var(--ink-2)}
+.fk-txt em b{display:inline-block;margin-inline-end:8px;padding:4px 16px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:700}
+.fursat a:hover em b{background:var(--geru)}
+@media(max-width:560px){.fk-top{padding-inline:var(--s2)}.fursat a{grid-template-columns:112px minmax(0,1fr);gap:var(--s2);padding:8px var(--s2) var(--s2)}.fk-pic{height:118px}.fk-tiles{gap:4px}.fk-tiles i{width:30px;height:38px;font-size:18px}.fk-tiles:has(i:nth-child(4)) i{width:23px;height:32px;font-size:15px}.fk-txt strong{font-size:25px}.fk-txt > span{font-size:15px}.fk-txt em b{display:table;margin:0 0 4px}}
