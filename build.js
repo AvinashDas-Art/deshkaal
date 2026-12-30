@@ -802,7 +802,7 @@ function archivePage() {
   }).join("");
   const rpRows = RP.ALL.map(w => `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${RP.url(w, LG)}"><h4>${esc(RP.shirshak(w, LG))}</h4><span class="src" style="display:block;margin-top:4px">${esc([RP.v(w.series, LG), dayLabel(w.date)].join(" · "))}</span></a></div>`).join("");
   const lkRows = LK.ALL.map(w => `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${LK.url(w, LG)}"><h4>${esc(w.h[LG])}</h4><span class="src" style="display:block;margin-top:4px">${esc(dayLabel(w.date))}</span></a></div>`).join("");
-  const rgRow = RG.on ? `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${RG.url}"><h4>${esc(RG.D.naam)}: ${esc(RG.D.h)}</h4><span class="src" style="display:block;margin-top:4px">${esc([RG.D.anuvadak.naam, dayLabel(RG.D.date)].join(" · "))}</span></a></div>` : "";
+  const rgRow = RG.on ? `<div class="arow" data-cat="विशेष"><span class="k">${AR}</span><a href="${RG.url(LG)}"><h4>${esc(RG.pana(LG).naam)}: ${esc(RG.pana(LG).h)}</h4><span class="src" style="display:block;margin-top:4px">${esc([RG.JN[LG], dayLabel(RG.D.date)].join(" · "))}</span></a></div>` : "";
   const VJL = { hi: "विज्ञप्ति", en: "Press releases", ur: "اعلانات" }[LG];
   const vjRows = (VJ.ALL || []).map(w => {
     const h = (w.h && (w.h[LG] || w.h.hi)) || w.id;
@@ -1028,7 +1028,7 @@ for (const l of LANGS) {
   LK.ALL.forEach(w => out(`${P}${w.slug}/index.html`, LK.page(w, l)));
   RP.ALL.forEach(w => out(`${P}rapat/${w.slug}/index.html`, RP.page(w, l)));
   VJ.ALL.forEach(w => out(`${P}vijnipti/${w.id}/index.html`, VJ.page(w, l)));
-  if (l === "hi" && RG.on) out(RG.url.slice(1) + "index.html", RG.page());
+  if (RG.on) out(RG.url(l).slice(1) + "index.html", RG.page(l));
   if (morchaAll().length) out(P + "morcha/index.html", morchaPage());
   out(P + "mera/index.html", minePage());
   out(P + "khoj.json", searchIndex());

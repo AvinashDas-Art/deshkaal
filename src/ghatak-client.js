@@ -4,9 +4,10 @@
   document.querySelectorAll(".rg").forEach(function (S) {
     var box = S.querySelector(".rg-chehra"), C = box.querySelector("canvas"), I = box.querySelector("img"), x = C.getContext("2d");
     var shabd = box.dataset.shabd.split(" "), still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+    var lipi = box.dataset.lipi || "hi", ulta = lipi === "ur", likhai = lipi === "ur" ? "'Lalezar'" : lipi === "en" ? "'Fraunces'" : "'Noto Serif Devanagari'";
     var lal = "", W, H, D, lines, start = 0, raf = 0, px = -1, py = -1, a, b;
     function bichhao() {
-      var fs = Math.max(8.5, W / 62); x.font = b.font = a.font = "600 " + fs * D + "px 'Noto Serif Devanagari',serif";
+      var fs = Math.max(8.5, W / 62); x.font = b.font = a.font = (ulta ? "400 " : "600 ") + fs * D * (ulta ? 1.15 : 1) + "px " + likhai + ",serif";
       var lh = fs * 1.3, n = Math.ceil(H / lh) + 1, i = 0, out = [], sp = x.measureText(" ").width, L = lal ? lal.split(" ") : [];
       for (var r = 0; r < n; r++) {
         var row = [], w = -((r * 37) % 60) * D;
@@ -14,7 +15,7 @@
         var red = L.length && r % 4 === 1, k = 0, from = red ? (r * 5) % 4 : 0;
         while (w < W * D) {
           var isRed = red && k >= from && k < from + L.length, t = isRed ? L[k - from] : shabd[i++ % shabd.length], m = x.measureText(t).width;
-          row.push([t, w, isRed]); w += m + sp * .8; k++;
+          row.push([t, ulta ? W * D - w - m : w, isRed]); w += m + sp * .8; k++;
         }
         out.push([row, (r * lh + fs) * D]);
       }
@@ -24,7 +25,7 @@
       ctx.clearRect(0, 0, C.width, C.height); var n = lines.length;
       lines.forEach(function (l, r) {
         var q = Math.max(0, Math.min(1, p * 1.6 - r / n * .6)); if (!q) return;
-        l[0].forEach(function (w) { if (w[1] > q * C.width) return; ctx.fillStyle = red && w[2] ? "#FF6A55" : "#F1EAD9"; ctx.fillText(w[0], w[1], l[1]); });
+        l[0].forEach(function (w) { if ((ulta ? C.width - w[1] : w[1]) > q * C.width) return; ctx.fillStyle = red && w[2] ? "#FF6A55" : "#F1EAD9"; ctx.fillText(w[0], w[1], l[1]); });
       });
     }
     function banao(now) {
@@ -46,7 +47,7 @@
       a = naya(); b = naya(); c = naya(); bichhao(); phir(); S.classList.add("rg-on");
     }
     function shuru() { naap(); new ResizeObserver(naap).observe(box); }
-    var font = document.fonts && document.fonts.load ? document.fonts.load("600 12px 'Noto Serif Devanagari'", "ऋत्विक") : Promise.resolve();
+    var font = document.fonts && document.fonts.load ? document.fonts.load((ulta ? "400" : "600") + " 12px " + likhai, shabd[0]) : Promise.resolve();
     Promise.race([font, new Promise(function (r) { setTimeout(r, 2500); })]).then(function () { if (I.complete && I.naturalWidth) shuru(); else I.addEventListener("load", shuru, { once: true }); });
     box.addEventListener("pointermove", function (e) { if (!c || still) return; var r = box.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; if (!raf) raf = requestAnimationFrame(banao); });
     box.addEventListener("pointerleave", function () { px = -1; if (c && !raf) raf = requestAnimationFrame(banao); });
@@ -55,7 +56,7 @@
       B.addEventListener("click", function () {
         S.querySelectorAll(".rg-puchho button").forEach(function (o) { o.setAttribute("aria-pressed", o === B); });
         J.textContent = B.dataset.j; J.classList.remove("rg-lamba"); if (J.scrollHeight > 2.9 * parseFloat(getComputedStyle(J).lineHeight)) J.classList.add("rg-lamba"); J.classList.remove("rg-aaya"); void J.offsetWidth; J.classList.add("rg-aaya");
-        lal = B.dataset.hi; if (c) { bichhao(); phir(); }
+        lal = B.dataset.lal; if (c) { bichhao(); phir(); }
       });
     });
   });
