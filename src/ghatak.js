@@ -25,7 +25,7 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
 <p class="rg-jawab" aria-live="polite">${esc(D.puchho[0][lg])}</p>${puchho(lg)}
 <p class="rg-dek">${t.dek}</p>
 <div class="rg-neeche"><a class="rg-btn" href="${url}">${t.padho}</a><a class="rg-pdf" href="${D.kitab.pdf}" target="_blank" rel="noopener">${t.pdf}</a></div>
-<p class="rg-anu"><img src="${D.anuvadak.img}" alt="${JN[lg]}" width="64" height="64"><span>${t.anu}: <b>${JN[lg]}</b><br>${t.ke}</span></p></div></section>`;
+<p class="rg-anu"><img src="${D.anuvadak.chehra}" alt="${JN[lg]}" width="64" height="64"><span>${t.anu}: <b>${JN[lg]}</b><br>${t.ke}</span></p></div></section>`;
   }
 
   function page() {
@@ -37,7 +37,7 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
 ${r.qa.map(q => { n++; return `<article class="rg-sj" id="s${n}"><h3>${esc(q.q)}</h3><div class="rg-j">${q.a.map(para).join("")}</div></article>`; }).join("\n")}</section>`;
     const body = `<div class="rg-panna"><section class="rg rg-sir">${chehra("hi")}<div class="rg-baat"><p class="rg-k">${esc(D.naam)}</p><h1>${esc(D.h)}</h1><p class="rg-dek">${esc(D.dek)}</p>
 <p class="rg-jawab" aria-live="polite">${esc(D.puchho[1].hi)}</p>${puchho("hi").replace('aria-pressed="true"', 'aria-pressed="false"').replace(/(<button[^>]*?aria-pressed=")false("[^>]*>करियर)/, "$1true$2")}</div></section>
-<section class="rg-bhumika"><figure><a href="${A.full}" target="_blank" rel="noopener"><img src="${A.img}" alt="${A.naam}" width="1100" height="982"></a><figcaption><b>${A.naam}</b>अनुवादक</figcaption></figure><div><h2>अनुवादक की बात</h2>${D.intro.map(para).join("")}</div></section>
+<section class="rg-bhumika"><figure><a href="${A.full}" target="_blank" rel="noopener"><img src="${A.chehra}" alt="${A.naam}" width="480" height="480"></a><figcaption><b>${A.naam}</b>अनुवादक</figcaption></figure><div><h2>अनुवादक की बात</h2>${D.intro.map(para).join("")}</div></section>
 <nav class="rg-soochi" aria-label="बातचीत के हिस्से">${D.reel.map((r, i) => `<a href="#reel-${i + 1}"><img src="/media/ghatak/${r.img}.webp" alt="" style="object-position:${r.pos}" loading="lazy" decoding="async"><b>${esc(r.t)}</b></a>`).join("")}</nav>
 <section class="rg-woh"><img src="/media/ghatak/f-ritwik.webp" alt="ऋत्विक घटक" loading="lazy" decoding="async"><div><h2>${esc(D.parichay_h)}</h2>${D.parichay.map(para).join("")}</div></section>
 ${D.reel.map(reel).join("\n")}
@@ -46,7 +46,7 @@ ${D.reel.map(reel).join("\n")}
 <div><h2>पूरी किताब यहीं पढ़िए</h2><p>यह बातचीत इसी किताब से ली गयी है। पंद्रह साल में अलग-अलग लोगों से हुई अठारह वार्ताएं, अंग्रेज़ी में। संकलन और संपादन शिवादित्य दासगुप्ता और संदीपन भट्टाचार्य का है, अंग्रेज़ी अनुवाद चिल्का घोष का। सिने सेंट्रल, कलकत्ता और मंचाशा ने इसे जनवरी 2003 में छापा था। स्कैन पुराना है, इसलिए छपाई कहीं-कहीं धुंधली मिलेगी।</p>
 <p class="rg-neeche"><a class="rg-btn" href="${K.pdf}" target="_blank" rel="noopener">किताब खोलिए</a><a class="rg-pdf" href="${K.pdf}" download>डाउनलोड कीजिए (PDF, ${K.pages} पन्ने, ${K.size})</a></p>
 <details><summary>अठारह वार्ताओं की सूची</summary><ol>${K.soochi.map(s => `<li><a href="${K.pdf}#page=${s[2]}" target="_blank" rel="noopener" lang="en">${esc(s[0])}</a> <span>${esc(s[1])}</span></li>`).join("")}</ol></details></div></section>
-<section class="rg-jyoti"><img src="${A.img}" alt="${A.naam}" width="1100" height="982" loading="lazy" decoding="async"><div><h2>${A.naam}</h2>${A.p.map(para).join("")}<p class="rg-links">${A.links.map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join("")}</p></div></section>
+<section class="rg-jyoti"><img src="${A.img}" alt="${A.naam}" width="1100" height="1467" loading="lazy" decoding="async"><div><h2>${A.naam}</h2>${A.p.map(para).join("")}<p class="rg-links">${A.links.map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join("")}</p></div></section>
 <section class="rg-ant">${share}<p class="rg-fine">घटक का चेहरा और फ़िल्मों के फ़्रेम इसी किताब से हैं। किताब इजाज़त के साथ प्रकाशित। हिंदी अनुवाद: ज्योति शोभा, विशेष रूप से देशकाल के लिए।</p>${supportEnd ? supportEnd() : ""}${charcha ? charcha("vh:ritwik-ghatak", "घटक की किस बात से आप सहमत नहीं हैं?", "hi") : ""}</section></div>`;
     const og = "/og/ritwik-ghatak.jpg";
     const ld = { "@context": "https://schema.org", "@type": "Article", headline: th, url: pata, inLanguage: "hi", datePublished: D.date + "T06:00:00+05:30", image: SITE + og, about: { "@type": "Person", name: "ऋत्विक घटक", alternateName: "Ritwik Ghatak" }, translator: { "@type": "Person", name: A.naam }, publisher: { "@type": "NewsMediaOrganization", name: "देशकाल", url: SITE + "/" } };

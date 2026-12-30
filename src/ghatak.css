@@ -16,7 +16,7 @@
 .rg .rg-dek{font:400 18px/1.75 var(--f-ui);color:#d9d4c5;max-width:33em}
 .rg-neeche{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;font:500 18px/1.4 var(--f-ui)}
 .rg-btn{background:#f1ead9;color:#151b19!important;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:600}.rg-btn:hover{background:#fff}.rg-pdf{text-underline-offset:5px;text-decoration-thickness:1px}
-.rg-anu{display:flex;gap:14px;align-items:center;font:400 16px/1.55 var(--f-ui)!important;color:#d9d4c5}.rg-anu img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:55% 40%}.rg-anu b{color:var(--h);font-weight:600}
+.rg-anu{display:flex;gap:14px;align-items:center;font:400 16px/1.55 var(--f-ui)!important;color:#d9d4c5}.rg-anu img{width:64px;height:64px;border-radius:50%;object-fit:cover}.rg-anu b{color:var(--h);font-weight:600}
 .rg :is(a,button):focus-visible,.rg-panna a:focus-visible{outline:3px solid #ff6a55;outline-offset:3px}
 html[lang=en] .rg-ghar .rg-jawab{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.18;min-height:2.36em}html[lang=en] .rg-ghar h2{font-family:"Fraunces",Georgia,serif}
 html[lang=ur] .rg-ghar .rg-jawab{font-family:"Lalezar","Noto Nastaliq Urdu",serif;line-height:1.55}html[lang=ur] .rg-ghar h2{font-family:"Lalezar",serif}html[lang=ur] .rg-ghar .rg-baat{padding-inline:max(24px,calc((100vw - 1200px)/2 + 20px)) 24px}
@@ -31,7 +31,7 @@ html[lang=ur] .rg-ghar .rg-jawab{font-family:"Lalezar","Noto Nastaliq Urdu",seri
 .rg-sir .rg-k{font:400 clamp(20px,1.8vw,26px)/1.4 var(--f-paint);color:var(--h)}
 .rg-bhumika,.rg-woh,.rg-kitab,.rg-jyoti{max-width:1160px;margin:0 auto;padding:88px 20px;display:grid;gap:56px;align-items:start}
 .rg-panna section>div>h2{font:400 clamp(28px,3vw,42px)/1.35 var(--f-paint);margin-bottom:18px}
-.rg-bhumika{grid-template-columns:240px minmax(0,1fr)}.rg-bhumika figure img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:55% 40%;border-radius:50%;display:block}
+.rg-bhumika{grid-template-columns:240px minmax(0,1fr)}.rg-bhumika figure img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block}
 .rg-bhumika figcaption{text-align:center;font:400 16px/1.6 var(--f-ui);color:var(--ink-2);margin-top:14px}.rg-bhumika figcaption b{display:block;font:400 24px/1.4 var(--f-paint);color:var(--ink)}
 .rg-bhumika>div,.rg-woh>div{max-width:720px}.rg-bhumika p,.rg-woh p,.rg-j p{font-size:var(--read,20px);line-height:1.85}.rg-bhumika p+p,.rg-woh p+p,.rg-j p+p,.rg-jyoti p+p,.rg-tippani p+p{margin-top:.85em}
 .rg-soochi{background:#151b19;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
