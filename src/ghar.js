@@ -5,14 +5,14 @@
 const fs = require("fs");
 
 const KRAM = {
-  subah: "upar ghatak sawal ham chittha khaas morche nazar moh rapat toon gaon film patti sarai judo",
-  dopahar: "upar ghatak sawal ham morche khaas nazar chittha moh gaon rapat toon film patti sarai judo",
-  shaam: "upar ghatak sawal ham rapat toon khaas film gaon moh nazar morche chittha patti sarai judo",
-  raat: "upar ghatak sawal ham sarai khaas film moh gaon rapat toon patti nazar morche chittha judo"
+  subah: "upar ghatak sawal ham lekha chittha khaas morche nazar moh rapat toon gaon film patti sarai judo",
+  dopahar: "upar ghatak sawal ham lekha morche khaas nazar chittha moh gaon rapat toon film patti sarai judo",
+  shaam: "upar ghatak sawal ham lekha rapat toon khaas film gaon moh nazar morche chittha patti sarai judo",
+  raat: "upar ghatak sawal ham lekha sarai khaas film moh gaon rapat toon patti nazar morche chittha judo"
 };
 
-/* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) और ghatak (सिर्फ़ 30 दिसंबर 2026) इस गिनती में नहीं आते */
-const KHAAS = Object.fromEntries(Object.entries(KRAM).map(([p, k]) => [p, k.split(" ").filter(r => r !== "rapat" && r !== "ghatak")[3]]));
+/* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) ghatak (सिर्फ़ 30 दिसंबर 2026) और lekha (सिर्फ़ 31 दिसंबर 2026) इस गिनती में नहीं आते */
+const KHAAS = Object.fromEntries(Object.entries(KRAM).map(([p, k]) => [p, k.split(" ").filter(r => r !== "rapat" && r !== "ghatak" && r !== "lekha")[3]]));
 
 const X = {
   hi: {
@@ -150,6 +150,7 @@ function rooms(c) {
   if (c.upar.trim()) R.push(`<div id="r-upar" class="wrap g-upar">${c.upar}</div>`);
 
   if (c.ghatak) R.push(c.ghatak);
+  if (c.lekha) R.push(c.lekha);
 
   /* आमुख */
   const L = c.L, src = c.imgSrc(L), aaj = new Set(today.items.map(a => a.photo && a.photo.src).filter(Boolean));

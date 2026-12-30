@@ -1,0 +1,682 @@
+{
+ "active": true,
+ "date": "2026-12-31",
+ "slug": "bahikhata-2026",
+ "h": {
+  "hi": "2026 का बहीखाता",
+  "en": "The ledger of 2026",
+  "ur": "2026 کا بہی کھاتہ"
+ },
+ "intro": {
+  "hi": "बारह महीने, हर महीने का एक मामला। एक पन्ने पर जो हुआ, दूसरे पर वह जो साल बीतने तक बाक़ी रह गया। बारह में से एक भी खाता पूरा बंद नहीं हुआ।",
+  "en": "Twelve months, one case from each. One page has what happened, the other what was still owed as the year ran out. Not one of the twelve accounts is fully closed.",
+  "ur": "بارہ مہینے، ہر مہینے کا ایک معاملہ۔ ایک صفحے پر جو ہوا، دوسرے پر وہ جو سال بیتنے تک باقی رہ گیا۔ بارہ میں سے ایک بھی کھاتہ پورا بند نہیں ہوا۔"
+ },
+ "fine": {
+  "hi": "हर मामले की हालत 30 दिसंबर 2026 तक छपी ख़बरों से है।",
+  "en": "Every case stands as reported up to 30 December 2026.",
+  "ur": "ہر معاملے کی حالت 30 دسمبر 2026 تک چھپی خبروں سے ہے۔"
+ },
+ "lekh": {
+  "url": "/vishesh/2026-saboot-ka-saal/",
+  "t": {
+   "hi": "साल का लेख: सबूत का साल",
+   "en": "The year's essay: The year of proof",
+   "ur": "سال کا مضمون: ثبوت کا سال"
+  }
+ },
+ "khate": [
+  {
+   "m": {
+    "hi": "जनवरी",
+    "en": "January",
+    "ur": "جنوری"
+   },
+   "place": {
+    "hi": "भागीरथपुरा, इंदौर",
+    "en": "Bhagirathpura, Indore",
+    "ur": "بھاگیرتھ پورہ، اندور"
+   },
+   "ank": {
+    "hi": "35",
+    "en": "35",
+    "ur": "35"
+   },
+   "lab": {
+    "hi": "मौतें, नल के पानी के बाद",
+    "en": "deaths, after tap water",
+    "ur": "موتیں، نل کے پانی کے بعد"
+   },
+   "darj": {
+    "hi": "नल से सीवर मिला पानी आया। फ़रवरी तक मोहल्ले में 35 मौतें गिनी गयीं। स्वास्थ्य विभाग ने इनमें से 22 को गंदे पानी से जुड़ा माना।",
+    "en": "Sewage came through the taps. By February, 35 deaths had been counted in the neighbourhood. The health department considered 22 of them possibly linked to the water.",
+    "ur": "نل سے سیور ملا پانی آیا۔ فروری تک محلے میں 35 موتیں گنی گئیں۔ محکمہ صحت نے ان میں سے 22 کو گندے پانی سے جڑا مانا۔"
+   },
+   "baqi": {
+    "hi": "न्यायिक आयोग ने लिखा कि यह टल सकता था, और आठ अफ़सरों-इंजीनियरों पर कार्रवाई की सिफ़ारिश की। नवंबर में ख़बर आयी कि निलंबित कार्यपालन यंत्री बहाल हो गये और भोपाल में नयी कुर्सी मिल गयी। विभागीय जांच चल रही है।",
+    "en": "A judicial commission wrote that it could have been prevented and recommended action against eight officials and engineers. In November came the news that the suspended executive engineer had been reinstated, with a new posting in Bhopal. The departmental inquiry goes on.",
+    "ur": "عدالتی کمیشن نے لکھا کہ یہ ٹل سکتا تھا، اور آٹھ افسروں اور انجینئروں پر کارروائی کی سفارش کی۔ نومبر میں خبر آئی کہ معطل ایگزیکٹو انجینئر بحال ہو گئے اور بھوپال میں نئی کرسی مل گئی۔ محکمہ جاتی جانچ چل رہی ہے۔"
+   },
+   "muhar": {
+    "hi": "बहाल",
+    "en": "Reinstated",
+    "ur": "بحال"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "डीटी नेक्स्ट",
+      "en": "DT Next",
+      "ur": "ڈی ٹی نیکسٹ"
+     },
+     "url": "https://www.dtnext.in/news/national/indore-water-linked-deaths-preventable-pipeline-tender-delays-contributed-to-tragedy-judicial-panel"
+    },
+    {
+     "t": {
+      "hi": "नवभारत लाइव",
+      "en": "Navbharat Live",
+      "ur": "نوبھارت لائیو"
+     },
+     "url": "https://navbharatlive.com/madhya-pradesh/indore/indore-bhagirathpura-case-officer-reinstatement-bhopal-posting-controversy-srr21"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "फ़रवरी",
+    "en": "February",
+    "ur": "فروری"
+   },
+   "place": {
+    "hi": "थांग्सको, मेघालय",
+    "en": "Thangsko, Meghalaya",
+    "ur": "تھانگسکو، میگھالیہ"
+   },
+   "ank": {
+    "hi": "33",
+    "en": "33",
+    "ur": "33"
+   },
+   "lab": {
+    "hi": "मज़दूर, एक अवैध खदान में",
+    "en": "workers, in one illegal mine",
+    "ur": "مزدور، ایک غیر قانونی کان میں"
+   },
+   "darj": {
+    "hi": "5 फ़रवरी को ईस्ट जयंतिया हिल्स की रैट-होल कोयला खदान में धमाका हुआ। ऐसे खनन पर 2014 से रोक है। सरकार ने न्यायिक आयोग और एसआईटी बनायी।",
+    "en": "On 5 February a rat-hole coal mine exploded in the East Jaintia Hills. Such mining has been banned since 2014. The government set up a judicial commission and a special investigation team.",
+    "ur": "5 فروری کو ایسٹ جینتیا ہلز کی ریٹ ہول کوئلہ کان میں دھماکہ ہوا۔ ایسی کان کنی پر 2014 سے روک ہے۔ سرکار نے عدالتی کمیشن اور ایس آئی ٹی بنائی۔"
+   },
+   "baqi": {
+    "hi": "24 दिसंबर को उसी ज़िले में एक और अवैध खदान फटी। असम पुलिस ने आठ मौतों की पुष्टि की है, ख़बरों में गिनती 18 तक जाती है। तीन लोग पकड़े गये हैं। खदान का मालिक कौन है, यह अब तक किसी ने नहीं बताया।",
+    "en": "On 24 December another illegal mine blew up in the same district. Assam police have confirmed eight deaths; news reports go up to 18. Three people have been arrested. No one has yet said who owns the mine.",
+    "ur": "24 دسمبر کو اسی ضلعے میں ایک اور غیر قانونی کان پھٹی۔ آسام پولیس نے آٹھ موتوں کی تصدیق کی ہے، خبروں میں گنتی 18 تک جاتی ہے۔ تین لوگ پکڑے گئے ہیں۔ کان کا مالک کون ہے، یہ اب تک کسی نے نہیں بتایا۔"
+   },
+   "muhar": {
+    "hi": "फिर वही",
+    "en": "Again",
+    "ur": "پھر وہی"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "द फ़ेडरल",
+      "en": "The Federal",
+      "ur": "دی فیڈرل"
+     },
+     "url": "https://thefederal.com/category/states/north-east/meghalaya/meghalaya-illegal-coal-mine-blast-families-allege-bodies-moved-assam-267591"
+    },
+    {
+     "t": {
+      "hi": "नगालैंड पोस्ट",
+      "en": "Nagaland Post",
+      "ur": "ناگالینڈ پوسٹ"
+     },
+     "url": "https://nagalandpost.com/track-down-mine-owners-not-just-middlemen-katakey-panel-on-mlaya-mine-blast/"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "मार्च",
+    "en": "March",
+    "ur": "مارچ"
+   },
+   "place": {
+    "hi": "सातानकुलम, तमिलनाडु",
+    "en": "Sathankulam, Tamil Nadu",
+    "ur": "ساتانکولم، تمل ناڈو"
+   },
+   "ank": {
+    "hi": "9",
+    "en": "9",
+    "ur": "9"
+   },
+   "lab": {
+    "hi": "पुलिसवाले, हत्या के दोषी",
+    "en": "policemen, guilty of murder",
+    "ur": "پولیس والے، قتل کے مجرم"
+   },
+   "darj": {
+    "hi": "जून 2020 में बाप-बेटे, जयराज और बेनिक्स, थाने की मार के बाद नहीं बचे। 23 मार्च को मदुरै की अदालत ने नौ पुलिसवालों को हत्या का दोषी माना। 6 अप्रैल को सबको मौत की सज़ा सुनायी गयी।",
+    "en": "In June 2020 a father and son, Jayaraj and Bennix, did not survive a beating in a police station. On 23 March a Madurai court found nine policemen guilty of murder. On 6 April all nine were sentenced to death.",
+    "ur": "جون 2020 میں باپ بیٹا، جے راج اور بینکس، تھانے کی مار کے بعد نہیں بچے۔ 23 مارچ کو مدورئی کی عدالت نے نو پولیس والوں کو قتل کا مجرم مانا۔ 6 اپریل کو سب کو موت کی سزا سنائی گئی۔"
+   },
+   "baqi": {
+    "hi": "बारह खातों में यही एक है जो सज़ा तक पहुंचा, और इसमें भी पौने छह साल लगे। सज़ा पर हाई कोर्ट की मुहर बाक़ी है। जुलाई तक की ख़बर यह है कि अपीलें सुनी जा रही थीं।",
+    "en": "Of the twelve accounts this is the only one that reached a sentence, and it took almost six years. The High Court has yet to confirm it. The last news, from July, is that appeals were being heard.",
+    "ur": "بارہ کھاتوں میں یہی ایک ہے جو سزا تک پہنچا، اور اس میں بھی پونے چھ سال لگے۔ سزا پر ہائی کورٹ کی مہر باقی ہے۔ جولائی تک کی خبر یہ ہے کہ اپیلیں سنی جا رہی تھیں۔"
+   },
+   "muhar": {
+    "hi": "सज़ा हुई",
+    "en": "Sentenced",
+    "ur": "سزا ہوئی"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "द वीक",
+      "en": "The Week",
+      "ur": "دی ویک"
+     },
+     "url": "https://www.theweek.in/news/india/2026/04/06/sathankulam-custodial-torture-madurai-court-sentences-all-9-cops-to-death-in-2020-father-son-killing.html"
+    },
+    {
+     "t": {
+      "hi": "विकिपीडिया",
+      "en": "Wikipedia",
+      "ur": "ویکیپیڈیا"
+     },
+     "url": "https://en.wikipedia.org/wiki/Murders_of_P._Jayaraj_and_J._Bennix"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "अप्रैल",
+    "en": "April",
+    "ur": "اپریل"
+   },
+   "place": {
+    "hi": "सिंघीतराई, छत्तीसगढ़",
+    "en": "Singhitarai, Chhattisgarh",
+    "ur": "سنگھیترائی، چھتیس گڑھ"
+   },
+   "ank": {
+    "hi": "25",
+    "en": "25",
+    "ur": "25"
+   },
+   "lab": {
+    "hi": "मज़दूर, बॉयलर के पास",
+    "en": "workers, near a boiler",
+    "ur": "مزدور، بوائلر کے پاس"
+   },
+   "darj": {
+    "hi": "14 अप्रैल को सक्ती ज़िले में वेदांता के बिजलीघर का बॉयलर फटा। एफ़आईआर 19 लोगों पर हुई, जिनमें समूह के चेयरमैन अनिल अग्रवाल का नाम भी था।",
+    "en": "On 14 April a boiler burst at Vedanta's power plant in Sakti district. The FIR named 19 people, among them the group's chairman, Anil Agarwal.",
+    "ur": "14 اپریل کو سکتی ضلعے میں ویدانتا کے بجلی گھر کا بوائلر پھٹا۔ ایف آئی آر 19 لوگوں پر ہوئی، جن میں گروپ کے چیئرمین انل اگروال کا نام بھی تھا۔"
+   },
+   "baqi": {
+    "hi": "केंद्र की मंज़ूर की हुई रिपोर्ट ने कहा कि किसी ने जानबूझकर कुछ नहीं किया। अक्टूबर में 14 लोग गिरफ़्तार हुए, फिर ज़मानत पर छूटे। मुक़दमा चल रहा है। विधानसभा में बताया गया कि राज्य में दस साल में 884 मज़दूर ऐसे हादसों में मरे।",
+    "en": "The report approved by the Centre said no one had done anything deliberately. In October 14 people were arrested and later got bail. The case is in court. The state assembly was told that 884 workers have died in industrial accidents in ten years.",
+    "ur": "مرکز کی منظور کی ہوئی رپورٹ نے کہا کہ کسی نے جان بوجھ کر کچھ نہیں کیا۔ اکتوبر میں 14 لوگ گرفتار ہوئے، پھر ضمانت پر چھوٹے۔ مقدمہ چل رہا ہے۔ اسمبلی میں بتایا گیا کہ ریاست میں دس سال میں 884 مزدور ایسے حادثوں میں مرے۔"
+   },
+   "muhar": {
+    "hi": "ज़मानत पर",
+    "en": "Out on bail",
+    "ur": "ضمانت پر"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "ईटीवी भारत",
+      "en": "ETV Bharat",
+      "ur": "ای ٹی وی بھارت"
+     },
+     "url": "https://www.etvbharat.com/en/state/vedanta-power-plant-blast-toll-mounts-to-23-fir-lodged-against-19-enn26041803130"
+    },
+    {
+     "t": {
+      "hi": "द वीक",
+      "en": "The Week",
+      "ur": "دی ویک"
+     },
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/15/884-workers-killed-in-industrial-accidents-in-chhattisgarh-in-10-years-govt-tells-assembly.html"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "मई",
+    "en": "May",
+    "ur": "مئی"
+   },
+   "place": {
+    "hi": "सुप्रीम कोर्ट, दिल्ली",
+    "en": "Supreme Court, Delhi",
+    "ur": "سپریم کورٹ، دہلی"
+   },
+   "ank": {
+    "hi": "13.36 करोड़",
+    "en": "13.36 crore",
+    "ur": "13.36 کروڑ"
+   },
+   "lab": {
+    "hi": "नाम सूची से कटे, अक्टूबर तक",
+    "en": "names struck off, by October",
+    "ur": "نام فہرست سے کٹے، اکتوبر تک"
+   },
+   "darj": {
+    "hi": "27 मई को सुप्रीम कोर्ट ने बिहार की SIR को सही ठहराया और कहा कि चुनाव आयोग मतदाता सूची की ऐसी जांच कर सकता है। अक्टूबर तक देश भर में कटे नामों की गिनती 13.36 करोड़ पहुंच गयी।",
+    "en": "On 27 May the Supreme Court upheld the SIR in Bihar and said the Election Commission may revise voter rolls this way. By October the number of names struck off across the country had reached 13.36 crore.",
+    "ur": "27 مئی کو سپریم کورٹ نے بہار کی SIR کو درست ٹھہرایا اور کہا کہ الیکشن کمیشن ووٹر لسٹ کی ایسی جانچ کر سکتا ہے۔ اکتوبر تک ملک بھر میں کٹے ناموں کی گنتی 13.36 کروڑ پہنچ گئی۔"
+   },
+   "baqi": {
+    "hi": "इनमें कितने मर चुके थे, कितने कहीं और चले गये और कितने ग़लत कटे, इसी पर झगड़ा है। 18 दिसंबर को अदालत को आयोग से कहना पड़ा कि बंगाल में कटे नामों की अपीलें जल्दी निपटाए।",
+    "en": "How many of them had died, how many had moved and how many were struck off wrongly is what the dispute is about. On 18 December the court had to tell the Commission to hurry up with the appeals in Bengal.",
+    "ur": "ان میں کتنے مر چکے تھے، کتنے کہیں اور چلے گئے اور کتنے غلط کٹے، اسی پر جھگڑا ہے۔ 18 دسمبر کو عدالت کو کمیشن سے کہنا پڑا کہ بنگال میں کٹے ناموں کی اپیلیں جلدی نمٹائے۔"
+   },
+   "muhar": {
+    "hi": "अपील में",
+    "en": "On appeal",
+    "ur": "اپیل میں"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "सुप्रीम कोर्ट ऑब्ज़र्वर: गिनती",
+      "en": "Supreme Court Observer: the count",
+      "ur": "سپریم کورٹ آبزرور: گنتی"
+     },
+     "url": "https://www.scobserver.in/journal/what-is-form-6-and-why-is-it-central-to-13-36-cr-voter-deletions/"
+    },
+    {
+     "t": {
+      "hi": "मुक़दमे का हाल",
+      "en": "The case so far",
+      "ur": "مقدمے کا حال"
+     },
+     "url": "https://www.scobserver.in/cases/challenge-to-the-eci-special-intensive-revision-of-electoral-rolls/"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "जून",
+    "en": "June",
+    "ur": "جون"
+   },
+   "place": {
+    "hi": "जंतर-मंतर, दिल्ली",
+    "en": "Jantar Mantar, Delhi",
+    "ur": "جنتر منتر، دہلی"
+   },
+   "ank": {
+    "hi": "120",
+    "en": "120",
+    "ur": "120"
+   },
+   "lab": {
+    "hi": "सवाल, परचे से पहले बाहर",
+    "en": "questions, out before the exam",
+    "ur": "سوال، پرچے سے پہلے باہر"
+   },
+   "darj": {
+    "hi": "कम से कम 120 सवाल एक 'गेस पेपर' से मिले तो मई में नीट रद्द हुई। 21 जून को बीस लाख से ज़्यादा बच्चे दोबारा इम्तिहान में बैठे। जंतर-मंतर पर धरना चलता रहा।",
+    "en": "NEET was cancelled in May after at least 120 questions matched a 'guess paper'. On 21 June more than 20 lakh students sat the exam again. The protest at Jantar Mantar went on.",
+    "ur": "کم سے کم 120 سوال ایک 'گیس پیپر' سے ملے تو مئی میں نیٹ منسوخ ہوئی۔ 21 جون کو بیس لاکھ سے زیادہ بچے دوبارہ امتحان میں بیٹھے۔ جنتر منتر پر دھرنا چلتا رہا۔"
+   },
+   "baqi": {
+    "hi": "25 जुलाई को शिक्षा मंत्री धर्मेंद्र प्रधान ने इस्तीफ़ा दिया। सीबीआई ने 14 लोगों को आरोपी बनाया और जांच पूरी कर ली। इनमें एनटीए के रखे तीन विषय विशेषज्ञ हैं, पर एनटीए या सरकार का कोई अफ़सर नहीं।",
+    "en": "On 25 July the education minister, Dharmendra Pradhan, resigned. The CBI charged 14 people and closed its investigation. Three subject experts engaged by the NTA are among them, but no NTA or government officer.",
+    "ur": "25 جولائی کو وزیر تعلیم دھرمیندر پردھان نے استعفیٰ دیا۔ سی بی آئی نے 14 لوگوں کو ملزم بنایا اور جانچ پوری کر لی۔ ان میں این ٹی اے کے رکھے تین مضمون کے ماہر ہیں، پر این ٹی اے یا سرکار کا کوئی افسر نہیں۔"
+   },
+   "muhar": {
+    "hi": "आधा चुका",
+    "en": "Half paid",
+    "ur": "آدھا چکا"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "जागरण",
+      "en": "The Daily Jagran",
+      "ur": "جاگرن"
+     },
+     "url": "https://www.thedailyjagran.com/education/news/neet-paper-row-cbi-files-supplementary-chargesheet-in-neetug-2026-leak-no-govt-or-nta-official-named-10332663"
+    },
+    {
+     "t": {
+      "hi": "अमर उजाला",
+      "en": "Amar Ujala",
+      "ur": "امر اجالا"
+     },
+     "url": "https://www.amarujala.com/india-news/india-year-ender-2026-12-major-events-that-shaped-the-year-2026-12-24"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "जुलाई",
+    "en": "July",
+    "ur": "جولائی"
+   },
+   "place": {
+    "hi": "गांव-गांव",
+    "en": "Every village",
+    "ur": "گاؤں گاؤں"
+   },
+   "ank": {
+    "hi": "125 दिन",
+    "en": "125 days",
+    "ur": "125 دن"
+   },
+   "lab": {
+    "hi": "काम का वादा, मनरेगा की जगह",
+    "en": "of work promised, in place of MGNREGA",
+    "ur": "کام کا وعدہ، منریگا کی جگہ"
+   },
+   "darj": {
+    "hi": "1 जुलाई से मनरेगा की जगह वीबी-जी राम जी क़ानून लागू हुआ। सौ दिन की गारंटी बढ़कर 125 दिन की हो गयी।",
+    "en": "From 1 July the VB-G RAM G law replaced MGNREGA. The guarantee of 100 days of work went up to 125.",
+    "ur": "1 جولائی سے منریگا کی جگہ وی بی جی رام جی قانون لاگو ہوا۔ سو دن کی گارنٹی بڑھ کر 125 دن کی ہو گئی۔"
+   },
+   "baqi": {
+    "hi": "मज़दूर संगठनों के मोर्चे का हिसाब है कि 15 दिसंबर तक 11,930 करोड़ की मज़दूरी अटकी थी। सरकार इसे भ्रामक कहती है और बताती है कि साढ़े आठ महीने में दोनों क़ानून मिलाकर हर घर को औसतन 49 दिन काम मिला।",
+    "en": "A front of workers' organisations calculates that wages worth Rs 11,930 crore were stuck as of 15 December. The government calls this misleading and says that over eight and a half months, under both laws together, each household got 49 days of work on average.",
+    "ur": "مزدور تنظیموں کے مورچے کا حساب ہے کہ 15 دسمبر تک 11,930 کروڑ کی مزدوری اٹکی تھی۔ سرکار اسے گمراہ کن کہتی ہے اور بتاتی ہے کہ ساڑھے آٹھ مہینے میں دونوں قانون ملا کر ہر گھر کو اوسطاً 49 دن کام ملا۔"
+   },
+   "muhar": {
+    "hi": "दो हिसाब",
+    "en": "Two accounts",
+    "ur": "دو حساب"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "द वायर",
+      "en": "The Wire",
+      "ur": "دی وائر"
+     },
+     "url": "https://m.thewire.in/article/rights/vbgramg-one-year-after-enactment-report-card"
+    },
+    {
+     "t": {
+      "hi": "सरकार का पक्ष",
+      "en": "The government's side",
+      "ur": "سرکار کا موقف"
+     },
+     "url": "https://www.morungexpress.com/claims-of-low-employment-pending-wages-under-vb-g-ram-g-misleading-pib-fact-check"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "अगस्त",
+    "en": "August",
+    "ur": "اگست"
+   },
+   "place": {
+    "hi": "राउज़ एवेन्यू कोर्ट, दिल्ली",
+    "en": "Rouse Avenue Court, Delhi",
+    "ur": "راؤز ایونیو کورٹ، دہلی"
+   },
+   "ank": {
+    "hi": "4",
+    "en": "4",
+    "ur": "4"
+   },
+   "lab": {
+    "hi": "पहलवान, जो फिर अदालत गयीं",
+    "en": "wrestlers who went back to court",
+    "ur": "پہلوان، جو پھر عدالت گئیں"
+   },
+   "darj": {
+    "hi": "3 अगस्त को अदालत ने यौन उत्पीड़न के मुक़दमे में कुश्ती संघ के पूर्व अध्यक्ष बृजभूषण शरण सिंह को बरी कर दिया। कहा कि आरोप संदेह से परे साबित नहीं हुए।",
+    "en": "On 3 August a court acquitted Brij Bhushan Sharan Singh, former head of the wrestling federation, in the sexual harassment case. It said the charges had not been proved beyond reasonable doubt.",
+    "ur": "3 اگست کو عدالت نے جنسی ہراسانی کے مقدمے میں کشتی فیڈریشن کے سابق صدر برج بھوشن شرن سنگھ کو بری کر دیا۔ کہا کہ الزام شک سے بالاتر ثابت نہیں ہوئے۔"
+   },
+   "baqi": {
+    "hi": "चार महिला पहलवानों ने अपील की। दिसंबर में दोनों तरफ़ की दलीलें पूरी हुईं। बृजभूषण आरोपों को झूठा कहते हैं। अदालत अब 8 जनवरी को बैठेगी।",
+    "en": "Four women wrestlers appealed. Both sides finished their arguments in December. Singh says the allegations are false. The court sits next on 8 January.",
+    "ur": "چار خواتین پہلوانوں نے اپیل کی۔ دسمبر میں دونوں طرف کی دلیلیں پوری ہوئیں۔ برج بھوشن الزاموں کو جھوٹا کہتے ہیں۔ عدالت اب 8 جنوری کو بیٹھے گی۔"
+   },
+   "muhar": {
+    "hi": "8 जनवरी को",
+    "en": "On 8 January",
+    "ur": "8 جنوری کو"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "द ट्रिब्यून: फ़ैसला",
+      "en": "The Tribune: the verdict",
+      "ur": "دی ٹریبیون: فیصلہ"
+     },
+     "url": "https://www.tribuneindia.com/news/sports/delhi-court-clears-brij-bhushan-but-legal-battle-not-over-as-wrestlers-plan-appeal/"
+    },
+    {
+     "t": {
+      "hi": "द ट्रिब्यून: अपील",
+      "en": "The Tribune: the appeal",
+      "ur": "دی ٹریبیون: اپیل"
+     },
+     "url": "https://www.tribuneindia.com/news/brij-bhushan-sharan-singh/rouse-avenue-court-lists-appeal-against-ex-wfi-chief-brij-bhushan-sharan-singh-for-clarification-after-hearing-arguments"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "सितंबर",
+    "en": "September",
+    "ur": "ستمبر"
+   },
+   "place": {
+    "hi": "दीघा घाट, पटना",
+    "en": "Digha Ghat, Patna",
+    "ur": "دیگھا گھاٹ، پٹنہ"
+   },
+   "ank": {
+    "hi": "13",
+    "en": "13",
+    "ur": "13"
+   },
+   "lab": {
+    "hi": "राहत शिविर, 50 लाख लोगों पर",
+    "en": "relief camps, for 50 lakh people",
+    "ur": "راحت کیمپ، 50 لاکھ لوگوں پر"
+   },
+   "darj": {
+    "hi": "बिहार की बाढ़ में क़रीब 50 लाख लोग घिरे। 2017 में 1,238 राहत शिविर बने थे, इस बार 13। दीघा घाट का शिविर तब समेटा गया जब कई घरों के आसपास पांच फ़ीट पानी था।",
+    "en": "Floods in Bihar hit about 50 lakh people. In 2017 there were 1,238 relief camps; this time there were 13. The camp at Digha Ghat was packed up while five feet of water still stood around some homes.",
+    "ur": "بہار کے سیلاب میں قریب 50 لاکھ لوگ گھرے۔ 2017 میں 1,238 راحت کیمپ بنے تھے، اس بار 13۔ دیگھا گھاٹ کا کیمپ تب سمیٹا گیا جب کئی گھروں کے آس پاس پانچ فٹ پانی تھا۔"
+   },
+   "baqi": {
+    "hi": "मंत्री का जवाब है कि जितनी ज़रूरत थी, उतने शिविर खुले। अब ज़ोर सामुदायिक रसोई और खाते में सात हज़ार रुपये पर है। बर्तन और कपड़ों के 3,800 रुपये बंद हो गये। उन्हें फिर शुरू करने की कोई ख़बर हमें नहीं मिली।",
+    "en": "The minister's answer is that as many camps opened as were needed. The stress is now on community kitchens and Rs 7,000 in the bank account. The Rs 3,800 for utensils and clothes has stopped. We found no news of it being restored.",
+    "ur": "وزیر کا جواب ہے کہ جتنی ضرورت تھی، اتنے کیمپ کھلے۔ اب زور اجتماعی باورچی خانے اور کھاتے میں سات ہزار روپے پر ہے۔ برتن اور کپڑوں کے 3,800 روپے بند ہو گئے۔ انہیں پھر شروع کرنے کی کوئی خبر ہمیں نہیں ملی۔"
+   },
+   "muhar": {
+    "hi": "मद बंद",
+    "en": "Head closed",
+    "ur": "مد بند"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "पुष्यमित्र, मोंगाबे हिंदी",
+      "en": "Pushyamitra, Mongabay Hindi",
+      "ur": "پشیہ متر، مونگابے ہندی"
+     },
+     "url": "https://hindi.mongabay.com/2026/09/24/bihar-flood-relief-camps-community-kitchens-cash-transfer/"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "अक्टूबर",
+    "en": "October",
+    "ur": "اکتوبر"
+   },
+   "place": {
+    "hi": "सियांग घाटी, अरुणाचल",
+    "en": "Siang valley, Arunachal",
+    "ur": "سیانگ وادی، اروناچل"
+   },
+   "ank": {
+    "hi": "29 दिन",
+    "en": "29 days",
+    "ur": "29 دن"
+   },
+   "lab": {
+    "hi": "हिरासत में, बांध के विरोध पर",
+    "en": "in detention, for opposing a dam",
+    "ur": "حراست میں، بند کی مخالفت پر"
+   },
+   "darj": {
+    "hi": "9 अक्टूबर से चार बांध-विरोधी कार्यकर्ता हिरासत में रखे गये। 23 अक्टूबर को पासीघाट का धरना हिंसक हुआ, आंसू गैस चली, नेताओं के घरों में तोड़फोड़ हुई।",
+    "en": "From 9 October four activists opposed to the dam were held in detention. On 23 October a sit-in in Pasighat turned violent: tear gas was fired and politicians' homes were damaged.",
+    "ur": "9 اکتوبر سے چار بند مخالف کارکن حراست میں رکھے گئے۔ 23 اکتوبر کو پاسی گھاٹ کا دھرنا پرتشدد ہوا، آنسو گیس چلی، لیڈروں کے گھروں میں توڑ پھوڑ ہوئی۔"
+   },
+   "baqi": {
+    "hi": "नवंबर में चारों छूटे। दिसंबर में केंद्र की टीम गांवों तक गयी और कहा कि सर्वे का मतलब बांध की मंज़ूरी नहीं है। आदि समुदाय की मांग वहीं है: पहले सर्वे रोको।",
+    "en": "The four were freed in November. In December a team from the Centre went to the villages and said a survey does not mean the dam is approved. The Adi community's demand stands: stop the survey first.",
+    "ur": "نومبر میں چاروں چھوٹے۔ دسمبر میں مرکز کی ٹیم گاؤں تک گئی اور کہا کہ سروے کا مطلب بند کی منظوری نہیں ہے۔ آدی برادری کی مانگ وہیں ہے: پہلے سروے روکو۔"
+   },
+   "muhar": {
+    "hi": "बात चल रही है",
+    "en": "Talks are on",
+    "ur": "بات چل رہی ہے"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "अरुणाचल टाइम्स",
+      "en": "The Arunachal Times",
+      "ur": "اروناچل ٹائمز"
+     },
+     "url": "https://arunachaltimes.in/article/siang-anti-dam-protests-govt-concedes-to-siff-frees-four-activists"
+    },
+    {
+     "t": {
+      "hi": "अरुणाचल ऑब्ज़र्वर",
+      "en": "Arunachal Observer",
+      "ur": "اروناچل آبزرور"
+     },
+     "url": "https://arunachalobserver.org/2026/12/23/pfr-of-proposed-siang-project-an-assessment-exercise-not-decision-to-construct-dam-centre/"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "नवंबर",
+    "en": "November",
+    "ur": "نومبر"
+   },
+   "place": {
+    "hi": "कचनार मोड़, सतना",
+    "en": "Kachnar bend, Satna",
+    "ur": "کچنار موڑ، ستنا"
+   },
+   "ank": {
+    "hi": "27",
+    "en": "27",
+    "ur": "27"
+   },
+   "lab": {
+    "hi": "मुसाफ़िर, गिट्टी के नीचे",
+    "en": "passengers, under gravel",
+    "ur": "مسافر، گٹی کے نیچے"
+   },
+   "darj": {
+    "hi": "30 नवंबर को नागौद के पास बस और डंपर टकराये। बस पलटी और गिट्टी से भरा डंपर उसी पर आ गिरा। ड्राइवर जेल गया, थाना प्रभारी निलंबित हुए, मजिस्ट्रियल जांच बैठी।",
+    "en": "On 30 November a bus and a dumper collided near Nagod. The bus overturned and the dumper, full of gravel, fell on it. The driver went to jail, the police station head was suspended, a magisterial inquiry began.",
+    "ur": "30 نومبر کو ناگود کے پاس بس اور ڈمپر ٹکرائے۔ بس پلٹی اور گٹی سے بھرا ڈمپر اسی پر آ گرا۔ ڈرائیور جیل گیا، تھانہ انچارج معطل ہوئے، مجسٹریٹ کی جانچ بیٹھی۔"
+   },
+   "baqi": {
+    "hi": "29 दिसंबर को उसी मोड़ पर एक और बस पलटी। उसमें 46 बच्चे थे। दो को गंभीर चोटें आयीं, बाक़ी को मामूली।",
+    "en": "On 29 December another bus overturned at the same bend. There were 46 children in it. Two were seriously hurt, the rest slightly.",
+    "ur": "29 دسمبر کو اسی موڑ پر ایک اور بس پلٹی۔ اس میں 46 بچے تھے۔ دو کو سنگین چوٹیں آئیں، باقی کو معمولی۔"
+   },
+   "muhar": {
+    "hi": "वही मोड़",
+    "en": "Same bend",
+    "ur": "وہی موڑ"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "फ़्री प्रेस जर्नल",
+      "en": "Free Press Journal",
+      "ur": "فری پریس جرنل"
+     },
+     "url": "https://www.freepressjournal.in/bhopal/satna-bus-accident-driver-arrested-after-deadly-bus-dumper-collision-claims-27-lives-video"
+    },
+    {
+     "t": {
+      "hi": "ईटीवी भारत",
+      "en": "ETV Bharat",
+      "ur": "ای ٹی وی بھارت"
+     },
+     "url": "https://www.etvbharat.com/hi/state/satna-nagod-kachnar-road-turning-point-school-bus-overturns-2-children-seriously-injured-mps26122904003"
+    }
+   ]
+  },
+  {
+   "m": {
+    "hi": "दिसंबर",
+    "en": "December",
+    "ur": "دسمبر"
+   },
+   "place": {
+    "hi": "चिनाकुड़ी, पश्चिम बंगाल",
+    "en": "Chinakuri, West Bengal",
+    "ur": "چناکڑی، مغربی بنگال"
+   },
+   "ank": {
+    "hi": "42",
+    "en": "42",
+    "ur": "42"
+   },
+   "lab": {
+    "hi": "मज़दूर, जिनकी मौत पक्की हो चुकी",
+    "en": "workers confirmed dead",
+    "ur": "مزدور، جن کی موت پکی ہو چکی"
+   },
+   "darj": {
+    "hi": "13 दिसंबर को कोयला खदान नंबर 3 में मीथेन का धमाका हुआ। तेरह दिन पहले यूनियन ने चिट्ठी में लिखा था कि यहां किसी की जान गयी तो उसे हादसा मत कहना।",
+    "en": "On 13 December methane exploded in coal mine number 3. Thirteen days earlier the union had written in a letter: if anyone dies here, do not call it an accident.",
+    "ur": "13 دسمبر کو کوئلہ کان نمبر 3 میں میتھین کا دھماکہ ہوا۔ تیرہ دن پہلے یونین نے چٹھی میں لکھا تھا کہ یہاں کسی کی جان گئی تو اسے حادثہ مت کہنا۔"
+   },
+   "baqi": {
+    "hi": "दस लोग गिरफ़्तार हैं, जिनमें खदान चलाने वाली निजी कंपनी के निदेशक भी हैं। छह लाशें अब भी नीचे हैं और 20 मज़दूरों का पता नहीं। खदान में पानी भर रहा है, पंप लगाये जा रहे हैं।",
+    "en": "Ten people are under arrest, among them directors of the private company that ran the mine. Six bodies are still below and 20 workers are unaccounted for. Water is filling the mine; pumps are being put in.",
+    "ur": "دس لوگ گرفتار ہیں، جن میں کان چلانے والی نجی کمپنی کے ڈائریکٹر بھی ہیں۔ چھ لاشیں اب بھی نیچے ہیں اور 20 مزدوروں کا پتا نہیں۔ کان میں پانی بھر رہا ہے، پمپ لگائے جا رہے ہیں۔"
+   },
+   "muhar": {
+    "hi": "अभी नीचे हैं",
+    "en": "Still below",
+    "ur": "ابھی نیچے ہیں"
+   },
+   "src": [
+    {
+     "t": {
+      "hi": "डाउन टू अर्थ",
+      "en": "Down To Earth",
+      "ur": "ڈاؤن ٹو ارتھ"
+     },
+     "url": "https://www.downtoearth.org.in/mining/do-not-call-this-an-accident-union-warned-of-safety-lapses-13-days-before-chinakuri-mine-disaster"
+    },
+    {
+     "t": {
+      "hi": "मुस्लिम मिरर",
+      "en": "Muslim Mirror",
+      "ur": "مسلم مرر"
+     },
+     "url": "https://muslimmirror.com/42-dead-20-still-missing-chinakuri-mine-rescue-enters-16th-day-amid-waterlogging"
+    }
+   ]
+  }
+ ]
+}
