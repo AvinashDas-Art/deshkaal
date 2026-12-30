@@ -1,0 +1,62 @@
+{
+  "out": "public/media/hamsafar/2026-12-30-srinivas-ghrina-ghinaupan-parakashtha-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 963,
+  "bg": [
+    40,
+    56,
+    68
+  ],
+  "dark": [
+    10,
+    14,
+    17
+  ],
+  "halftone": [
+    28,
+    40,
+    48
+  ],
+  "motif": "pen-chain",
+  "strips": [
+    {
+      "t": "घृणा-जनित घिनौनेपन की पराकाष्ठा",
+      "x": 66,
+      "y": 48,
+      "r": -4,
+      "style": "ink",
+      "px": 44,
+      "front": true
+    },
+    {
+      "t": "यह रील एक और प्रमाण है",
+      "x": 779,
+      "y": 190,
+      "r": 3,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "ऐसी रील अमूमन नहीं देखता",
+      "x": 66,
+      "y": 560,
+      "r": -3,
+      "style": "red",
+      "px": 30,
+      "front": true
+    },
+    {
+      "t": "कल वह रील देखना भी ऐसा ही मौका था",
+      "x": 615,
+      "y": 690,
+      "r": -2,
+      "style": "paper",
+      "px": 30,
+      "front": true
+    }
+  ]
+}
