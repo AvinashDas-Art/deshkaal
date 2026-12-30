@@ -35,18 +35,20 @@ const TX = {
     patang: ["پتنگ بازی", "مانجھا تیز ہے، ہوا بھی۔ پیچ لڑائیے۔"] }
 };
 const TILES = { hi: ["कि", "ता", "?"], en: ["B", "O", "?", "K"], ur: ["ک", "ت", "ا", "؟"] };
-const GHAM = /मौत|मुठभेड़|मरा |मरी |जले |बांधे गये|मृत्यु|मृतक|मर गय|मरने वाल|मरे|मारे ग|मारा गया|मारी गयी|जान ली|जान गयी|जानें गयीं|हत्या|क़त्ल|क़ातिल|शव|लाश|क़ब्र|अंतिम संस्कार|श्रद्धांजलि|निधन|नहीं रहे|नहीं रहीं|शोक|मातम|बलात्कार|दुष्कर्म|रेप|यौन|ख़ुदकुशी|हमला|हमले|हमलों|बमबारी|बम |युद्ध|जंग |नरसंहार|ग़ज़ा|धमाक|गोली|गोलियां|घात|हिंसा|हिंसक|लिंचिंग|पिटाई|पीटा|पीट-पीट|यातना|टॉर्चर|हिरासत|क़ैद|जेल|दंगा|दंगे|दंगों|भुखमरी|भूख|अनशन|हादस|दुर्घटना|भगदड़|बाढ़|भूकंप|भूस्खलन|हिमस्खलन|ढह|बुलडोज़र|बेदख़ल|विस्थाप|बेघर|कुपोषण|तस्करी|नफ़रत|ख़ून|घायल|ज़ख़्मी|लापता|मलबे|पीड़ित|फांसी|सूखाग्रस्त|सूखा/;
+const GHAM = /मौत|गुमशुदगी|होलोकास्ट|बरसी|स्मृति-शेष|मुठभेड़|मरा |मरी |जले |बांधे गये|मृत्यु|मृतक|मर गय|मरने वाल|मरे|मारे ग|मारा गया|मारी गयी|जान ली|जान गयी|जानें गयीं|हत्या|क़त्ल|क़ातिल|शव|लाश|क़ब्र|अंतिम संस्कार|श्रद्धांजलि|निधन|नहीं रहे|नहीं रहीं|शोक|मातम|बलात्कार|दुष्कर्म|रेप|यौन|ख़ुदकुशी|हमला|हमले|हमलों|बमबारी|बम |युद्ध|जंग |नरसंहार|ग़ज़ा|धमाक|गोली|गोलियां|घात|हिंसा|हिंसक|लिंचिंग|पिटाई|पीटा|पीट-पीट|यातना|टॉर्चर|हिरासत|क़ैद|जेल|दंगा|दंगे|दंगों|भुखमरी|भूख|अनशन|हादस|दुर्घटना|भगदड़|बाढ़|भूकंप|भूस्खलन|हिमस्खलन|ढह|बुलडोज़र|बेदख़ल|विस्थाप|बेघर|कुपोषण|तस्करी|नफ़रत|ख़ून|घायल|ज़ख़्मी|लापता|मलबे|पीड़ित|फांसी|सूखाग्रस्त|सूखा/;
 const isGham = a => GHAM.test([a.h, a.dek, (a.body || [])[0] || ""].join(" "));
 const gameOf = day => { const md = day.slice(5); if (md >= "01-10" && md <= "01-15") return "patang";
   const n = Math.round((Date.parse(day) - Date.parse(SINCE)) / 864e5); return ORDER[Math.max(0, n) % ORDER.length]; };
 /* a = हिंदी वाली मूल रचना (जांच उसी पर), lg = पन्ने की भाषा */
 const shows = a => a.day >= FROM && a.khel !== false && (a.khel === true || !isGham(a));
-const fursat = (a, lg = "hi") => {
-  if (!shows(a)) return "";
-  const g = gameOf(a.day), t = TX[lg], [h, s] = t[g];
+const box = (g, lg = "hi") => {
+  const t = TX[lg], [h, s] = t[g];
   const pic = g === "word" ? `<span class="fk-tiles">${TILES[lg].map(c => `<i${/[?؟]/.test(c) ? ' class="q"' : ""}>${c}</i>`).join("")}</span>`
     : `<img src="/media/khel/${IMG[g]}.webp" alt="" width="220" height="150" loading="lazy" decoding="async">`;
   return `<aside class="fursat" aria-label="${t.ad}"><p class="fk-top"><b>${t.k}</b><small>${t.ad}</small></p>
       <a href="${HOST}${lg === "hi" ? "/hi" : lg === "ur" ? "/ur" : ""}/${g}" target="_blank" rel="sponsored noopener" data-khel="${g}"><span class="fk-pic" aria-hidden="true">${pic}</span><span class="fk-txt"><strong>${h}</strong><span>${s}</span><em><b>${t.go}</b> ${t.at}</em></span></a></aside>`;
 };
-module.exports = { fursat, shows, isGham, gameOf, SINCE };
+const fursat = (a, lg = "hi") => shows(a) ? box(gameOf(a.day), lg) : "";
+/* हमसफ़र: हर रचना पर (पुरानी पर भी), खेल उस दिन का जिस दिन साइट बनी। ग़मगीन रचना की जांच और "khel" की रोक यहां भी। */
+const humsafar = (w, lg, day) => w.khel !== false && (w.khel === true || !isGham({ ...w, body: (w.body || []).filter(p => !/^(\[\[|\*$)/.test(p)) })) ? box(gameOf(day), lg) : "";
+module.exports = { fursat, humsafar, shows, isGham, gameOf, SINCE };

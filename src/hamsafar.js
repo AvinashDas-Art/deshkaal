@@ -637,6 +637,7 @@ module.exports = function (H) {
       ${share(url(w0, lg), w.h, lg)}
       <p class="fine">${esc(w.fine || X.fine(w.by))}${w.tr ? " " + esc(w.tr) : ""}${w.prev ? " " + esc(w.prev) : ""}</p>
       ${H.charcha ? H.charcha("hs:" + w0.id, "", lg) : ""}
+      ${require("./fursat.js").humsafar(w0, lg, LATEST)}
       <a class="hw-invite" href="/bhejiye/"><span class="hs-k">${X.invK}</span><b>${X.invB}</b></a>
       ${others.length ? `<div class="hw-others"><h5>${X.more}</h5><div class="hs-grid n${others.length}">${others.map(o => card(o, lg)).join("")}</div></div>` : ""}
     </article>`;
