@@ -13,9 +13,9 @@
   "ur": "بارہ مہینے، ہر مہینے کا ایک معاملہ۔ ایک صفحے پر جو ہوا، دوسرے پر وہ جو سال بیتنے تک باقی رہ گیا۔ بارہ میں سے ایک بھی کھاتہ پورا بند نہیں ہوا۔"
  },
  "fine": {
-  "hi": "हर मामले की हालत 30 दिसंबर 2026 तक छपी ख़बरों से है।",
-  "en": "Every case stands as reported up to 30 December 2026.",
-  "ur": "ہر معاملے کی حالت 30 دسمبر 2026 تک چھپی خبروں سے ہے۔"
+  "hi": "हर मामले की हालत 31 दिसंबर 2026 तक छपी ख़बरों से है।",
+  "en": "Every case stands as reported up to 31 December 2026.",
+  "ur": "ہر معاملے کی حالت 31 دسمبر 2026 تک چھپی خبروں سے ہے۔"
  },
  "lekh": {
   "url": "/vishesh/2026-saboot-ka-saal/",
@@ -108,9 +108,9 @@
     "ur": "5 فروری کو ایسٹ جینتیا ہلز کی ریٹ ہول کوئلہ کان میں دھماکہ ہوا۔ ایسی کان کنی پر 2014 سے روک ہے۔ سرکار نے عدالتی کمیشن اور ایس آئی ٹی بنائی۔"
    },
    "baqi": {
-    "hi": "24 दिसंबर को उसी ज़िले में एक और अवैध खदान फटी। असम पुलिस ने आठ मौतों की पुष्टि की है, ख़बरों में गिनती 18 तक जाती है। तीन लोग पकड़े गये हैं। खदान का मालिक कौन है, यह अब तक किसी ने नहीं बताया।",
-    "en": "On 24 December another illegal mine blew up in the same district. Assam police have confirmed eight deaths; news reports go up to 18. Three people have been arrested. No one has yet said who owns the mine.",
-    "ur": "24 دسمبر کو اسی ضلعے میں ایک اور غیر قانونی کان پھٹی۔ آسام پولیس نے آٹھ موتوں کی تصدیق کی ہے، خبروں میں گنتی 18 تک جاتی ہے۔ تین لوگ پکڑے گئے ہیں۔ کان کا مالک کون ہے، یہ اب تک کسی نے نہیں بتایا۔"
+    "hi": "24 दिसंबर को उसी ज़िले में एक और अवैध खदान फटी। ज़िला प्रशासन के मुताबिक़ दस मज़दूर मरे हैं, सब असम के। बचाव दल को अब तक कोई लाश नहीं मिली और कितने और नीचे हैं, यह तय नहीं। चार लोग पकड़े गये हैं। खदान का मालिक कौन है, यह अब तक किसी ने नहीं बताया।",
+    "en": "On 24 December another illegal mine blew up in the same district. The district administration now puts the dead at ten, all workers from Assam. Rescuers have found no bodies at the site, and no one knows how many more are below. Four people have been arrested. No one has yet said who owns the mine.",
+    "ur": "24 دسمبر کو اسی ضلعے میں ایک اور غیر قانونی کان پھٹی۔ ضلع انتظامیہ کے مطابق دس مزدور مرے ہیں، سب آسام کے۔ بچاؤ دستے کو اب تک کوئی لاش نہیں ملی اور کتنے اور نیچے ہیں، یہ طے نہیں۔ چار لوگ پکڑے گئے ہیں۔ کان کا مالک کون ہے، یہ اب تک کسی نے نہیں بتایا۔"
    },
    "muhar": {
     "hi": "फिर वही",
@@ -125,6 +125,14 @@
       "ur": "دی فیڈرل"
      },
      "url": "https://thefederal.com/category/states/north-east/meghalaya/meghalaya-illegal-coal-mine-blast-families-allege-bodies-moved-assam-267591"
+    },
+    {
+     "t": {
+      "hi": "द मेघालयन एक्सप्रेस",
+      "en": "The Meghalayan Express",
+      "ur": "دی میگھالین ایکسپریس"
+     },
+     "url": "https://themeghalayanexpress.com/mine-tragedy-fourth-accused-arrested-two-more-deceased-identified/"
     },
     {
      "t": {
