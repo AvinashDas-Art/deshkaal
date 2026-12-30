@@ -537,9 +537,20 @@ module.exports = function (H) {
     const paraHtml0 = p => p.startsWith("[[em]] ") ? `<p class="hw-em"><em>${linkify(p.slice(7))}</em></p>` : /^\d+\.\s/.test(p) ? `<p class="hw-num"><b>${esc(p.slice(0, p.indexOf(".") + 1))}</b> ${linkify(p.slice(p.indexOf(".") + 1).trim())}</p>` : `<p>${linkify(p)}</p>`;
     const paraHtml = p => { const r = w.fn ? p.match(/^\[(\d{1,2})\] /) : null; return r ? `<p class="hw-ref" id="sandarbh-${r[1]}"><b>[${r[1]}]</b> ${linkify(p.slice(r[0].length))}</p>` : fnRef(paraHtml0(p)); };
     const linkify = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
-    const fig = (im, cls = "") => `<figure class="hw-fig ${cls}"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.landscape === true ? ' style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 47%"' : ""}${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy">${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`;
+    const fig = (im, cls = "") => `<figure class="hw-fig ${cls}${im.portrait ? " hw-portrait" : ""}"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || w.h)}"${im.landscape === true ? ' style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 47%"' : ""}${im.w ? ` width="${im.w}" height="${im.h}"` : ""} loading="lazy">${im.cap ? `<figcaption>${mdLink(im.cap, lg)}</figcaption>` : ""}</figure>`;
     /* कविता: हर पंक्ति अपनी; मोबाइल पर मुड़ी पंक्ति थोड़ा भीतर से शुरू होती है, ताकि नयी पंक्ति का धोखा न हो */
     const stanza = s => `<p>${esc(s).split("\n").map(l => `<span class="hw-pl">${l.trim() ? l : "&nbsp;"}</span>`).join("")}</p>`;
+    /* "[[video]]" वाली अकेली पंक्ति = बीच में वीडियो (video: {id} या {src, poster, label, cap}) */
+    const videoFigure = () => {
+      const v = w.video || {};
+      let inner = "";
+      if (v.src) {
+        inner = `<video class="hw-videoel" controls playsinline preload="metadata"${v.poster ? ` poster="${esc(v.poster)}"` : ""}${v.label ? ` aria-label="${esc(v.label)}"` : ""}><source src="${esc(v.src)}" type="video/mp4">${(v.tracks || []).map(k => `<track kind="subtitles" srclang="${esc(k.lang)}" label="${esc(k.label)}" src="${esc(k.src)}"${k.default ? " default" : ""}>`).join("")}</video>`;
+      } else if (v.id) {
+        inner = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.label || w.h)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+      } else return "";
+      return `<figure class="hw-video"><div class="hw-vframe">${inner}</div>${v.cap ? `<figcaption>${mdLink(v.cap, lg)}</figcaption>` : ""}</figure>`;
+    };
     let main = "";
     if (w.kind === "cartoon") {
       main = `<figure class="toon-board big hw-toon"><a class="toon-frame" href="${esc(imgs[0].src)}" target="_blank" rel="noopener"><span class="toon-tape l"></span><span class="toon-tape r"></span><img src="${esc(imgs[0].src)}" alt="${esc(imgs[0].alt || w.h)}"${imgs[0].w ? ` width="${imgs[0].w}" height="${imgs[0].h}"` : ""}></a><figcaption><span class="toon-sig">${esc(w.by)}</span><span>${esc(imgs[0].cap || "")}</span></figcaption></figure>
@@ -548,9 +559,10 @@ module.exports = function (H) {
       main = `${body.length ? `<div class="hw-body hw-intro">${body.map(para).join("")}</div>` : ""}<div class="hw-essay">${imgs.map((im, i) => fig(im, i === 0 ? "first" : "")).join("")}</div>`;
     } else if (w.kind === "kavita") {
       const intro = (w.intro || []).length ? `<div class="hw-body hw-intro">${w.intro.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : "";
+      const specialK = body.map(p => { if (p === "[[video]]") return videoFigure(); const m = p.match(/^\[\[img:(\d+)\]\]$/); return m && imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; }).join("");
       const verse = w.poems && w.poems.length
         ? w.poems.map((p, i) => `<section class="hw-poem" aria-labelledby="poem-${i + 1}"><h2 id="poem-${i + 1}">${i + 1}. ${esc(p.h)}</h2>${p.stanzas.map(stanza).join("")}</section>`).join("")
-        : `<div class="hw-poem">${body.map(stanza).join("")}</div>`;
+        : `<div class="hw-poem">${body.filter(p => p !== "[[video]]" && !/^\[\[img:\d+\]\]$/.test(p)).map(stanza).join("")}</div>`;
       const firstPublished = w.first_published ? `<p class="fine">${esc(w.first_published)}</p>` : "";
       /* मूल मराठी + हिंदी अनुवाद: सिर्फ़ हिंदी पन्ने पर, आमने-सामने दो कॉलम (w.original) */
       const orig = w.original || {};
@@ -565,7 +577,7 @@ module.exports = function (H) {
           ${body.map((s, i) => row((orig.body || [])[i] || "", s, i)).join("")}
         </section>`;
       }
-      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${bi || verse}${firstPublished}`;
+      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${bi || verse}${specialK}${firstPublished}`;
     } else {
       /* पाठ में "[[img:N]]" वाली अकेली पंक्ति = N-वीं तस्वीर ठीक वहीं; पाठ में [शब्द](https://...) = कड़ी */
       /* "[[imgs:2-4]]" वाली अकेली पंक्ति = तस्वीर 2 से 4 तक की साक्ष्य-पट्टी (छोटे चित्र, क्लिक पर पूरा चित्र) */
@@ -585,16 +597,7 @@ module.exports = function (H) {
       const link = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
       /* "[[video]]" वाली अकेली पंक्ति = बीच में वीडियो (video: {id} या {src, poster, label, cap}) */
       const hasVid = body.includes("[[video]]");
-      const videoFig = () => {
-        const v = w.video || {};
-        let inner = "";
-        if (v.src) {
-          inner = `<video class="hw-videoel" controls playsinline preload="metadata"${v.poster ? ` poster="${esc(v.poster)}"` : ""}${v.label ? ` aria-label="${esc(v.label)}"` : ""}><source src="${esc(v.src)}" type="video/mp4">${(v.tracks || []).map(k => `<track kind="subtitles" srclang="${esc(k.lang)}" label="${esc(k.label)}" src="${esc(k.src)}"${k.default ? " default" : ""}>`).join("")}</video>`;
-        } else if (v.id) {
-          inner = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.label || w.h)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
-        } else return "";
-        return `<figure class="hw-video"><div class="hw-vframe">${inner}</div>${v.cap ? `<figcaption>${mdLink(v.cap, lg)}</figcaption>` : ""}</figure>`;
-      };
+      const videoFig = videoFigure;
       if (inl) {
         const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !galRe.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
         const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (galRe.test(p)) return gal(p); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");

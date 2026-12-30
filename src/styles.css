@@ -1126,7 +1126,7 @@ html[lang="ur"] .hwp-sign{font-family:var(--f-head);font-size:20px}
 .hw-author{display:flex;gap:var(--s3);align-items:flex-start;margin-top:var(--s6);padding-top:var(--s4);border-top:2px solid var(--ink)}
 .hw-author small{font-family:var(--f-ui);font-size:13.5px;font-weight:500;letter-spacing:.6px;color:var(--haldi)}
 .hw-author h3{font-family:var(--f-paint);font-weight:400;font-size:30px;line-height:1.2;margin:2px 0 var(--s1)}
-.hw-author p{font-family:var(--f-ui);font-size:16.5px;line-height:1.7;color:var(--ink-2);margin:0}
+.hw-author p{font-family:var(--f-ui);font-size:16.5px;line-height:1.7;color:var(--ink-2);margin:0;white-space:pre-line}
 .hw-invite{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s1) var(--s3);margin:var(--s5) 0;padding:var(--s4);background:var(--ink);color:var(--paper);text-decoration:none;transition:background .25s}
 .hw-invite .hs-k{color:var(--haldi);margin:0}
 .hw-invite b{font-family:var(--f-head);font-weight:600;font-size:23px}
@@ -2786,3 +2786,8 @@ html[lang="en"] .ml-stamp small{font-size:10px;max-width:86px}
 @media (max-width:900px){.mlp-l{display:none}.mlp-s{display:inline}}
 @media (max-width:560px){.mlp-in{gap:var(--s1) 12px;font-size:13px}.mlp-host{display:none}.mlp-go{display:inline}.mlp-t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 @media print{.mlp{display:none}}
+
+/* कविता के साथ लगा लंबा चित्र: स्केच को सधी बड़ी चौड़ाई (31 दिसंबर 2026) */
+.hw-fig.hw-portrait{width:min(620px,100%);max-width:min(620px,100%)}
+.hw-fig.hw-portrait img{width:100%;height:auto;max-height:none;object-fit:contain}
+@media (max-width:760px){.hw-fig.hw-portrait{width:100%;max-width:100%}.hw-fig.hw-portrait img{max-height:none}}
