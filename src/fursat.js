@@ -1,7 +1,7 @@
-// फ़ुर्सत का कोना: लेख के अंत में खेलों का छोटा विज्ञापन (31 दिसंबर 2026 के अंक से)।
+// फ़ुर्सत का कोना: लेख के अंत में खेलों का छोटा विज्ञापन (30 दिसंबर 2026 के अंक से)।
 // रोज़ एक खेल। मौत, हिंसा और शोक वाली रचनाओं पर नहीं छपता; किसी रचना पर हाथ से रोकना हो तो data/days में उस पर "khel": false,
 // और जहां जांच ग़लती से रोक दे वहां "khel": true।
-const SINCE = "2026-12-31", HOST = "https://choohabilli.com";
+const FROM = "2026-12-30", SINCE = "2026-12-31", HOST = "https://choohabilli.com";
 /* रोज़ का क्रम, 31 दिसंबर 2026 से गिना जाता है; 10 से 15 जनवरी पतंगबाज़ी */
 const ORDER = ["word", "chess", "sudoku", "ludo", "word", "solitaire", "carrom", "satti"];
 const IMG = { chess: "chess", sudoku: "sudoku", ludo: "ludo", solitaire: "sol", carrom: "carrom", satti: "satti", patang: "patang" };
@@ -38,9 +38,9 @@ const TILES = { hi: ["कि", "ता", "?"], en: ["B", "O", "?", "K"], ur: ["�
 const GHAM = /मौत|मुठभेड़|मरा |मरी |जले |बांधे गये|मृत्यु|मृतक|मर गय|मरने वाल|मरे|मारे ग|मारा गया|मारी गयी|जान ली|जान गयी|जानें गयीं|हत्या|क़त्ल|क़ातिल|शव|लाश|क़ब्र|अंतिम संस्कार|श्रद्धांजलि|निधन|नहीं रहे|नहीं रहीं|शोक|मातम|बलात्कार|दुष्कर्म|रेप|यौन|ख़ुदकुशी|हमला|हमले|हमलों|बमबारी|बम |युद्ध|जंग |नरसंहार|ग़ज़ा|धमाक|गोली|गोलियां|घात|हिंसा|हिंसक|लिंचिंग|पिटाई|पीटा|पीट-पीट|यातना|टॉर्चर|हिरासत|क़ैद|जेल|दंगा|दंगे|दंगों|भुखमरी|भूख|अनशन|हादस|दुर्घटना|भगदड़|बाढ़|भूकंप|भूस्खलन|हिमस्खलन|ढह|बुलडोज़र|बेदख़ल|विस्थाप|बेघर|कुपोषण|तस्करी|नफ़रत|ख़ून|घायल|ज़ख़्मी|लापता|मलबे|पीड़ित|फांसी|सूखाग्रस्त|सूखा/;
 const isGham = a => GHAM.test([a.h, a.dek, (a.body || [])[0] || ""].join(" "));
 const gameOf = day => { const md = day.slice(5); if (md >= "01-10" && md <= "01-15") return "patang";
-  const n = Math.round((Date.parse(day) - Date.parse(SINCE)) / 864e5); return ORDER[n % ORDER.length]; };
+  const n = Math.round((Date.parse(day) - Date.parse(SINCE)) / 864e5); return ORDER[Math.max(0, n) % ORDER.length]; };
 /* a = हिंदी वाली मूल रचना (जांच उसी पर), lg = पन्ने की भाषा */
-const shows = a => a.day >= SINCE && a.khel !== false && (a.khel === true || !isGham(a));
+const shows = a => a.day >= FROM && a.khel !== false && (a.khel === true || !isGham(a));
 const fursat = (a, lg = "hi") => {
   if (!shows(a)) return "";
   const g = gameOf(a.day), t = TX[lg], [h, s] = t[g];
