@@ -1,11 +1,11 @@
 /* ऋत्विक घटक से आमने-सामने (अनुवाद: ज्योति शोभा), 30 दिसंबर 2026
-   सब कुछ data/ghatak.json से। होमपेज का सेक्शन सिर्फ़ `date` वाले अंक में, आमुख से ऊपर; पन्ना /ritwik-ghatak/ उस दिन से हमेशा।
+   सब कुछ data/ghatak.json से। होमपेज का बड़ा सेक्शन सिर्फ़ `date` वाले अंक में, आमुख से ऊपर; अगले दिन से `patti.tak` तक नीचे छोटी पट्टी; पन्ना /ritwik-ghatak/ उस दिन से हमेशा।
    चेहरा किताब के आवरण से है (public/media/ghatak/chehra.webp) और इंटरव्यू के शब्दों से बनता है: src/ghatak-client.js। रूप: src/ghatak.css। */
 const fs = require("fs"), F = "data/ghatak.json";
 const X = {
-  hi: { k: "विशेष प्रस्तुति", naam: "ऋत्विक घटक", puchho: "घटक से पूछिए", dek: "ऋत्विक घटक से लंबी बातचीत: फ़िल्म, बंटवारा, शराब, ईश्वर, सत्यजित राय और रवीन्द्रनाथ पर, बिना किसी लिहाज़ के।", anu: "हिंदी अनुवाद", ke: "विशेष रूप से देशकाल के लिए", padho: "पूरी बातचीत पढ़िए", pdf: "मूल किताब (PDF)", alt: "ऋत्विक घटक का चेहरा, इसी बातचीत के शब्दों से बना हुआ" },
-  en: { k: "A special presentation", naam: "Ritwik Ghatak", puchho: "Ask Ghatak", dek: "A long conversation with Ritwik Ghatak on film, Partition, drink, god, Satyajit Ray and Tagore, with no courtesies observed.", anu: "Hindi translation", ke: "exclusively for Deshkaal", padho: "Read the conversation in Hindi", pdf: "The book in English (PDF)", alt: "Ritwik Ghatak's face, made from the words of this interview" },
-  ur: { k: "خصوصی پیشکش", naam: "رتوک گھٹک", puchho: "گھٹک سے پوچھیے", dek: "رتوک گھٹک سے لمبی گفتگو: فلم، بٹوارہ، شراب، خدا، ستیہ جیت رائے اور رویندر ناتھ پر، بغیر کسی لحاظ کے۔", anu: "ہندی ترجمہ", ke: "خاص طور پر دیش کال کے لیے", padho: "پوری گفتگو ہندی میں پڑھیے", pdf: "اصل کتاب انگریزی میں (PDF)", alt: "رتوک گھٹک کا چہرہ، اسی گفتگو کے لفظوں سے بنا ہوا" }
+  hi: { chhota: "पूरी बातचीत", k: "विशेष प्रस्तुति", naam: "ऋत्विक घटक", puchho: "घटक से पूछिए", dek: "ऋत्विक घटक से लंबी बातचीत: फ़िल्म, बंटवारा, शराब, ईश्वर, सत्यजित राय और रवीन्द्रनाथ पर, बिना किसी लिहाज़ के।", anu: "हिंदी अनुवाद", ke: "विशेष रूप से देशकाल के लिए", padho: "पूरी बातचीत पढ़िए", pdf: "मूल किताब (PDF)", alt: "ऋत्विक घटक का चेहरा, इसी बातचीत के शब्दों से बना हुआ" },
+  en: { chhota: "Read in Hindi", k: "A special presentation", naam: "Ritwik Ghatak", puchho: "Ask Ghatak", dek: "A long conversation with Ritwik Ghatak on film, Partition, drink, god, Satyajit Ray and Tagore, with no courtesies observed.", anu: "Hindi translation", ke: "exclusively for Deshkaal", padho: "Read the conversation in Hindi", pdf: "The book in English (PDF)", alt: "Ritwik Ghatak's face, made from the words of this interview" },
+  ur: { chhota: "پوری گفتگو ہندی میں", k: "خصوصی پیشکش", naam: "رتوک گھٹک", puchho: "گھٹک سے پوچھیے", dek: "رتوک گھٹک سے لمبی گفتگو: فلم، بٹوارہ، شراب، خدا، ستیہ جیت رائے اور رویندر ناتھ پر، بغیر کسی لحاظ کے۔", anu: "ہندی ترجمہ", ke: "خاص طور پر دیش کال کے لیے", padho: "پوری گفتگو ہندی میں پڑھیے", pdf: "اصل کتاب انگریزی میں (PDF)", alt: "رتوک گھٹک کا چہرہ، اسی گفتگو کے لفظوں سے بنا ہوا" }
 };
 const JN = { hi: "ज्योति शोभा", en: "Jyoti Shobha", ur: "جیوتی شوبھا" };
 module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
@@ -16,6 +16,14 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
   const shabd = () => D.reel.flatMap(r => r.qa.flatMap(q => q.a)).join(" ").replace(/[A-Za-z()“”~’‘]/g, "").replace(/ - /g, " ").replace(/\s+/g, " ").slice(0, 7000);
   const chehra = lg => `<div class="rg-chehra" data-shabd="${esc(shabd())}"><img src="/media/ghatak/chehra.webp" width="960" height="998" alt="${X[lg].alt}"><canvas aria-hidden="true"></canvas></div>`;
   const puchho = lg => `<div class="rg-puchho" role="group" aria-label="${X[lg].puchho}"><span>${X[lg].puchho}</span>${D.puchho.map((p, i) => `<button type="button" aria-pressed="${!i}" data-j="${esc(p[lg])}" data-hi="${esc(p.hi)}">${esc(p.k[lg])}</button>`).join("")}</div>`;
+
+  /* अगले दिन से `patti.tak` तक होमपेज पर नीचे छोटी पट्टी (मालिक, 30 दिसंबर 2026); हर दिन घटक का एक अलग जवाब, `patti.kram` के क्रम में */
+  function patti(lg) {
+    const P = on && D.patti; if (!P || LATEST <= D.date || LATEST > P.tak) return "";
+    const t = X[lg], din = Math.round((Date.parse(LATEST) - Date.parse(D.date)) / 864e5) - 1, j = D.puchho[P.kram[din % P.kram.length]];
+    return `<section class="rg rg-patti" id="r-patti" aria-label="${t.naam}">${chehra(lg)}<div class="rg-baat"><h2>${t.naam}</h2><p class="rg-jawab"><a href="${url}">${esc(j[lg])}</a></p>
+<p class="rg-anu"><span class="rg-btn" aria-hidden="true">${t.chhota}</span><span>${t.anu}: <b>${JN[lg]}</b></span></p></div></section>`;
+  }
 
   /* होमपेज: सिर्फ़ उसी तारीख़ के अंक में */
   function front(lg) {
@@ -52,5 +60,5 @@ ${D.reel.map(reel).join("\n")}
     const ld = { "@context": "https://schema.org", "@type": "Article", headline: th, url: pata, inLanguage: "hi", datePublished: D.date + "T06:00:00+05:30", image: SITE + og, about: { "@type": "Person", name: "ऋत्विक घटक", alternateName: "Ritwik Ghatak" }, translator: { "@type": "Person", name: A.naam }, publisher: { "@type": "NewsMediaOrganization", name: "देशकाल", url: SITE + "/" } };
     return layout({ title: th, desc: D.dek, url, body, tab: "purane", published: D.date, ...(fs.existsSync("public" + og) ? { image: og } : {}), extraHead: head + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` });
   }
-  return { on, front, page, url, head, D };
+  return { on, front, patti, page, url, head, D };
 };

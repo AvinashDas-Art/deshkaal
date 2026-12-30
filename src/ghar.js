@@ -5,10 +5,10 @@
 const fs = require("fs");
 
 const KRAM = {
-  subah: "upar ghatak sawal ham chittha khaas morche nazar moh rapat toon gaon film sarai judo",
-  dopahar: "upar ghatak sawal ham morche khaas nazar chittha moh gaon rapat toon film sarai judo",
-  shaam: "upar ghatak sawal ham rapat toon khaas film gaon moh nazar morche chittha sarai judo",
-  raat: "upar ghatak sawal ham sarai khaas film moh gaon rapat toon nazar morche chittha judo"
+  subah: "upar ghatak sawal ham chittha khaas morche nazar moh rapat toon gaon film patti sarai judo",
+  dopahar: "upar ghatak sawal ham morche khaas nazar chittha moh gaon rapat toon film patti sarai judo",
+  shaam: "upar ghatak sawal ham rapat toon khaas film gaon moh nazar morche chittha patti sarai judo",
+  raat: "upar ghatak sawal ham sarai khaas film moh gaon rapat toon patti nazar morche chittha judo"
 };
 
 /* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) और ghatak (सिर्फ़ 30 दिसंबर 2026) इस गिनती में नहीं आते */
@@ -209,6 +209,7 @@ ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class=
 <p class="g-aur">${m.aur}</p><div class="g-chuno" role="group" aria-label="${m.aur}">${BAHAS.map((B, i) => `<button type="button" data-n="${B[0]}" data-h="${esc(B[2][LG][0])}" data-b="${esc(B[2][LG][1])}" data-u="${u(B)}" aria-label="${esc(B[2][LG][0])}, ${B[0]} ${m.tip}" aria-pressed="${!i}">${B[0]}</button>`).join("")}</div>
 <a class="g-chalo" href="${c.mohalla}" target="_blank" rel="noopener">${m.cta}</a></div>`)); }
 
+  if (c.patti) R.push(c.patti);
   R.push(`<div id="r-judo" class="wrap g-judo">${c.connect}</div>`);
   return R.join("\n") + `<script>DKP.saja(DKP.pehla)</script>`;
 }
