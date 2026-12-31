@@ -6,14 +6,14 @@ const fs = require("fs");
 
 /* ऋत्विक घटक की पट्टी (patti) हर पहर में सबसे ऊपर (मालिक, 31 दिसंबर 2026) */
 const KRAM = {
-  subah: "patti upar ghatak sawal ham lekha chittha khaas morche nazar moh rapat toon gaon film sarai judo",
-  dopahar: "patti upar ghatak sawal ham lekha morche khaas nazar chittha moh gaon rapat toon film sarai judo",
-  shaam: "patti upar ghatak sawal ham lekha rapat toon khaas film gaon moh nazar morche chittha sarai judo",
-  raat: "patti upar ghatak sawal ham lekha sarai khaas film moh gaon rapat toon nazar morche chittha judo"
+  subah: "patti upar ghatak sawal ham lekha kashi chittha kahani khaas morche nazar moh rapat toon gaon film sarai judo",
+  dopahar: "patti upar ghatak sawal ham lekha kashi morche kahani khaas nazar chittha moh gaon rapat toon film sarai judo",
+  shaam: "patti upar ghatak sawal ham lekha kashi rapat toon kahani khaas film gaon moh nazar morche chittha sarai judo",
+  raat: "patti upar ghatak sawal ham lekha kashi sarai kahani khaas film moh gaon rapat toon nazar morche chittha judo"
 };
 
 /* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) ghatak (सिर्फ़ 30 दिसंबर 2026) और lekha (सिर्फ़ 31 दिसंबर 2026) इस गिनती में नहीं आते */
-const KHAAS = Object.fromEntries(Object.entries(KRAM).map(([p, k]) => [p, k.split(" ").filter(r => r !== "rapat" && r !== "ghatak" && r !== "lekha" && r !== "patti")[3]]));
+const KHAAS = Object.fromEntries(Object.entries(KRAM).map(([p, k]) => [p, k.split(" ").filter(r => r !== "rapat" && r !== "ghatak" && r !== "lekha" && r !== "patti" && r !== "kashi" && r !== "kahani")[3]]));
 
 const X = {
   hi: {
@@ -152,6 +152,9 @@ function rooms(c) {
 
   if (c.ghatak) R.push(c.ghatak);
   if (c.lekha) R.push(c.lekha);
+  /* 1 जनवरी 2027: काशीनाथ सिंह (id="r-kashi") और ज्योति शोभा की कहानी (id="r-kahani"); जगह KRAM में */
+  if (c.kashi) R.push(c.kashi);
+  if (c.kahani) R.push(c.kahani);
 
   /* आमुख */
   const L = c.L, src = c.imgSrc(L), aaj = new Set(today.items.map(a => a.photo && a.photo.src).filter(Boolean));

@@ -410,7 +410,7 @@ const toonRoom = () => { const cards = duoCards(); if (!cards.length) return nul
   const TITLE = tyagiLead ? (LG === "en" ? "Mohabbat Ki Dukaan" : LG === "ur" ? "محبت کی دکان" : "मोहब्बत की दुकान") : (LG === "en" ? "Two lines, two views" : LG === "ur" ? "دو لکیریں، دو نظریے" : "रेखाओं की दो आवाज़ें");
   const BLURB = tyagiLead ? (LG === "en" ? `Tanmaya Tyagi's line, and ${SEC2}'s beside it.` : LG === "ur" ? `تنمے تیاگی کی لکیر، اور ساتھ ${SEC2} کی۔` : `तन्मय त्यागी की लकीर, और साथ में ${SEC2} की।`) : (LG === "en" ? "Two cartoonists, two ways of looking at the day." : LG === "ur" ? "دو کارٹونسٹ، دن کو دیکھنے کے دو انداز۔" : "दो कार्टूनिस्ट, दिन को देखने के दो अलग अंदाज़।");
   const sabhar = { hi: ", साभार", en: ", courtesy the artist", ur: "، بشکریہ" }[LG];
-  return { h: TITLE, dek: BLURB, cards: cards.map(c0 => kaard(c0, () => artistCfg(c0)[LG], c => c.artist + (c0.srcUrl || c0.credit ? sabhar : ""))) }; };
+  return { h: TITLE, dek: BLURB, cards: cards.map(c0 => kaard(c0, () => artistCfg(c0)[LG], c => c0.sabhar ? `${c.artist}, ${c0.sabhar[LG] || c0.sabhar.hi}` : c.artist + (c0.srcUrl || c0.credit ? sabhar : ""))) }; };
 
 function cartoonPage(c0) {
   const c = toonL(c0), K = TC[LG], cfg = artistCfg(c), others = PUB_TOONS.filter(x => x !== c0 && artistSlug(x) === artistSlug(c0)).slice(0, 8).map(toonL), url = cartoonURL(c), u = encodeURIComponent(`${SITE}${url}`), t = encodeURIComponent(`${cfg[LG]}: ${K.of(c.artist)}`);
