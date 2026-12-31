@@ -15,6 +15,7 @@ html[lang=ur] .ks-baat{direction:rtl}
 .ks .ks-by{display:flex;gap:12px;align-items:center;font:400 15px/1.4 var(--f-ui)}.ks-by img{width:56px;height:56px;border-radius:50%;object-fit:cover}.ks-by b{display:block;font:400 23px/1.35 var(--f-paint)}
 .ks-baras{margin-top:12px;width:100%}.ks .ks-padh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;align-items:center;min-height:76px}
 .ks-padh b{font:600 clamp(58px,5.4vw,80px)/.95 "Teko",sans-serif;padding-top:.1em;color:#A30F27;font-variant-numeric:tabular-nums;direction:ltr}.ks-padh span{font:500 18px/1.5 var(--f-ui)}
+.ks .ks-padh b.ks-abtak{font:400 clamp(30px,2.9vw,42px)/1.3 var(--f-paint);padding:0;direction:inherit}html[lang=en] .ks .ks-padh b.ks-abtak{font-family:"Fraunces",Georgia,serif;font-weight:600}html[lang=ur] .ks .ks-padh b.ks-abtak{font-family:"Lalezar",serif}
 .ks-saal{display:flex;flex-wrap:wrap;gap:4px;margin-inline-start:-10px;direction:ltr}html[lang=ur] .ks-saal{justify-content:flex-end;margin-inline:0 -10px}
 .ks-saal button{font:600 27px/1 "Teko",sans-serif;color:var(--j);background:none;border:0;border-radius:4px;padding:11px 10px 7px;min-height:44px}.ks-saal button:hover{background:#0000001a}.ks-saal button[aria-pressed=true]{background:#A30F27;color:#fff}
 .ks :is(a,button):focus-visible{outline:3px solid #3A123C;outline-offset:3px}

@@ -42,15 +42,15 @@
       }
       if (chuni >= 0 && !still) chal = true;
       S.classList.add("ks-on");
-      if (chuni < 0 && now - t0 < 2600 && !still) { B.textContent = Y0 + Math.min(N, n + (n === N - 1 ? 1 : 0)); if (now - t0 > 2500) wapas(); chal = true; }
+      if (chuni < 0 && now - t0 < 2600 && !still) { B.className = ""; B.textContent = Y0 + n; if (now - t0 > 2500) wapas(); chal = true; }
       if (chal) raf = requestAnimationFrame(kheencho);
     }
     function phir() { if (!raf) raf = requestAnimationFrame(kheencho); }
-    function wapas() { B.textContent = "1937-2027"; T.textContent = bar.dataset.shuru; }
+    function wapas() { B.textContent = bar.dataset.abtak; B.className = "ks-abtak"; T.textContent = bar.dataset.shuru; }
     function chuno(i) {
       if (i === chuni || !shuru) return; chuni = i; t0 = Math.min(t0, performance.now() - 3000);
       var y = Y0 + i, b = null; btn.forEach(function (q) { var h = i >= 0 && +q.dataset.y === y; q.setAttribute("aria-pressed", h); if (h) b = q; });
-      if (i < 0) wapas(); else { B.textContent = y; T.textContent = b ? b.dataset.s : i === 1 ? bar.dataset.ek : bar.dataset.umar.replace("#", i); }
+      if (i < 0) wapas(); else { B.className = ""; B.textContent = y; T.textContent = b ? b.dataset.s : i === 1 ? bar.dataset.ek : bar.dataset.umar.replace("#", i); }
       phir();
     }
     btn.forEach(function (q) { q.addEventListener("click", function () { chuno(q.getAttribute("aria-pressed") === "true" ? -1 : +q.dataset.y - Y0); }); });
