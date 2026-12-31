@@ -1,0 +1,253 @@
+[
+ {
+  "url": "https://se.census.gov.in/",
+  "note": "मालिक का आदेश (31 दिसंबर 2026): 1 जनवरी का आमुख यही है, प्रस्तुति समेत तैयार। item जैसा है वैसा ही दिन की फ़ाइल में (सिर्फ़ id और day जोड़िए); en और ur अनुवाद भी यहीं हैं, i18n फ़ाइलों में id के साथ वैसे ही रखिए।",
+  "item": {
+   "sec": "amukh",
+   "roop": "janganana",
+   "hero": "poster",
+   "cat": "समाज",
+   "motif": "list",
+   "seed": 27010101,
+   "h": "चालीस ख़ानों का मुल्क: 2027 सबसे पहले हमें गिनेगा",
+   "dek": "10 जनवरी से देश के ज़्यादातर हिस्सों में लोग जनगणना का फ़ॉर्म ऑनलाइन भर सकेंगे, 25 जनवरी से गिनने वाले दरवाज़े पर होंगे। सोलह साल बाद हो रही इस गिनती में चालीस सवाल हैं, और सबसे भारी सवाल दसवां है।",
+   "by": "देशकाल डेस्क",
+   "pub": "देशकाल",
+   "date": "1 जनवरी 2027",
+   "lang": "हिंदी",
+   "url": "https://se.census.gov.in/",
+   "sawal": "दसवें ख़ाने में आप क्या लिखेंगे?",
+   "ank": [
+    [
+     "40",
+     "सवाल हर शख़्स से, 2011 में इस चरण में 29 थे"
+    ],
+    [
+     "4,147",
+     "जातियां दर्ज हुई थीं 1931 में"
+    ],
+    [
+     "46 लाख",
+     "से ज़्यादा नाम निकले 2011 की जाति गणना में"
+    ]
+   ],
+   "body": [
+    "10 से 24 जनवरी तक लोग अपना फ़ॉर्म ऑनलाइन ख़ुद भर सकेंगे। 25 जनवरी से 28 फ़रवरी तक गिनने वाले घर-घर जाएंगे, और 28 फ़रवरी की शाम उन्हें गिना जाएगा जिनका कोई घर नहीं। उत्तर प्रदेश, पंजाब, गोवा और उत्तराखंड के ज़्यादातर हिस्सों में यह काम चुनाव की वजह से दिसंबर में ही शुरू हो चुका है। मणिपुर में गिनती फ़िलहाल रुकी है।",
+    "पिछली जनगणना 2011 में हुई थी। बीच के सोलह साल सिर्फ़ काग़ज़ पर ख़ाली नहीं रहे। सस्ते राशन का हिसाब आज भी 2011 की आबादी से चलता है। अर्थशास्त्री ज्यां द्रेज़ का अनुमान है कि इसी वजह से बारह करोड़ से ज़्यादा लोग राशन के हक़ से बाहर हैं। जो गिना नहीं गया, उसकी थाली भी नहीं गिनी गयी।",
+    "दसवां सवाल जाति का है। 1931 के बाद पहली बार जनगणना में हर किसी से उसकी जाति पूछी जाएगी। ख़ाना खुला है: कोई सूची नहीं, ओबीसी का अलग विकल्प नहीं, जो बोला जाएगा वही लिखा जाएगा। 1931 में 4,147 जातियां दर्ज हुई थीं। 2011 की अलग जाति गणना में 46 लाख से ज़्यादा नाम निकल आये, और सरकार ने उन आंकड़ों को भरोसे लायक़ नहीं माना। समाजशास्त्री सतीश देशपांडे को डर है कि इस बार भी ऐसा ढेर हाथ आएगा जिसका इस्तेमाल मुश्किल हो।",
+    "फ़ॉर्म के आख़िरी ख़ाने मोबाइल, आधार, वोटर कार्ड और पासपोर्ट के नंबर मांगते हैं, साथ में लिखा है ‘अगर हो’। आलोचकों को इसमें और मां-बाप के ब्योरे में राष्ट्रीय जनसंख्या रजिस्टर की परछाईं दिखती है। इंटरनेट फ़्रीडम फ़ाउंडेशन का कहना है कि कोई नंबर देने से मना करे तो क्या होगा, यह फ़ॉर्म नहीं बताता।",
+    "1948 का क़ानून दोनों तरफ़ की बात करता है। जवाब देना लाज़िमी है, पर कोई औरत अपने पति का नाम बताने को मजबूर नहीं, और किसी को घर की औरत का नाम बताने के लिए मजबूर नहीं किया जा सकता। दर्ज जवाब को देखने का हक़ भी किसी बाहर वाले को नहीं है। इस साल दरवाज़े पर जब दस्तक हो, तो यह क़ानून भी याद रहे।"
+   ],
+   "nazar": [
+    "गिनती में आना एहसान नहीं, हक़ है। राशन, स्कूल और अस्पताल का हिसाब इसी काग़ज़ से बनेगा। इसलिए सबसे ज़रूरी सवाल उन लोगों का है जो अक्सर छूट जाते हैं: फ़ुटपाथ पर सोने वाले, ईंट-भट्ठों पर काम करने वाले, और वे बस्तियां जो पिछले साल तोड़ दी गयीं।",
+    "सरकार भरोसा चाहती है तो उसे भी दो जवाब देने चाहिए: पहचान-पत्र के नंबर किस काम आएंगे, और जाति के आंकड़े कब और किस रूप में सबके सामने रखे जाएंगे। चालीस सवाल पूछने वाली सरकार से दो सवाल पूछना ज़्यादा नहीं है।"
+   ],
+   "ref": [
+    [
+     "राष्ट्रीय जनसंख्या रजिस्टर (एनपीआर)",
+     "देश में रहने वालों की सूची, जो जनगणना से अलग है। नाम-पते के साथ दर्ज इसके ब्योरे को एनआरसी की तरफ़ पहला क़दम मानकर 2019-20 में इसका बड़ा विरोध हुआ था।"
+    ],
+    [
+     "2011 की जाति गणना (एसईसीसी)",
+     "जनगणना से अलग हुआ सामाजिक-आर्थिक और जाति सर्वे। इसके जाति वाले आंकड़े सरकार ने ग़लतियों का हवाला देकर जारी नहीं किये।"
+    ]
+   ],
+   "photo": {
+    "kind": "collage",
+    "src": "/media/amukh/janganana-2027.jpg",
+    "credit": "देशकाल",
+    "note": "जनगणना के चालीस ख़ाने, दसवां ख़ाली"
+   },
+   "srot": [
+    [
+     "पत्रिका, 6 सितंबर 2026: उत्तर प्रदेश में दिसंबर से गिनती",
+     "https://www.patrika.com/lucknow-news/up-census-december-2026-caste-population-count-uttar-pradesh-20886596"
+    ],
+    [
+     "ट्रांसक्लू: पंजाब, गोवा, उत्तराखंड और मणिपुर का हाल",
+     "https://transclew.com/news/census-2027-self-enumeration-up-punjab-goa-uttarakhand/"
+    ],
+    [
+     "नेशनल हेराल्ड, 30 दिसंबर 2026: दूसरे चरण की तारीख़ें",
+     "https://www.nationalheraldindia.com/national/maharashtra-to-begin-census-2027-population-enumeration-on-25-january"
+    ],
+    [
+     "द वायर, 27 अगस्त 2026: चालीस सवाल, जाति का ख़ाना और एनपीआर की आशंका",
+     "https://m.thewire.in/article/government/npr-in-disguise-sabotaging-caste-count-by-design-why-census-2027-has-raised-questions"
+    ],
+    [
+     "द प्रिंट: 1931 और 2011 में जातियों की गिनती पर केंद्र का हलफ़नामा",
+     "https://theprint.in/judiciary/centre-rules-out-caste-based-census-in-2021-faults-2011-socio-economic-caste-census-survey/738757"
+    ],
+    [
+     "स्क्रॉल: जनगणना की देरी और राशन से छूटे लोग",
+     "https://scroll.in/article/1082026/indias-census-delay-is-denying-millions-subsidised-foodgrains"
+    ],
+    [
+     "जनगणना क़ानून 1948, धारा 8",
+     "https://www.advocatekhoj.com/library/bareacts/census/8.php"
+    ],
+    [
+     "जनगणना क़ानून 1948, धारा 15",
+     "https://www.advocatekhoj.com/library/bareacts/census/15.php"
+    ]
+   ]
+  },
+  "en": {
+   "h": "A country in forty boxes: 2027 begins by counting us",
+   "dek": "From 10 January people in most of India can fill in the census form online, and from 25 January enumerators will be at the door. This count, coming after sixteen years, has forty questions, and the heaviest is the tenth.",
+   "by": "Deshkaal Desk",
+   "pub": "Deshkaal",
+   "date": "1 January 2027",
+   "lang": "Hindi",
+   "sawal": "What will you write in the tenth box?",
+   "ank": [
+    [
+     "40",
+     "questions for each person, up from 29 at this stage in 2011"
+    ],
+    [
+     "4,147",
+     "castes recorded in 1931"
+    ],
+    [
+     "4.6 million",
+     "and more names in the 2011 caste count"
+    ]
+   ],
+   "body": [
+    "From 10 to 24 January people can fill in their own form online. From 25 January to 28 February enumerators will go house to house, and on the evening of 28 February they will count those who have no house. In Uttar Pradesh, Punjab, Goa and most of Uttarakhand the work already began in December because of elections. In Manipur the count is on hold for now.",
+    "The last census was in 2011. The sixteen years since have not been blank only on paper. Subsidised rations are still worked out on the population of 2011. The economist Jean Drèze estimates that this keeps more than 120 million people out of their right to rations. Those who were not counted did not have their plates counted either.",
+    "The tenth question is about caste. For the first time since 1931, the census will ask everyone their caste. The box is open: there is no list and no separate option for OBC, and whatever is said will be written down. In 1931, 4,147 castes were recorded. The separate caste count of 2011 threw up more than 4.6 million names, and the government did not consider the data reliable. The sociologist Satish Deshpande fears that this time too we will be left with a heap that is hard to use.",
+    "The last boxes on the form ask for mobile, Aadhaar, voter ID and passport numbers, with the words ‘if available’. In this, and in the details asked about parents, critics see the shadow of the National Population Register. The Internet Freedom Foundation says the form does not explain what happens if someone declines to give a number.",
+    "The law of 1948 speaks to both sides. Answering is compulsory, but no woman is bound to state her husband's name, and nobody can be made to name a woman of the household. Nor does any outsider have the right to inspect a recorded answer. When the knock comes this year, that law is worth remembering too."
+   ],
+   "nazar": [
+    "To be counted is a right, not a favour. Rations, schools and hospitals will be planned from this paper. So the most important question is about the people who are so often missed: those who sleep on pavements, those who work at brick kilns, and the settlements demolished last year.",
+    "If the government wants trust, it owes two answers of its own: what the identity numbers will be used for, and when and in what form the caste data will be placed before the public. Two questions are not too many for a government that is asking forty."
+   ],
+   "ref": [
+    [
+     "National Population Register (NPR)",
+     "A list of the country's residents, separate from the census. It records details against names and addresses, and was widely opposed in 2019-20 as a first step towards the NRC."
+    ],
+    [
+     "The 2011 caste count (SECC)",
+     "A socio-economic and caste survey held separately from the census. The government did not release its caste data, citing errors."
+    ]
+   ],
+   "srot": [
+    [
+     "Patrika, 6 September 2026: Uttar Pradesh counts from December",
+     "https://www.patrika.com/lucknow-news/up-census-december-2026-caste-population-count-uttar-pradesh-20886596"
+    ],
+    [
+     "Transclew: Punjab, Goa, Uttarakhand and Manipur",
+     "https://transclew.com/news/census-2027-self-enumeration-up-punjab-goa-uttarakhand/"
+    ],
+    [
+     "National Herald, 30 December 2026: dates of the second phase",
+     "https://www.nationalheraldindia.com/national/maharashtra-to-begin-census-2027-population-enumeration-on-25-january"
+    ],
+    [
+     "The Wire, 27 August 2026: the forty questions, the caste box and the NPR concern",
+     "https://m.thewire.in/article/government/npr-in-disguise-sabotaging-caste-count-by-design-why-census-2027-has-raised-questions"
+    ],
+    [
+     "ThePrint: the Centre's affidavit on caste counts in 1931 and 2011",
+     "https://theprint.in/judiciary/centre-rules-out-caste-based-census-in-2021-faults-2011-socio-economic-caste-census-survey/738757"
+    ],
+    [
+     "Scroll: the census delay and those left out of rations",
+     "https://scroll.in/article/1082026/indias-census-delay-is-denying-millions-subsidised-foodgrains"
+    ],
+    [
+     "Census Act 1948, Section 8",
+     "https://www.advocatekhoj.com/library/bareacts/census/8.php"
+    ],
+    [
+     "Census Act 1948, Section 15",
+     "https://www.advocatekhoj.com/library/bareacts/census/15.php"
+    ]
+   ]
+  },
+  "ur": {
+   "h": "چالیس خانوں کا ملک: 2027 سب سے پہلے ہمیں گنے گا",
+   "dek": "10 جنوری سے ملک کے زیادہ تر حصوں میں لوگ مردم شماری کا فارم آن لائن بھر سکیں گے، 25 جنوری سے گننے والے دروازے پر ہوں گے۔ سولہ سال بعد ہو رہی اس گنتی میں چالیس سوال ہیں، اور سب سے بھاری سوال دسواں ہے۔",
+   "by": "دیش کال ڈیسک",
+   "pub": "دیش کال",
+   "date": "1 جنوری 2027",
+   "lang": "ہندی",
+   "sawal": "دسویں خانے میں آپ کیا لکھیں گے؟",
+   "ank": [
+    [
+     "40",
+     "سوال ہر شخص سے، 2011 میں اس مرحلے میں 29 تھے"
+    ],
+    [
+     "4,147",
+     "ذاتیں درج ہوئی تھیں 1931 میں"
+    ],
+    [
+     "46 لاکھ",
+     "سے زیادہ نام نکلے 2011 کی ذات شماری میں"
+    ]
+   ],
+   "body": [
+    "10 سے 24 جنوری تک لوگ اپنا فارم آن لائن خود بھر سکیں گے۔ 25 جنوری سے 28 فروری تک گننے والے گھر گھر جائیں گے، اور 28 فروری کی شام انہیں گنا جائے گا جن کا کوئی گھر نہیں۔ اتر پردیش، پنجاب، گوا اور اتراکھنڈ کے زیادہ تر حصوں میں یہ کام انتخابات کی وجہ سے دسمبر میں ہی شروع ہو چکا ہے۔ منی پور میں گنتی فی الحال رکی ہے۔",
+    "پچھلی مردم شماری 2011 میں ہوئی تھی۔ بیچ کے سولہ سال صرف کاغذ پر خالی نہیں رہے۔ سستے راشن کا حساب آج بھی 2011 کی آبادی سے چلتا ہے۔ ماہر معاشیات ژاں دریز کا اندازہ ہے کہ اسی وجہ سے بارہ کروڑ سے زیادہ لوگ راشن کے حق سے باہر ہیں۔ جو گنا نہیں گیا، اس کی تھالی بھی نہیں گنی گئی۔",
+    "دسواں سوال ذات کا ہے۔ 1931 کے بعد پہلی بار مردم شماری میں ہر کسی سے اس کی ذات پوچھی جائے گی۔ خانہ کھلا ہے: کوئی فہرست نہیں، او بی سی کا الگ انتخاب نہیں، جو بولا جائے گا وہی لکھا جائے گا۔ 1931 میں 4,147 ذاتیں درج ہوئی تھیں۔ 2011 کی الگ ذات شماری میں 46 لاکھ سے زیادہ نام نکل آئے، اور حکومت نے ان اعداد کو بھروسے کے لائق نہیں مانا۔ ماہر سماجیات ستیش دیش پانڈے کو ڈر ہے کہ اس بار بھی ایسا ڈھیر ہاتھ آئے گا جس کا استعمال مشکل ہو۔",
+    "فارم کے آخری خانے موبائل، آدھار، ووٹر کارڈ اور پاسپورٹ کے نمبر مانگتے ہیں، ساتھ میں لکھا ہے ’اگر ہو‘۔ ناقدین کو اس میں اور ماں باپ کی تفصیل میں قومی آبادی رجسٹر کی پرچھائیں دکھتی ہے۔ انٹرنیٹ فریڈم فاؤنڈیشن کا کہنا ہے کہ کوئی نمبر دینے سے منع کرے تو کیا ہوگا، یہ فارم نہیں بتاتا۔",
+    "1948 کا قانون دونوں طرف کی بات کرتا ہے۔ جواب دینا لازمی ہے، پر کوئی عورت اپنے شوہر کا نام بتانے پر مجبور نہیں، اور کسی کو گھر کی عورت کا نام بتانے کے لیے مجبور نہیں کیا جا سکتا۔ درج جواب کو دیکھنے کا حق بھی کسی باہر والے کو نہیں ہے۔ اس سال دروازے پر جب دستک ہو، تو یہ قانون بھی یاد رہے۔"
+   ],
+   "nazar": [
+    "گنتی میں آنا احسان نہیں، حق ہے۔ راشن، اسکول اور اسپتال کا حساب اسی کاغذ سے بنے گا۔ اس لیے سب سے ضروری سوال ان لوگوں کا ہے جو اکثر چھوٹ جاتے ہیں: فٹ پاتھ پر سونے والے، اینٹ بھٹوں پر کام کرنے والے، اور وہ بستیاں جو پچھلے سال توڑ دی گئیں۔",
+    "حکومت بھروسہ چاہتی ہے تو اسے بھی دو جواب دینے چاہئیں: شناختی نمبر کس کام آئیں گے، اور ذات کے اعداد کب اور کس شکل میں سب کے سامنے رکھے جائیں گے۔ چالیس سوال پوچھنے والی حکومت سے دو سوال پوچھنا زیادہ نہیں ہے۔"
+   ],
+   "ref": [
+    [
+     "قومی آبادی رجسٹر (این پی آر)",
+     "ملک میں رہنے والوں کی فہرست، جو مردم شماری سے الگ ہے۔ نام پتے کے ساتھ درج اس کی تفصیل کو این آر سی کی طرف پہلا قدم مان کر 2019-20 میں اس کی بڑی مخالفت ہوئی تھی۔"
+    ],
+    [
+     "2011 کی ذات شماری (ایس ای سی سی)",
+     "مردم شماری سے الگ ہوا سماجی، معاشی اور ذات کا سروے۔ اس کے ذات والے اعداد حکومت نے غلطیوں کا حوالہ دے کر جاری نہیں کیے۔"
+    ]
+   ],
+   "srot": [
+    [
+     "پتریکا، 6 ستمبر 2026: اتر پردیش میں دسمبر سے گنتی",
+     "https://www.patrika.com/lucknow-news/up-census-december-2026-caste-population-count-uttar-pradesh-20886596"
+    ],
+    [
+     "ٹرانسکلو: پنجاب، گوا، اتراکھنڈ اور منی پور کا حال",
+     "https://transclew.com/news/census-2027-self-enumeration-up-punjab-goa-uttarakhand/"
+    ],
+    [
+     "نیشنل ہیرالڈ، 30 دسمبر 2026: دوسرے مرحلے کی تاریخیں",
+     "https://www.nationalheraldindia.com/national/maharashtra-to-begin-census-2027-population-enumeration-on-25-january"
+    ],
+    [
+     "دی وائر، 27 اگست 2026: چالیس سوال، ذات کا خانہ اور این پی آر کا اندیشہ",
+     "https://m.thewire.in/article/government/npr-in-disguise-sabotaging-caste-count-by-design-why-census-2027-has-raised-questions"
+    ],
+    [
+     "دی پرنٹ: 1931 اور 2011 میں ذاتوں کی گنتی پر مرکز کا حلف نامہ",
+     "https://theprint.in/judiciary/centre-rules-out-caste-based-census-in-2021-faults-2011-socio-economic-caste-census-survey/738757"
+    ],
+    [
+     "اسکرول: مردم شماری کی دیر اور راشن سے چھوٹے لوگ",
+     "https://scroll.in/article/1082026/indias-census-delay-is-denying-millions-subsidised-foodgrains"
+    ],
+    [
+     "مردم شماری قانون 1948، دفعہ 8",
+     "https://www.advocatekhoj.com/library/bareacts/census/8.php"
+    ],
+    [
+     "مردم شماری قانون 1948، دفعہ 15",
+     "https://www.advocatekhoj.com/library/bareacts/census/15.php"
+    ]
+   ]
+  }
+ }
+]

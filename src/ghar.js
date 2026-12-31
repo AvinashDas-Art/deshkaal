@@ -164,7 +164,9 @@ function rooms(c) {
   const subah = inPool ? lib("subah") : fig("subah", src ? `<img src="${esc(src)}" alt="" decoding="async" loading="lazy">` : c.art(L), L.photo ? c.credit(L) : "");
   const ank = (L.ank || []).slice(0, 3), [h1, h2] = c.splitHead(L.h);
   const pc = v => { const m = /^(\d+(?:\.\d+)?)\s*(?:%|फ़ीसदी|प्रतिशत)$/.exec(v); return m && +m[1] <= 100 ? m[1] + "%" : ""; };
-  R.push(room("sawal", `<div class="g-in">
+  /* आमुख में `roop` हो तो उसकी अपनी प्रस्तुति: src/amukh-khaas.js */
+  if (c.AK.on(L)) R.push(c.AK.front(c));
+  else R.push(room("sawal", `<div class="g-in">
 <div class="g-q"><small>${c.kick}${L.sawal ? ` · ${T.question}` : ""}</small><p>${esc(L.sawal || L.dek)}</p></div>
 <a class="g-lekh" href="${href(L)}"><h2><b>${esc(h1)}</b> ${esc(h2 || "")}</h2>${L.sawal ? `<p>${esc(L.dek)}</p>` : ""}<small>${esc(L.by)} · ${esc(L.pub)} · ${T.read(c.readMin(L))}, ${T.listen(c.listenMin(L))}</small></a>
 ${subah}${lib("shaam")}${lib("raat")}
