@@ -1,0 +1,68 @@
+/* "खेला": होमपेज का कमरा (.kh-ghar) और पन्ना (.kh-panna)। रंग तीन: स्याही, हड्डी-सा काग़ज़, एक नारंगी। लकीरें नहीं। */
+.kh{--syahi:#19181c;--kagaz:#efe8da;--nar:#e44e19;position:relative;color:var(--syahi);background:var(--kagaz);overflow-x:clip}
+.kh :is(h1,h2,p,figure){margin:0}.kh img{display:block;width:100%;height:auto}
+.kh-kamra{display:block}
+.kh-ghadi{display:block;width:104px;height:104px;overflow:visible}
+.gh-t,.gh-k{fill:var(--syahi)}.gh-n,.gh-h,.gh-m{fill:var(--kagaz)}.gh-s{fill:var(--nar)}.gh-k{fill:var(--nar)}
+.gh-h{transform:rotate(var(--h));transition:transform 1.6s cubic-bezier(.5,0,.2,1)}.gh-m{transform:rotate(var(--m));transition:transform 1.6s cubic-bezier(.5,0,.2,1)}
+.kh-ruki .gh-h{transform:rotate(var(--h0))}.kh-ruki .gh-m{transform:rotate(var(--m0))}
+.gh-s{transform:rotate(222deg);animation:kh-kaanp 1s infinite}@keyframes kh-kaanp{0%,100%{transform:rotate(222deg)}8%{transform:rotate(227deg)}16%{transform:rotate(221deg)}24%{transform:rotate(222deg)}}
+.kh-band .gh-s{animation:none}
+
+/* दीवार पर नाम */
+.kh-deewar{position:absolute;inset:0 0 auto;height:43%;display:grid;place-content:center;justify-items:center;text-align:center}
+.kh :is(h1,.kh-ghar h2,.kh-deewar h2){font:400 clamp(96px,10.4vw,200px)/1.02 var(--f-paint);color:var(--syahi)}
+.kh-deewar h2 a{color:inherit;text-decoration:none}.kh-ghar h2 a::after{content:"";position:absolute;inset:0;z-index:2}
+.kh-deewar .kh-ghadi{width:clamp(50px,4.6vw,84px);height:auto;margin-bottom:10px}
+.kh .kh-k{font:500 clamp(16px,1.3vw,20px)/1.5 var(--f-ui);margin-bottom:.35em}.kh-by{font:400 clamp(25px,2.5vw,40px)/1.4 var(--f-paint);color:var(--nar)}
+.kh-ghar{margin-block:0}.kh-ghar .kh-kamra img{height:min(56.25vw,92vh);object-fit:cover;object-position:50% 60%}
+.kh-ghar .kh-deewar{height:min(25.5vw,42vh)}.kh-ghar h2{font-size:clamp(84px,min(11vw,20vh),190px)!important}.kh-ghar .kh-deewar .kh-ghadi{width:clamp(48px,4.4vw,70px);margin-bottom:6px}
+.kh-farsh{position:absolute;inset:auto 0 0;display:flex;justify-content:center;align-items:center;gap:18px 28px;padding:0 24px 32px}
+.kh-farsh p{background:var(--syahi);color:var(--kagaz);font:400 clamp(17px,1.35vw,20px)/1.65 var(--f-ui);padding:14px 22px;max-width:36em}
+.kh-btn{background:var(--nar);color:#160a05;font:600 18px/1.4 var(--f-ui);padding:15px 26px;white-space:nowrap}.kh-ghar:hover .kh-btn{background:#ff6a35}
+.kh a:focus-visible{outline:3px solid var(--nar);outline-offset:3px}
+
+/* चौपाल की चिप शीर्षक के नीचे चित्र पर न बैठे; चौपाल पन्ने के अंत में है ही */
+.kh-deewar>:not(.kh-ghadi,.kh-k,h1,h2,.kh-by){display:none!important}
+
+/* पन्ना */
+.kh-sir{position:relative}.kh-panna{width:100vw;margin-inline-start:calc(50% - 50vw);margin-top:24px;font-family:var(--f-body)}
+.kh-bhasha{font:500 17px/1.6 var(--f-ui);text-align:center;padding:40px 20px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px}.kh-bhasha a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px;margin-inline-start:10px}
+.kh-bhag{background:var(--bg);color:var(--fg);--syahi:var(--fg);--kagaz:var(--bg)}
+.kh-dopahar{--bg:#efe8da;--fg:#19181c}.kh-bhor{--bg:#17171d;--fg:#ebe4d5}.kh-subah{--bg:#d8d5cd;--fg:#19181c}.kh-pandrah{--bg:#efe8da;--fg:#19181c}.kh-raat{--bg:#1a191d;--fg:#e9e2d3}
+.kh-paath{max-width:1080px;margin:0 auto;padding:88px 20px 104px;display:grid;grid-template-columns:148px minmax(0,680px);gap:56px;align-items:start}
+.kh-waqt{position:sticky;top:40px}
+.kh-matn>p{font-size:var(--read,20px);line-height:1.95}.kh .kh-matn>*+*{margin-top:1.15em}
+.kh-dopahar .kh-matn>p:first-child::first-line{font-weight:600}
+/* फ़ोन की आवाज़ दूसरी तरफ़ से आती है, बप्पा की इसी कमरे से */
+.kh-matn>.kh-f{font-family:var(--f-ui);margin-inline-start:18%;color:var(--awaz)}.kh-bhag{--awaz:#a83409}.kh-bhor,.kh-raat{--awaz:#ff8a5c}
+.kh-matn>.kh-b{font-weight:600;margin-inline-end:18%}
+.kh-matn>.kh-tv{background:#19181c;color:#f7f1e4;font:600 clamp(23px,2.3vw,32px)/1.55 var(--f-ui);padding:30px 34px;margin-inline:-34px}
+.kh-matn>.kh-khela{font:400 clamp(72px,12.5vw,190px)/1.1 var(--f-paint);color:var(--nar);width:max-content;max-width:calc(100vw - 40px)}.kh .kh-matn>.kh-khela{margin-top:.1em}
+.kh-bagal{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+.kh-bagal>.kh-chitra{position:sticky;top:0;height:100vh;align-self:start}.kh-bagal>.kh-chitra img{height:100%;object-fit:cover}
+.kh-bagal .kh-paath{grid-template-columns:minmax(0,640px);gap:36px;margin:0;padding-inline:72px 32px}.kh-bagal .kh-waqt{position:static}
+.kh-subah>.kh-chitra{order:2}.kh-subah.kh-bagal{grid-template-columns:minmax(0,54fr) minmax(0,46fr)}.kh-subah .kh-paath{justify-self:end;padding-inline:32px 72px}
+.kh-beech{margin-block:2.4em!important}
+.kh-ant{--syahi:#e9e2d3;--kagaz:#0e0d10;background:#0e0d10;color:#efe8da;text-align:center}
+.kh-ant p{font:500 clamp(25px,2.7vw,40px)/1.7 var(--f-head);max-width:22em;margin:0 auto;padding:72px 20px;text-wrap:balance}.kh-ant p+p{padding-top:0}
+.kh-ant .kh-waqt{position:static;padding-top:88px;display:grid;justify-items:center}.kh-ant .kh-waqt+p{padding-top:44px;padding-bottom:26vh}
+.kh-lekhika{max-width:980px;margin:0 auto;padding:96px 20px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:start}
+.kh .kh-lekhika img{border-radius:50%;aspect-ratio:1;object-fit:cover}.kh-lekhika h2{font:400 clamp(28px,3vw,42px)/1.35 var(--f-paint);margin-bottom:12px}.kh-lekhika p{font-size:19px;line-height:1.85}.kh-lekhika p+p{margin-top:.8em}
+.kh-links{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--f-ui)}.kh-links a{color:#a83409;font-size:17px;text-underline-offset:5px;text-decoration-thickness:1px}
+.kh-neeche{background:var(--paper);color:var(--ink);padding:48px max(20px,calc(50vw - 380px)) 40px}.kh-fine{font:400 15px/1.7 var(--f-ui);color:var(--ink-2);margin:20px 0 32px!important}
+
+html[lang=en] .kh h1,html[lang=en] .kh .kh-deewar h2{line-height:.95}html[lang=en] .kh :is(h1,.kh-deewar h2,.kh-by,.kh-khela,.kh-lekhika h2){font-family:"Fraunces",Georgia,serif;font-weight:600}
+html[lang=ur] .kh :is(h1,.kh-deewar h2,.kh-by,.kh-khela,.kh-lekhika h2){font-family:"Lalezar","Noto Nastaliq Urdu",serif}
+html[lang=ur] .kh :is(.kh-matn>p,.kh-lekhika p){line-height:2.4}html[lang=ur] .kh-ant p{line-height:2.2}html[lang=ur] .kh .kh-khela{line-height:1.35}
+
+@media(max-width:820px){
+.kh-ghadi{width:76px;height:76px}.kh-deewar{height:50%;padding-top:7%}.kh .kh-k{margin-bottom:.7em}.kh-deewar .kh-ghadi{width:52px}.kh h1{font-size:clamp(88px,27vw,130px)}
+.kh-ghar .kh-kamra img{height:auto}.kh-ghar .kh-deewar{height:auto;top:0;aspect-ratio:1350/900}.kh-ghar h2{font-size:clamp(76px,23vw,112px)!important}
+.kh-farsh{position:static;display:grid;justify-items:start;padding:24px 20px 32px;background:var(--syahi)}.kh-farsh p{padding:0}
+.kh-paath,.kh-bagal .kh-paath,.kh-subah .kh-paath{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 20px 68px;justify-self:stretch}.kh-waqt{position:static}
+.kh-bagal,.kh-subah.kh-bagal{grid-template-columns:minmax(0,1fr)}.kh-bagal>.kh-chitra{position:static;height:auto;order:0}
+.kh-matn>.kh-f{margin-inline-start:12%}.kh-matn>.kh-b{margin-inline-end:12%}.kh-matn>.kh-tv{margin-inline:-20px;padding:26px 20px}.kh-matn>.kh-khela{font-size:clamp(58px,19vw,96px)}
+.kh-beech{margin-inline:-20px!important}.kh-raat>.kh-chitra img,.kh-pandrah>.kh-chitra img{height:86vw;object-fit:cover}.kh-raat>.kh-chitra img{object-position:42% 50%}.kh-pandrah>.kh-chitra img{object-position:55% 50%}
+.kh-ant p{padding-block:52px}.kh-lekhika{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:60px 24px}.kh .kh-lekhika img{width:150px}}
+@media(prefers-reduced-motion:reduce){.gh-s{animation:none}.gh-h,.gh-m{transition:none}}
