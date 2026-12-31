@@ -9,15 +9,15 @@ const X = {
 };
 /* पन्ने की भाषा; इंटरव्यू का अंग्रेज़ी पाठ मूल किताब से, उर्दू अनुवाद देशकाल का: data/ghatak-anuvad.json */
 const P = {
-  hi: { gh: "ऋत्विक घटक", anuvadak: "अनुवादक", baat: "अनुवादक की बात", hisse: "बातचीत के हिस्से", tippani: "देशकाल की टिप्पणी", kitab: "पूरी किताब यहीं पढ़िए",
+  hi: { gh: "ऋत्विक घटक", anuvadak: "अनुवादक", baat: "अनुवादक की बात", hisse: "बातचीत के हिस्से", tippani: "देशकाल की टिप्पणी", nt: "संपादकीय नोट", kitab: "पूरी किताब यहीं पढ़िए",
     kp: "यह बातचीत इसी किताब से ली गयी है। पंद्रह साल में अलग-अलग लोगों से हुई अठारह वार्ताएं, अंग्रेज़ी में। संकलन और संपादन शिवादित्य दासगुप्ता और संदीपन भट्टाचार्य का है, अंग्रेज़ी अनुवाद चिल्का घोष का। सिने सेंट्रल, कलकत्ता और मंचाशा ने इसे जनवरी 2003 में छापा था। स्कैन पुराना है, इसलिए छपाई कहीं-कहीं धुंधली मिलेगी।",
     kholiye: "किताब खोलिए", down: (n, z) => `डाउनलोड कीजिए (PDF, ${n} पन्ने, ${z})`, soochi: "अठारह वार्ताओं की सूची", links: ["हिन्दवी पर कविताएं", "समालोचन पर कविताएं"], share: ["आगे भेजिए", "भेजिए", "लिंक कॉपी"],
     fine: "घटक का चेहरा और फ़िल्मों के फ़्रेम इसी किताब से हैं। किताब इजाज़त के साथ प्रकाशित। हिंदी अनुवाद: ज्योति शोभा, विशेष रूप से देशकाल के लिए।", bahas: "घटक की किस बात से आप सहमत नहीं हैं?", bhasha: "यह बातचीत इन भाषाओं में भी" },
-  en: { gh: "Ritwik Ghatak", anuvadak: "Hindi translator", baat: "The translator’s note", hisse: "Parts of the conversation", tippani: "A note from Deshkaal", kitab: "Read the whole book here",
+  en: { gh: "Ritwik Ghatak", anuvadak: "Hindi translator", baat: "The translator’s note", hisse: "Parts of the conversation", tippani: "A note from Deshkaal", nt: "Editor’s note", kitab: "Read the whole book here",
     kp: "This conversation comes from this book: eighteen interviews given to different people over fifteen years. It was compiled and edited by Sibaditya Dasgupta and Sandipan Bhattacharya, with English translation by Chilka Ghosh, and published in January 2003 by Cine Central, Calcutta and Manchasha. The scan is old, so the print is faint in places.",
     kholiye: "Open the book", down: (n, z) => `Download (PDF, ${n} pages, ${z})`, soochi: "The eighteen interviews", links: ["Poems on Hindwi", "Poems on Samalochan"], share: ["Share", "Share", "Copy link"],
     fine: "The English text, Ghatak’s face and the film frames are from this book, published here with permission. The selection follows Jyoti Shobha’s Hindi translation, made exclusively for Deshkaal; her note was put into English by Deshkaal.", bahas: "Which of Ghatak’s views do you disagree with?", bhasha: "Also read this conversation in" },
-  ur: { gh: "رتوک گھٹک", anuvadak: "ہندی مترجم", baat: "مترجم کی بات", hisse: "گفتگو کے حصے", tippani: "دیش کال کی بات", kitab: "پوری کتاب یہیں پڑھیے",
+  ur: { gh: "رتوک گھٹک", anuvadak: "ہندی مترجم", baat: "مترجم کی بات", hisse: "گفتگو کے حصے", tippani: "دیش کال کی بات", nt: "مدیر کا نوٹ", kitab: "پوری کتاب یہیں پڑھیے",
     kp: "یہ گفتگو اسی کتاب سے لی گئی ہے۔ پندرہ سال میں الگ الگ لوگوں کو دیے گئے اٹھارہ انٹرویو، انگریزی میں۔ ترتیب اور ادارت شبادتیہ داس گپتا اور سندیپن بھٹاچاریہ کی ہے، انگریزی ترجمہ چلکا گھوش کا۔ سنے سنٹرل، کلکتہ اور منچاشا نے اسے جنوری 2003 میں چھاپا تھا۔ اسکین پرانا ہے، اس لیے چھپائی کہیں کہیں دھندلی ملے گی۔",
     kholiye: "کتاب کھولیے", down: (n, z) => `ڈاؤن لوڈ کیجیے (PDF، ${n} صفحے، ${z})`, soochi: "اٹھارہ انٹرویو کی فہرست", links: ["ہندوی پر نظمیں", "سمالوچن پر نظمیں"], share: ["آگے بھیجیے", "بھیجیے", "لنک کاپی"],
     fine: "گھٹک کا چہرہ اور فلموں کے فریم اسی کتاب سے ہیں۔ کتاب اجازت کے ساتھ شائع کی گئی ہے۔ ہندی ترجمہ: جیوتی شوبھا، خاص طور پر دیش کال کے لیے۔ اردو ترجمہ: دیش کال۔", bahas: "گھٹک کی کس بات سے آپ متفق نہیں ہیں؟", bhasha: "یہ گفتگو ان زبانوں میں بھی" }
@@ -63,7 +63,7 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
     const para = a => a[0] === "~" ? `<p class="rg-byora">${esc(a.slice(1))}</p>` : `<p>${esc(a)}</p>`;
     const din = x => lg === "hi" ? x : x.replace(/[\u0900-\u097F]+/g, m => (MAH[m.normalize("NFC")] || MAH[m] || [m, m])[lg === "en" ? 0 : 1]);
     const reel = (r, i) => `<section class="rg-reel" id="reel-${i + 1}"><header style="--pos:${D.reel[i].pos}"><img src="/media/ghatak/${D.reel[i].img}.webp" alt="" loading="lazy" decoding="async"><div><h2>${esc(r.t)}</h2><p>${esc(r.p)}</p></div></header>
-${r.qa.map(q => { n++; return `<article class="rg-sj" id="s${n}"><h3>${esc(q.q)}</h3><div class="rg-j">${q.a.map(para).join("")}</div></article>`; }).join("\n")}</section>`;
+${r.qa.map(q => { n++; return `<article class="rg-sj" id="s${n}"><h3>${esc(q.q)}</h3><div class="rg-j">${q.a.map(para).join("")}${q.nt ? `<aside class="rg-nt"><b>${T.nt}</b>${q.nt.map(x => `<p>${esc(x)}</p>`).join("")}</aside>` : ""}</div></article>`; }).join("\n")}</section>`;
     const body = `<div class="rg-panna"><section class="rg rg-sir">${chehra(lg)}<div class="rg-baat"><p class="rg-k">${esc(W.naam)}</p><h1>${esc(W.h)}</h1><p class="rg-dek">${esc(W.dek)}</p>
 <p class="rg-bhasha">${T.bhasha} ${LS.filter(l => l !== lg).map(l => `<a href="${url(l)}" lang="${l}" hreflang="${l}">${BH[l]}</a>`).join(" ")}</p>
 <p class="rg-jawab" aria-live="polite">${esc(D.puchho[1][lg])}</p>${puchho(lg, 1)}</div></section>
