@@ -4,15 +4,16 @@
    रूप: src/ghar.css, चाल: src/ghar-client.js, तस्वीरें: data/pahar.json, नियम: DESIGN.md */
 const fs = require("fs");
 
+/* ऋत्विक घटक की पट्टी (patti) हर पहर में सबसे ऊपर (मालिक, 31 दिसंबर 2026) */
 const KRAM = {
-  subah: "upar ghatak sawal ham lekha chittha khaas morche nazar moh rapat toon gaon film patti sarai judo",
-  dopahar: "upar ghatak sawal ham lekha morche khaas nazar chittha moh gaon rapat toon film patti sarai judo",
-  shaam: "upar ghatak sawal ham lekha rapat toon khaas film gaon moh nazar morche chittha patti sarai judo",
-  raat: "upar ghatak sawal ham lekha sarai khaas film moh gaon rapat toon patti nazar morche chittha judo"
+  subah: "patti upar ghatak sawal ham lekha chittha khaas morche nazar moh rapat toon gaon film sarai judo",
+  dopahar: "patti upar ghatak sawal ham lekha morche khaas nazar chittha moh gaon rapat toon film sarai judo",
+  shaam: "patti upar ghatak sawal ham lekha rapat toon khaas film gaon moh nazar morche chittha sarai judo",
+  raat: "patti upar ghatak sawal ham lekha sarai khaas film moh gaon rapat toon nazar morche chittha judo"
 };
 
 /* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) ghatak (सिर्फ़ 30 दिसंबर 2026) और lekha (सिर्फ़ 31 दिसंबर 2026) इस गिनती में नहीं आते */
-const KHAAS = Object.fromEntries(Object.entries(KRAM).map(([p, k]) => [p, k.split(" ").filter(r => r !== "rapat" && r !== "ghatak" && r !== "lekha")[3]]));
+const KHAAS = Object.fromEntries(Object.entries(KRAM).map(([p, k]) => [p, k.split(" ").filter(r => r !== "rapat" && r !== "ghatak" && r !== "lekha" && r !== "patti")[3]]));
 
 const X = {
   hi: {
@@ -175,7 +176,7 @@ ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class=
     const im = (w.images || [])[0];
     return `<a href="${c.HS.url(w, LG)}">${im ? `<img src="${esc(im.src)}" alt="" loading="lazy" decoding="async">` : ""}${w.photo ? `<i class="g-tikat"><img src="${esc(w.photo)}" alt="${esc(w.by)}" loading="lazy" decoding="async"></i>` : ""}${i === 0 && w.pull ? `<q>${esc(w.pull)}</q>` : ""}<h3>${esc(w.h)}</h3><small>${esc(w.by)}</small></a>`;
   }).join("") + `<a class="g-khali" href="/bhejiye/"><i class="g-tikat"><span>${t.khT}</span></i><b>${t.khH}</b><span>${t.khP}</span><em>${t.bhejo}</em></a></div>`
-    + (V ? `<a class="g-dev" href="${c.VH.url(V, LG)}">${vImg ? `<img src="${esc(vImg)}" alt=""${V.bandPos ? ` style="object-position:${esc(V.bandPos)}"` : ""} loading="lazy" decoding="async">` : "<i></i>"}<span><small>${esc(V.tagText)} · ${esc(V.by)}</small><h3>${esc(V.h)}</h3></span></a>` : "")
+    + (V ? (c.VH.bandItems ? c.VH.bandItems(LG) : [V]).map(V => { const vImg = V.bandPhoto || V.photo; return `<a class="g-dev" href="${c.VH.url(V, LG)}">${vImg ? `<img src="${esc(vImg)}" alt=""${V.bandPos ? ` style="object-position:${esc(V.bandPos)}"` : ""} loading="lazy" decoding="async">` : "<i></i>"}<span><small>${esc(V.tagText)} · ${esc(V.by)}</small><h3>${esc(V.h)}</h3></span></a>`; }).join("") : "")
     + `<p class="g-sab"><a href="${PRE}/hamsafar/">${t.hamAll}</a></p>`));
 
   if (c.khaas.trim()) R.push(`<div id="r-khaas" class="wrap g-khaas">${c.khaas}</div>`);
@@ -210,7 +211,7 @@ ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class=
 <p class="g-aur">${m.aur}</p><div class="g-chuno" role="group" aria-label="${m.aur}">${BAHAS.map((B, i) => `<button type="button" data-n="${B[0]}" data-h="${esc(B[2][LG][0])}" data-b="${esc(B[2][LG][1])}" data-u="${u(B)}" aria-label="${esc(B[2][LG][0])}, ${B[0]} ${m.tip}" aria-pressed="${!i}">${B[0]}</button>`).join("")}</div>
 <a class="g-chalo" href="${c.mohalla}" target="_blank" rel="noopener">${m.cta}</a></div>`)); }
 
-  if (c.patti) R.push(c.patti);
+  if (c.patti) R.unshift(c.patti);
   R.push(`<div id="r-judo" class="wrap g-judo">${c.connect}</div>`);
   return R.join("\n") + `<script>DKP.saja(DKP.pehla)</script>`;
 }
