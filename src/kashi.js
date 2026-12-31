@@ -6,7 +6,7 @@
 const fs = require("fs"), DIN = "2027-01-01", M = "/media/kashinath/";
 const BH = { hi: "हिंदी", en: "English", ur: "اردو" };
 const X = {
-  hi: { naam: "काशीनाथ सिंह", nabbe: "नब्बे बरस के काशीनाथ सिंह", padho: "पूरा संस्मरण पढ़िए", sans: "संस्मरण", bhasha: "यह संस्मरण इन भाषाओं में भी",
+  hi: { ham: "हमसफ़र", naam: "काशीनाथ सिंह", nabbe: "नब्बे बरस के काशीनाथ सिंह", padho: "पूरा संस्मरण पढ़िए", sans: "संस्मरण", bhasha: "यह संस्मरण इन भाषाओं में भी",
     abtak: "1937 से अब तक", shuru: "अनवरत सफ़र के नब्बे बरस, हर लहर एक बरस।", umar: n => `${n} बरस के`, chuno: "बरस चुनिए", alt: "काशीनाथ सिंह का चेहरा, नब्बे लहरों से बना हुआ",
     saal: { 1937: "1 जनवरी को बनारस के पास जीयनपुर गांव में जन्म", 1997: "काशी हिंदू विश्वविद्यालय से हिंदी विभाग के अध्यक्ष होकर सेवानिवृत्त", 2001: "मध्य प्रदेश सरकार का शरद जोशी सम्मान", 2005: "19 दिसंबर, राजकोट: पल्लव से पहली मुलाक़ात", 2011: "‘रेहन पर रग्घू’ पर साहित्य अकादमी पुरस्कार", 2015: "लेखकों की हत्या और दादरी के विरोध में अकादमी पुरस्कार लौटाने का ऐलान" },
     subah: "सुबह चार बजे, उदयपुर से राजकोट", raat: "रात, गेस्ट हाउस के बाहर टहलते हुए", subahA: "पेंटिंग: भोर में पहाड़ियों के बीच सड़क पर जाती एक सफ़ेद कार", raatA: "पेंटिंग: रात में लैंपपोस्ट की रोशनी में टहलते तीन लोग, पीठ की ओर से", chhA: "पेंटिंग: मेज़ पर छाछ से भरे स्टील के तीन गिलास", telA: "काशीनाथ सिंह की पेंटिंग: सोच में डूबा चेहरा, ठुड्डी पर मुट्ठी", skA: "काशीनाथ सिंह का रेखाचित्र",
@@ -15,7 +15,7 @@ const X = {
     kitab: [["उपन्यास", "अपना मोर्चा, काशी का अस्सी, रेहन पर रग्घू, महुआचरित, उपसंहार"], ["कहानियां", "लोग बिस्तरों पर, सुबह का डर, आदमीनामा, सदी का सबसे बड़ा आदमी"], ["संस्मरण", "याद हो कि न याद हो, आछे दिन पाछे गये, घर का जोगी जोगड़ा"]],
     tas: "इसी तस्वीर से", tasP: "पन्ने पर काशीनाथ सिंह के तीनों चित्र, नब्बे लहरें, पेंटिंग और रेखाचित्र, भरत एस. तिवारी की खींची इस तस्वीर पर आधारित हैं। पन्ने के सारे चित्र देशकाल ने कंप्यूटर पर बनाए हैं।", tasA: "काशीनाथ सिंह, बैंगनी कुर्ते में, ठुड्डी पर हाथ रखे। तस्वीर: भरत एस. तिवारी", tasC: "तस्वीर: भरत एस. तिवारी",
     lekhak: "लिखने वाले", share: ["आगे भेजिए", "भेजिए", "लिंक कॉपी"], bahas: "काशीनाथ सिंह की कौन सी किताब आपके साथ रह गयी?" },
-  en: { naam: "Kashinath Singh", nabbe: "Kashinath Singh at ninety", padho: "Read the full memoir", sans: "A memoir", bhasha: "Also read this memoir in",
+  en: { ham: "Hamsafar", naam: "Kashinath Singh", nabbe: "Kashinath Singh at ninety", padho: "Read the full memoir", sans: "A memoir", bhasha: "Also read this memoir in",
     abtak: "Since 1937", shuru: "Ninety years, and the journey goes on. Each wave is a year.", umar: n => n === 1 ? "1 year old" : `${n} years old`, chuno: "Pick a year", alt: "Kashinath Singh's face, made of ninety waves",
     saal: { 1937: "Born on 1 January in Jiyanpur, a village near Banaras", 1997: "Retires from Banaras Hindu University as head of the Hindi department", 2001: "Sharad Joshi Samman, from the Madhya Pradesh government", 2005: "19 December, Rajkot: Pallav meets him for the first time", 2011: "Sahitya Akademi Award for ‘Rehan Par Ragghu’", 2015: "Says he will return the Akademi award, in protest at the killing of writers and at Dadri" },
     subah: "Four in the morning, Udaipur to Rajkot", raat: "Night, a stroll outside the guest house", subahA: "Painting: a white car on a road through hills at dawn", raatA: "Painting: three people strolling under street lamps at night, seen from behind", chhA: "Painting: three steel tumblers of buttermilk on a table", telA: "Painting of Kashinath Singh, lost in thought, his fist at his chin", skA: "Sketch of Kashinath Singh",
@@ -24,7 +24,7 @@ const X = {
     kitab: [["Novels", "Apna Morcha, Kashi Ka Assi, Rehan Par Ragghu, Mahuacharit, Upsanhar"], ["Stories", "Log Bistaron Par, Subah Ka Dar, Aadminama, Sadi Ka Sabse Bada Aadmi"], ["Memoirs", "Yaad Ho Ki Na Yaad Ho, Aachhe Din Paachhe Gaye, Ghar Ka Jogi Jogda"]],
     tas: "From this photograph", tasP: "All three portraits of Kashinath Singh on this page, the ninety waves, the painting and the sketch, are based on this photograph by Bharat S. Tiwari. All the artwork was made by Deshkaal on a computer.", tasA: "Kashinath Singh in a purple kurta, his hand at his chin. Photograph: Bharat S. Tiwari", tasC: "Photograph: Bharat S. Tiwari",
     lekhak: "The writer", share: ["Share", "Share", "Copy link"], bahas: "Which of Kashinath Singh's books has stayed with you?" },
-  ur: { naam: "کاشی ناتھ سنگھ", nabbe: "نوّے برس کے کاشی ناتھ سنگھ", padho: "پوری یادداشت پڑھیے", sans: "یادداشت", bhasha: "یہ یادداشت ان زبانوں میں بھی",
+  ur: { ham: "ہم سفر", naam: "کاشی ناتھ سنگھ", nabbe: "نوّے برس کے کاشی ناتھ سنگھ", padho: "پوری یادداشت پڑھیے", sans: "یادداشت", bhasha: "یہ یادداشت ان زبانوں میں بھی",
     abtak: "1937 سے اب تک", shuru: "مسلسل سفر کے نوّے برس، ہر لہر ایک برس۔", umar: n => `${n} برس کے`, chuno: "برس چنیے", alt: "کاشی ناتھ سنگھ کا چہرہ، نوّے لہروں سے بنا ہوا",
     saal: { 1937: "یکم جنوری کو بنارس کے پاس جیین پور گاؤں میں پیدائش", 1997: "بنارس ہندو یونیورسٹی سے شعبۂ ہندی کے صدر کے طور پر سبکدوش", 2001: "مدھیہ پردیش حکومت کا شرد جوشی سمان", 2005: "19 دسمبر، راجکوٹ: پلّو سے پہلی ملاقات", 2011: "’ریہن پر رگھو‘ پر ساہتیہ اکادمی ایوارڈ", 2015: "ادیبوں کے قتل اور دادری کے خلاف احتجاج میں اکادمی ایوارڈ لوٹانے کا اعلان" },
     subah: "صبح چار بجے، اُدے پور سے راجکوٹ", raat: "رات، گیسٹ ہاؤس کے باہر ٹہلتے ہوئے", subahA: "پینٹنگ: صبح سویرے پہاڑیوں کے بیچ سڑک پر جاتی ایک سفید کار", raatA: "پینٹنگ: رات میں لیمپ پوسٹ کی روشنی میں ٹہلتے تین لوگ، پیچھے سے", chhA: "پینٹنگ: میز پر چھاچھ سے بھرے اسٹیل کے تین گلاس", telA: "کاشی ناتھ سنگھ کی پینٹنگ: سوچ میں ڈوبا چہرہ، ٹھوڑی پر مٹھی", skA: "کاشی ناتھ سنگھ کا خاکہ",
@@ -47,7 +47,7 @@ module.exports = function ({ layout, charcha, esc, SITE, supportEnd }) {
   function front(HS, lg, aaj) {
     const w0 = aaj === DIN && HS.ALL.find(w => w.roop === "kashi"); if (!w0 || !HS.has(lg)(w0)) return "";
     const w = HS.loc(w0, lg), t = X[lg], u = HS.url(w0, lg);
-    return `<section class="ks ks-ghar" id="r-kashi" aria-label="${esc(t.nabbe)}">${lehar(lg)}<div class="ks-baat"><p class="ks-k">${t.nabbe}</p><h2><a href="${u}">${esc(w.h)}</a></h2><p class="ks-dek">${esc(w.dek)}</p>
+    return `<section class="ks ks-ghar" id="r-kashi" aria-label="${esc(t.nabbe)}">${lehar(lg)}<div class="ks-baat"><p class="ks-k">${t.ham} · ${t.nabbe}</p><h2><a href="${u}">${esc(w.h)}</a></h2><p class="ks-dek">${esc(w.dek)}</p>
 <div class="ks-neeche"><a class="ks-btn" href="${u}">${t.padho}</a>${lekhak(w, lg)}</div>${baras(lg)}</div></section>`;
   }
 

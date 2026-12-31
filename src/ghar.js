@@ -6,10 +6,10 @@ const fs = require("fs");
 
 /* ऋत्विक घटक की पट्टी (patti) हर पहर में सबसे ऊपर (मालिक, 31 दिसंबर 2026) */
 const KRAM = {
-  subah: "patti upar ghatak sawal ham lekha kashi chittha kahani khaas morche nazar moh rapat toon gaon film sarai judo",
-  dopahar: "patti upar ghatak sawal ham lekha kashi morche kahani khaas nazar chittha moh gaon rapat toon film sarai judo",
-  shaam: "patti upar ghatak sawal ham lekha kashi rapat toon kahani khaas film gaon moh nazar morche chittha sarai judo",
-  raat: "patti upar ghatak sawal ham lekha kashi sarai kahani khaas film moh gaon rapat toon nazar morche chittha judo"
+  subah: "patti upar ghatak sawal kashi ham lekha chittha kahani khaas morche nazar moh rapat toon gaon film sarai judo",
+  dopahar: "patti upar ghatak sawal kashi ham lekha morche kahani khaas nazar chittha moh gaon rapat toon film sarai judo",
+  shaam: "patti upar ghatak sawal kashi ham lekha rapat toon kahani khaas film gaon moh nazar morche chittha sarai judo",
+  raat: "patti upar ghatak sawal kashi ham lekha sarai kahani khaas film moh gaon rapat toon nazar morche chittha judo"
 };
 
 /* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) ghatak (सिर्फ़ 30 दिसंबर 2026) और lekha (सिर्फ़ 31 दिसंबर 2026) इस गिनती में नहीं आते */
