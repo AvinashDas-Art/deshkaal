@@ -596,13 +596,16 @@ module.exports = function (H) {
       /* "[[kavita:शीर्षक]]\nपंक्ति\nपंक्ति" = रपट/लेख के भीतर उद्धृत कविता: तिरछे अक्षरों में, अलग पट्टी पर */
       const isVerse = p => /^\[\[kavita:[^\]]*\]\]\n/.test(p);
       const verse = p => { const m = p.match(/^\[\[kavita:([^\]]*)\]\]\n([\s\S]*)$/); return `<figure class="hw-verse">${m[1] ? `<figcaption><span aria-hidden="true">❝</span> ${esc(m[1])}</figcaption>` : ""}<blockquote><p>${esc(m[2].trim()).split("\n").map(l => `<span class="hw-vl"><em>${l}</em></span>`).join("")}</p></blockquote></figure>`; };
+      /* "[[film:1979]]\\nनाम\\nविवरण" = सिनेमा के टिकट जैसा छोटा कार्ड: साल टिकट के फटे सिरे पर (1 जनवरी 2027, श्रीनिवास) */
+      const isFilm = p => /^\[\[film:[^\]]*\]\]\n/.test(p);
+      const film = p => { const [y, n, ...d] = p.split("\n"); return `<section class="hw-ticket"><span class="hw-ticket-y">${esc(y.slice(7, -2))}</span><div><h3>${esc(n)}</h3><p>${esc(d.join(" "))}</p></div></section>`; };
       const link = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${a}</a>`);
       /* "[[video]]" वाली अकेली पंक्ति = बीच में वीडियो (video: {id} या {src, poster, label, cap}) */
       const hasVid = body.includes("[[video]]");
       const videoFig = videoFigure;
       if (inl) {
-        const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !galRe.test(p) && !isSub(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
-        const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (galRe.test(p)) return gal(p); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
+        const nTxt = body.filter(p => !/^\[\[img:\d+\]\]$/.test(p) && !galRe.test(p) && !isSub(p) && !isFilm(p) && p !== "[[video]]").length, atI = Math.max(1, Math.round(nTxt * 0.4)); let k = 0;
+        const paras = body.map(p => { if (p === "[[video]]") return videoFig(); const m = p.match(/^\[\[img:(\d+)\]\]$/); if (m) return imgs[+m[1]] ? fig(imgs[+m[1]]) : ""; if (galRe.test(p)) return gal(p); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isFilm(p)) return film(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === atI && nTxt > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}`; }).join("");
         main = `${imgs[0] && !used.has(0) && !hasVid ? fig(imgs[0], "hw-cover") : ""}<div class="hw-body hw-inl">${paras}<span class="hw-end" aria-hidden="true"></span></div>`;
       } else {
       const nT = body.filter(p => !isMark(p) && !isSub(p) && p !== "[[video]]").length;
@@ -610,7 +613,7 @@ module.exports = function (H) {
       let ti = Math.max(0, Math.round(tx.length * 0.4) - 1);
       if (isMark(body[(tx[ti] || { i: -1 }).i + 1] || "")) ti = Math.max(0, ti - 1);
       const at = ti + 1; let k = 0;
-      const paras = body.map(p => { if (p === "[[video]]") return videoFig(); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === at && nT > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}${imgs[1] && k === Math.min(nT - 2, at + 1) ? fig(imgs[1]) : ""}`; }).join("");
+      const paras = body.map(p => { if (p === "[[video]]") return videoFig(); if (isMark(p)) return mark(p); if (isSub(p)) return sub(p); if (isFilm(p)) return film(p); if (isVerse(p)) return verse(p); k++; return `${paraHtml(esc(p))}${w.pull && k === at && nT > 3 ? `<blockquote class="hw-pull">${esc(w.pull)}</blockquote>` : ""}${imgs[1] && k === Math.min(nT - 2, at + 1) ? fig(imgs[1]) : ""}`; }).join("");
       main = `${imgs[0] && !hasVid ? fig(imgs[0], "hw-cover") : ""}<div class="hw-body">${paras}<span class="hw-end" aria-hidden="true"></span></div>${imgs.slice(2).map(im => fig(im)).join("")}`;
       }
     }

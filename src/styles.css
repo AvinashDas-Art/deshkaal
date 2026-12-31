@@ -1066,6 +1066,15 @@ html[dir="rtl"] .hs-art{box-shadow:-22px 22px 0 var(--lal);margin:10px 0 22px 22
 .hw-kamra::before{content:"";position:absolute;inset-inline:-12px;top:-26px;height:34px;background:linear-gradient(#0000 62%,#0003),repeating-linear-gradient(90deg,#7F8B97 0 5px,#A9B3BC 8px 11px,#7F8B97 16px);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 100%,0 100%);filter:drop-shadow(0 4px 3px #0004)}
 .hw-body .hw-kamra p:last-child{margin-bottom:.6em}
 @media (max-width:640px){.hw-kamra{margin-inline:-6px}.hw-kamra::before{inset-inline:-8px}}
+/* सिनेमा का टिकट: [[film:साल]] */
+.hw-ticket{--nt:9px;display:grid;grid-template-columns:clamp(84px,17vw,124px) 1fr;margin:var(--s3) 0;background:var(--haldi-soft);-webkit-mask:radial-gradient(circle var(--nt) at 0 50%,#0000 98%,#000) 0 0/51% 26px repeat-y,radial-gradient(circle var(--nt) at 100% 50%,#0000 98%,#000) 100% 0/51% 26px repeat-y;mask:radial-gradient(circle var(--nt) at 0 50%,#0000 98%,#000) 0 0/51% 26px repeat-y,radial-gradient(circle var(--nt) at 100% 50%,#0000 98%,#000) 100% 0/51% 26px repeat-y}
+.hw-ticket-y{display:grid;place-items:center;background:#A63E26;color:#FFF3DC;font-family:var(--f-poster);font-size:clamp(30px,5.4vw,46px);line-height:1;letter-spacing:.02em;border-inline-end:3px dotted var(--paper)}
+.hw-ticket>div{padding:var(--s3) clamp(20px,3vw,30px) var(--s3) clamp(14px,2.4vw,24px)}
+.hw-ticket h3{margin:0 0 6px;font-family:var(--f-poster);font-weight:400;font-size:clamp(25px,3.2vw,32px);line-height:1.15;color:var(--geru)}
+.hw-body .hw-ticket p{margin:0;font-size:calc(var(--read) - 1px);line-height:1.75}
+.hw-body .hw-ticket p::first-letter{all:unset}
+html[lang="ur"] .hw-ticket h3{line-height:1.8}
+html[lang="ur"] .hw-body .hw-ticket p{line-height:2.1}
 /* रपट के भीतर उद्धृत कविता */
 .hw-body .hw-verse{position:relative;margin:var(--s5) auto;max-width:31em;padding:var(--s4) var(--s5) var(--s4) calc(var(--s5) + 6px);background:var(--haldi-soft);border-inline-start:5px solid var(--geru);border-radius:2px 14px 14px 2px;box-shadow:0 1px 0 var(--rule)}
 .hw-body .hw-verse figcaption{margin:0 0 var(--s3);font-family:var(--f-poster);font-size:clamp(26px,3vw,32px);line-height:1;color:var(--geru);letter-spacing:.02em}
