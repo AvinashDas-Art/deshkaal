@@ -530,6 +530,8 @@ module.exports = function (H) {
   /* एक रचना का पन्ना */
   function workPage(w0, lg = "hi") {
     const w = loc(w0, lg), X = TX[lg], langs = ["hi", "en", "ur"].filter(l => l === "hi" || w0[l]);
+    /* अपने रूप वाला पन्ना: src/kashi.js */
+    if (w.roop === "kashi") return H.KS(w, lg, Object.fromEntries(langs.map(l => [l, url(w0, l)])));
     const imgs = w.images || [], body = w.body || [];
     /* "[[em]] " से शुरू अनुच्छेद = लेखक का तिरछे अक्षरों वाला अनुच्छेद */
     /* w.fn = true: पाठ में "[3]" जैसे संदर्भ-अंक नीचे की संदर्भ-सूची से जुड़ते हैं; "[3] ..." से शुरू अनुच्छेद = संदर्भ */

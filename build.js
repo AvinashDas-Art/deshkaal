@@ -710,8 +710,8 @@ function homePage() {
   ${VH.bandItem(LG) ? "" : weeklyBand()}
   ${vis.length ? `<section class="visesh-band"><div class="sechead sec-visesh"><h3>${LG === "en" ? "Special feature" : LG === "ur" ? "خصوصی تحریر" : "विशेष आलेख"}</h3><p>${LG === "en" ? "One piece worth a pause" : LG === "ur" ? "ایک تحریر جو ٹھہر کر پڑھنے کی ہے" : "एक टिप्पणी, जो ठहरकर पढ़ने लायक़ है"}</p></div>${vis.map(a => `<article class="visesh"><a href="${href(a)}">${art(a)}<div class="in"><p class="kicker">${cn(a.cat)} · ${esc(a.by)}</p><h3>${esc(a.h)}</h3><p class="dek">${esc(a.dek)}</p><span class="vmore">${LG === "en" ? "Read the piece →" : LG === "ur" ? "پوری تحریر پڑھیں ←" : "पूरा आलेख पढ़ें →"}</span></div></a></article>`).join("")}</section>` : ""}`;
   const ghar = { LG, PRE, T, esc, href, imgSrc, art, credit, saveBtn, splitHead, readMin, listenMin, dayLabel, dayNo, ytThumb, today, L, kick: M ? T.sec.morcha[0] : T.sec.amukh[0],
-    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, ghatak: RG.front(LG), patti: RG.patti(LG), lekha: LK.front(LG), connect: connect() };
-  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, extraHead: (ghar.ghatak || ghar.patti ? RG.head : "") + (ghar.lekha ? LK.head : ""), tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
+    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, ghatak: RG.front(LG), patti: RG.patti(LG), lekha: LK.front(LG), kashi: KS.front(HS, LG, today.date), connect: connect() };
+  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, extraHead: (ghar.ghatak || ghar.patti ? RG.head : "") + (ghar.lekha ? LK.head : "") + (ghar.kashi ? KS.head() : ""), tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
 }
 
 const isVid = a => !!(a.yt || a.ia);
@@ -861,7 +861,9 @@ function mdPage(file, title, desc, url, h2) {
   const available = LANGS.filter(l => l === "hi" || fs.existsSync(file.replace(".md", "." + l + ".md")));
   return layout({ title, desc, url: PRE + url, body: `<section class="page2 policy"><h2>${h2}</h2>${html}</section>`, alt: languageURLs(url, available), noindex: !available.includes(LG) });
 }
-const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY });
+const HS = require("./src/hamsafar.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: IST_TODAY, KS: (...a) => KS.page(...a) });
+/* काशीनाथ सिंह के नब्बे बरस: 1 जनवरी 2027 के होमपेज पर अपना ब्लॉक, और संस्मरण का अपना पन्ना */
+const KS = require("./src/kashi.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, SITE, supportEnd });
 /* विशेष भी अंक के साथ ही छपता है, कार्टूनों की तरह: रात में अगली तारीख़ की फ़ाइल
    जुड़ जाए तो भी वह अंतिम अंक के बनने तक साइट पर नहीं आती (मालिक का निर्देश, 18 नवंबर 2026)। */
 const VH = require("./src/vishesh.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, dayLabel: d => dayLabel(d), SITE, LATEST: LATEST_DAY, supportEnd });
@@ -1085,6 +1087,8 @@ out("ghar.css", fs.readFileSync("src/ghar.css", "utf8"));
 out("ghar.js", fs.readFileSync("src/ghar-client.js", "utf8"));
 out("ghatak.css", fs.readFileSync("src/ghatak.css", "utf8"));
 out("ghatak.js", fs.readFileSync("src/ghatak-client.js", "utf8"));
+out("kashi.css", fs.readFileSync("src/kashi.css", "utf8"));
+out("kashi.js", fs.readFileSync("src/kashi-client.js", "utf8"));
 out("lekha.css", fs.readFileSync("src/lekha.css", "utf8"));
 out("rapat.css", fs.readFileSync("src/rapat.css", "utf8"));
 out("charcha.js", fs.readFileSync("src/charcha-client.js", "utf8"));

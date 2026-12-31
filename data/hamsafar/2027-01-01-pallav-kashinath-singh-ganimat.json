@@ -1,6 +1,8 @@
 {
  "id": "2027-01-01-pallav-kashinath-singh-ganimat",
  "kind": "sansmaran",
+ "roop": "kashi",
+ "alag": "2027-01-01",
  "date": "2027-01-01",
  "pub": "2027-01-01T06:00:00+05:30",
  "h": "ग़नीमत हुआ उन्हें पाकर",
@@ -50,8 +52,8 @@
   ],
   "images": [
    {
-    "alt": "A stack of books, cut from paper, with lines from the piece itself",
-    "cap": "Collage: Deshkaal"
+    "alt": "Painting of Kashinath Singh, lost in thought, his fist at his chin",
+    "cap": "Painting: Deshkaal, based on a photograph by Bharat S. Tiwari"
    }
   ]
  },
@@ -79,18 +81,18 @@
   ],
   "images": [
    {
-    "alt": "کتابوں کی ڈھیری: کاغذ سے کٹی شکلوں پر تحریر کے اپنے ٹکڑے",
-    "cap": "کولاج: دیش کال"
+    "alt": "کاشی ناتھ سنگھ کی پینٹنگ: سوچ میں ڈوبا چہرہ، ٹھوڑی پر مٹھی",
+    "cap": "پینٹنگ: دیش کال، بھرت ایس تیواری کی تصویر پر مبنی"
    }
   ]
  },
  "images": [
   {
-   "src": "/media/hamsafar/2027-01-01-pallav-kashinath-singh-ganimat-1.jpg",
+   "src": "/media/kashinath/card.jpg",
    "w": 1200,
    "h": 840,
-   "alt": "किताबों की ढेरी: काग़ज़ से कटी आकृतियों पर रचना के अपने अंश",
-   "cap": "कोलाज: देशकाल"
+   "alt": "काशीनाथ सिंह की पेंटिंग: सोच में डूबा चेहरा, ठुड्डी पर मुट्ठी",
+   "cap": "पेंटिंग: देशकाल, भरत एस. तिवारी की तस्वीर पर आधारित"
   }
  ]
 }

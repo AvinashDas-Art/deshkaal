@@ -170,8 +170,9 @@ function rooms(c) {
 ${subah}${lib("shaam")}${lib("raat")}
 ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class="${pc(v) ? "pc" : ""}${String(v).length > 9 ? " g-lamba" : ""}"${pc(v) ? ` style="--v:${pc(v)}"` : ""}><dt>${esc(v)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>` : ""}</div>`).replace('class="g-room g-sawal', `class="g-room g-sawal${ank.length ? "" : " g-noank"}`));
 
+  /* `alag`: जिस तारीख़ के अंक में रचना का अपना अलग ब्लॉक है, उस दिन वह इन कार्डों में नहीं आती */
   /* हमसफ़र: डाक के कार्ड, एक बड़ा, तीन छोटे, और एक ख़ाली, पाठक के नाम */
-  const W = c.HS.ALL.filter(c.HS.has(LG)).slice(0, 4).map(w => c.HS.loc(w, LG));
+  const W = c.HS.ALL.filter(c.HS.has(LG)).filter(w => w.alag !== today.date).slice(0, 4).map(w => c.HS.loc(w, LG));
   const bada = W.findIndex(w => w.pull && w.photo); if (bada > 0) W.unshift(W.splice(bada, 1)[0]);
   const V = c.VH.bandItem(LG);
   const vImg = V && (V.bandPhoto || V.photo);
