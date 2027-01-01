@@ -30,3 +30,29 @@ html[lang=ur] .jg-jaal{grid-auto-rows:86px}html[lang=ur] .jg-k span{font-size:13
 .jg-khula{min-height:176px;gap:14px}.jg-khula>b{font-size:68px}.jg-khula h3{font-size:21px}}
 @media(max-width:560px){html[lang=ur] .jg-jaal{grid-auto-rows:78px}html[lang=ur] .jg-khula{min-height:230px}}
 @media(prefers-reduced-motion:reduce){.jg-10 i{animation:none}.jg-k,.jg-k:hover{transition:none;transform:none}}
+
+/* chuppi, 3 जनवरी 2027: बंद दरवाज़ों की दीवार। स्याह मैदान, राख के ख़ाने, एक पीला ख़ाना। लकीरें नहीं। */
+.jg.chp{--jg-bg:#24272C}[data-pahar=shaam] .jg.chp{--jg-bg:#2A2326}[data-pahar=raat] .jg.chp{--jg-bg:#15171B}
+.chp .jg-jaal{grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:124px}
+.chp .chp-k{background:#3B4048;color:#C9CDD4;padding:10px;justify-content:flex-end}
+.chp .chp-k svg{position:absolute;top:10px;inset-inline-start:10px;width:30px;height:30px;fill:none;stroke:#8D939D;stroke-width:3;stroke-linecap:round}
+.chp .chp-k b{font:600 16px/1.3 var(--f-head);padding:0}.chp .chp-k span{font:14px/1.4 var(--f-ui);padding:0;color:#B4B9C2}
+.chp .chp-k[aria-pressed=true]{background:#E9EAE6;color:#1F2126}.chp .chp-k[aria-pressed=true] span{color:#4A4E56}.chp .chp-k[aria-pressed=true] svg{stroke:#CF3A2E}
+.chp .chp-k.chp-maafi,.chp .chp-k.chp-maafi[aria-pressed=true]{background:#F2B632;color:#1F2126}.chp .chp-k.chp-maafi span{color:#3A2E0C}
+.chp .jg-khula{grid-template-columns:minmax(0,1fr);min-height:168px}.chp .jg-khula small{display:block;font:15px/1.5 var(--f-ui);color:#F2B632;margin-top:2px}
+.chp .chp-aap{background:#CF3A2E;color:#fff;padding:10px;justify-content:flex-end}.chp .chp-aap b{font:600 16px/1.3 var(--f-head);padding:0}.chp .chp-aap span{font:14px/1.4 var(--f-ui);padding:0}html[lang=ur] .chp .chp-aap b{font-size:15px;line-height:1.7}
+html[lang=en] .chp .jg-k span{font-size:14px}html[lang=ur] .chp .jg-jaal{grid-auto-rows:136px}html[lang=ur] .chp .chp-k b{font-size:15px;line-height:1.7}html[lang=ur] .chp .chp-k span{font-size:13px;line-height:1.7}
+@media(max-width:560px){.chp .jg-jaal{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:116px}.chp .chp-k b{font-size:15px}.chp .chp-k svg{width:24px;height:24px}html[lang=ur] .chp .jg-jaal{grid-auto-rows:124px}.chp .jg-khula{min-height:236px}html[lang=ur] .chp .jg-khula{min-height:280px}}
+.chp-suchi,.chp-jodi,.chp-apeel{margin-block:48px}.chp-suchi h2,.chp-sawal h2,.chp-apeel h2{font:600 clamp(24px,3vw,30px)/1.4 var(--f-head);margin:0 0 8px}
+.chp-suchi>p{color:var(--ink-2);font-size:17px;line-height:1.7;margin:0 0 24px}
+.chp-suchi ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.chp-suchi li{background:var(--paper-2);padding:18px 20px;border-radius:2px}.chp-suchi h3{font:600 20px/1.4 var(--f-head);margin:0}.chp-suchi small{font:15px/1.5 var(--f-ui);color:var(--ink-2)}.chp-suchi .chp-band b,.chp-suchi .chp-na b{color:var(--lal)}
+.chp-suchi li p{margin:8px 0 0;font-size:17px;line-height:1.7}.chp-suchi a{color:var(--neel)}
+.chp-jodi{display:grid;gap:12px}.chp-sawal{background:#24272C;color:#F1F2EE;padding:24px 28px;border-radius:2px}.chp-sawal+.chp-sawal{background:#7C241C}
+.chp-sawal ol{margin:0;padding-inline-start:1.3em;display:grid;gap:12px;font-size:18px;line-height:1.7}.chp-sawal li::marker{color:#F2B632;font-weight:600}
+.chp-apeel{background:#F2B632;color:#1F2126;padding:24px 28px;border-radius:2px}.chp-apeel p{font-size:18px;line-height:1.7;margin:0 0 12px}.chp-apeel div{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chp-apeel .btn{background:#1F2126;color:#fff;border-color:#1F2126}.chp-apeel .btn.ghost{background:transparent;color:#1F2126}
+html[lang=ur] .chp-suchi li p,html[lang=ur] .chp-suchi>p,html[lang=ur] .chp-sawal ol,html[lang=ur] .chp-apeel p{line-height:2.1}html[lang=ur] .chp-suchi h2,html[lang=ur] .chp-sawal h2,html[lang=ur] .chp-apeel h2,html[lang=ur] .chp-suchi h3{line-height:1.9}
+html[lang=en] .chp .jg-jaal{grid-auto-rows:140px}html[lang=en] .chp .chp-k svg{width:24px;height:24px}
+@media(max-width:560px){html[lang=en] .chp .jg-jaal{grid-auto-rows:128px}}
+@media(min-width:680px){.chp-suchi li:last-child:nth-child(odd){grid-column:1/-1}}

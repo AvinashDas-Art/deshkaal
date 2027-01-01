@@ -1,5 +1,390 @@
 [
  {
+  "url": "https://transparency.meta.com/reports/content-restrictions/country/IN/",
+  "note": "मालिक का आदेश (2 जनवरी 2027, रात 12:28): 3 जनवरी का आमुख यही है, प्रस्तुति समेत तैयार। item जैसा है वैसा ही दिन की फ़ाइल में (सिर्फ़ id और day जोड़िए); en और ur i18n फ़ाइलों में उसी id के साथ। शब्द, roop, heads, srot और photo न बदलिए। सुबह मेटा या मंत्रालय का नया बयान आया हो तो AUTOMATION.md का 3 जनवरी वाला खंड देखिए।",
+  "item": {
+   "sec": "amukh",
+   "roop": "chuppi",
+   "hero": "poster",
+   "shabd": "उपलब्ध नहीं",
+   "cat": "देश",
+   "motif": "list",
+   "seed": 27010301,
+   "h": "भारत में उपलब्ध नहीं: प्रधानमंत्री को माफ़ी, बाक़ी मुल्क को चुप्पी",
+   "dek": "छह महीनों में मेटा ने भारत में 54 लाख से ज़्यादा चीज़ें रोकीं, क़रीब 24 हज़ार पूरे खाते भी। कंपनी कहती है, क़ानून सरकार का है। सरकार कहती है, मशीन कंपनी की है। जिसका मुंह बंद हुआ, उसे दोनों में से कोई वजह नहीं बताता।",
+   "by": "देशकाल डेस्क",
+   "pub": "देशकाल",
+   "date": "3 जनवरी 2027",
+   "lang": "हिंदी",
+   "url": "https://transparency.meta.com/reports/content-restrictions/country/IN/",
+   "sawal": "आपकी आवाज़ किसने रोकी?",
+   "ank": [
+    [
+     "54 लाख",
+     "से ज़्यादा चीज़ें रोकी गयीं, जनवरी से जून 2026"
+    ],
+    [
+     "24,000",
+     "के क़रीब पूरे खाते, पिछली छमाही में 6,700"
+    ],
+    [
+     "3 घंटे",
+     "में हुक्म मानना है, पहले 36 घंटे थे"
+    ]
+   ],
+   "heads": [
+    [
+     2,
+     "गिनती, और गिनती में छेद"
+    ],
+    [
+     4,
+     "मशीन किसने चलायी"
+    ],
+    [
+     6,
+     "मशीन किसने मंगवायी"
+    ],
+    [
+     9,
+     "अदालत को क्या दिखा"
+    ]
+   ],
+   "body": [
+    "28 जुलाई 2026 की रात प्रधानमंत्री नरेंद्र मोदी का एक वीडियो फ़ेसबुक पर दिखना बंद हो गया। वीडियो में वे पर्चा लीक से नाराज़ छात्रों से बात कर रहे थे। उसकी जगह एक नोटिस था: क़ानूनी मांग पर इसे भारत में रोका गया है। मांग किसकी थी, यह नहीं लिखा था। वीडियो जल्द लौट आया। मेटा ने कहा, ग़लती हुई। सरकार ने कंपनी के बड़े अफ़सरों को तलब किया, और अगस्त के पहले हफ़्ते में मेटा के वैश्विक मामलों के प्रमुख जोएल कैपलन ने दिल्ली में आईटी मंत्री अश्विनी वैष्णव से माफ़ी मांगी।",
+    "ऐसे ही नोटिस पत्रकारों, कार्टूनिस्टों और आम लोगों को भी मिले हैं। उनके लिए किसी को तलब नहीं किया गया। अक्टूबर में दिल्ली का आंदोलन दिखा रहे पत्रकारों के खाते बंद हुए, तो उन्होंने मेटा के शिकायत अधिकारी को लिखा। दो से चार मिनट में मशीन का जवाब आया और शिकायत बंद हो गयी। प्रधानमंत्री और नागरिक के बीच का फ़ासला इन्हीं दो से चार मिनटों में नापा जा सकता है।",
+    "मेटा की अपनी रिपोर्ट के मुताबिक़ जनवरी से जून 2026 के बीच भारत में फ़ेसबुक और इंस्टाग्राम पर 54 लाख से ज़्यादा चीज़ें रोकी गयीं। उससे पहले के छह महीनों में यह गिनती क़रीब 41 हज़ार थी। ज़्यादातर पोस्ट हैं, पर क़रीब 24 हज़ार पूरे के पूरे खाते भी हैं। पिछली छमाही में ऐसे खाते क़रीब 6,700 थे। ये चीज़ें मिटी नहीं हैं। दुनिया इन्हें देख सकती है, सिर्फ़ भारत नहीं देख सकता।",
+    "मेटा कहता है कि इनमें ऑनलाइन गेमिंग और नामी लोगों के नक़ली एआई वीडियो भी हैं। यानी हर रोकी गयी चीज़ सरकार की आलोचना नहीं थी। तो कितनी थी? यहीं मेटा चुप है। 2025 की दोनों छमाहियों में उसने बताया था कि मंत्रालयों के कहने पर कितना रुका और पुलिस-अदालत के रास्ते कितना। इस बार गिनती 131 गुना हुई, और वही हिसाब रिपोर्ट से ग़ायब है।",
+    "इंडियन एक्सप्रेस के मुताबिक़ मेटा ने अपना सिस्टम सरकार के सहयोग पोर्टल से सीधे जोड़ दिया है। उधर से हुक्म आता है, इधर पोस्ट ग़ायब होती है, और बीच में किसी इंसान का देखना ज़रूरी नहीं। इसके ऊपर एक और मशीन है, जो ख़ुद पकड़ती है। उसने सेंसरशिप पर बना एक कार्टून सेंसर कर दिया। सुप्रीम कोर्ट में चल रहे मामले समझाने वाली लाइव लॉ की दो रीलें 15 मिनट के भीतर रोक दीं।",
+    "मशीन की मार एक ही तरफ़ नहीं पड़ी। वर्ल्ड हिंदू फ़ाउंडेशन के एक आयोजन का वीडियो, जिसमें महाराष्ट्र के मुख्यमंत्री न्योता दे रहे थे, चार बार हटाया गया। बॉम्बे हाईकोर्ट को उसमें कुछ भी आपत्तिजनक नहीं दिखा। यह मेटा की बेगुनाही नहीं, उसकी लापरवाही का सबूत है। और जब सरकार से सवाल पूछने वालों के खाते आंदोलन के उन्हीं दिनों में बंद होते हैं, तो उसे सिर्फ़ मशीन की भूल कहकर नहीं टाला जा सकता।",
+    "अब दूसरी कुर्सी। फ़रवरी 2026 में सरकार ने आईटी नियम बदले। हुक्म मानने की मोहलत 36 घंटे से घटाकर तीन घंटे कर दी। पुराने नियम में लिखा था कि बड़ी कंपनियां मशीनी पहचान लगाने की कोशिश करें। नये नियम में कोशिश शब्द हट गया, मशीन लगाना लाज़िमी हो गया। फिर इंडियन एक्सप्रेस की गिनती आयी: मार्च से जुलाई के बीच केंद्र और राज्यों के महकमों ने इंस्टाग्राम, फ़ेसबुक और यूट्यूब को क़रीब 1.95 लाख हुक्म भेजे। हर 68 सेकंड में एक।",
+    "28 दिसंबर को यही सरकार मेटा पर नाराज़ हुई। अफ़सरों ने कहा कि कंपनी क़ानून की आड़ न ले, क़ानून जितना कहता है उससे ज़्यादा हटाया गया है। हो सकता है यह सच हो। तब सरकार अपने भेजे हुक्म सामने रख दे, फ़र्क़ अपने आप दिख जाएगा। उसने उलटा किया है।",
+    "30 नवंबर को मंत्रालय ने कंपनियों को लिखा कि जिसका कुछ रोका जाए, उसे महकमे का नाम और वजह बताओ। 7 दिसंबर को दिल्ली हाईकोर्ट में, कार्टूनिस्ट गौरव सर्जेराव यादव के मामले में, उसी मंत्रालय के वकील ने कहा कि क़ानून नोटिस दिखाने को नहीं कहता। कंपनी को नसीहत, नागरिक को इनकार।",
+    "4 अक्टूबर से 4 नवंबर के बीच इंटरनेट फ़्रीडम फ़ाउंडेशन के पास ऐसे 38 लोग पहुंचे जिनका पूरा खाता सरकार या पुलिस की मांग पर बंद हुआ था। उनमें से एक को भी वह नोटिस नहीं दिया गया था। पंजाब और हरियाणा हाईकोर्ट ने 5 अक्टूबर को कहा कि नोटिस की कॉपी खाते वाले को देनी होगी। ग्यारह दिन बाद पंजाब पुलिस ने पत्रकार परमिंदर सिंह के खाते बंद कराये और कॉपी नहीं दी। वह काग़ज़ उन्होंने दो महीने बाद अदालत में देखा। अदालत ने खाते खोलने का हुक्म दिया, हालांकि जिन वीडियो पर एतराज़ था, उन्हें हटाने की शर्त भी रखी।"
+   ],
+   "nazar": [
+    "मेटा मजबूर नहीं है, उसने चुना है। हुक्म को मशीन से जोड़ना उसका फ़ैसला था, इंसान को बीच से हटाना उसका फ़ैसला था, और इस बार का हिसाब छुपाना भी उसी का फ़ैसला है। जो कंपनी एक आदमी के वीडियो पर माफ़ी मांगने दिल्ली आ सकती है, वह बाक़ी लोगों को एक सच्ची चिट्ठी तो लिख ही सकती है: किसने कहा, क्यों कहा, और आप कहां जाएं।",
+    "सरकार भी गवाह नहीं, पक्षकार है। नियम उसने लिखा, घड़ी उसने तीन घंटे पर रखी, पोर्टल उसका है। अब वह उसी मशीन से हैरान दिखना चाहती है जिसे उसने लाज़िमी किया। बोलने का हक़ संविधान ने दिया है, किसी कंपनी ने नहीं। उसे रोकना है तो नाम लिखकर रोकिए, वजह लिखकर रोकिए, और सुनवाई के बाद रोकिए। ख़ामोशी से बंद किया गया दरवाज़ा क़ानून नहीं होता।"
+   ],
+   "ref": [
+    [
+     "सहयोग पोर्टल",
+     "गृह मंत्रालय का ऑनलाइन रास्ता, जिससे केंद्र और राज्यों के महकमे और पुलिस सोशल मीडिया कंपनियों को सामग्री हटाने का नोटिस भेजते हैं।"
+    ],
+    [
+     "धारा 79(3)(b)",
+     "आईटी क़ानून का वह हिस्सा जिसके तहत सरकार की सूचना के बाद भी कंपनी सामग्री न हटाए तो उसकी क़ानूनी ढाल चली जाती है। खाते रोकने वाले कई नोटिस इसी का हवाला देते हैं।"
+    ],
+    [
+     "नियम 4(4)",
+     "बड़ी कंपनियों के लिए पहले हटायी जा चुकी सामग्री की हूबहू नक़ल मशीन से पहचानने का नियम। लाइव लॉ ने इसे दिल्ली हाईकोर्ट में चुनौती दी है, अगली सुनवाई 18 जनवरी को है।"
+    ]
+   ],
+   "photo": {
+    "kind": "collage",
+    "src": "/media/amukh/chuppi-2027.jpg",
+    "credit": "देशकाल",
+    "note": "बंद खातों के बीच एक पीला ख़ाना, जिससे माफ़ी मांगी गयी"
+   },
+   "srot": [
+    [
+     "मेटा: भारत में कितनी सामग्री रोकी, जनवरी-जून 2026",
+     "https://transparency.meta.com/reports/content-restrictions/country/IN/"
+    ],
+    [
+     "आईटी मंत्रालय: फ़रवरी 2026 के बदलाव के साथ आईटी नियम",
+     "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf"
+    ],
+    [
+     "बिज़नेस स्टैंडर्ड, 28 जुलाई: प्रधानमंत्री का वीडियो हटा और लौटा",
+     "https://www.business-standard.com/india-news/meta-restores-pm-modi-s-video-on-facebook-says-removed-by-error-126072800526_1.html"
+    ],
+    [
+     "बिज़नेस टुडे, 5 अगस्त: मेटा की माफ़ी",
+     "https://www.businesstoday.in/india/story/meta-apologises-for-restricting-pm-modis-facebook-video-547502-2026-08-05"
+    ],
+    [
+     "वनइंडिया, इंडियन एक्सप्रेस की रिपोर्ट पर: पांच महीने में 1.95 लाख हुक्म",
+     "https://www.oneindia.com/india/1-blocking-order-every-68-seconds-why-did-government-send-1-95-lakh-orders-to-social-media-platform-8180463.html"
+    ],
+    [
+     "इंटरनेट फ़्रीडम फ़ाउंडेशन: अक्टूबर की बही",
+     "https://internetfreedom.in/thirty-one-days-121-takedowns-our-log-from-the-month-after-jantar-mantar/"
+    ],
+    [
+     "इंटरनेट फ़्रीडम फ़ाउंडेशन: चार खातों की बहाली और दो से चार मिनट के जवाब",
+     "https://internetfreedom.in/instagram-restores-four-protest-reporters-accounts-after-legal-notices-but-wont-name-the-legal-requirements-it-cited/"
+    ],
+    [
+     "इंटरनेट फ़्रीडम फ़ाउंडेशन: लाइव लॉ का मुक़दमा और नियम 4(4)",
+     "https://internetfreedom.in/delhi-hc-issues-notice-on-livelaws-constitutional-challenge-to-metas-automated-filter-and-rule-4-4-of-the-it-rules/"
+    ],
+    [
+     "सोशल समोसा, 29 दिसंबर: मंत्रालय ने मेटा से क्या कहा",
+     "https://www.socialsamosa.com/industry-updates/meity-asks-meta-to-fix-automated-content-takedown-systems-facebook-instagram-12959087"
+    ],
+    [
+     "टेक पॉलिसी लॉ, दिसंबर: अदालत में मंत्रालय का जवाब",
+     "https://www.techpolicylaw.org/india/tech-law-roundup-december-2026"
+    ],
+    [
+     "फ़्री प्रेस जर्नल: हाईकोर्ट, हुक्म की कॉपी देना ज़रूरी",
+     "https://www.freepressjournal.in/india/social-media-users-must-get-copies-of-content-blocking-orders-punjab-and-haryana-high-court"
+    ],
+    [
+     "वर्डिक्टम: वर्ल्ड हिंदू फ़ाउंडेशन का मामला",
+     "https://www.verdictum.in/amp/bombay-high-court/world-hindu-foundation-v-union-of-india-meta-suspend-world-hindu-foundation-instagram-1627146"
+    ]
+   ]
+  },
+  "en": {
+   "shabd": "Not available",
+   "h": "Not available in India: an apology for the prime minister, silence for the rest",
+   "dek": "In six months Meta restricted more than 5.4 million items in India, including about 24,000 entire accounts. The company says the law is the government's. The government says the machine is the company's. Neither tells the person who was silenced why.",
+   "by": "Deshkaal Desk",
+   "pub": "Deshkaal",
+   "date": "3 January 2027",
+   "lang": "Hindi",
+   "sawal": "Who stopped your voice?",
+   "ank": [
+    [
+     "5.4 million",
+     "and more items restricted, January to June 2026"
+    ],
+    [
+     "24,000",
+     "or so entire accounts, up from 6,700 in the previous half-year"
+    ],
+    [
+     "3 hours",
+     "to obey an order, down from 36"
+    ]
+   ],
+   "heads": [
+    [
+     2,
+     "The count, and the hole in it"
+    ],
+    [
+     4,
+     "Who ran the machine"
+    ],
+    [
+     6,
+     "Who ordered the machine"
+    ],
+    [
+     9,
+     "What the courts saw"
+    ]
+   ],
+   "body": [
+    "On the night of 28 July 2026, a video of Prime Minister Narendra Modi stopped showing on Facebook. In it he was speaking to students angry about leaked exam papers. In its place was a notice: restricted in India because of a legal request. Whose request, it did not say. The video was soon back. Meta said it was an error. The government summoned the company's senior officials, and in the first week of August Meta's global affairs chief, Joel Kaplan, apologised in Delhi to the IT minister, Ashwini Vaishnaw.",
+    "Journalists, cartoonists and ordinary people have received notices like that one too. Nobody was summoned on their behalf. In October, when reporters covering the protests in Delhi had their accounts blocked, they wrote to Meta's grievance officer. In two to four minutes a machine replied and the complaint was closed. The distance between a prime minister and a citizen can be measured in those two to four minutes.",
+    "By Meta's own report, more than 5.4 million items were restricted on Facebook and Instagram in India between January and June 2026. In the six months before that the figure was about 41,000. Most are posts, but about 24,000 are entire accounts. In the previous half-year there were about 6,700 such accounts. These things have not been erased. The world can see them. Only India cannot.",
+    "Meta says they include online gaming and fake AI videos of well-known people. So not everything restricted was criticism of the government. How much was? Here Meta goes quiet. For both halves of 2025 it said how much was restricted at the word of ministries, and how much came through the police and the courts. This time the count rose 131-fold, and that very breakdown is missing from the report.",
+    "According to the Indian Express, Meta has connected its system directly to the government's Sahyog portal. An order comes in at one end, a post disappears at the other, and no human being need look at it in between. On top of this is another machine, which catches things by itself. It censored a cartoon about censorship. It restricted two LiveLaw reels explaining cases before the Supreme Court within 15 minutes.",
+    "The machine has not hit only one side. A video for a World Hindu Foundation event, in which the chief minister of Maharashtra was inviting people, was removed four times. The Bombay High Court saw nothing offensive in it. That is proof of Meta's carelessness, not of its innocence. And when the accounts of people questioning the government are shut in the very days of a protest, it cannot be waved away as a machine's mistake.",
+    "Now the other chair. In February 2026 the government changed the IT Rules. It cut the time to obey an order from 36 hours to three. The old rule said large companies should endeavour to use automated detection. In the new rule the word endeavour is gone, and the machine is compulsory. Then came the Indian Express count: between March and July, central and state departments sent Instagram, Facebook and YouTube about 1.95 lakh (195,000) orders. One every 68 seconds.",
+    "On 28 December this same government was displeased with Meta. Officials said the company should not hide behind the law, and that more was removed than the law asks for. That may be true. Then let the government publish the orders it sent, and the difference will show by itself. It has done the opposite.",
+    "On 30 November the ministry wrote to companies: when you restrict something, tell the person which department asked and why. On 7 December, in the Delhi High Court, in the case of the cartoonist Gaurav Sarjerao Yadav, the same ministry's lawyer said the law does not require the notice to be shown. Advice for the company, refusal for the citizen.",
+    "Between 4 October and 4 November, 38 people came to the Internet Freedom Foundation after their entire account was blocked at the request of the government or police. Not one of them had been given that notice. On 5 October the Punjab and Haryana High Court said the account holder must be given a copy. Eleven days later Punjab Police had the journalist Parminder Singh's accounts blocked, and gave him no copy. He saw the paper two months later, in court. The court ordered the accounts restored, though it also made him remove the videos that had been objected to."
+   ],
+   "nazar": [
+    "Meta is not helpless. It has chosen. Wiring the orders to a machine was its decision, taking the human being out was its decision, and hiding the breakdown this time is its decision too. A company that can come to Delhi to apologise over one man's video can at least write everyone else one honest letter: who asked, why, and where you can go.",
+    "The government is not a witness either. It is a party. It wrote the rule, it set the clock to three hours, and the portal is its own. Now it wants to look surprised by the machine it made compulsory. The right to speak was given by the Constitution, not by a company. If it must be stopped, stop it with a name, with a reason, and after a hearing. A door shut in silence is not law."
+   ],
+   "ref": [
+    [
+     "Sahyog portal",
+     "The home ministry's online channel through which central and state departments and the police send social media companies notices to remove content."
+    ],
+    [
+     "Section 79(3)(b)",
+     "The part of the IT Act under which a company loses its legal shield if it does not remove content after being notified by the government. Many of the notices blocking accounts cite it."
+    ],
+    [
+     "Rule 4(4)",
+     "The rule requiring large companies to use machines to spot exact copies of content already removed. LiveLaw has challenged it in the Delhi High Court, and the next hearing is on 18 January."
+    ]
+   ],
+   "photo_note": "One yellow tile among blocked accounts, the one that got an apology",
+   "srot": [
+    [
+     "Meta: content restricted in India, January-June 2026",
+     "https://transparency.meta.com/reports/content-restrictions/country/IN/"
+    ],
+    [
+     "IT ministry: IT Rules with the February 2026 amendment",
+     "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf"
+    ],
+    [
+     "Business Standard, 28 July: the prime minister's video goes and returns",
+     "https://www.business-standard.com/india-news/meta-restores-pm-modi-s-video-on-facebook-says-removed-by-error-126072800526_1.html"
+    ],
+    [
+     "Business Today, 5 August: Meta's apology",
+     "https://www.businesstoday.in/india/story/meta-apologises-for-restricting-pm-modis-facebook-video-547502-2026-08-05"
+    ],
+    [
+     "Oneindia, on the Indian Express report: 1.95 lakh orders in five months",
+     "https://www.oneindia.com/india/1-blocking-order-every-68-seconds-why-did-government-send-1-95-lakh-orders-to-social-media-platform-8180463.html"
+    ],
+    [
+     "Internet Freedom Foundation: the October log",
+     "https://internetfreedom.in/thirty-one-days-121-takedowns-our-log-from-the-month-after-jantar-mantar/"
+    ],
+    [
+     "Internet Freedom Foundation: four accounts restored, and replies in two to four minutes",
+     "https://internetfreedom.in/instagram-restores-four-protest-reporters-accounts-after-legal-notices-but-wont-name-the-legal-requirements-it-cited/"
+    ],
+    [
+     "Internet Freedom Foundation: LiveLaw's case and Rule 4(4)",
+     "https://internetfreedom.in/delhi-hc-issues-notice-on-livelaws-constitutional-challenge-to-metas-automated-filter-and-rule-4-4-of-the-it-rules/"
+    ],
+    [
+     "Social Samosa, 29 December: what the ministry told Meta",
+     "https://www.socialsamosa.com/industry-updates/meity-asks-meta-to-fix-automated-content-takedown-systems-facebook-instagram-12959087"
+    ],
+    [
+     "Tech Policy Law, December: the ministry's answer in court",
+     "https://www.techpolicylaw.org/india/tech-law-roundup-december-2026"
+    ],
+    [
+     "Free Press Journal: High Court says users must get a copy",
+     "https://www.freepressjournal.in/india/social-media-users-must-get-copies-of-content-blocking-orders-punjab-and-haryana-high-court"
+    ],
+    [
+     "Verdictum: the World Hindu Foundation case",
+     "https://www.verdictum.in/amp/bombay-high-court/world-hindu-foundation-v-union-of-india-meta-suspend-world-hindu-foundation-instagram-1627146"
+    ]
+   ]
+  },
+  "ur": {
+   "shabd": "دستیاب نہیں",
+   "h": "بھارت میں دستیاب نہیں: وزیر اعظم کو معافی، باقی ملک کو خاموشی",
+   "dek": "چھ مہینوں میں میٹا نے بھارت میں 54 لاکھ سے زیادہ چیزیں روکیں، تقریباً 24 ہزار پورے کھاتے بھی۔ کمپنی کہتی ہے، قانون حکومت کا ہے۔ حکومت کہتی ہے، مشین کمپنی کی ہے۔ جس کا منہ بند ہوا، اسے دونوں میں سے کوئی وجہ نہیں بتاتا۔",
+   "by": "دیش کال ڈیسک",
+   "pub": "دیش کال",
+   "date": "3 جنوری 2027",
+   "lang": "ہندی",
+   "sawal": "آپ کی آواز کس نے روکی؟",
+   "ank": [
+    [
+     "54 لاکھ",
+     "سے زیادہ چیزیں روکی گئیں، جنوری سے جون 2026"
+    ],
+    [
+     "24,000",
+     "کے قریب پورے کھاتے، پچھلی ششماہی میں 6,700"
+    ],
+    [
+     "3 گھنٹے",
+     "میں حکم ماننا ہے، پہلے 36 گھنٹے تھے"
+    ]
+   ],
+   "heads": [
+    [
+     2,
+     "گنتی، اور گنتی میں چھید"
+    ],
+    [
+     4,
+     "مشین کس نے چلائی"
+    ],
+    [
+     6,
+     "مشین کس نے منگوائی"
+    ],
+    [
+     9,
+     "عدالت کو کیا دکھا"
+    ]
+   ],
+   "body": [
+    "28 جولائی 2026 کی رات وزیر اعظم نریندر مودی کا ایک ویڈیو فیس بک پر دکھنا بند ہو گیا۔ ویڈیو میں وہ پرچہ لیک سے ناراض طلبہ سے بات کر رہے تھے۔ اس کی جگہ ایک نوٹس تھا: قانونی مانگ پر اسے بھارت میں روکا گیا ہے۔ مانگ کس کی تھی، یہ نہیں لکھا تھا۔ ویڈیو جلد لوٹ آیا۔ میٹا نے کہا، غلطی ہوئی۔ حکومت نے کمپنی کے بڑے افسروں کو طلب کیا، اور اگست کے پہلے ہفتے میں میٹا کے عالمی امور کے سربراہ جوئل کیپلن نے دہلی میں آئی ٹی وزیر اشونی ویشنو سے معافی مانگی۔",
+    "ایسے ہی نوٹس صحافیوں، کارٹونسٹوں اور عام لوگوں کو بھی ملے ہیں۔ ان کے لیے کسی کو طلب نہیں کیا گیا۔ اکتوبر میں دہلی کا احتجاج دکھا رہے صحافیوں کے کھاتے بند ہوئے، تو انہوں نے میٹا کے شکایت افسر کو لکھا۔ دو سے چار منٹ میں مشین کا جواب آیا اور شکایت بند ہو گئی۔ وزیر اعظم اور شہری کے بیچ کا فاصلہ انہی دو سے چار منٹوں میں ناپا جا سکتا ہے۔",
+    "میٹا کی اپنی رپورٹ کے مطابق جنوری سے جون 2026 کے بیچ بھارت میں فیس بک اور انسٹاگرام پر 54 لاکھ سے زیادہ چیزیں روکی گئیں۔ اس سے پہلے کے چھ مہینوں میں یہ گنتی تقریباً 41 ہزار تھی۔ زیادہ تر پوسٹ ہیں، پر تقریباً 24 ہزار پورے کے پورے کھاتے بھی ہیں۔ پچھلی ششماہی میں ایسے کھاتے تقریباً 6,700 تھے۔ یہ چیزیں مٹی نہیں ہیں۔ دنیا انہیں دیکھ سکتی ہے، صرف بھارت نہیں دیکھ سکتا۔",
+    "میٹا کہتا ہے کہ ان میں آن لائن گیمنگ اور نامی لوگوں کے نقلی اے آئی ویڈیو بھی ہیں۔ یعنی ہر روکی گئی چیز حکومت پر تنقید نہیں تھی۔ تو کتنی تھی؟ یہیں میٹا چپ ہے۔ 2025 کی دونوں ششماہیوں میں اس نے بتایا تھا کہ وزارتوں کے کہنے پر کتنا رکا اور پولیس اور عدالت کے راستے کتنا۔ اس بار گنتی 131 گنا ہوئی، اور وہی حساب رپورٹ سے غائب ہے۔",
+    "انڈین ایکسپریس کے مطابق میٹا نے اپنا سسٹم حکومت کے سہیوگ پورٹل سے سیدھے جوڑ دیا ہے۔ ادھر سے حکم آتا ہے، ادھر پوسٹ غائب ہوتی ہے، اور بیچ میں کسی انسان کا دیکھنا ضروری نہیں۔ اس کے اوپر ایک اور مشین ہے، جو خود پکڑتی ہے۔ اس نے سنسرشپ پر بنا ایک کارٹون سنسر کر دیا۔ سپریم کورٹ میں چل رہے معاملے سمجھانے والی لائیو لا کی دو ریلیں 15 منٹ کے اندر روک دیں۔",
+    "مشین کی مار ایک ہی طرف نہیں پڑی۔ ورلڈ ہندو فاؤنڈیشن کے ایک پروگرام کا ویڈیو، جس میں مہاراشٹر کے وزیر اعلیٰ دعوت دے رہے تھے، چار بار ہٹایا گیا۔ بامبے ہائی کورٹ کو اس میں کچھ بھی قابل اعتراض نہیں دکھا۔ یہ میٹا کی بے گناہی نہیں، اس کی لاپروائی کا ثبوت ہے۔ اور جب حکومت سے سوال پوچھنے والوں کے کھاتے احتجاج کے انہی دنوں میں بند ہوتے ہیں، تو اسے صرف مشین کی بھول کہہ کر نہیں ٹالا جا سکتا۔",
+    "اب دوسری کرسی۔ فروری 2026 میں حکومت نے آئی ٹی قواعد بدلے۔ حکم ماننے کی مہلت 36 گھنٹے سے گھٹا کر تین گھنٹے کر دی۔ پرانے قاعدے میں لکھا تھا کہ بڑی کمپنیاں مشینی پہچان لگانے کی کوشش کریں۔ نئے قاعدے میں کوشش کا لفظ ہٹ گیا، مشین لگانا لازمی ہو گیا۔ پھر انڈین ایکسپریس کی گنتی آئی: مارچ سے جولائی کے بیچ مرکز اور ریاستوں کے محکموں نے انسٹاگرام، فیس بک اور یوٹیوب کو تقریباً 1.95 لاکھ حکم بھیجے۔ ہر 68 سیکنڈ میں ایک۔",
+    "28 دسمبر کو یہی حکومت میٹا پر ناراض ہوئی۔ افسروں نے کہا کہ کمپنی قانون کی آڑ نہ لے، قانون جتنا کہتا ہے اس سے زیادہ ہٹایا گیا ہے۔ ہو سکتا ہے یہ سچ ہو۔ تب حکومت اپنے بھیجے حکم سامنے رکھ دے، فرق اپنے آپ دکھ جائے گا۔ اس نے الٹا کیا ہے۔",
+    "30 نومبر کو وزارت نے کمپنیوں کو لکھا کہ جس کا کچھ روکا جائے، اسے محکمے کا نام اور وجہ بتاؤ۔ 7 دسمبر کو دہلی ہائی کورٹ میں، کارٹونسٹ گورو سرجے راؤ یادو کے معاملے میں، اسی وزارت کے وکیل نے کہا کہ قانون نوٹس دکھانے کو نہیں کہتا۔ کمپنی کو نصیحت، شہری کو انکار۔",
+    "4 اکتوبر سے 4 نومبر کے بیچ انٹرنیٹ فریڈم فاؤنڈیشن کے پاس ایسے 38 لوگ پہنچے جن کا پورا کھاتہ حکومت یا پولیس کی مانگ پر بند ہوا تھا۔ ان میں سے ایک کو بھی وہ نوٹس نہیں دیا گیا تھا۔ پنجاب اور ہریانہ ہائی کورٹ نے 5 اکتوبر کو کہا کہ نوٹس کی کاپی کھاتے والے کو دینی ہوگی۔ گیارہ دن بعد پنجاب پولیس نے صحافی پرمندر سنگھ کے کھاتے بند کرائے اور کاپی نہیں دی۔ وہ کاغذ انہوں نے دو مہینے بعد عدالت میں دیکھا۔ عدالت نے کھاتے کھولنے کا حکم دیا، حالانکہ جن ویڈیو پر اعتراض تھا، انہیں ہٹانے کی شرط بھی رکھی۔"
+   ],
+   "nazar": [
+    "میٹا مجبور نہیں ہے، اس نے چنا ہے۔ حکم کو مشین سے جوڑنا اس کا فیصلہ تھا، انسان کو بیچ سے ہٹانا اس کا فیصلہ تھا، اور اس بار کا حساب چھپانا بھی اسی کا فیصلہ ہے۔ جو کمپنی ایک آدمی کے ویڈیو پر معافی مانگنے دہلی آ سکتی ہے، وہ باقی لوگوں کو ایک سچی چٹھی تو لکھ ہی سکتی ہے: کس نے کہا، کیوں کہا، اور آپ کہاں جائیں۔",
+    "حکومت بھی گواہ نہیں، فریق ہے۔ قاعدہ اس نے لکھا، گھڑی اس نے تین گھنٹے پر رکھی، پورٹل اس کا ہے۔ اب وہ اسی مشین سے حیران دکھنا چاہتی ہے جسے اس نے لازمی کیا۔ بولنے کا حق آئین نے دیا ہے، کسی کمپنی نے نہیں۔ اسے روکنا ہے تو نام لکھ کر روکیے، وجہ لکھ کر روکیے، اور سماعت کے بعد روکیے۔ خاموشی سے بند کیا گیا دروازہ قانون نہیں ہوتا۔"
+   ],
+   "ref": [
+    [
+     "سہیوگ پورٹل",
+     "وزارت داخلہ کا آن لائن راستہ، جس سے مرکز اور ریاستوں کے محکمے اور پولیس سوشل میڈیا کمپنیوں کو مواد ہٹانے کا نوٹس بھیجتے ہیں۔"
+    ],
+    [
+     "دفعہ 79(3)(b)",
+     "آئی ٹی قانون کا وہ حصہ جس کے تحت حکومت کی اطلاع کے بعد بھی کمپنی مواد نہ ہٹائے تو اس کی قانونی ڈھال چلی جاتی ہے۔ کھاتے روکنے والے کئی نوٹس اسی کا حوالہ دیتے ہیں۔"
+    ],
+    [
+     "قاعدہ 4(4)",
+     "بڑی کمپنیوں کے لیے پہلے ہٹائے جا چکے مواد کی ہوبہو نقل مشین سے پہچاننے کا قاعدہ۔ لائیو لا نے اسے دہلی ہائی کورٹ میں چیلنج کیا ہے، اگلی سماعت 18 جنوری کو ہے۔"
+    ]
+   ],
+   "photo_note": "بند کھاتوں کے بیچ ایک پیلا خانہ، جس سے معافی مانگی گئی",
+   "srot": [
+    [
+     "میٹا: بھارت میں کتنا مواد روکا، جنوری-جون 2026",
+     "https://transparency.meta.com/reports/content-restrictions/country/IN/"
+    ],
+    [
+     "آئی ٹی وزارت: فروری 2026 کی تبدیلی کے ساتھ آئی ٹی قواعد",
+     "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf"
+    ],
+    [
+     "بزنس اسٹینڈرڈ، 28 جولائی: وزیر اعظم کا ویڈیو ہٹا اور لوٹا",
+     "https://www.business-standard.com/india-news/meta-restores-pm-modi-s-video-on-facebook-says-removed-by-error-126072800526_1.html"
+    ],
+    [
+     "بزنس ٹوڈے، 5 اگست: میٹا کی معافی",
+     "https://www.businesstoday.in/india/story/meta-apologises-for-restricting-pm-modis-facebook-video-547502-2026-08-05"
+    ],
+    [
+     "ون انڈیا، انڈین ایکسپریس کی رپورٹ پر: پانچ مہینے میں 1.95 لاکھ حکم",
+     "https://www.oneindia.com/india/1-blocking-order-every-68-seconds-why-did-government-send-1-95-lakh-orders-to-social-media-platform-8180463.html"
+    ],
+    [
+     "انٹرنیٹ فریڈم فاؤنڈیشن: اکتوبر کی بہی",
+     "https://internetfreedom.in/thirty-one-days-121-takedowns-our-log-from-the-month-after-jantar-mantar/"
+    ],
+    [
+     "انٹرنیٹ فریڈم فاؤنڈیشن: چار کھاتوں کی بحالی اور دو سے چار منٹ کے جواب",
+     "https://internetfreedom.in/instagram-restores-four-protest-reporters-accounts-after-legal-notices-but-wont-name-the-legal-requirements-it-cited/"
+    ],
+    [
+     "انٹرنیٹ فریڈم فاؤنڈیشن: لائیو لا کا مقدمہ اور قاعدہ 4(4)",
+     "https://internetfreedom.in/delhi-hc-issues-notice-on-livelaws-constitutional-challenge-to-metas-automated-filter-and-rule-4-4-of-the-it-rules/"
+    ],
+    [
+     "سوشل سموسہ، 29 دسمبر: وزارت نے میٹا سے کیا کہا",
+     "https://www.socialsamosa.com/industry-updates/meity-asks-meta-to-fix-automated-content-takedown-systems-facebook-instagram-12959087"
+    ],
+    [
+     "ٹیک پالیسی لا، دسمبر: عدالت میں وزارت کا جواب",
+     "https://www.techpolicylaw.org/india/tech-law-roundup-december-2026"
+    ],
+    [
+     "فری پریس جرنل: ہائی کورٹ، حکم کی کاپی دینا ضروری",
+     "https://www.freepressjournal.in/india/social-media-users-must-get-copies-of-content-blocking-orders-punjab-and-haryana-high-court"
+    ],
+    [
+     "ورڈکٹم: ورلڈ ہندو فاؤنڈیشن کا معاملہ",
+     "https://www.verdictum.in/amp/bombay-high-court/world-hindu-foundation-v-union-of-india-meta-suspend-world-hindu-foundation-instagram-1627146"
+    ]
+   ]
+  }
+ },
+ {
   "url": "https://www.youtube.com/watch?v=SwQm9kJ3kJ4",
   "note": "मालिक का चयन (1 जनवरी 2027): 2027-01-03 के अंक के रोशनदान (sec: video) में यही वीडियो, एकमात्र video आइटम। `item` में सिर्फ़ `id` और `day` जोड़िए; `en` और `ur` को i18n फ़ाइलों में उसी `id` के साथ रखिए। शब्द न बदलिए, दूसरा वीडियो न खोजिए। सार सिनेइंक के अपने विवरण से है, कैप्शन नहीं खुले।",
   "item": {

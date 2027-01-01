@@ -762,9 +762,10 @@ function articlePage(a) {
     <div class="meta"><span>${T.orig}: <b>${esc(a.by)}</b>, ${esc(a.pub)}, ${esc(a.date)}</span>
       <span class="tools"><button class="ctl" id="listen">${T.listenBtn(listenMin(a))}</button>${saveBtn(a)}</span></div>
     ${shareBlock(a)}
-    <figure class="figure" style="margin-inline:0">${art(a)}<figcaption class="cap">${T.collage}${a.photo && a.photo.kind !== "collage" ? " · " + credit(a) : ""}</figcaption></figure>
+    <figure class="figure" style="margin-inline:0">${art(a, "", a.roop && a.shabd || "")}<figcaption class="cap">${T.collage}${a.photo && a.photo.kind !== "collage" ? " · " + credit(a) : ""}</figcaption></figure>
     ${a.intro && a.intro.length ? `<div class="body intro">${a.intro.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}<div class="body">${bodyHtml(a)}</div>
     <aside class="box"><h5>${T.nazar}</h5>${a.nazar.map(p => `<p>${esc(p)}</p>`).join("")}</aside>
+    ${AK.panna(a, LG, esc, PRE, CHANNELS.telegram)}
     <aside class="sawal"><small>${T.think}</small><p>${esc(a.sawal)}</p></aside>
     ${isVid(a) ? `<h5 class="ythead">${T.watch}</h5>${ytEmbed(a)}` : ""}
     <aside class="box ref"><h5>${T.ref}</h5><dl>${a.ref.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl></aside>
@@ -780,7 +781,7 @@ function articlePage(a) {
   <script type="application/json" id="article-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
   const alt = Object.fromEntries(LANGS.filter(l => HAS[l].has(a.id)).map(l => [l, hrefL(a, l)]));
-  return layout({ title: a.h, desc: a.dek, url: href(a), body, catOn: a.cat, published: a.day, alt, image: ogImage });
+  return layout({ title: a.h, desc: a.dek, url: href(a), body, catOn: a.cat, published: a.day, alt, image: ogImage, extraHead: AK.hai(a) ? AK.head() : "" });
 }
 const LA = {
   hi: { k: "आंदोलन का संग्रह", t: "दिल्ली में SIR के ख़िलाफ़ चले मूवमेंट का लाइव आर्काइव", s: "घंटे-दर-घंटे दर्ज हुई दीवारें: ख़बरें, वीडियो, पोस्ट और रीलें, जैसे उस दिन आयीं। तारीख़ पर क्लिक करके उस दिन की दीवार खोलिए।", open: "दीवार खोलिए →", empty: "अभी कोई दीवार नहीं।", liveNow: "आज की दीवार →" },
