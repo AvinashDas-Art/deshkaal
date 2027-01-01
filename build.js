@@ -1100,6 +1100,7 @@ out("ghar.js", fs.readFileSync("src/ghar-client.js", "utf8"));
 out("ghatak.css", fs.readFileSync("src/ghatak.css", "utf8"));
 out("ghatak.js", fs.readFileSync("src/ghatak-client.js", "utf8"));
 out("kashi.css", fs.readFileSync("src/kashi.css", "utf8"));
+out("lakeer.css", fs.readFileSync("src/lakeer.css", "utf8"));
 out("kashi.js", fs.readFileSync("src/kashi-client.js", "utf8"));
 out("amukh-khaas.css", fs.readFileSync("src/amukh-khaas.css", "utf8"));
 out("amukh-khaas.js", fs.readFileSync("src/amukh-khaas-client.js", "utf8"));

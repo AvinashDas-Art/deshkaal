@@ -579,7 +579,8 @@ module.exports = function (H) {
           ${body.map((s, i) => row((orig.body || [])[i] || "", s, i)).join("")}
         </section>`;
       }
-      main = `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${bi || verse}${specialK}${firstPublished}`;
+      /* `roop: "lakeer"`: एक ही लकीर से जुड़ी कविताएं, मुख-चित्र सिर्फ़ कार्डों पर (src/lakeer.js) */
+      main = w.roop === "lakeer" ? require("./lakeer.js").main(w, lg, { esc, stanza }) : `${imgs[0] ? fig(imgs[0], "hw-cover") : ""}${intro}${bi || verse}${specialK}${firstPublished}`;
     } else {
       /* पाठ में "[[img:N]]" वाली अकेली पंक्ति = N-वीं तस्वीर ठीक वहीं; पाठ में [शब्द](https://...) = कड़ी */
       /* "[[imgs:2-4]]" वाली अकेली पंक्ति = तस्वीर 2 से 4 तक की साक्ष्य-पट्टी (छोटे चित्र, क्लिक पर पूरा चित्र) */

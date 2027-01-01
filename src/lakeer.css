@@ -1,0 +1,26 @@
+/* शंकरानंद की आठ कविताएं: एक लकीर (src/lakeer.js) */
+.lk{width:min(1000px,calc(100vw - 40px));margin:var(--s5) calc(50% - min(500px,50vw - 20px)) var(--s6);color:var(--ink)}
+.lk-c{position:relative;aspect-ratio:1000/440}
+.lk-c img,.lk-c svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lk-c svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.lk-c .m{stroke-width:2.6}.lk-c .d{stroke-width:2}.lk-c .c{stroke:#F3DFB4;stroke-width:2.2}
+html[dir="rtl"] .lk-c,html[lang="ur"] .lk-c{transform:scaleX(-1)}
+.lk-p{position:relative;padding-block:clamp(26px,5vw,52px) clamp(30px,6vw,64px);padding-inline-start:clamp(52px,13%,130px);font-family:var(--f-body);font-size:calc(var(--read) + 3px);line-height:1.95;text-align:start}
+.lk-p::before{content:"";position:absolute;inset-block:0;inset-inline-start:calc(5% - 20px);width:40px;background:currentColor;-webkit-mask:var(--m) 0 0/40px var(--h) repeat-y;mask:var(--m) 0 0/40px var(--h) repeat-y}
+html[lang="ur"] .lk-p::before{transform:scaleX(-1)}
+.lk-p h2{display:flex;align-items:baseline;gap:.45em;margin:0 0 .7em;font-family:var(--f-paint);font-weight:400;font-size:clamp(34px,5vw,52px);line-height:1.2;color:var(--geru)}
+.lk-p h2 i{font-style:normal;font-family:var(--f-poster);font-size:.8em;color:var(--ink-2)}
+.lk-p p{margin:0 0 1.5em}.lk-p p:last-child{margin-bottom:0}
+.lk-p .hw-pl{display:block;padding-inline-start:1.4em;text-indent:-1.4em}
+html[lang="ur"] .lk-p{line-height:2.3}html[lang="ur"] .lk-p h2{line-height:1.9}
+.lk-ant{display:block;width:16px;height:16px;border-radius:50%;background:var(--lal);margin-inline-start:calc(5% - 8px);margin-top:-2px}
+/* चित्र सामने आये तो लकीर चलती है, फिर रंग भरता है */
+.lk-c.ruko .m{stroke-dasharray:1 1;stroke-dashoffset:1}
+.lk-c.ruko :is(img,.d,.c){opacity:0}
+.lk-c.ruko.on .m{stroke-dashoffset:0;transition:stroke-dashoffset 2.4s ease-in-out}
+.lk-c.ruko.on :is(.d,.c){opacity:1;transition:opacity .9s 1.3s}
+.lk-c.ruko.on img{opacity:1;transition:opacity 1.2s .9s}
+@media (max-width:640px){.lk{width:calc(100vw - 24px);margin-inline:calc(50% - 50vw + 12px)}.lk-c .m{stroke-width:5.6}.lk-c .d{stroke-width:3.6}.lk-c .c{stroke-width:4}.lk-p{font-size:var(--read)}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lk-c img{filter:brightness(.62)}}
+:root[data-theme="dark"] .lk-c img{filter:brightness(.62)}
+@media print{.lk-c.ruko .m{stroke-dashoffset:0}.lk-c.ruko :is(img,.d,.c){opacity:1}}
