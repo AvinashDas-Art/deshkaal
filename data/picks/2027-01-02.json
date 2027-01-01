@@ -289,5 +289,117 @@
    ],
    "photo_note": "فرانسیسی ناولوں کے ڈھیر"
   }
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=WE5_zNYiFDc",
+  "note": "मालिक का चयन (1 जनवरी 2027): 2027-01-02 के अंक के रोशनदान (sec: video) में यही वीडियो, एकमात्र video आइटम। `item` में सिर्फ़ `id` और `day` जोड़िए; `en` और `ur` को i18n फ़ाइलों में उसी `id` के साथ रखिए। शब्द न बदलिए, दूसरा वीडियो न खोजिए। आरोप फ़िल्म के हैं: आरोप की तरह ही लिखे रहें, वनतारा का जवाब और सुप्रीम कोर्ट वाले दोनों अनुच्छेद न हटाइए। सार चैनल के विवरण और ख़बरों (लाइव लॉ, द वायर) से है, कैप्शन नहीं खुले।",
+  "item": {
+   "cat": "पर्यावरण",
+   "motif": "scales",
+   "seed": 20270102,
+   "h": "‘द वनतारा फ़ाइल्स’: बेज़ुबानों के नाम पर खुली एक फ़ाइल",
+   "dek": "जामनगर के निजी वन्यजीव केंद्र पर सबीर भाटिया की चर्चित फ़िल्म, नये चित्रों और कार्टूनों के साथ। सवाल यह है कि इतने जानवर वहां पहुंचे कैसे, और इसी सवाल पर सुप्रीम कोर्ट ने अब नया आयोग बिठाया है।",
+   "by": "मूल फ़िल्म: सबीर भाटिया; चित्र: सिटिज़न ग्राउंड रिपोर्ट",
+   "pub": "CitizenGroundReport · YouTube",
+   "date": "31 दिसंबर 2026",
+   "lang": "हिंदी, अंग्रेज़ी सबटाइटल के साथ",
+   "body": [
+    "यह हिंदी फ़िल्म 31 दिसंबर 2026 को यूट्यूब चैनल ‘सिटिज़न ग्राउंड रिपोर्ट’ पर आयी, अंग्रेज़ी सबटाइटल के साथ। चैनल के मुताबिक़ मूल फ़िल्म, उसकी खोजबीन और आवाज़ ‘द वनतारा फ़ाइल्स’ की है, जो ‘अंबानी फ़ाइल्स’ की दूसरी कड़ी है और जिसका श्रेय सबीर भाटिया को दिया गया है। भाटिया ने 26 दिसंबर को यह फ़िल्म एक्स पर साझा की थी।",
+    "इस संस्करण में आवाज़ पूरी और बहुत से दृश्य मूल फ़िल्म के हैं। चैनल ने अपनी तरफ़ से नये चित्र, एनिमेशन और व्यंग्य के कार्टून जोड़े हैं। वह ख़ुद बताता है कि ये चित्र हैं, किसी घटना की असली फ़ुटेज नहीं, और जिन कार्टूनों पर ‘सटायर’ लिखा है वे राय हैं। देखते हुए यह फ़र्क़ याद रखिए।",
+    "वनतारा गुजरात के जामनगर में रिलायंस फ़ाउंडेशन का वन्यजीव बचाव और पुनर्वास केंद्र है, अनंत अंबानी की पहल। मार्च 2025 में प्रधानमंत्री नरेंद्र मोदी ने इसका उद्घाटन किया था। ख़बरों के मुताबिक़ फ़िल्म का आरोप है कि जानवरों को यहां लाने के लिए वन्यजीव क़ानूनों को मोड़ा गया और संस्था को क़ानूनी मामलों में नरमी मिली। कई देशों से जानवर किस रास्ते आये, फ़िल्म यह भी पूछती है।",
+    "ये आरोप फ़िल्म के हैं। चैनल साफ़ लिखता है कि उसने इनकी जांच नहीं की और इन्हें तथ्य के तौर पर पेश नहीं करता। देशकाल ने भी इनकी स्वतंत्र पुष्टि नहीं की है। वनतारा ने अपने ऊपर लगे आरोपों को द वायर से बातचीत में बेबुनियाद और भ्रामक बताया है।",
+    "अदालत का हिसाब भी सामने रखना ज़रूरी है। अगस्त 2025 में सुप्रीम कोर्ट ने पूर्व न्यायाधीश जे चेलमेश्वर की अगुवाई में विशेष जांच दल बनाया। 15 सितंबर 2025 को अदालत ने उसकी रिपोर्ट मान ली, जिसमें किसी क़ानून का उल्लंघन नहीं पाया गया था। सार्वजनिक सिर्फ़ उसका सार हुआ, पूरी रिपोर्ट नहीं।",
+    "18 दिसंबर 2026 को सुप्रीम कोर्ट ने चेलमेश्वर की ही अध्यक्षता में नौ सदस्यों का नया जांच आयोग बनाया। यह आयोग 15 सितंबर 2025 के बाद आये जानवरों और तब से उनकी देखभाल को देखेगा। पुराने फ़ैसले दोबारा नहीं खुलेंगे। आयोग का बनना किसी के दोषी होने का सबूत नहीं है।"
+   ],
+   "nazar": [
+    "फ़िल्म एक पक्ष है, फ़ैसला नहीं। मगर अदालत ने भी माना है कि जंगली जानवरों को लाने और रखने का सवाल जनता के हित का सवाल है। ऐसे में पुरानी जांच की पूरी रिपोर्ट का लिफ़ाफ़े में बंद रहना सबसे ज़्यादा खटकता है।",
+    "जानवर गवाही नहीं दे सकते। उनकी तरफ़ से काग़ज़ बोलते हैं: कौन कहां से आया, किस इजाज़त से, और आज किस हाल में है। नया आयोग यह हिसाब खुले में रख दे, तो फ़िल्म की ज़रूरत भी कम रह जाएगी और शक की भी।"
+   ],
+   "sawal": "अगर सब कुछ क़ानून के मुताबिक़ था, तो पहली जांच की पूरी रिपोर्ट जनता के सामने क्यों नहीं है?",
+   "ref": [
+    [
+     "सबीर भाटिया",
+     "हॉटमेल के सह-संस्थापक, भारतीय मूल के उद्यमी। दिसंबर 2026 में ‘अंबानी फ़ाइल्स’ और ‘वनतारा फ़ाइल्स’ साझा करके चर्चा में आये।"
+    ],
+    [
+     "जे चेलमेश्वर",
+     "सुप्रीम कोर्ट के पूर्व न्यायाधीश। वनतारा पर 2025 के विशेष जांच दल के मुखिया थे, अब नये आयोग के अध्यक्ष हैं।"
+    ]
+   ],
+   "sec": "video",
+   "url": "https://www.youtube.com/watch?v=WE5_zNYiFDc",
+   "yt": "WE5_zNYiFDc",
+   "photo": {
+    "kind": "photo",
+    "src": "https://i.ytimg.com/vi/WE5_zNYiFDc/hqdefault.jpg",
+    "credit": "CitizenGroundReport / YouTube",
+    "page": "https://www.youtube.com/watch?v=WE5_zNYiFDc",
+    "note": "वीडियो का आवरण, एआई से बना चित्र"
+   }
+  },
+  "en": {
+   "h": "‘The Vantara Files’: a case file opened for those who cannot speak",
+   "dek": "Sabeer Bhatia's much-discussed film on the private wildlife centre at Jamnagar, with new artwork and cartoons. It asks how so many animals got there, a question on which the Supreme Court has now set up a new commission.",
+   "by": "Original film: Sabeer Bhatia; artwork: CitizenGroundReport",
+   "pub": "CitizenGroundReport · YouTube",
+   "date": "31 December 2026",
+   "lang": "Hindi, with English subtitles",
+   "body": [
+    "This Hindi film appeared on the YouTube channel CitizenGroundReport on 31 December 2026, with English subtitles. According to the channel, the original film, its research and its narration belong to ‘The Vantara Files’, the second part of the ‘Ambani Files’, credited to Sabeer Bhatia. Bhatia had shared the film on X on 26 December.",
+    "In this version all of the sound and much of the footage come from the original. The channel has added new artwork, animation and satirical cartoons. It says itself that these are illustrations, not footage of real events, and that cartoons marked ‘Satire’ are opinion. Keep that difference in mind as you watch.",
+    "Vantara is the Reliance Foundation's wildlife rescue and rehabilitation centre in Jamnagar, Gujarat, an initiative of Anant Ambani. Prime Minister Narendra Modi inaugurated it in March 2025. According to news reports, the film alleges that wildlife laws were bent to bring animals here and that the institution was treated leniently in legal matters. It also asks by what routes animals came from several countries.",
+    "These are the film's allegations. The channel states plainly that it has not verified them and does not present them as fact. Deshkaal has not independently confirmed them either. Vantara told The Wire that the allegations against it are baseless and misleading.",
+    "The record in court matters too. In August 2025 the Supreme Court formed a special investigation team headed by former judge J. Chelameswar. On 15 September 2025 the court accepted its report, which had found no violation of any law. Only a summary was made public, not the full report.",
+    "On 18 December 2026 the Supreme Court set up a new nine-member commission of inquiry, again chaired by Chelameswar. It will look at animals acquired after 15 September 2025 and at the care given since then. Matters already decided will not be reopened. The setting up of a commission is not proof of anyone's guilt."
+   ],
+   "nazar": [
+    "The film is one side of the argument, not a verdict. But the court too has accepted that how wild animals are acquired and kept is a matter of public interest. That makes it all the more troubling that the full report of the earlier inquiry remains in a sealed envelope.",
+    "Animals cannot testify. Papers speak for them: who came from where, with whose permission, and in what condition they are today. If the new commission lays that account out in the open, there will be less need for the film, and less room for suspicion."
+   ],
+   "sawal": "If everything was within the law, why is the full report of the first inquiry not before the public?",
+   "ref": [
+    [
+     "Sabeer Bhatia",
+     "Co-founder of Hotmail and an entrepreneur of Indian origin. He was in the news in December 2026 for sharing the ‘Ambani Files’ and the ‘Vantara Files’."
+    ],
+    [
+     "J. Chelameswar",
+     "Former judge of the Supreme Court. He headed the 2025 special investigation team on Vantara and now chairs the new commission."
+    ]
+   ],
+   "photo_note": "Cover of the video, an AI-made illustration"
+  },
+  "ur": {
+   "h": "‘دی ونتارا فائلز’: بے زبانوں کے نام پر کھلی ایک فائل",
+   "dek": "جام نگر کے نجی جنگلی حیات مرکز پر سبیر بھاٹیہ کی مشہور فلم، نئی تصویروں اور کارٹونوں کے ساتھ۔ سوال یہ ہے کہ اتنے جانور وہاں پہنچے کیسے، اور اسی سوال پر سپریم کورٹ نے اب نیا کمیشن بٹھایا ہے۔",
+   "by": "اصل فلم: سبیر بھاٹیہ؛ تصویریں: سٹیزن گراؤنڈ رپورٹ",
+   "pub": "CitizenGroundReport · YouTube",
+   "date": "31 دسمبر 2026",
+   "lang": "ہندی، انگریزی سب ٹائٹل کے ساتھ",
+   "body": [
+    "یہ ہندی فلم 31 دسمبر 2026 کو یوٹیوب چینل ‘سٹیزن گراؤنڈ رپورٹ’ پر آئی، انگریزی سب ٹائٹل کے ساتھ۔ چینل کے مطابق اصل فلم، اس کی تحقیق اور آواز ‘دی ونتارا فائلز’ کی ہے، جو ‘امبانی فائلز’ کی دوسری کڑی ہے اور جسے سبیر بھاٹیہ سے منسوب کیا گیا ہے۔ بھاٹیہ نے 26 دسمبر کو یہ فلم ایکس پر شیئر کی تھی۔",
+    "اس نسخے میں آواز پوری اور بہت سے مناظر اصل فلم کے ہیں۔ چینل نے اپنی طرف سے نئی تصویریں، اینیمیشن اور طنزیہ کارٹون جوڑے ہیں۔ وہ خود بتاتا ہے کہ یہ تصویریں ہیں، کسی واقعے کی اصلی فوٹیج نہیں، اور جن کارٹونوں پر ‘سٹائر’ لکھا ہے وہ رائے ہیں۔ دیکھتے ہوئے یہ فرق یاد رکھیے۔",
+    "ونتارا گجرات کے جام نگر میں ریلائنس فاؤنڈیشن کا جنگلی حیات کے بچاؤ اور بحالی کا مرکز ہے، اننت امبانی کی پہل۔ مارچ 2025 میں وزیر اعظم نریندر مودی نے اس کا افتتاح کیا تھا۔ خبروں کے مطابق فلم کا الزام ہے کہ جانوروں کو یہاں لانے کے لیے جنگلی حیات کے قوانین کو موڑا گیا اور ادارے کو قانونی معاملوں میں نرمی ملی۔ کئی ملکوں سے جانور کس راستے آئے، فلم یہ بھی پوچھتی ہے۔",
+    "یہ الزام فلم کے ہیں۔ چینل صاف لکھتا ہے کہ اس نے ان کی جانچ نہیں کی اور انہیں حقیقت کے طور پر پیش نہیں کرتا۔ دیش کال نے بھی ان کی آزادانہ تصدیق نہیں کی ہے۔ ونتارا نے اپنے اوپر لگے الزاموں کو دی وائر سے گفتگو میں بے بنیاد اور گمراہ کن بتایا ہے۔",
+    "عدالت کا حساب بھی سامنے رکھنا ضروری ہے۔ اگست 2025 میں سپریم کورٹ نے سابق جج جے چیلمیشور کی سربراہی میں خصوصی تفتیشی ٹیم بنائی۔ 15 ستمبر 2025 کو عدالت نے اس کی رپورٹ مان لی، جس میں کسی قانون کی خلاف ورزی نہیں پائی گئی تھی۔ عوام کے سامنے صرف اس کا خلاصہ آیا، پوری رپورٹ نہیں۔",
+    "18 دسمبر 2026 کو سپریم کورٹ نے چیلمیشور ہی کی صدارت میں نو رکنی نیا تفتیشی کمیشن بنایا۔ یہ کمیشن 15 ستمبر 2025 کے بعد آئے جانوروں اور تب سے ان کی دیکھ بھال کو دیکھے گا۔ پرانے فیصلے دوبارہ نہیں کھلیں گے۔ کمیشن کا بننا کسی کے قصوروار ہونے کا ثبوت نہیں ہے۔"
+   ],
+   "nazar": [
+    "فلم ایک فریق ہے، فیصلہ نہیں۔ مگر عدالت نے بھی مانا ہے کہ جنگلی جانوروں کو لانے اور رکھنے کا سوال عوامی مفاد کا سوال ہے۔ ایسے میں پرانی جانچ کی پوری رپورٹ کا لفافے میں بند رہنا سب سے زیادہ کھٹکتا ہے۔",
+    "جانور گواہی نہیں دے سکتے۔ ان کی طرف سے کاغذ بولتے ہیں: کون کہاں سے آیا، کس اجازت سے، اور آج کس حال میں ہے۔ نیا کمیشن یہ حساب کھلے میں رکھ دے، تو فلم کی ضرورت بھی کم رہ جائے گی اور شک کی بھی۔"
+   ],
+   "sawal": "اگر سب کچھ قانون کے مطابق تھا، تو پہلی جانچ کی پوری رپورٹ عوام کے سامنے کیوں نہیں ہے؟",
+   "ref": [
+    [
+     "سبیر بھاٹیہ",
+     "ہاٹ میل کے شریک بانی، ہندوستانی نژاد کاروباری۔ دسمبر 2026 میں ‘امبانی فائلز’ اور ‘ونتارا فائلز’ شیئر کر کے خبروں میں آئے۔"
+    ],
+    [
+     "جے چیلمیشور",
+     "سپریم کورٹ کے سابق جج۔ ونتارا پر 2025 کی خصوصی تفتیشی ٹیم کے سربراہ تھے، اب نئے کمیشن کے صدر ہیں۔"
+    ]
+   ],
+   "photo_note": "ویڈیو کا سرورق، اے آئی سے بنی تصویر"
+  }
  }
 ]

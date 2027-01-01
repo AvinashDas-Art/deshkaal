@@ -1,0 +1,114 @@
+[
+ {
+  "url": "https://www.youtube.com/watch?v=SwQm9kJ3kJ4",
+  "note": "मालिक का चयन (1 जनवरी 2027): 2027-01-03 के अंक के रोशनदान (sec: video) में यही वीडियो, एकमात्र video आइटम। `item` में सिर्फ़ `id` और `day` जोड़िए; `en` और `ur` को i18n फ़ाइलों में उसी `id` के साथ रखिए। शब्द न बदलिए, दूसरा वीडियो न खोजिए। सार सिनेइंक के अपने विवरण से है, कैप्शन नहीं खुले।",
+  "item": {
+   "cat": "साहित्य",
+   "motif": "marks",
+   "seed": 20270103,
+   "h": "साजिदा ज़ैदी के सौ बरस: एक बेटी अपनी बाग़ी मां को याद करती है",
+   "dek": "उर्दू की नारीवादी शायरा साजिदा ज़ैदी की बेटी सबा ज़ैदी पहली बार घर का एलबम खोलती हैं। परवेज़ आलम के साथ सिनेइंक के पॉडकास्ट ‘उर्दू बाग़’ में।",
+   "by": "सबा ज़ैदी; बातचीत: परवेज़ आलम",
+   "pub": "सिनेइंक",
+   "date": "1 जनवरी 2027",
+   "lang": "उर्दू",
+   "body": [
+    "उर्दू की शायरा, उपन्यासकार और शिक्षाविद साजिदा ज़ैदी (1926-2011) की जन्मशती पर सिनेइंक ने 1 जनवरी 2027 को यह बातचीत जारी की है। पॉडकास्ट का नाम ‘उर्दू बाग़’ है, सवाल परवेज़ आलम के हैं और जवाब साजिदा की बेटी सबा ज़ैदी के। सबा यहां अपना निजी एलबम भी पहली बार साझा करती हैं।",
+    "सिनेइंक के परिचय के मुताबिक़ सबा अपने ख़ानदान की कहानी उर्दू के बड़े शायर और आलिम अल्ताफ़ हुसैन हाली से शुरू करती हैं। इसी कुनबे में फ़िल्मकार और लेखक ख़्वाजा अहमद अब्बास हैं, सालिहा आबिद हुसैन और अनवर अज़ीम जैसे लिखने वाले भी। साजिदा की बहन ज़ाहिदा ज़ैदी अंग्रेज़ी की प्रोफ़ेसर और शायरा थीं। दोनों बहनों को लोग अलीगढ़ की ‘ब्रॉन्टी सिस्टर्स’ कहते थे।",
+    "साजिदा अलीगढ़ मुस्लिम विश्वविद्यालय में शिक्षा विभाग की प्रोफ़ेसर और अध्यक्ष रहीं। उनकी पहचान उस बाग़ी आवाज़ से बनी जो ख़ास तौर पर उनकी नज़्मों में सुनाई देती है, जहां वे अपने ज़माने के सामाजिक क़ायदों पर सवाल उठाती हैं। उनका पहला संग्रह ‘जू-ए-नग़्मा’ 1962 में आया था।",
+    "बातचीत का सबसे खुला हिस्सा वह है जहां सबा मानती हैं कि उर्दू की अदबी दुनिया के रूढ़िवादी माहौल से उनकी मां कभी-कभी परेशान हो जाती थीं। पर वे पीछे नहीं हटीं। साठ, सत्तर और अस्सी के दशकों में वे मुशायरों और महफ़िलों में जाती रहीं और अपनी आधुनिक नज़्मों से मर्दों के बनाये क़ायदों को चुनौती देती रहीं।",
+    "सबा ने नेशनल स्कूल ऑफ़ ड्रामा से पढ़ाई की, टेलीविज़न और रंगमंच में काम किया। वे बताती हैं कि मां ने उन्हें कैसे रचनात्मक माहौल में पाला। सत्यजित राय, श्याम बेनेगल और एम एस सथ्यू की फ़िल्मों में उन्होंने कॉस्ट्यूम डिज़ाइन किये, और बेनेगल की ‘त्रिकाल’ के लिए राष्ट्रीय पुरस्कार पाया।",
+    "आख़िर में बात आने वाले दिनों की है। सबा के मुताबिक़ जन्मशती पर कई कार्यक्रम होने हैं। जनवरी 2027 के आख़िरी हफ़्ते में दिल्ली के जश्न-ए-रेख़्ता में साजिदा ज़ैदी पर एक घंटे का सत्र होगा। वहीं रेख़्ता पब्लिकेशंस की किताब ‘मैं वो तस्वीर नहीं’ भी आएगी, जिसमें उनके पांचों कविता संग्रह एक साथ होंगे।"
+   ],
+   "nazar": [
+    "उर्दू शायरी में औरत सदियों तक महबूबा बनकर आयी, बोलने वाली बहुत कम बनी। साजिदा ज़ैदी उस पीढ़ी की थीं जिसने यह जगह मांगी नहीं, मुशायरे में बैठकर ले ली।",
+    "उनकी आने वाली किताब का नाम ही उनका परिचय है: ‘मैं वो तस्वीर नहीं’। सौ बरस बाद उनके पांचों संग्रह एक जिल्द में आ रहे हैं। देर हुई है, पर नयी पीढ़ी के लिए यह दरवाज़ा अब खुल रहा है।"
+   ],
+   "sawal": "साजिदा ज़ैदी का नाम उर्दू के बाहर इतने कम लोग क्यों जानते हैं?",
+   "ref": [
+    [
+     "साजिदा ज़ैदी",
+     "1926 में पानीपत में जन्मीं, 2011 में दुबई में निधन। पांच कविता संग्रहों के साथ उपन्यास और काव्य-नाटक लिखे, लोर्का के नाटक ‘येरमा’ को उर्दू में ढाला।"
+    ],
+    [
+     "ब्रॉन्टी सिस्टर्स",
+     "उन्नीसवीं सदी की तीन अंग्रेज़ लेखिका बहनें: शार्लट, एमिली और ऐन ब्रॉन्टी। ‘जेन आयर’ और ‘वुदरिंग हाइट्स’ इन्हीं के उपन्यास हैं।"
+    ]
+   ],
+   "sec": "video",
+   "url": "https://www.youtube.com/watch?v=SwQm9kJ3kJ4",
+   "yt": "SwQm9kJ3kJ4",
+   "photo": {
+    "kind": "photo",
+    "src": "https://i.ytimg.com/vi/SwQm9kJ3kJ4/hqdefault.jpg",
+    "credit": "CINEINK / YouTube",
+    "page": "https://www.youtube.com/watch?v=SwQm9kJ3kJ4",
+    "note": "बायें से: सबा ज़ैदी, साजिदा ज़ैदी और परवेज़ आलम"
+   }
+  },
+  "en": {
+   "h": "A hundred years of Sajida Zaidi: a daughter remembers her rebel mother",
+   "dek": "Saba Zaidi, daughter of the feminist Urdu poet Sajida Zaidi, opens the family album for the first time, with Pervaiz Alam on Cineink's podcast ‘Urdu Bagh’.",
+   "by": "Saba Zaidi; in conversation with Pervaiz Alam",
+   "pub": "Cineink",
+   "date": "1 January 2027",
+   "lang": "Urdu",
+   "body": [
+    "Cineink released this conversation on 1 January 2027 for the birth centenary of Sajida Zaidi (1926-2011), Urdu poet, novelist and educationist. The podcast is called ‘Urdu Bagh’; the questions are Pervaiz Alam's and the answers come from Sajida's daughter, Saba Zaidi. Saba also shares her personal album here for the first time.",
+    "According to Cineink's introduction, Saba begins the family's story with the great Urdu poet and scholar Altaf Husain Hali. The same clan includes the filmmaker and writer Khwaja Ahmad Abbas, and writers such as Saliha Abid Husain and Anwar Azeem. Sajida's sister Zahida Zaidi was a professor of English and a poet. People called the two the ‘Brontë sisters’ of Aligarh.",
+    "Sajida was professor and head of the department of education at Aligarh Muslim University. She became known for a rebellious voice heard above all in her nazms, where she questioned the social conventions of her time. Her first collection, ‘Ju-e-Naghma’, came out in 1962.",
+    "The most candid part of the conversation is where Saba admits that her mother was sometimes frustrated by the conservative atmosphere of the Urdu literary world. But she did not withdraw. Through the sixties, seventies and eighties she kept going to mushairas and gatherings, challenging the rules men had made with her modern nazms.",
+    "Saba studied at the National School of Drama and worked in television and theatre. She speaks of the creative atmosphere in which her mother raised her. She designed costumes for films by Satyajit Ray, Shyam Benegal and M.S. Sathyu, and won a National Award for Benegal's ‘Trikal’.",
+    "The end turns to the days ahead. Saba says several programmes are planned for the centenary. In the last week of January 2027, Jashn-e-Rekhta in Delhi will hold a one-hour session on Sajida Zaidi. Rekhta Publications will also launch ‘Main Wo Tasveer Nahin’ there, with all five of her poetry collections together."
+   ],
+   "nazar": [
+    "For centuries women came into Urdu poetry as the beloved, and very rarely as the one speaking. Sajida Zaidi belonged to the generation that did not ask for that place; it sat down in the mushaira and took it.",
+    "The title of her forthcoming book is introduction enough: ‘Main Wo Tasveer Nahin’, I am not that picture. A hundred years on, her five collections are coming out in one volume. It is late, but for a new generation this door is now opening."
+   ],
+   "sawal": "Why do so few people outside Urdu know the name of Sajida Zaidi?",
+   "ref": [
+    [
+     "Sajida Zaidi",
+     "Born in Panipat in 1926, died in Dubai in 2011. Along with five collections of poetry she wrote a novel and verse plays, and adapted Lorca's ‘Yerma’ into Urdu."
+    ],
+    [
+     "The Brontë sisters",
+     "Three nineteenth-century English sisters who were writers: Charlotte, Emily and Anne Brontë. ‘Jane Eyre’ and ‘Wuthering Heights’ are their novels."
+    ]
+   ],
+   "photo_note": "From left: Saba Zaidi, Sajida Zaidi and Pervaiz Alam"
+  },
+  "ur": {
+   "h": "ساجدہ زیدی کے سو برس: ایک بیٹی اپنی باغی ماں کو یاد کرتی ہے",
+   "dek": "اردو کی نسائی شاعرہ ساجدہ زیدی کی بیٹی صبا زیدی پہلی بار گھر کا البم کھولتی ہیں۔ پرویز عالم کے ساتھ سنے اِنک کے پوڈکاسٹ ‘اردو باغ’ میں۔",
+   "by": "صبا زیدی؛ گفتگو: پرویز عالم",
+   "pub": "سنے اِنک",
+   "date": "1 جنوری 2027",
+   "lang": "اردو",
+   "body": [
+    "اردو کی شاعرہ، ناول نگار اور ماہرِ تعلیم ساجدہ زیدی (1926-2011) کی صد سالہ سالگرہ پر سنے اِنک نے 1 جنوری 2027 کو یہ گفتگو جاری کی ہے۔ پوڈکاسٹ کا نام ‘اردو باغ’ ہے، سوال پرویز عالم کے ہیں اور جواب ساجدہ کی بیٹی صبا زیدی کے۔ صبا یہاں اپنا ذاتی البم بھی پہلی بار سامنے لاتی ہیں۔",
+    "سنے اِنک کے تعارف کے مطابق صبا اپنے خاندان کی کہانی اردو کے بڑے شاعر اور عالم الطاف حسین حالی سے شروع کرتی ہیں۔ اسی کنبے میں فلم ساز اور ادیب خواجہ احمد عباس ہیں، صالحہ عابد حسین اور انور عظیم جیسے لکھنے والے بھی۔ ساجدہ کی بہن زاہدہ زیدی انگریزی کی پروفیسر اور شاعرہ تھیں۔ دونوں بہنوں کو لوگ علی گڑھ کی ‘برونٹی سسٹرز’ کہتے تھے۔",
+    "ساجدہ علی گڑھ مسلم یونیورسٹی میں شعبۂ تعلیم کی پروفیسر اور صدر رہیں۔ ان کی پہچان اس باغی آواز سے بنی جو خاص طور پر ان کی نظموں میں سنائی دیتی ہے، جہاں وہ اپنے زمانے کے سماجی قاعدوں پر سوال اٹھاتی ہیں۔ ان کا پہلا مجموعہ ‘جوئے نغمہ’ 1962 میں آیا تھا۔",
+    "گفتگو کا سب سے کھلا حصہ وہ ہے جہاں صبا مانتی ہیں کہ اردو کی ادبی دنیا کے قدامت پسند ماحول سے ان کی ماں کبھی کبھی پریشان ہو جاتی تھیں۔ مگر وہ پیچھے نہیں ہٹیں۔ ساٹھ، ستر اور اسی کی دہائیوں میں وہ مشاعروں اور محفلوں میں جاتی رہیں اور اپنی جدید نظموں سے مردوں کے بنائے قاعدوں کو چیلنج کرتی رہیں۔",
+    "صبا نے نیشنل اسکول آف ڈراما سے تعلیم پائی، ٹیلی وژن اور تھیٹر میں کام کیا۔ وہ بتاتی ہیں کہ ماں نے انہیں کیسے تخلیقی ماحول میں پالا۔ ستیہ جیت رائے، شیام بینیگل اور ایم ایس ستھیو کی فلموں میں انہوں نے ملبوسات ڈیزائن کیے، اور بینیگل کی ‘تریکال’ کے لیے قومی اعزاز پایا۔",
+    "آخر میں بات آنے والے دنوں کی ہے۔ صبا کے مطابق صد سالہ سالگرہ پر کئی پروگرام ہونے ہیں۔ جنوری 2027 کے آخری ہفتے میں دہلی کے جشنِ ریختہ میں ساجدہ زیدی پر ایک گھنٹے کا سیشن ہوگا۔ وہیں ریختہ پبلیکیشنز کی کتاب ‘میں وہ تصویر نہیں’ بھی آئے گی، جس میں ان کے پانچوں شعری مجموعے ایک ساتھ ہوں گے۔"
+   ],
+   "nazar": [
+    "اردو شاعری میں عورت صدیوں تک محبوبہ بن کر آئی، بولنے والی بہت کم بنی۔ ساجدہ زیدی اس نسل کی تھیں جس نے یہ جگہ مانگی نہیں، مشاعرے میں بیٹھ کر لے لی۔",
+    "ان کی آنے والی کتاب کا نام ہی ان کا تعارف ہے: ‘میں وہ تصویر نہیں’۔ سو برس بعد ان کے پانچوں مجموعے ایک جلد میں آ رہے ہیں۔ دیر ہوئی ہے، مگر نئی نسل کے لیے یہ دروازہ اب کھل رہا ہے۔"
+   ],
+   "sawal": "ساجدہ زیدی کا نام اردو کے باہر اتنے کم لوگ کیوں جانتے ہیں؟",
+   "ref": [
+    [
+     "ساجدہ زیدی",
+     "1926 میں پانی پت میں پیدا ہوئیں، 2011 میں دبئی میں انتقال۔ پانچ شعری مجموعوں کے ساتھ ناول اور منظوم ڈرامے لکھے، لورکا کے ڈرامے ‘یرما’ کو اردو میں ڈھالا۔"
+    ],
+    [
+     "برونٹی سسٹرز",
+     "انیسویں صدی کی تین انگریز ادیبہ بہنیں: شارلٹ، ایملی اور این برونٹی۔ ‘جین آئر’ اور ‘ودرنگ ہائٹس’ انہی کے ناول ہیں۔"
+    ]
+   ],
+   "photo_note": "بائیں سے: صبا زیدی، ساجدہ زیدی اور پرویز عالم"
+  }
+ }
+]
