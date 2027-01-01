@@ -1,0 +1,293 @@
+[
+ {
+  "url": "https://samalochan.com/top-15-books-in-world-literature-in-2026/",
+  "note": "मालिक का आदेश (1 जनवरी 2027): समालोचन पर त्रिभुवन के लेख (2026 की 15 किताबें) पर यह समालोचना 2 जनवरी के सुख़न-सराय में ज़रूर आये। छह साहित्य लेखों में एक यही है, सबसे पहले रखिए; बाक़ी पांच रोज़ की तरह। `item`, `en` और `ur` जस के तस लीजिए, `heads` और `verse` समेत; सिर्फ़ `id` और `day` जोड़िए। इसमें पियर बायार, पास्काल कासानोवा और रवींद्रनाथ ठाकुर आये हैं; बाक़ी पांच में इन्हें न दोहराइए।",
+  "item": {
+   "sec": "sahitya",
+   "cat": "साहित्य",
+   "motif": "book",
+   "seed": 27010201,
+   "h": "पंद्रह किताबें, एक कोरा पन्ना: 2026 के विश्व साहित्य पर त्रिभुवन",
+   "dek": "समालोचन पर छपा यह लंबा लेख कहता है कि मनुष्य अब दुनिया के केंद्र से हटना चाहता है। पर जिन पंद्रह किताबों पर वह रुकता है, वे कुछ और कर रही हैं: खोये हुए लोगों को उनके नाम से पुकार रही हैं।",
+   "by": "त्रिभुवन",
+   "pub": "समालोचन",
+   "date": "1 जनवरी 2027",
+   "lang": "हिंदी",
+   "url": "https://samalochan.com/top-15-books-in-world-literature-in-2026/",
+   "photo": {
+    "kind": "painting",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Vincent_van_Gogh_-_Piles_of_French_novels_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Piles_of_French_novels_-_Google_Art_Project.jpg",
+    "credit": "विन्सेंट वैन गॉग / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Piles_of_French_novels_-_Google_Art_Project.jpg",
+    "note": "फ़्रांसीसी उपन्यासों के ढेर"
+   },
+   "body": [
+    "त्रिभुवन के लेख में पंद्रह किताबों की दो सूचियां हैं, और दोनों एक नहीं हैं। पहली में वे हर किताब पर रुककर लिखते हैं। दूसरी आख़िर में है, ‘सजेस्टिव रीडिंग लिस्ट’ के नाम से। दस किताबें दोनों में हैं, पांच रास्ते में बदल गयीं, और लेख इस बारे में कुछ नहीं कहता। जो पांच छूट गयीं, वे फ़्रांसीसी, रूसी, जापानी, स्पेनिश और चेक की हैं। जो पांच आयीं, सब अंग्रेज़ी की हैं। यह भूल-चूक भी हो सकती है, पर पूरे लेख की गिरह यहीं है। उसका दिल कुछ किताबों पर आया है, और उसका निष्कर्ष कुछ दूसरी किताबें मांगता है।",
+    "समालोचन पर 1 जनवरी को छपा यह लेख पैंतीस हिस्सों में है। शुरुआत एक सूखी बैंगनी पंखुड़ी से होती है, जो एक फ़्रांसीसी उपन्यास के पन्नों में दबी मिली, और अंत भी वहीं लौटता है। बीच में इतनी किताबों के नाम आते हैं कि शीर्षक के ‘पंद्रह’ से गिनती बहुत आगे निकल जाती है। अंत के पास त्रिभुवन साल का निचोड़ रखते हैं: मनुष्य अपने ही बनाये ब्रह्मांड के केंद्र से थोड़ा हटकर खड़ा होना चाहता है। बात बड़ी है। पर पंद्रह किताबों वाले टुकड़े ध्यान से पढ़िए तो वहां मनुष्य हट नहीं रहा। वह किसी गुम हुए मनुष्य को नाम लेकर बुला रहा है।",
+    "फ़िलिप जानादा के उपन्यास में 1949 में मारी गयी एक मॉडल का नाम लौटता है, लुईज़ कांसो। हैना लिलिथ असादी का फ़िलिस्तीनी नायक सूफ़ियेन इटली जाकर फ्रांको लियोने हो जाता है, और त्रिभुवन सोचते हैं कि कोई पीछे से बचपन के नाम से पुकार ले तो गर्दन को मुड़ने से कौन रोकेगा। रेने कराबाश की बेकिया अनचाहे ब्याह से बचने के लिए मर्द की तरह जीने की क़सम खाती है और मतिया कहलाती है। देंग यीग्वांग के उपन्यास में 1839 का एक अनाथ लड़का पौधे लेकर लंदन के क्यू गार्डन्स चलता है, और त्रिभुवन का मन होता है कि पेड़ पर लगी पट्टिका पलटकर देखें, पीछे माली का नाम तो नहीं लिखा।",
+    "इनमें सबसे गहरा टुकड़ा शीदा बाज़यार के ‘डी ल्युकेन’ पर है, जहां एक मरी हुई औरत अपने जर्मन गांव के नौ दशक सुनाती है। यहां लेखक को अपना गांव याद आता है, श्रीगंगानगर का 25 एमएल। ‘दो अंक और दो अक्षर।’ फिर वे पूछते हैं कि गांव के सारे ज़िंदा लोग तय कर लें कि किसी एक का नाम अब नहीं लिया जाएगा, तो कितने दिन में उसके हिस्से की गली हमारी हो जाएगी? एक पंक्ति में वे इसे एसआईआर, यानी मतदाता सूची की गहन जांच से जोड़ देते हैं। जर्मनी का यहूदी घर और राजस्थान की नहर वाला गांव एक ही सवाल पर आ मिलते हैं। विश्व साहित्य पढ़ने का इससे अच्छा सबूत क्या होगा।",
+    "यह नज़र एक रिपोर्टर की है, और लेख की असली ताक़त भी वही है। एम. जॉन हैरिसन के उपन्यास में समुद्र एक ऐसी चीज़ किनारे छोड़ जाता है जिसका कोई नाम नहीं। रिपोर्टर नोटबुक खोलता है, ‘कहां’ के आगे केंट लिख देता है, और ‘क्या’ पर अटक जाता है। जानादा पर वे लिखते हैं कि अख़बार में शिनाख़्त होते ही ख़बर पूरी हो जाती है, जबकि उपन्यास वहीं से शुरू होता है। कैरोलिन फ़ोर्शे की कविताओं के बहाने वे एक समाचार संपादक गढ़ते हैं जो लाल पेंसिल से मरे हुओं के नाम काट रहा है। फिर हाशिये की लिखावट पहचानी जाती है। वह उनकी अपनी है। पूरे लेख में इससे खरा दृश्य दूसरा नहीं।",
+    "अब निष्कर्ष को इन्हीं पंद्रह पर परखिए। मनुष्य से बाहर की दुनिया दो किताबों के बीचोबीच है: देंग के पौधे, और फ़िलिप वासे की पदयात्रा, जो बिजली की लाइनों के नीचे-नीचे चलती है। हैरिसन को जोड़ लें तो तीन। बाक़ी बारह में याद है, पिता हैं, देह है, नौकरी है। शायद इसीलिए आख़िरी सूची में सिल्विया लेग्रिस, जोरी ग्राहम और ब्रेंडा हिलमैन की कविताएं आती हैं: पौधों की नींद, मिटती हुई प्रजातियां, घर की धूल। साथ में बेन लर्नर, जिनके यहां याद और रिकॉर्डिंग के बीच की दरार है, और रेबेका पेरी, जो राजा के बंद शयनकक्ष में झांकती हैं। निष्कर्ष का सबसे ज़्यादा बोझ उन तीन कवियों पर है जिन्हें लेख एक-एक छोटा पैराग्राफ़ देता है।",
+    "इन टुकड़ों की बनावट भी देखने लायक़ है। शुरुआत किताब से होती है और अंत किसी चिट्ठी पर। पंद्रह में से ग्यारह में कहीं न कहीं एक ‘तुम’ आ जाता है। जहां किताब ख़ुद इसकी जगह देती है, वहां यह ढंग खिलता है। वासे की बिजली की लाइन पर त्रिभुवन उस रोशनी का सफ़र सोचते हैं जिसमें कोई उनका ख़त पढ़ रही है: रोशनी एक पल में पहुंच गयी, उन्हें पूरी उम्र लगी। जूलियन बार्न्स की आख़िरी किताब पर वे बुढ़ापे के प्यार को ग़लत काज में फंसे एक बटन से पकड़ लेते हैं। मार्गारीता गार्सिया रोबायो के यहां ख़ून की वंशावली है, और वे उस औरत को याद करते हैं जिससे ख़ून का रिश्ता नहीं था, पर बोलना उसी ने सिखाया।",
+    "मगर यही ‘तुम’ कई बार किताब की औरत को बेदख़ल कर देता है। चितो कोसागावा की नायिका की नौकरी कृत्रिम बुद्धिमत्ता ले गयी, और अब वह मारे गये ज़ॉम्बियों की लाशें समेटती है। लेख पहले पूछता है कि उसे किसने सिखाया कि दुनिया में उसकी जगह उतनी ही है जितनी वह बुहारती है। फिर उसकी ख़ाली उंगलियों को लेखक की अपनी हसरतों का ठिकाना बना देता है। ‘ताइवान ट्रैवलॉग’ में भी यही हुआ। सवाल उठा कि जो औरत सबके लिए अनुवाद करती है, उसकी चुप्पी का अनुवाद कौन करेगा। जवाब में लेखक की अपनी ज़बान पर एक फल का स्वाद आ गया, और दुभाषिया कमरे से जा चुकी थी। कोसागावा वाले टुकड़े की पंक्ति यह है:",
+    "फ़्रांसीसी आलोचक पियर बायार ने एक शरारती किताब लिखी है, उन किताबों पर बात करने के बारे में जो हमने पढ़ी नहीं। उनका कहना है कि पढ़े और अनपढ़े के बीच कोई पक्की लकीर नहीं होती। कुछ किताबें पलटी हुई होती हैं, कुछ सुनी हुई, कुछ भूली हुई। त्रिभुवन का आभार-पत्र इसी इलाक़े की ख़बर देता है: पचास से ज़्यादा दोस्तों के संदेश, समीक्षा की पत्रिकाएं, पुरस्कारों की वेबसाइटें। वे कहते हैं कि कुछ किताबें आख़िरी पन्ने तक साथ रहीं। कौन सी, और किस भाषा में? देंग का उपन्यास आठ लाख चीनी अक्षरों का है। पंद्रह टुकड़ों में किसी किताब का एक भी वाक्य उद्धृत नहीं है। हर किताब के आगे एक छोटा सा निशान काफ़ी होता: पढ़ी, या सुनी।",
+    "इसकी क़ीमत सेर्गेई शारगुनोव के ‘पोपोविच’ पर दिखती है। लेख में लूका पादरी का बेटा है, ग्यारहवीं में है, सार्त्र पढ़ता है, प्यार में है। रूसी आलोचक गालीना युज़ेफ़ोविच की समीक्षा बताती है कि कहानी 2014 की है और घर से भागा लूका दोनबास की सरहद तक पहुंचता है, यानी वहां, जहां यूक्रेन की जंग शुरू हो रही थी। शारगुनोव रूस की संसद के लिए दो बार चुने भी गये हैं। लेख दोनों बातें नहीं बताता। उपन्यास हमने भी नहीं पढ़ा, इसलिए यह उस पर फ़ैसला नहीं है। पर जो लेख पूछता है कि कविता अपनी विचारधारा के अपराधों की गवाही दे सकती है या नहीं, उसके रिपोर्टर को यह ख़बर देनी थी।",
+    "पास्काल कासानोवा ने साहित्य की दुनिया को एक ऐसे गणराज्य की तरह पढ़ा था जिसकी अपनी राजधानियां हैं। बाहर का लेखक वहीं से मुहर लगवाकर दुनिया का लेखक बनता है। त्रिभुवन यह खेल पहचानते हैं। गीतांजलि श्री और नीलेश रघुवंशी के बहाने वे लिखते हैं कि अपने घर में मान पाने के लिए किताब को दूर देश जाना पड़ता है। फिर भी उनकी पंद्रह में से नौ किताबें बड़े पुरस्कार जीतकर आयी हैं। काबुल से तिब्बत तक के पड़ोस की दस किताबें लेख का आख़िरी दृश्य पूरा हो जाने के बाद आती हैं, एक-एक दो-दो वाक्यों में। रोबायो का उपन्यास अंगोला और ग़ुलामी की याद तक जाता है, पर इन पंद्रह में अफ़्रीका का कोई लेखक नहीं।",
+    "रवींद्रनाथ ठाकुर ने 1907 में कलकत्ते के एक व्याख्यान में कहा था कि धरती मेरे खेत, तुम्हारे खेत और किसी तीसरे के खेत का जोड़ नहीं है, और साहित्य भी इसी तरह अलग-अलग लोगों की रचनाओं का जोड़ नहीं। इस कसौटी पर लेख आधा खरा है। हैरिसन का समुद्र खोयी चीज़ लौटाता है तो अगले ही टुकड़े में बाज़यार की मरी हुई औरत लौट आती है। दो किताबें सचमुच हाथ मिलाती हैं। ऐसा और होना चाहिए था। असादी का उपन्यास पिता के जीवन से निकला है, शारगुनोव का लूका पिता से लड़ता है, विक्तोरिये हानिशोवा की बेटी पिता के बदल जाने की वजह ढूंढती है। तीन पिता एक ही लेख में हैं और एक-दूसरे से नहीं मिलते।",
+    "भाषा पर भी एक शिकायत है। लेख में ‘अत्यंत’ सैंतीस बार आता है, ‘विलक्षण’ सत्रह बार। इतनी तारीफ़ के बाद किताबें एक जैसी चमकने लगती हैं। डेविड तोस्काना की ‘अंधी सेना’ में बीज़ान्टिन सम्राट बुल्गारियाई सैनिकों की आंखें निकलवा देता है। स्पेनी अख़बार एल एस्पान्योल की समीक्षा के मुताबिक़ कहानी एक अंधा सैनिक सुनाता है, और उसमें ठिठोली भी है। लेख में वह हंसी नहीं पहुंची, पहला चुंबन पहुंच गया। जबकि त्रिभुवन सादा लिखते हैं तो बात सीधी लगती है। हानिशोवा वाले टुकड़े में पिता चाय में बिस्कुट डुबो रहा है, उसे पोती का जन्मदिन याद है, और तभी उसके मुंह से नफ़रत का एक वाक्य फिसलता है।",
+    "उसी टुकड़े के आख़िर में वे मानते हैं कि दुनिया की तफ़्तीश पर निकला रिपोर्टर उनके अपने घर की घंटी बजा रहा है। लेख वहीं ख़त्म हो सकता था। फिर भी अंत में एक काम की चीज़ बची थी। शुरू में एक वाक्य था: ‘उस दिन हम दोनों कितने सुखी थे!’ अब वे ‘हम दोनों’ काटकर ‘मैं’ लिखते हैं और सामने वाली के हिस्से का पन्ना कोरा छोड़ देते हैं। ऊपर जिस ‘तुम’ से शिकायत थी, उसका जवाब ख़ुद लेख ने दे दिया। बार्न्स की किताब भी इसी जगह दुखती है। कर्कस की समीक्षा बताती है कि वहां कथावाचक ने स्टीफ़न और जीन से वादा किया था कि उन पर नहीं लिखेगा, और लिख दिया। त्रिभुवन का सवाल यह है:",
+    "इसके बाद वे उठकर खिड़की खोलते हैं, ताकि शीशे से टकराता कीड़ा बाहर जा सके। ‘मैंने खिड़की खोल दी है।’ लेख के सबसे सादे वाक्यों में एक यह भी है। मनुष्य का केंद्र से हटना इस लेख में किसी घोषणा से ज़्यादा इन दो छोटे कामों में दिखता है: एक कोरा छोड़ा हुआ पन्ना, और एक खुली खिड़की। जो पांच किताबें आख़िरी सूची तक नहीं पहुंचीं, वे भी शायद उसी कोरे पन्ने पर हैं। उनमें एक मारी गयी मॉडल है, एक बेरोज़गार औरत, एक अंधा सैनिक, एक पादरी का बेटा और एक जलता हुआ पिता। पढ़ने की शुरुआत इन्हीं से कीजिए।"
+   ],
+   "heads": [
+    [
+     2,
+     "नाम लेकर पुकारना"
+    ],
+    [
+     4,
+     "रिपोर्टर की नोटबुक"
+    ],
+    [
+     5,
+     "निष्कर्ष और सबूत"
+    ],
+    [
+     6,
+     "हर किताब के नीचे एक चिट्ठी"
+    ],
+    [
+     8,
+     "पढ़ी या सुनी"
+    ],
+    [
+     10,
+     "मुहर कहां लगती है"
+    ],
+    [
+     13,
+     "‘हम दोनों’ काटकर"
+    ]
+   ],
+   "verse": [
+    [
+     7,
+     "जिस दिन संसार को तुम्हारे हाथों की कोई आवश्यकता नहीं रहेगी,\nउस दिन उन्हें मेरी हथेलियों में रख देना।"
+    ],
+    [
+     13,
+     "तुम्हें प्रेम करने की स्वतंत्रता मुझे\nतुम्हारे सुख का इतिहास लिखने का अधिकार कब देती है?"
+    ]
+   ],
+   "nazar": [
+    "इस लेख के नीचे एक पाठक की टिप्पणी कहती है कि हिंदी इलाक़े में विदेशी किताबों में रुचि रखने वाले विरले हैं। लेख ख़ुद इसका जवाब है: उसके पास ख़बरें वाट्सऐप से आयीं, ज़्यादातर उम्र में बहुत छोटे दोस्तों से। यानी पाठक हैं, बिखरे हुए हैं। कमी उस पुल की है जो अंग्रेज़ी के बिना भी पार हो। इन पंद्रह में से दो-तीन किताबें भी सीधे चेक, जापानी या स्पेनिश से हिंदी में आ जाएं, तो अगले साल की सूची किसी और के पुरस्कारों की मोहताज नहीं रहेगी।"
+   ],
+   "sawal": "जिसे आप ‘हम’ कहते हैं, क्या सामने वाला भी उसे ‘हम’ कहेगा?",
+   "ref": [
+    [
+     "त्रिभुवन",
+     "जयपुर में रहने वाले वरिष्ठ पत्रकार और लेखक, भारत-पाक सीमा के एक गांव में जन्मे। किताबें: ‘कुछ इस तरह आना’, ‘शूद्र: एक लंबी कविता’ और ‘राष्ट्रवाद के नवपरिप्रेक्ष्य’।"
+    ],
+    [
+     "पियर बायार",
+     "फ़्रांसीसी आलोचक और मनोविश्लेषक (जन्म 1954)। 2007 की उनकी किताब का अंग्रेज़ी नाम है ‘हाउ टु टॉक अबाउट बुक्स यू हैवन्ट रेड’।"
+    ],
+    [
+     "पास्काल कासानोवा",
+     "फ़्रांसीसी आलोचक (1959-2018)। ‘द वर्ल्ड रिपब्लिक ऑफ़ लेटर्स’ (1999) में दिखाया कि साहित्य की दुनिया में भी राजधानियां और हाशिये होते हैं।"
+    ],
+    [
+     "विश्वसाहित्य",
+     "रवींद्रनाथ ठाकुर का फ़रवरी 1907 का व्याख्यान, कलकत्ते की नेशनल काउंसिल ऑफ़ एजुकेशन के न्योते पर। विषय तुलनात्मक साहित्य था, उन्होंने उसे ‘विश्वसाहित्य’ कहा।"
+    ],
+    [
+     "दोनबास",
+     "पूर्वी यूक्रेन का कोयला और कारख़ानों वाला इलाक़ा। 2014 में रूस समर्थक हथियारबंद गुटों और यूक्रेन की सेना के बीच लड़ाई यहीं शुरू हुई।"
+    ]
+   ]
+  },
+  "en": {
+   "h": "Fifteen books, one blank page: Tribhuvan on world literature in 2026",
+   "dek": "This long essay in Samalochan says human beings now want to step away from the centre of the world. But the fifteen books it stops at are doing something else: calling lost people by their names.",
+   "by": "Tribhuvan",
+   "pub": "Samalochan",
+   "date": "1 January 2027",
+   "lang": "Hindi",
+   "body": [
+    "Tribhuvan's essay holds two lists of fifteen books, and they are not the same list. In the first he stops at each book and writes about it. The second comes near the end, under the name ‘A suggestive reading list’. Ten books are on both, five change along the way, and the essay says nothing about it. The five that drop out are French, Russian, Japanese, Spanish and Czech. The five that come in are all in English. It may be a slip, but the knot of the whole essay is here. Its heart has gone to certain books, and its conclusion asks for certain others.",
+    "Published in Samalochan on 1 January, the essay runs to thirty-five sections. It opens with a dry purple petal found pressed in the pages of a French novel, and it returns there at the end. In between, so many books are named that the count goes far past the ‘fifteen’ of the title. Near the close Tribhuvan offers the essence of the year: human beings want to stand a little away from the centre of the universe they built themselves. It is a large claim. But read the pieces on the fifteen books with care, and nobody there is stepping aside. Someone is calling out to a missing person by name.",
+    "In Philippe Jaenada's novel the name of a model murdered in 1949 comes back, Louise Cansot. Hannah Lillith Assadi's Palestinian hero Sufien goes to Italy and becomes Franco Leone, and Tribhuvan wonders what could stop a neck from turning if someone called out the childhood name from behind. Rene Karabash's Bekia swears to live as a man to escape a marriage she does not want, and is called Matia. In Deng Yiguang's novel an orphan boy sets out in 1839 with plants for Kew Gardens in London, and Tribhuvan feels like turning over the plate on a tree to see whether the gardener's name is written on the back.",
+    "The deepest of these pieces is on Shida Bazyar's ‘Die Lücken’, in which a dead woman tells nine decades of her German village. Here the writer remembers his own village, 25 ML in Sri Ganganagar. ‘Two digits and two letters.’ Then he asks: if all the living people of a village decide that one person's name will never be spoken again, in how many days will that person's share of the lane become ours? In one line he ties this to the SIR, the intensive revision of India's voter rolls. A Jewish home in Germany and a canal village in Rajasthan arrive at the same question. What better proof could there be of having read world literature?",
+    "This is a reporter's eye, and it is the real strength of the essay. In M. John Harrison's novel the sea leaves on the shore a thing that has no name. The reporter opens his notebook, writes Kent against ‘where’, and gets stuck at ‘what’. On Jaenada he writes that in a newspaper the story is over once the body is identified, while the novel begins exactly there. With Carolyn Forché's poems as his occasion he invents a news editor who is striking out the names of the dead with a red pencil. Then the handwriting in the margin is recognised. It is his own. There is no truer scene in the whole essay.",
+    "Now test the conclusion on these same fifteen. The world beyond humans stands at the centre of two books: Deng's plants, and Philippe Vasset's journey on foot, which follows the power lines from below. Add Harrison and it is three. The other twelve hold memory, fathers, bodies, jobs. Perhaps that is why the final list brings in the poems of Sylvia Legris, Jorie Graham and Brenda Hillman: the sleep of plants, vanishing species, the dust of a house. With them come Ben Lerner, who works in the crack between memory and recording, and Rebecca Perry, who looks into a king's closed bedchamber. The conclusion rests most heavily on three poets to whom the essay gives one short paragraph each.",
+    "The build of these pieces is worth watching too. Each begins with a book and ends in a letter. In eleven of the fifteen a ‘you’ turns up somewhere. Where the book itself makes room for it, the manner opens out. On Vasset's power line Tribhuvan imagines the journey of the light by which someone is reading his letter: the light got there in an instant, he took a whole lifetime. On Julian Barnes's last book he catches love in old age by one button stuck in the wrong hole. In Margarita García Robayo there is a family tree of blood, and he remembers a woman who was no blood relation, yet was the one who taught him to speak.",
+    "But this same ‘you’ often evicts the woman in the book. Artificial intelligence has taken the job of Chito Kosagawa's heroine, and now she gathers the corpses of slain zombies. The essay first asks who taught her that her place in the world is only as large as the patch she sweeps. Then it turns her idle fingers into a shelter for the writer's own longings. The same happens with ‘Taiwan Travelogue’. The question was raised: the woman who translates for everyone, who will translate her silence? In answer the taste of a fruit came to the writer's own tongue, and the interpreter had already left the room. This is the line from the Kosagawa piece:",
+    "The French critic Pierre Bayard wrote a mischievous book about talking of books we have not read. He says there is no firm line between read and unread. Some books have been leafed through, some heard about, some forgotten. Tribhuvan's note of thanks brings news from this very region: messages from more than fifty friends, review magazines, the websites of prizes. He says some books stayed with him to the last page. Which ones, and in what language? Deng's novel is eight hundred thousand Chinese characters long. In the fifteen pieces not one sentence from any of the books is quoted. A small mark beside each title would have been enough: read, or heard about.",
+    "The cost shows in the piece on Sergei Shargunov's ‘Popovich’. In the essay Luka is a priest's son, in the eleventh class, reading Sartre, in love. A review by the Russian critic Galina Yuzefovich tells us that the story is set in 2014 and that Luka, having run away from home, gets as far as the border of Donbas, that is, where the war in Ukraine was beginning. Shargunov has also been elected twice to the Russian parliament. The essay mentions neither. We have not read the novel either, so this is no verdict on it. But when an essay asks whether poetry can bear witness to the crimes of its own ideology, its reporter should have given us this news.",
+    "Pascale Casanova read the world of literature as a republic with its own capitals. A writer from outside gets the stamp there and becomes a writer of the world. Tribhuvan knows this game. Speaking of Geetanjali Shree and Neelesh Raghuvanshi, he writes that a book must travel to a far country to be honoured in its own home. Even so, nine of his fifteen books arrive having won major prizes. Ten books from the neighbourhood, from Kabul to Tibet, come after the essay's last scene is over, in a sentence or two each. García Robayo's novel goes as far as Angola and the memory of slavery, yet there is no writer from Africa among these fifteen.",
+    "In a lecture in Calcutta in 1907 Rabindranath Tagore said that the earth is not the sum of my field, your field and someone else's field, and that literature, in the same way, is not the sum of works by separate people. By this test the essay is half true. Harrison's sea returns a lost thing, and in the very next piece Bazyar's dead woman returns. Two books really do shake hands. There should have been more of this. Assadi's novel comes out of her father's life, Shargunov's Luka fights his father, Viktorie Hanišová's daughter searches for the reason her father changed. Three fathers are in the same essay and never meet.",
+    "There is a complaint about the language as well. The word ‘atyant’ (extremely) comes thirty-seven times in the essay, ‘vilakshan’ (extraordinary) seventeen. After so much praise the books begin to shine alike. In David Toscana's ‘The Blind Army’ the Byzantine emperor has the eyes of Bulgarian soldiers put out. According to the review in the Spanish paper El Español, a blind soldier tells the story, and there is mockery in it too. That laughter did not reach the essay; a first kiss did. Yet when Tribhuvan writes plainly, it goes straight in. In the Hanišová piece a father is dipping a biscuit in his tea, he remembers his granddaughter's birthday, and just then a sentence of hatred slips from his mouth.",
+    "At the end of that piece he admits that the reporter who set out to investigate the world is ringing the bell of his own house. The essay could have ended there. Still, one useful thing was left for the close. Near the start there was a sentence: ‘How happy we both were that day!’ Now he strikes out ‘we both’, writes ‘I’, and leaves her side of the page blank. The complaint made above about that ‘you’ has been answered by the essay itself. Barnes's book hurts in the same place. The Kirkus review tells us that its narrator had promised Stephen and Jean he would not write about them, and then wrote. Tribhuvan's question is this:",
+    "After this he gets up and opens the window, so that an insect knocking against the glass can go out. ‘I have opened the window.’ It is among the plainest sentences in the essay. Stepping away from the centre shows here less in any declaration than in these two small acts: a page left blank, and a window opened. The five books that did not reach the final list may also be on that blank page. Among them are a murdered model, a woman without a job, a blind soldier, a priest's son and a burning father. Begin your reading with these."
+   ],
+   "heads": [
+    [
+     2,
+     "Calling by name"
+    ],
+    [
+     4,
+     "The reporter's notebook"
+    ],
+    [
+     5,
+     "The conclusion and the evidence"
+    ],
+    [
+     6,
+     "A letter at the foot of every book"
+    ],
+    [
+     8,
+     "Read, or heard about"
+    ],
+    [
+     10,
+     "Where the stamp is given"
+    ],
+    [
+     13,
+     "Striking out ‘we both’"
+    ]
+   ],
+   "verse": [
+    [
+     7,
+     "The day the world no longer needs your hands,\nput them in my palms."
+    ],
+    [
+     13,
+     "When does the freedom to love you give me\nthe right to write the history of your happiness?"
+    ]
+   ],
+   "nazar": [
+    "A reader's comment under this essay says that people interested in foreign books are rare in the Hindi region. The essay is itself the reply: its news came over WhatsApp, mostly from friends much younger than the writer. So the readers exist, and they are scattered. What is missing is a bridge that can be crossed without English. If even two or three of these fifteen came into Hindi straight from Czech, Japanese or Spanish, next year's list would not have to depend on other people's prizes."
+   ],
+   "sawal": "What you call ‘we’, would the other person call it ‘we’ too?",
+   "ref": [
+    [
+     "Tribhuvan",
+     "Senior journalist and writer living in Jaipur, born in a village on the India-Pakistan border. Books: ‘Kuchh is tarah aana’, ‘Shudra: ek lambi kavita’ and ‘Rashtravad ke navpariprekshya’."
+    ],
+    [
+     "Pierre Bayard",
+     "French critic and psychoanalyst (born 1954). His 2007 book is called ‘How to Talk About Books You Haven't Read’ in English."
+    ],
+    [
+     "Pascale Casanova",
+     "French critic (1959-2018). In ‘The World Republic of Letters’ (1999) she showed that the world of literature also has capitals and margins."
+    ],
+    [
+     "Visva-sahitya",
+     "Rabindranath Tagore's lecture of February 1907, given at the invitation of the National Council of Education in Calcutta. The subject was comparative literature; he called it ‘visva-sahitya’, world literature."
+    ],
+    [
+     "Donbas",
+     "The coal and factory region of eastern Ukraine. Fighting between Russia-backed armed groups and the Ukrainian army began here in 2014."
+    ]
+   ],
+   "photo_note": "Piles of French novels"
+  },
+  "ur": {
+   "h": "پندرہ کتابیں، ایک کورا صفحہ: 2026 کے عالمی ادب پر تریبھوون",
+   "dek": "سمالوچن پر چھپا یہ لمبا مضمون کہتا ہے کہ انسان اب دنیا کے مرکز سے ہٹنا چاہتا ہے۔ پر جن پندرہ کتابوں پر وہ رکتا ہے، وہ کچھ اور کر رہی ہیں: کھوئے ہوئے لوگوں کو ان کے نام سے پکار رہی ہیں۔",
+   "by": "تریبھوون",
+   "pub": "سمالوچن",
+   "date": "1 جنوری 2027",
+   "lang": "ہندی",
+   "body": [
+    "تریبھوون کے مضمون میں پندرہ کتابوں کی دو فہرستیں ہیں، اور دونوں ایک نہیں ہیں۔ پہلی میں وہ ہر کتاب پر رک کر لکھتے ہیں۔ دوسری آخر میں ہے، ’سجیسٹو ریڈنگ لسٹ‘ کے نام سے۔ دس کتابیں دونوں میں ہیں، پانچ راستے میں بدل گئیں، اور مضمون اس بارے میں کچھ نہیں کہتا۔ جو پانچ چھوٹ گئیں، وہ فرانسیسی، روسی، جاپانی، ہسپانوی اور چیک کی ہیں۔ جو پانچ آئیں، سب انگریزی کی ہیں۔ یہ بھول چوک بھی ہو سکتی ہے، پر پورے مضمون کی گرہ یہیں ہے۔ اس کا دل کچھ کتابوں پر آیا ہے، اور اس کا نتیجہ کچھ دوسری کتابیں مانگتا ہے۔",
+    "سمالوچن پر 1 جنوری کو چھپا یہ مضمون پینتیس حصوں میں ہے۔ شروعات ایک سوکھی بینگنی پنکھڑی سے ہوتی ہے، جو ایک فرانسیسی ناول کے صفحوں میں دبی ملی، اور انجام بھی وہیں لوٹتا ہے۔ بیچ میں اتنی کتابوں کے نام آتے ہیں کہ عنوان کے ’پندرہ‘ سے گنتی بہت آگے نکل جاتی ہے۔ آخر کے پاس تریبھوون سال کا نچوڑ رکھتے ہیں: انسان اپنی ہی بنائی ہوئی کائنات کے مرکز سے تھوڑا ہٹ کر کھڑا ہونا چاہتا ہے۔ بات بڑی ہے۔ پر پندرہ کتابوں والے ٹکڑے دھیان سے پڑھیے تو وہاں انسان ہٹ نہیں رہا۔ وہ کسی گم ہوئے انسان کو نام لے کر بلا رہا ہے۔",
+    "فلیپ ژینادا کے ناول میں 1949 میں ماری گئی ایک ماڈل کا نام لوٹتا ہے، لوئیز کانسو۔ ہینا للتھ اسدی کا فلسطینی ہیرو صوفیین اٹلی جا کر فرانکو لیونے ہو جاتا ہے، اور تریبھوون سوچتے ہیں کہ کوئی پیچھے سے بچپن کے نام سے پکار لے تو گردن کو مڑنے سے کون روکے گا۔ رینے کاراباش کی بیکیا ان چاہے بیاہ سے بچنے کے لیے مرد کی طرح جینے کی قسم کھاتی ہے اور متیا کہلاتی ہے۔ دینگ ییگوانگ کے ناول میں 1839 کا ایک یتیم لڑکا پودے لے کر لندن کے کیو گارڈنز چلتا ہے، اور تریبھوون کا من ہوتا ہے کہ پیڑ پر لگی تختی پلٹ کر دیکھیں، پیچھے مالی کا نام تو نہیں لکھا۔",
+    "ان میں سب سے گہرا ٹکڑا شیدا بازیار کے ’ڈی لیوکن‘ پر ہے، جہاں ایک مری ہوئی عورت اپنے جرمن گاؤں کی نو دہائیاں سناتی ہے۔ یہاں لکھنے والے کو اپنا گاؤں یاد آتا ہے، شری گنگا نگر کا 25 ایم ایل۔ ’دو ہندسے اور دو حرف۔‘ پھر وہ پوچھتے ہیں کہ گاؤں کے سارے زندہ لوگ طے کر لیں کہ کسی ایک کا نام اب نہیں لیا جائے گا، تو کتنے دن میں اس کے حصے کی گلی ہماری ہو جائے گی؟ ایک سطر میں وہ اسے ایس آئی آر، یعنی ووٹر لسٹ کی گہری جانچ سے جوڑ دیتے ہیں۔ جرمنی کا یہودی گھر اور راجستھان کا نہر والا گاؤں ایک ہی سوال پر آ ملتے ہیں۔ عالمی ادب پڑھنے کا اس سے اچھا ثبوت کیا ہوگا۔",
+    "یہ نظر ایک رپورٹر کی ہے، اور مضمون کی اصلی طاقت بھی وہی ہے۔ ایم جان ہیریسن کے ناول میں سمندر ایک ایسی چیز کنارے چھوڑ جاتا ہے جس کا کوئی نام نہیں۔ رپورٹر نوٹ بک کھولتا ہے، ’کہاں‘ کے آگے کینٹ لکھ دیتا ہے، اور ’کیا‘ پر اٹک جاتا ہے۔ ژینادا پر وہ لکھتے ہیں کہ اخبار میں شناخت ہوتے ہی خبر پوری ہو جاتی ہے، جبکہ ناول وہیں سے شروع ہوتا ہے۔ کیرولن فورشے کی نظموں کے بہانے وہ ایک نیوز ایڈیٹر گھڑتے ہیں جو لال پنسل سے مرے ہوؤں کے نام کاٹ رہا ہے۔ پھر حاشیے کی لکھاوٹ پہچانی جاتی ہے۔ وہ ان کی اپنی ہے۔ پورے مضمون میں اس سے کھرا منظر دوسرا نہیں۔",
+    "اب نتیجے کو انہی پندرہ پر پرکھیے۔ انسان سے باہر کی دنیا دو کتابوں کے بیچوں بیچ ہے: دینگ کے پودے، اور فلیپ واسے کا پیدل سفر، جو بجلی کی لائنوں کے نیچے نیچے چلتا ہے۔ ہیریسن کو جوڑ لیں تو تین۔ باقی بارہ میں یاد ہے، باپ ہیں، جسم ہے، نوکری ہے۔ شاید اسی لیے آخری فہرست میں سلویا لیگرس، جوری گراہم اور برینڈا ہلمین کی نظمیں آتی ہیں: پودوں کی نیند، مٹتی ہوئی نسلیں، گھر کی دھول۔ ساتھ میں بین لرنر، جن کے یہاں یاد اور ریکارڈنگ کے بیچ کی دراڑ ہے، اور ریبیکا پیری، جو راجا کی بند خواب گاہ میں جھانکتی ہیں۔ نتیجے کا سب سے زیادہ بوجھ ان تین شاعروں پر ہے جنہیں مضمون ایک ایک چھوٹا پیراگراف دیتا ہے۔",
+    "ان ٹکڑوں کی بناوٹ بھی دیکھنے لائق ہے۔ شروعات کتاب سے ہوتی ہے اور انجام کسی چٹھی پر۔ پندرہ میں سے گیارہ میں کہیں نہ کہیں ایک ’تم‘ آ جاتا ہے۔ جہاں کتاب خود اس کی جگہ دیتی ہے، وہاں یہ ڈھنگ کھلتا ہے۔ واسے کی بجلی کی لائن پر تریبھوون اس روشنی کا سفر سوچتے ہیں جس میں کوئی ان کا خط پڑھ رہی ہے: روشنی ایک پل میں پہنچ گئی، انہیں پوری عمر لگی۔ جولین بارنز کی آخری کتاب پر وہ بڑھاپے کے پیار کو غلط کاج میں پھنسے ایک بٹن سے پکڑ لیتے ہیں۔ مارگریتا گارسیا روبایو کے یہاں خون کا شجرہ ہے، اور وہ اس عورت کو یاد کرتے ہیں جس سے خون کا رشتہ نہیں تھا، پر بولنا اسی نے سکھایا۔",
+    "مگر یہی ’تم‘ کئی بار کتاب کی عورت کو بے دخل کر دیتا ہے۔ چیتو کوساگاوا کی ہیروئن کی نوکری مصنوعی ذہانت لے گئی، اور اب وہ مارے گئے زومبیوں کی لاشیں سمیٹتی ہے۔ مضمون پہلے پوچھتا ہے کہ اسے کس نے سکھایا کہ دنیا میں اس کی جگہ اتنی ہی ہے جتنی وہ بہارتی ہے۔ پھر اس کی خالی انگلیوں کو لکھنے والے کی اپنی حسرتوں کا ٹھکانا بنا دیتا ہے۔ ’تائیوان ٹریولاگ‘ میں بھی یہی ہوا۔ سوال اٹھا کہ جو عورت سب کے لیے ترجمہ کرتی ہے، اس کی چپ کا ترجمہ کون کرے گا۔ جواب میں لکھنے والے کی اپنی زبان پر ایک پھل کا ذائقہ آ گیا، اور ترجمان کمرے سے جا چکی تھی۔ کوساگاوا والے ٹکڑے کی سطر یہ ہے:",
+    "فرانسیسی نقاد پیئر بایار نے ایک شرارتی کتاب لکھی ہے، ان کتابوں پر بات کرنے کے بارے میں جو ہم نے پڑھی نہیں۔ ان کا کہنا ہے کہ پڑھے اور ان پڑھے کے بیچ کوئی پکی لکیر نہیں ہوتی۔ کچھ کتابیں پلٹی ہوئی ہوتی ہیں، کچھ سنی ہوئی، کچھ بھولی ہوئی۔ تریبھوون کا شکریہ نامہ اسی علاقے کی خبر دیتا ہے: پچاس سے زیادہ دوستوں کے پیغام، تبصرے کے رسالے، انعاموں کی ویب سائٹیں۔ وہ کہتے ہیں کہ کچھ کتابیں آخری صفحے تک ساتھ رہیں۔ کون سی، اور کس زبان میں؟ دینگ کا ناول آٹھ لاکھ چینی حرفوں کا ہے۔ پندرہ ٹکڑوں میں کسی کتاب کا ایک بھی جملہ نقل نہیں کیا گیا۔ ہر کتاب کے آگے ایک چھوٹا سا نشان کافی ہوتا: پڑھی، یا سنی۔",
+    "اس کی قیمت سرگئی شارگونوف کے ’پوپووچ‘ پر دکھتی ہے۔ مضمون میں لوکا پادری کا بیٹا ہے، گیارہویں میں ہے، سارتر پڑھتا ہے، پیار میں ہے۔ روسی نقاد گالینا یوزیفووچ کا تبصرہ بتاتا ہے کہ کہانی 2014 کی ہے اور گھر سے بھاگا لوکا دونباس کی سرحد تک پہنچتا ہے، یعنی وہاں، جہاں یوکرین کی جنگ شروع ہو رہی تھی۔ شارگونوف روس کی پارلیمنٹ کے لیے دو بار چنے بھی گئے ہیں۔ مضمون دونوں باتیں نہیں بتاتا۔ ناول ہم نے بھی نہیں پڑھا، اس لیے یہ اس پر فیصلہ نہیں ہے۔ پر جو مضمون پوچھتا ہے کہ شاعری اپنے نظریے کے جرائم کی گواہی دے سکتی ہے یا نہیں، اس کے رپورٹر کو یہ خبر دینی تھی۔",
+    "پاسکال کاسانووا نے ادب کی دنیا کو ایک ایسی جمہوریہ کی طرح پڑھا تھا جس کی اپنی راجدھانیاں ہیں۔ باہر کا ادیب وہیں سے مہر لگوا کر دنیا کا ادیب بنتا ہے۔ تریبھوون یہ کھیل پہچانتے ہیں۔ گیتانجلی شری اور نیلیش رگھوونشی کے بہانے وہ لکھتے ہیں کہ اپنے گھر میں مان پانے کے لیے کتاب کو دور دیس جانا پڑتا ہے۔ پھر بھی ان کی پندرہ میں سے نو کتابیں بڑے انعام جیت کر آئی ہیں۔ کابل سے تبت تک کے پڑوس کی دس کتابیں مضمون کا آخری منظر پورا ہو جانے کے بعد آتی ہیں، ایک ایک دو دو جملوں میں۔ روبایو کا ناول انگولا اور غلامی کی یاد تک جاتا ہے، پر ان پندرہ میں افریقہ کا کوئی ادیب نہیں۔",
+    "رابندر ناتھ ٹیگور نے 1907 میں کلکتے کے ایک لیکچر میں کہا تھا کہ دھرتی میرے کھیت، تمہارے کھیت اور کسی تیسرے کے کھیت کا جوڑ نہیں ہے، اور ادب بھی اسی طرح الگ الگ لوگوں کی تحریروں کا جوڑ نہیں۔ اس کسوٹی پر مضمون آدھا کھرا ہے۔ ہیریسن کا سمندر کھوئی چیز لوٹاتا ہے تو اگلے ہی ٹکڑے میں بازیار کی مری ہوئی عورت لوٹ آتی ہے۔ دو کتابیں سچ مچ ہاتھ ملاتی ہیں۔ ایسا اور ہونا چاہیے تھا۔ اسدی کا ناول باپ کی زندگی سے نکلا ہے، شارگونوف کا لوکا باپ سے لڑتا ہے، وکتوریے ہانیشووا کی بیٹی باپ کے بدل جانے کی وجہ ڈھونڈتی ہے۔ تین باپ ایک ہی مضمون میں ہیں اور ایک دوسرے سے نہیں ملتے۔",
+    "زبان پر بھی ایک شکایت ہے۔ مضمون میں ’اتینت‘ (بے حد) سینتیس بار آتا ہے، ’وِلکشن‘ (انوکھا) سترہ بار۔ اتنی تعریف کے بعد کتابیں ایک جیسی چمکنے لگتی ہیں۔ ڈیوڈ توسکانا کی ’اندھی فوج‘ میں بازنطینی شہنشاہ بلغاریائی سپاہیوں کی آنکھیں نکلوا دیتا ہے۔ ہسپانوی اخبار ایل ایسپانیول کے تبصرے کے مطابق کہانی ایک اندھا سپاہی سناتا ہے، اور اس میں ٹھٹھولی بھی ہے۔ مضمون میں وہ ہنسی نہیں پہنچی، پہلا بوسہ پہنچ گیا۔ جبکہ تریبھوون سادہ لکھتے ہیں تو بات سیدھی لگتی ہے۔ ہانیشووا والے ٹکڑے میں باپ چائے میں بسکٹ ڈبو رہا ہے، اسے پوتی کی سالگرہ یاد ہے، اور تبھی اس کے منہ سے نفرت کا ایک جملہ پھسلتا ہے۔",
+    "اسی ٹکڑے کے آخر میں وہ مانتے ہیں کہ دنیا کی تفتیش پر نکلا رپورٹر ان کے اپنے گھر کی گھنٹی بجا رہا ہے۔ مضمون وہیں ختم ہو سکتا تھا۔ پھر بھی آخر میں ایک کام کی چیز بچی تھی۔ شروع میں ایک جملہ تھا: ’اس دن ہم دونوں کتنے سکھی تھے!‘ اب وہ ’ہم دونوں‘ کاٹ کر ’میں‘ لکھتے ہیں اور سامنے والی کے حصے کا صفحہ کورا چھوڑ دیتے ہیں۔ اوپر جس ’تم‘ سے شکایت تھی، اس کا جواب خود مضمون نے دے دیا۔ بارنز کی کتاب بھی اسی جگہ دکھتی ہے۔ کرکس کا تبصرہ بتاتا ہے کہ وہاں راوی نے اسٹیفن اور جین سے وعدہ کیا تھا کہ ان پر نہیں لکھے گا، اور لکھ دیا۔ تریبھوون کا سوال یہ ہے:",
+    "اس کے بعد وہ اٹھ کر کھڑکی کھولتے ہیں، تاکہ شیشے سے ٹکراتا کیڑا باہر جا سکے۔ ’میں نے کھڑکی کھول دی ہے۔‘ مضمون کے سب سے سادہ جملوں میں ایک یہ بھی ہے۔ انسان کا مرکز سے ہٹنا اس مضمون میں کسی اعلان سے زیادہ ان دو چھوٹے کاموں میں دکھتا ہے: ایک کورا چھوڑا ہوا صفحہ، اور ایک کھلی کھڑکی۔ جو پانچ کتابیں آخری فہرست تک نہیں پہنچیں، وہ بھی شاید اسی کورے صفحے پر ہیں۔ ان میں ایک ماری گئی ماڈل ہے، ایک بے روزگار عورت، ایک اندھا سپاہی، ایک پادری کا بیٹا اور ایک جلتا ہوا باپ۔ پڑھنے کی شروعات انہی سے کیجیے۔"
+   ],
+   "heads": [
+    [
+     2,
+     "نام لے کر پکارنا"
+    ],
+    [
+     4,
+     "رپورٹر کی نوٹ بک"
+    ],
+    [
+     5,
+     "نتیجہ اور ثبوت"
+    ],
+    [
+     6,
+     "ہر کتاب کے نیچے ایک چٹھی"
+    ],
+    [
+     8,
+     "پڑھی یا سنی"
+    ],
+    [
+     10,
+     "مہر کہاں لگتی ہے"
+    ],
+    [
+     13,
+     "’ہم دونوں‘ کاٹ کر"
+    ]
+   ],
+   "verse": [
+    [
+     7,
+     "جس دن دنیا کو تمہارے ہاتھوں کی کوئی ضرورت نہیں رہے گی،\nاس دن انہیں میری ہتھیلیوں میں رکھ دینا۔"
+    ],
+    [
+     13,
+     "تمہیں پیار کرنے کی آزادی مجھے\nتمہارے سکھ کی تاریخ لکھنے کا حق کب دیتی ہے؟"
+    ]
+   ],
+   "nazar": [
+    "اس مضمون کے نیچے ایک قاری کا تبصرہ کہتا ہے کہ ہندی علاقے میں غیر ملکی کتابوں میں دلچسپی رکھنے والے کم ہی ہیں۔ مضمون خود اس کا جواب ہے: اس کے پاس خبریں واٹس ایپ سے آئیں، زیادہ تر عمر میں بہت چھوٹے دوستوں سے۔ یعنی قاری ہیں، بکھرے ہوئے ہیں۔ کمی اس پل کی ہے جو انگریزی کے بغیر بھی پار ہو۔ ان پندرہ میں سے دو تین کتابیں بھی سیدھے چیک، جاپانی یا ہسپانوی سے ہندی میں آ جائیں، تو اگلے سال کی فہرست کسی اور کے انعاموں کی محتاج نہیں رہے گی۔"
+   ],
+   "sawal": "جسے آپ ’ہم‘ کہتے ہیں، کیا سامنے والا بھی اسے ’ہم‘ کہے گا؟",
+   "ref": [
+    [
+     "تریبھوون",
+     "جے پور میں رہنے والے سینئر صحافی اور ادیب، بھارت پاک سرحد کے ایک گاؤں میں پیدا ہوئے۔ کتابیں: ’کچھ اس طرح آنا‘، ’شودر: ایک لمبی کویتا‘ اور ’راشٹرواد کے نوپری پریکشیہ‘۔"
+    ],
+    [
+     "پیئر بایار",
+     "فرانسیسی نقاد اور ماہر تحلیل نفسی (پیدائش 1954)۔ 2007 کی ان کی کتاب کا انگریزی نام ہے ’ہاؤ ٹو ٹاک اباؤٹ بکس یو ہیونٹ ریڈ‘۔"
+    ],
+    [
+     "پاسکال کاسانووا",
+     "فرانسیسی نقاد (1959-2018)۔ ’دی ورلڈ ریپبلک آف لیٹرز‘ (1999) میں دکھایا کہ ادب کی دنیا میں بھی راجدھانیاں اور حاشیے ہوتے ہیں۔"
+    ],
+    [
+     "وشو ساہتیہ",
+     "رابندر ناتھ ٹیگور کا فروری 1907 کا لیکچر، کلکتے کی نیشنل کونسل آف ایجوکیشن کی دعوت پر۔ موضوع تقابلی ادب تھا، انہوں نے اسے ’وشو ساہتیہ‘ یعنی عالمی ادب کہا۔"
+    ],
+    [
+     "دونباس",
+     "مشرقی یوکرین کا کوئلے اور کارخانوں والا علاقہ۔ 2014 میں روس کے حامی مسلح گروہوں اور یوکرین کی فوج کے بیچ لڑائی یہیں شروع ہوئی۔"
+    ]
+   ],
+   "photo_note": "فرانسیسی ناولوں کے ڈھیر"
+  }
+ }
+]
