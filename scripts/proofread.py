@@ -102,6 +102,8 @@ def check_para_end(rep, f, where, p):
         rep.add("error", f, where, "ख़ाली अनुच्छेद")
         return
     t = re.sub(r"\s\[\d{1,2}\]$", "", t)          # आख़िर का संदर्भ-अंक "[3]" (w.fn वाले लेख)
+    if t.startswith("[[takhti:"):                   # नामों की तख़्ती: वाक्य नहीं, सूची
+        return
     if not re.search(f"[{DEV}]", t):                # पूरा अनुच्छेद अंग्रेज़ी में उद्धृत (जैसे लेखक का भेजा पत्र)
         return
     if not re.search(r"([।!?…]|:)($|[”’\"')\]]$)", t):  # ":" पर ख़त्म = आगे उद्धरण
