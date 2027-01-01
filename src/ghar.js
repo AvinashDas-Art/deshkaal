@@ -4,12 +4,13 @@
    रूप: src/ghar.css, चाल: src/ghar-client.js, तस्वीरें: data/pahar.json, नियम: DESIGN.md */
 const fs = require("fs");
 
-/* ऋत्विक घटक की पट्टी (patti) हर पहर में सबसे ऊपर (मालिक, 31 दिसंबर 2026) */
+/* मालिक, 1 जनवरी 2027, सुबह 9:23: काशीनाथ सिंह (kashi) सबसे ऊपर, खेला (kahani) हमसफ़र के ठीक ऊपर, ऋत्विक घटक की पट्टी (patti) खेला की पुरानी जगह।
+   kashi और kahani सिर्फ़ 1 जनवरी के अंक में हैं; 2 से 6 जनवरी तक पट्टी इसी नीचे वाली जगह रहती है, आमुख सबसे ऊपर। */
 const KRAM = {
-  subah: "patti upar ghatak sawal kashi ham lekha chittha kahani khaas morche nazar moh rapat toon gaon film sarai judo",
-  dopahar: "patti upar ghatak sawal kashi ham lekha morche kahani khaas nazar chittha moh gaon rapat toon film sarai judo",
-  shaam: "patti upar ghatak sawal kashi ham lekha rapat toon kahani khaas film gaon moh nazar morche chittha sarai judo",
-  raat: "patti upar ghatak sawal kashi ham lekha sarai kahani khaas film moh gaon rapat toon nazar morche chittha judo"
+  subah: "kashi upar ghatak sawal kahani ham lekha chittha patti khaas morche nazar moh rapat toon gaon film sarai judo",
+  dopahar: "kashi upar ghatak sawal kahani ham lekha morche patti khaas nazar chittha moh gaon rapat toon film sarai judo",
+  shaam: "kashi upar ghatak sawal kahani ham lekha rapat toon patti khaas film gaon moh nazar morche chittha sarai judo",
+  raat: "kashi upar ghatak sawal kahani ham lekha sarai patti khaas film moh gaon rapat toon nazar morche chittha judo"
 };
 
 /* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) ghatak (सिर्फ़ 30 दिसंबर 2026) और lekha (सिर्फ़ 31 दिसंबर 2026) इस गिनती में नहीं आते */
@@ -153,7 +154,6 @@ function rooms(c) {
   if (c.ghatak) R.push(c.ghatak);
   if (c.lekha) R.push(c.lekha);
   /* 1 जनवरी 2027: काशीनाथ सिंह (id="r-kashi") और ज्योति शोभा की कहानी (id="r-kahani"); जगह KRAM में */
-  if (c.kashi) R.push(c.kashi);
   if (c.kahani) R.push(c.kahani);
 
   /* आमुख */
@@ -217,7 +217,8 @@ ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class=
 <p class="g-aur">${m.aur}</p><div class="g-chuno" role="group" aria-label="${m.aur}">${BAHAS.map((B, i) => `<button type="button" data-n="${B[0]}" data-h="${esc(B[2][LG][0])}" data-b="${esc(B[2][LG][1])}" data-u="${u(B)}" aria-label="${esc(B[2][LG][0])}, ${B[0]} ${m.tip}" aria-pressed="${!i}">${B[0]}</button>`).join("")}</div>
 <a class="g-chalo" href="${c.mohalla}" target="_blank" rel="noopener">${m.cta}</a></div>`)); }
 
-  if (c.patti) R.unshift(c.patti);
+  if (c.kashi) R.unshift(c.kashi);
+  if (c.patti) R.push(c.patti);
   R.push(`<div id="r-judo" class="wrap g-judo">${c.connect}</div>`);
   return R.join("\n") + `<script>DKP.saja(DKP.pehla)</script>`;
 }
