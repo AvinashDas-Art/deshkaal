@@ -6,7 +6,7 @@
    "bg": [176, 28, 24], "motif": "pen-chain",
    "strips": [{"t": "भारत में रोक", "x": 90, "y": 120, "r": -6, "style": "paper|ink|red", "px": 44}],
    "stamp": {"t": "राष्ट्रविरोधी?", "x": 760, "y": 640, "r": -9, "px": 78}}
-motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल), forest-ash (जलता जंगल, ठूंठ, नीचे जड़ें और धातु की गांठें), museum-tunnel (दो संग्रहालय, उनके नीचे सिक्कों वाली सुरंग, कटे पेड़ों के ठूंठ). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
+motif: pen-chain (क़लम पर ज़ंजीर और ताला), coin-stairs (पीढ़ियों की सीढ़ी पर घटती सिक्कों की ढेरी), ballot-scissors (मतपेटी, कटी लकीर, कैंची और सड़क), books (किताबों की ढेरी), city (शहर की इमारतें), window (रोशनी वाली खिड़की), moon (चांद, तारे और क़लम), bare-tree (नुचे फूल, झड़े पत्ते वाला पेड़, ज़मीन में पाताल तक जड़ें), desert-steps (रेगिस्तान के टीले पर पांवों के निशान और बसंत के फूल), forest-ash (जलता जंगल, ठूंठ, नीचे जड़ें और धातु की गांठें), museum-tunnel (दो संग्रहालय, उनके नीचे सिक्कों वाली सुरंग, कटे पेड़ों के ठूंठ), jayastambh (सूर्योदय के आगे खड़ा जयस्तंभ, उस पर 49 नामों की पट्टिकाएँ, जिनमें 22 नीली). वैकल्पिक: "dark" और "halftone" (RGB) पृष्ठभूमि के रंग के हिसाब से.
   नये मोटिफ़ MOTIFS{} में जोड़ें.
 सारी तस्वीरें ख़ुद कोड से खिंचती हैं: कोई असली व्यक्ति, लोगो या किसी का कार्टून इसमें नहीं आता.
 """
@@ -1005,7 +1005,85 @@ def motif_baarish_kamra(canvas, rnd, size):
     canvas.alpha_composite(rain)
 
 
-MOTIFS = {"baarish-kamra": motif_baarish_kamra, "pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash, "museum-tunnel": motif_museum_tunnel}
+def motif_jayastambh(canvas, rnd, size):
+    """जयस्तंभ: सूर्योदय के आगे खड़ा पत्थर का स्तंभ, उस पर 49 नामों की पट्टिकाएँ।
+
+    पट्टिकाओं में से 22 नीली हैं: लेख में दर्ज 49 नामों में से 22 महार सैनिकों के हैं।
+    यह ऐतिहासिक नामों की नक़ल नहीं, स्मृति की प्रतीकात्मक आकृति है।
+    """
+    W, H = size
+    cx = W * 0.695
+    scx, scy, R = cx, 378, 258
+    # सूर्य की महीन किरणें: काग़ज़ की कटी पट्टियों की तरह
+    rays = Image.new("RGBA", (v(W), v(H)), (0, 0, 0, 0))
+    rd = ImageDraw.Draw(rays)
+    for k in range(32):
+        a = 2 * math.pi * k / 32 + 0.06
+        r0 = R + 26
+        r1 = R + (178 if k % 2 == 0 else 128)
+        a0, a1 = a - 0.017, a + 0.017
+        rd.polygon([
+            (v(scx + r0 * math.cos(a)), v(scy + r0 * math.sin(a))),
+            (v(scx + r1 * math.cos(a0)), v(scy + r1 * math.sin(a0))),
+            (v(scx + r1 * math.cos(a1)), v(scy + r1 * math.sin(a1))),
+        ], fill=(246, 216, 166, 48 if k % 2 == 0 else 25))
+    canvas.alpha_composite(rays)
+    sun_disc(canvas, rnd, scx, scy, R, col=(242, 197, 126), ht=(218, 159, 86))
+
+    stone = (224, 204, 165)
+    stone_hi = (243, 228, 198)
+    stone_lo = (166, 140, 101)
+    stone_edge = (110, 88, 59)
+
+    # चौकोर चबूतरा और आधार
+    paper_block(canvas, rnd, cx - 158, 783, 316, 34, (136, 114, 82))
+    paper_block(canvas, rnd, cx - 132, 746, 264, 44, (192, 166, 124))
+    paper_block(canvas, rnd, cx - 109, 712, 218, 42, (210, 186, 144))
+    d = ImageDraw.Draw(canvas)
+    for yy, ww in [(763, 250), (728, 206), (721, 198)]:
+        d.line((v(cx - ww / 2), v(yy), v(cx + ww / 2), v(yy)), fill=stone_lo + (255,), width=v(2))
+
+    # स्तंभ की देह: ऊपर थोड़ी पतली, नीचे चौड़ी
+    shaft = [(cx - 86, 198), (cx + 86, 198), (cx + 98, 712), (cx - 98, 712)]
+    paper_poly(canvas, rnd, shaft, stone, amp=1.5, step=17, off=(9, 12), blur=8, alpha=140)
+    # बायीं और दायीं सतहों की रोशनी
+    d = ImageDraw.Draw(canvas)
+    d.polygon([(v(cx - 86), v(198)), (v(cx - 72), v(198)), (v(cx - 82), v(712)), (v(cx - 98), v(712))], fill=stone_hi + (255,))
+    d.polygon([(v(cx + 76), v(198)), (v(cx + 86), v(198)), (v(cx + 98), v(712)), (v(cx + 86), v(712))], fill=stone_lo + (255,))
+    d.line((v(cx - 70), v(200), v(cx - 80), v(710)), fill=(196, 173, 135, 255), width=v(2))
+    d.line((v(cx + 68), v(200), v(cx + 78), v(710)), fill=(182, 157, 117, 255), width=v(2))
+    # पत्थर के जोड़ और छोटी दरारें
+    for yy in (256, 390, 522, 654):
+        half = 86 + 12 * (yy - 198) / 514
+        d.line((v(cx - half + 5), v(yy), v(cx + half - 5), v(yy)), fill=(190, 165, 126, 255), width=v(2))
+    for (x0, y0, x1, y1) in [(cx + 58, 330, cx + 67, 346), (cx - 53, 566, cx - 59, 582), (cx + 72, 590, cx + 78, 610)]:
+        d.line((v(x0), v(y0), v(x1), v(y1)), fill=(168, 142, 104, 255), width=v(2))
+
+    # शीर्ष: सीढ़ीनुमा शिरोभाग
+    paper_block(canvas, rnd, cx - 137, 143, 274, 32, (224, 203, 163))
+    paper_block(canvas, rnd, cx - 118, 171, 236, 25, (201, 176, 133))
+    d = ImageDraw.Draw(canvas)
+    d.line((v(cx - 119), v(160), v(cx + 119), v(160)), fill=stone_lo + (255,), width=v(2))
+    d.line((v(cx - 104), v(183), v(cx + 104), v(183)), fill=stone_edge + (200,), width=v(2))
+
+    # नामों का फलक: 7 x 7 = 49 पट्टिकाएँ; इनमें 22 महार नामों की प्रतीकात्मक नीली पट्टिकाएँ
+    d.rounded_rectangle((v(cx - 82), v(232), v(cx + 82), v(688)), radius=v(8), fill=(174, 149, 109, 255), outline=stone_edge + (255,), width=v(3))
+    d.rounded_rectangle((v(cx - 76), v(238), v(cx + 76), v(682)), radius=v(5), fill=(151, 127, 91, 255), outline=(120, 99, 70, 255), width=v(2))
+    blue_positions = set(rnd.sample(range(49), 22))
+    for i in range(49):
+        row, col = divmod(i, 7)
+        px0 = cx - 75 + col * 22
+        py0 = 251 + row * 56
+        if i in blue_positions:
+            face, edge, ink = (35, 80, 164), (218, 180, 98), (231, 223, 203)
+        else:
+            face, edge, ink = (206, 182, 141), (112, 91, 63), (89, 73, 52)
+        d.rounded_rectangle((v(px0), v(py0), v(px0 + 18), v(py0 + 34)), radius=v(4), fill=face + (255,), outline=edge + (255,), width=v(2))
+        d.line((v(px0 + 4), v(py0 + 12), v(px0 + 14), v(py0 + 12)), fill=ink + (255,), width=v(2))
+        d.line((v(px0 + 4), v(py0 + 21), v(px0 + 11), v(py0 + 21)), fill=ink + (255,), width=v(2))
+
+
+MOTIFS = {"baarish-kamra": motif_baarish_kamra, "pen-chain": motif_pen_chain, "coin-stairs": motif_coin_stairs, "books": motif_books, "city": motif_city, "window": motif_window, "moon": motif_moon, "ship-ladder": motif_ship_ladder, "ballot-scissors": motif_ballot_scissors, "bare-tree": motif_bare_tree, "desert-steps": motif_desert_steps, "forest-ash": motif_forest_ash, "museum-tunnel": motif_museum_tunnel, "jayastambh": motif_jayastambh}
 
 
 def build(spec):
