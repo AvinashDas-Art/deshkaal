@@ -710,8 +710,8 @@ function homePage() {
   ${VH.bandItem(LG) ? "" : weeklyBand()}
   ${vis.length ? `<section class="visesh-band"><div class="sechead sec-visesh"><h3>${LG === "en" ? "Special feature" : LG === "ur" ? "خصوصی تحریر" : "विशेष आलेख"}</h3><p>${LG === "en" ? "One piece worth a pause" : LG === "ur" ? "ایک تحریر جو ٹھہر کر پڑھنے کی ہے" : "एक टिप्पणी, जो ठहरकर पढ़ने लायक़ है"}</p></div>${vis.map(a => `<article class="visesh"><a href="${href(a)}">${art(a)}<div class="in"><p class="kicker">${cn(a.cat)} · ${esc(a.by)}</p><h3>${esc(a.h)}</h3><p class="dek">${esc(a.dek)}</p><span class="vmore">${LG === "en" ? "Read the piece →" : LG === "ur" ? "پوری تحریر پڑھیں ←" : "पूरा आलेख पढ़ें →"}</span></div></a></article>`).join("")}</section>` : ""}`;
   const ghar = { AK, LG, PRE, T, esc, href, imgSrc, art, credit, saveBtn, splitHead, readMin, listenMin, dayLabel, dayNo, ytThumb, today, L, kick: M ? T.sec.morcha[0] : T.sec.amukh[0],
-    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, ghatak: RG.front(LG), patti: RG.patti(LG), lekha: LK.front(LG), kashi: KS.front(HS, LG, today.date), kahani: KH.front(LG), connect: connect() };
-  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, extraHead: (AK.on(L) ? AK.head() : "") + (ghar.ghatak || ghar.patti ? RG.head : "") + (ghar.lekha ? LK.head : "") + (ghar.kashi ? KS.head() : "") + (ghar.kahani ? KH.head : ""), tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
+    HS, VH, khabar, jan, vichar, pari, vid, lits, toon: PS.frontOn ? null : toonRoom(), mohalla: ML.on ? ML.URL : "", upar, khaas, ghatak: RG.front(LG), patti: RG.patti(LG), lekha: LK.front(LG), kashi: KS.front(HS, LG, today.date), kahani: KH.front(LG), pattiyan: PT.room(LG), connect: connect() };
+  return layout({ title: "", desc: T.homeDesc(dayLabel(today.date), today.items.length), url: PRE + "/", body: GH.rooms(ghar), ghar, extraHead: (AK.on(L) ? AK.head() : "") + (ghar.pattiyan ? PT.head : "") + (ghar.ghatak || ghar.patti ? RG.head : "") + (ghar.lekha ? LK.head : "") + (ghar.kashi ? KS.head() : "") + (ghar.kahani ? KH.head : ""), tab: "home", catOn: "सब", alt: { hi: "/", en: "/en/", ur: "/ur/" } });
 }
 
 const isVid = a => !!(a.yt || a.ia);
@@ -877,6 +877,8 @@ const LK = require("./src/lekha.js")({ layout: (...a) => layout(...a), esc, SITE
 const RG = require("./src/ghatak.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, SITE, LATEST: LATEST_DAY, supportEnd });
 /* ज्योति शोभा की कहानी "खेला": 1 जनवरी 2027 के होमपेज पर, और अपना पन्ना /khela/ */
 const KH = require("./src/kahani.js")({ layout: (...a) => layout(...a), charcha: (t, q, l) => CHARCHA({ thread: t, lg: l, prompt: q, v: AV }), esc, SITE, LATEST: LATEST_DAY, supportEnd });
+/* होमपेज के सबसे नीचे तीन छोटी पट्टियां, 2 जनवरी 2027 से */
+const PT = require("./src/pattiyan.js")({ KS, KH, RG, HS, LATEST: LATEST_DAY });
 const NI = require("./src/newissue.js")({ esc, IST_TODAY });
 const AK = require("./src/amukh-khaas.js"); // आमुख की ख़ास प्रस्तुतियां (`roop`)
 const GH = require("./src/ghar.js"); // होमपेज "चार पहर"
@@ -1097,6 +1099,7 @@ out("kashi.css", fs.readFileSync("src/kashi.css", "utf8"));
 out("kashi.js", fs.readFileSync("src/kashi-client.js", "utf8"));
 out("amukh-khaas.css", fs.readFileSync("src/amukh-khaas.css", "utf8"));
 out("amukh-khaas.js", fs.readFileSync("src/amukh-khaas-client.js", "utf8"));
+out("pattiyan.css", fs.readFileSync("src/pattiyan.css", "utf8"));
 out("kahani.css", fs.readFileSync("src/kahani.css", "utf8"));
 out("kahani.js", fs.readFileSync("src/kahani-client.js", "utf8"));
 out("lekha.css", fs.readFileSync("src/lekha.css", "utf8"));

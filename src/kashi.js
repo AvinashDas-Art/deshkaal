@@ -51,6 +51,13 @@ module.exports = function ({ layout, charcha, esc, SITE, supportEnd }) {
 <div class="ks-neeche"><a class="ks-btn" href="${u}">${t.padho}</a>${lekhak(w, lg)}</div>${baras(lg)}</div></section>`;
   }
 
+  /* 2 जनवरी 2027 से होमपेज के सबसे नीचे छोटी पट्टी: src/pattiyan.js */
+  function patti(HS, lg) {
+    const w0 = HS.ALL.find(w => w.roop === "kashi"); if (!w0 || !HS.has(lg)(w0)) return "";
+    const w = HS.loc(w0, lg), t = X[lg];
+    return `<a class="pt pt-kashi" href="${HS.url(w0, lg)}"><img src="${M}tel.webp" width="2400" height="1563" alt="${esc(t.telA)}" loading="lazy" decoding="async"><span class="pt-baat"><small>${esc(t.nabbe)}</small><strong>${esc(w.h)}</strong><em>${t.sans}: <b>${esc(w.by)}</b></em></span></a>`;
+  }
+
   function page(w, lg, urls) {
     const t = X[lg], B = w.body, pata = SITE + urls[lg], th = `${w.h}: ${w.by}`, u = encodeURIComponent(pata), t2 = encodeURIComponent(th);
     if (B.length !== 11) throw new Error("काशीनाथ सिंह का पन्ना: 11 अनुच्छेद चाहिए, चित्रों की जगह उन्हीं से तय है");
@@ -75,5 +82,5 @@ ${P(8, 10)}
     const ld = { "@context": "https://schema.org", "@type": "Article", headline: w.h, description: w.dek, url: pata, inLanguage: lg, datePublished: w.pub, image: SITE + og, about: { "@type": "Person", name: t.naam, birthDate: "1937-01-01" }, ...(lg !== "hi" ? { translationOfWork: { "@type": "CreativeWork", url: SITE + urls.hi, inLanguage: "hi" } } : {}), author: { "@type": "Person", name: w.by }, publisher: { "@type": "Organization", name: "देशकाल" } };
     return layout({ tab: "", alt: urls, title: th, desc: w.dek, url: urls[lg], body, image: og, published: w.date, extraHead: head() + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` });
   }
-  return { front, page, head };
+  return { front, patti, page, head };
 };

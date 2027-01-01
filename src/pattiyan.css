@@ -1,0 +1,31 @@
+/* होमपेज के सबसे नीचे तीन पट्टियां। हर एक अपनी रचना के रंग में: गेंदे का नारंगी, छापे का काग़ज़, किताब का काला। चित्र की तरफ़ बारी-बारी से बदलती है। लकीरें नहीं। */
+.pattiyan{--ph:236px;margin-top:72px}
+.pt{position:relative;display:block;height:var(--ph);overflow:hidden;text-decoration:none}
+.pt-baat{position:absolute;inset-block:0;display:grid;align-content:center;gap:4px;z-index:1}
+.pt small{font:500 18px/1.5 var(--f-ui)}.pt strong{font:400 clamp(34px,3.7vw,54px)/1.25 var(--f-paint);text-wrap:balance}.pt em{font:400 17px/1.5 var(--f-ui)}.pt b{font-weight:600}
+.pattiyan :is(.pt img,.rg-chehra){transition:transform .9s cubic-bezier(.2,.7,.2,1)}.pt:hover img{transform:scale(1.025)}
+.pt:focus-visible{outline:4px solid #C4122F;outline-offset:-4px}
+
+.pt-kashi{background:#dd8524;color:#2E0D30}.pt-kashi>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 27%;transform-origin:20% 50%}
+.pt-kashi .pt-baat{left:44%;right:var(--g)}
+
+.pattiyan .pt-khela{background:#efe8da;color:#19181c}.pt-khela .pt-chitra{position:absolute;inset:0 0 0 44%;overflow:hidden}
+.pattiyan .pt-khela .pt-chitra img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.pt-khela .pt-baat{left:var(--g);right:56%;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:28px}.pt-khela .pt-baat>span{display:grid}
+.pt-khela .kh-ghadi{width:112px;height:112px}.pt-khela strong{font-size:clamp(58px,6.2vw,92px);line-height:1.08}.pt-khela em{font-size:20px;color:#a83409}
+
+.pattiyan .rg-patti{grid-template-rows:var(--ph);grid-template-columns:44% minmax(0,1fr)}.pattiyan .rg-patti .rg-chehra{grid-column:1;justify-self:center;margin-top:-104px}
+.pattiyan .rg-patti .rg-baat,html[lang=ur] .pattiyan .rg-patti .rg-baat{grid-column:2;padding:16px var(--g) 16px 0}
+
+html[lang=en] .pt strong{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.1}
+html[lang=ur] .pt-khela .pt-baat{right:calc(56% + 32px)}html[lang=ur] .pt strong{font-family:"Lalezar","Noto Nastaliq Urdu",serif;line-height:1.4}html[lang=ur] .pt :is(small,em){line-height:1.9}
+/* चित्रों की दिशा हर भाषा में एक, पाठ अपनी दिशा में */
+html[lang=ur] .pattiyan{direction:ltr}html[lang=ur] .pattiyan :is(.pt-baat,.rg-baat){direction:rtl}
+
+@media(max-width:820px){.pattiyan{--ph:188px;margin-top:48px}
+.pt small,.pt em{font-size:15px}.pt strong{font-size:27px}
+.pt-kashi>img{width:auto;height:150%;max-width:none;inset:-14px auto auto -14px}.pt-kashi .pt-baat{left:43%;right:16px}
+.pt-khela .pt-chitra{left:50%}.pattiyan .pt-khela .pt-chitra img{object-position:57% 50%}.pt-khela .pt-baat{left:20px;right:52%;gap:12px}.pt-khela .kh-ghadi{width:54px;height:54px}.pt-khela strong{font-size:45px}html[lang=en] .pt-khela strong{font-size:34px}.pt-khela em{font-size:15px}html[lang=ur] .pt-khela .pt-baat{right:calc(50% + 14px)}
+.pattiyan .rg-patti{grid-template-columns:40% minmax(0,1fr)}.pattiyan .rg-patti .rg-chehra,html[lang=ur] .pattiyan .rg-patti .rg-chehra{width:196px;justify-self:end;align-self:center;margin:0;mask-image:linear-gradient(-90deg,transparent,#000 22%)}
+.pattiyan .rg-patti .rg-baat,html[lang=ur] .pattiyan .rg-patti .rg-baat{grid-row:1;padding:12px 16px 12px 8px;gap:6px}.pattiyan .rg-patti h2{font-size:17px}.pattiyan .rg-patti .rg-jawab{font-size:20px}.pattiyan .rg-patti .rg-anu{font-size:14px!important;margin:0}.pattiyan .rg-patti .rg-btn{display:none}}
+@media(prefers-reduced-motion:reduce){.pattiyan img{transition:none!important}.pt:hover img{transform:none}}

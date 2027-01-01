@@ -51,6 +51,13 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
 <div class="kh-farsh"><p>${esc(W.dek)}</p><span class="kh-btn" aria-hidden="true">${t.padho}</span></div></section>`;
   }
 
+  /* 2 जनवरी 2027 से होमपेज के सबसे नीचे छोटी पट्टी: src/pattiyan.js */
+  function patti(lg) {
+    if (!on) return "";
+    const W = D[lg];
+    return `<a class="kh pt pt-khela" href="${url(lg)}"><span class="pt-chitra">${img("kamra", lg, "(max-width:820px) 110vw, 60vw")}</span><span class="pt-baat">${ghadi("2:20", lg)}<span><small>${esc(W.k)}</small><strong>${esc(W.h)}</strong><em><b>${esc(W.by)}</b></em></span></span></a>`;
+  }
+
   function page(lg) {
     const t = X[lg], W = D[lg], bio = lg === "hi" ? GH.p : GT[lg].anuvadak, pata = SITE + url(lg), th = `${W.h}: ${W.by}`, u = encodeURIComponent(pata), t2 = encodeURIComponent(th);
     const share = `<div class="share" data-url="${pata}" data-title="${esc(th)}"><span class="share-l">${t.share[0]}</span><button class="sh sh-native" type="button" hidden>${t.share[1]}</button><a class="sh" href="https://wa.me/?text=${t2}%0A${u}" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a><a class="sh" href="https://twitter.com/intent/tweet?text=${t2}&url=${u}" target="_blank" rel="noopener">X</a><button class="sh sh-copy" type="button">${t.share[2]}</button></div>`;
@@ -68,5 +75,5 @@ ${bhag}
     const ld = { "@context": "https://schema.org", "@type": "ShortStory", name: W.h, headline: th, url: pata, inLanguage: lg, datePublished: D.date + "T06:00:00+05:30", image: SITE + og, author: { "@type": "Person", name: W.by, alternateName: "Jyoti Shobha" }, publisher: { "@type": "NewsMediaOrganization", name: "देशकाल", url: SITE + "/" } };
     return layout({ title: th, desc: W.dek, url: url(lg), body, tab: "purane", published: D.date, alt: Object.fromEntries(LS.map(l => [l, url(l)])), ...(fs.existsSync("public" + og) ? { image: og } : {}), extraHead: head + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` });
   }
-  return { on, front, page, url, head, D, naam };
+  return { on, front, patti, page, url, head, D, naam };
 };

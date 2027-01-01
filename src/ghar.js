@@ -5,12 +5,12 @@
 const fs = require("fs");
 
 /* मालिक, 1 जनवरी 2027, सुबह 9:23: काशीनाथ सिंह (kashi) सबसे ऊपर, खेला (kahani) हमसफ़र के ठीक ऊपर, ऋत्विक घटक की पट्टी (patti) खेला की पुरानी जगह।
-   kashi और kahani सिर्फ़ 1 जनवरी के अंक में हैं; 2 से 6 जनवरी तक पट्टी इसी नीचे वाली जगह रहती है, आमुख सबसे ऊपर। */
+   ये तीनों जगहें सिर्फ़ 1 जनवरी के अंक तक हैं। 2 जनवरी से तीनों छोटी पट्टियां बनकर सबसे नीचे (pattiyan): src/pattiyan.js (मालिक, 1 जनवरी 2027, शाम)। */
 const KRAM = {
-  subah: "kashi upar ghatak sawal kahani ham lekha chittha patti khaas morche nazar moh rapat toon gaon film sarai judo",
-  dopahar: "kashi upar ghatak sawal kahani ham lekha morche patti khaas nazar chittha moh gaon rapat toon film sarai judo",
-  shaam: "kashi upar ghatak sawal kahani ham lekha rapat toon patti khaas film gaon moh nazar morche chittha sarai judo",
-  raat: "kashi upar ghatak sawal kahani ham lekha sarai patti khaas film moh gaon rapat toon nazar morche chittha judo"
+  subah: "kashi upar ghatak sawal kahani ham lekha chittha patti khaas morche nazar moh rapat toon gaon film sarai judo pattiyan",
+  dopahar: "kashi upar ghatak sawal kahani ham lekha morche patti khaas nazar chittha moh gaon rapat toon film sarai judo pattiyan",
+  shaam: "kashi upar ghatak sawal kahani ham lekha rapat toon patti khaas film gaon moh nazar morche chittha sarai judo pattiyan",
+  raat: "kashi upar ghatak sawal kahani ham lekha sarai patti khaas film moh gaon rapat toon nazar morche chittha judo pattiyan"
 };
 
 /* पहर का ख़ास कमरा हर क्रम में चौथा है; rapat (कार्टून के ठीक ऊपर) ghatak (सिर्फ़ 30 दिसंबर 2026) और lekha (सिर्फ़ 31 दिसंबर 2026) इस गिनती में नहीं आते */
@@ -174,7 +174,7 @@ ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class=
 
   /* `alag`: जिस तारीख़ के अंक में रचना का अपना अलग ब्लॉक है, उस दिन वह इन कार्डों में नहीं आती */
   /* हमसफ़र: डाक के कार्ड, एक बड़ा, तीन छोटे, और एक ख़ाली, पाठक के नाम */
-  const W = c.HS.ALL.filter(c.HS.has(LG)).filter(w => w.alag !== today.date).slice(0, 4).map(w => c.HS.loc(w, LG));
+  const W = c.HS.ALL.filter(c.HS.has(LG)).filter(w => w.alag !== today.date && !(c.pattiyan && w.roop === "kashi")).slice(0, 4).map(w => c.HS.loc(w, LG));
   const bada = W.findIndex(w => w.pull && w.photo); if (bada > 0) W.unshift(W.splice(bada, 1)[0]);
   const V = c.VH.bandItem(LG);
   const vImg = V && (V.bandPhoto || V.photo);
@@ -220,6 +220,7 @@ ${ank.length ? `<dl style="--n:${ank.length}">${ank.map(([v, d]) => `<div class=
   if (c.kashi) R.unshift(c.kashi);
   if (c.patti) R.push(c.patti);
   R.push(`<div id="r-judo" class="wrap g-judo">${c.connect}</div>`);
+  if (c.pattiyan) R.push(c.pattiyan);
   return R.join("\n") + `<script>DKP.saja(DKP.pehla)</script>`;
 }
 module.exports = { top, rooms, headScript };

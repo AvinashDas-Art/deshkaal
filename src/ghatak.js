@@ -37,11 +37,12 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
   const chehra = lg => `<div class="rg-chehra" data-shabd="${esc(shabd(lg))}" data-lipi="${lg}"><img src="/media/ghatak/chehra.webp" width="960" height="998" alt="${X[lg].alt}"><canvas aria-hidden="true"></canvas></div>`;
   const puchho = (lg, chuna = 0) => `<div class="rg-puchho" role="group" aria-label="${X[lg].puchho}"><span>${X[lg].puchho}</span>${D.puchho.map((p, i) => `<button type="button" aria-pressed="${i === chuna}" data-j="${esc(p[lg])}" data-lal="${esc(p[lg])}">${esc(p.k[lg])}</button>`).join("")}</div>`;
 
-  /* अगले दिन से `patti.tak` तक होमपेज पर नीचे छोटी पट्टी (मालिक, 30 दिसंबर 2026); हर दिन घटक का एक अलग जवाब, `patti.kram` के क्रम में */
-  function patti(lg) {
-    const P = on && D.patti; if (!P || LATEST <= D.date || LATEST > P.tak) return "";
+  /* अगले दिन से `patti.tak` तक होमपेज पर नीचे छोटी पट्टी (मालिक, 30 दिसंबर 2026); हर दिन घटक का एक अलग जवाब, `patti.kram` के क्रम में।
+     `tak` के बाद यही पट्टी होमपेज के सबसे नीचे वाले कमरे में रहती है (sabseNeeche): src/pattiyan.js */
+  function patti(lg, sabseNeeche) {
+    const P = on && D.patti; if (!P || LATEST <= D.date || !sabseNeeche && LATEST > P.tak) return "";
     const t = X[lg], din = Math.round((Date.parse(LATEST) - Date.parse(D.date)) / 864e5) - 1, j = D.puchho[P.kram[din % P.kram.length]];
-    return `<section class="rg rg-patti" id="r-patti" aria-label="${t.naam}">${chehra(lg)}<div class="rg-baat"><h2>${t.naam}</h2><p class="rg-jawab"><a href="${url(lg)}">${esc(j[lg])}</a></p>
+    return `<section class="rg rg-patti"${sabseNeeche ? "" : ' id="r-patti"'} aria-label="${t.naam}">${chehra(lg)}<div class="rg-baat"><h2>${t.naam}</h2><p class="rg-jawab"><a href="${url(lg)}">${esc(j[lg])}</a></p>
 <p class="rg-anu"><span class="rg-btn" aria-hidden="true">${t.chhota}</span><span>${t.anu}: <b>${JN[lg]}</b></span></p></div></section>`;
   }
 
