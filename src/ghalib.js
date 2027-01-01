@@ -6,17 +6,17 @@
 const fs = require("fs"), DIR = "data/ghalib/", LS = ["hi", "en", "ur"], M = "/media/ghalib/", BH = { hi: "हिंदी", en: "English", ur: "اردو" };
 const X = {
   hi: { padho: "पूरा आलेख पढ़िए", ishara: "यह बाग़ अभी रेखाओं में है। आप पढ़ते जाएंगे, इसमें रंग आते जाएंगे।", bhasha: "यह आलेख इन भाषाओं में भी", share: ["आगे भेजिए", "भेजिए", "लिंक कॉपी"], bahas: "ग़ालिब का कौन सा शेर आपको सबसे देर से समझ आया?",
-    saatH: "सात शेर, जिनके मानी हाली ने नहीं बताये", saatP: "कली छूइए, मानी खुलेंगे।", mani: "मानी खोलिए", tip: "मानी: देशकाल", ghar: "ग़ालिब",
+    saatH: "सात शेर, हाली ने बस एक के मानी बताये", saatP: "कली छूइए, मानी खुलेंगे।", mani: "मानी खोलिए", tip: "मानी: देशकाल", ghar: "ग़ालिब",
     cap: { bulbul: "गुल और बुलबुल, लुत्फ़ अली ख़ां शीराज़ी, ईरान, लगभग 1850", chowk: "ग़ालिब के दिनों की दिल्ली: चांदनी चौक, 1858. फ़ोटो: फ़ेलिस बियातो", hiran: "काला हिरन, शाहजहां एल्बम, सत्रहवीं सदी", khat: "मुंशी हरगोपाल तफ़्ता के नाम ग़ालिब का ख़त, उनकी अपनी लिखावट में, 20 मई 1868", jama: "जामा मस्जिद और उसके सामने का बाज़ार, दिल्ली, 1852 का जलरंग" },
     fine: "ग़ालिब का चित्र उनकी 1869 से पहले की तस्वीर पर आधारित है, बिंदुओं से देशकाल ने बनाया है। फूल शाहजहां एल्बम के हाशिये से हैं (सत्रहवीं सदी, मेट्रोपॉलिटन म्यूज़ियम ऑफ़ आर्ट)। ये सब और पुरानी दिल्ली की तस्वीरें कॉपीराइट से मुक्त हैं, विकिमीडिया कॉमन्स से। गुल और बुलबुल: लूव्र संग्रहालय, CC BY-SA 4.0.",
     alt: "बिंदुओं से बना मिर्ज़ा ग़ालिब का चित्र: ऊंची काली टोपी, सफ़ेद दाढ़ी, हल्का चोग़ा" },
   en: { padho: "Read the essay", ishara: "This garden is still only in outline. As you read, the colour will come in.", bhasha: "Also read this essay in", share: ["Share", "Share", "Copy link"], bahas: "Which couplet of Ghalib's took you longest to understand?",
-    saatH: "Seven couplets Hali would not explain", saatP: "Touch a flower and its meaning opens.", mani: "Open the meaning", tip: "Meaning: Deshkaal", ghar: "Ghalib",
+    saatH: "Seven couplets, and Hali explained just one", saatP: "Touch a flower and its meaning opens.", mani: "Open the meaning", tip: "Meaning: Deshkaal", ghar: "Ghalib",
     cap: { bulbul: "Rose and nightingale, Lutf Ali Khan Shirazi, Iran, c. 1850", chowk: "The Delhi of Ghalib's days: Chandni Chowk, 1858. Photograph: Felice Beato", hiran: "Black buck, Shah Jahan Album, seventeenth century", khat: "Ghalib's letter to Munshi Hargopal Tafta, in his own hand, 20 May 1868", jama: "The Jama Masjid and the bazaar before it, Delhi, a watercolour of 1852" },
     fine: "Translated from the Hindi by Deshkaal. The portrait of Ghalib was made by Deshkaal in dots, after a photograph taken before 1869. The flowers are from the margins of the Shah Jahan Album (seventeenth century, The Metropolitan Museum of Art). These and the views of old Delhi are free of copyright, from Wikimedia Commons. Rose and nightingale: Louvre, CC BY-SA 4.0.",
     alt: "Mirza Ghalib drawn in dots: a tall black cap, a white beard, a pale robe" },
   ur: { padho: "پورا مضمون پڑھیے", ishara: "یہ باغ ابھی لکیروں میں ہے۔ آپ پڑھتے جائیں گے، اس میں رنگ آتے جائیں گے۔", bhasha: "یہ مضمون ان زبانوں میں بھی", share: ["آگے بھیجیے", "بھیجیے", "لنک کاپی"], bahas: "غالب کا کون سا شعر آپ کو سب سے دیر سے سمجھ آیا؟",
-    saatH: "سات شعر، جن کے معنی حالی نے نہیں بتائے", saatP: "کلی چھوئیے، معنی کھلیں گے۔", mani: "معنی کھولیے", tip: "معنی: دیش کال", ghar: "غالب",
+    saatH: "سات شعر، حالی نے بس ایک کے معنی بتائے", saatP: "کلی چھوئیے، معنی کھلیں گے۔", mani: "معنی کھولیے", tip: "معنی: دیش کال", ghar: "غالب",
     cap: { bulbul: "گل اور بلبل، لطف علی خاں شیرازی، ایران، لگ بھگ 1850", chowk: "غالب کے دنوں کی دلی: چاندنی چوک، 1858۔ فوٹو: فیلیس بیاتو", hiran: "کالا ہرن، شاہجہاں البم، سترھویں صدی", khat: "منشی ہرگوپال تفتہ کے نام غالب کا خط، ان کی اپنی تحریر میں، 20 مئی 1868", jama: "جامع مسجد اور اس کے سامنے کا بازار، دلی، 1852 کا آبی رنگ" },
     fine: "ہندی سے اردو: دیش کال۔ غالب کی تصویر ان کی 1869 سے پہلے کی فوٹو پر مبنی ہے، نقطوں سے دیش کال نے بنائی ہے۔ پھول شاہجہاں البم کے حاشیے سے ہیں (سترھویں صدی، میٹروپولیٹن میوزیم آف آرٹ)۔ یہ سب اور پرانی دلی کی تصویریں کاپی رائٹ سے آزاد ہیں، ویکی میڈیا کامنز سے۔ گل اور بلبل: لوور میوزیم، CC BY-SA 4.0۔",
     alt: "نقطوں سے بنی مرزا غالب کی تصویر: اونچی کالی ٹوپی، سفید داڑھی، ہلکا چوغہ" }
@@ -58,7 +58,7 @@ module.exports = function ({ layout, charcha, esc, SITE, LATEST, supportEnd }) {
   }
 
   const figure = (n, lg, cls = "", [w, hh] = NAAP[n]) => `<figure class="gb-fig gb-f-${n} ${cls}"><img src="${M}${n}.webp"${n === "chowk" ? ` srcset="${M}chowk-900.webp 900w, ${M}chowk.webp 1800w" sizes="(max-width:1180px) 100vw, 1120px"` : ""} width="${w}" height="${hh}" alt="${esc(X[lg].cap[n])}" loading="lazy" decoding="async"><figcaption>${esc(X[lg].cap[n])}</figcaption></figure>`;
-  const saat = lg => `<section class="gb-saat"><header><h2>${esc(X[lg].saatH)}</h2><p>${esc(X[lg].saatP)}</p></header><div>${D.saat.map(s => `<details class="gb-kali"><summary>${ped(s.phool)}<span class="gb-kd">${sher(s, lg)}<b>${esc(X[lg].mani)}</b></span></summary><p class="gb-mani">${esc(s.m[lg])} <small>${esc(X[lg].tip)}</small></p></details>`).join("")}</div></section>`;
+  const saat = lg => `<section class="gb-saat"><header><h2>${esc(X[lg].saatH)}</h2><p>${esc(X[lg].saatP)}</p></header><div>${D.saat.map(s => `<details class="gb-kali"><summary>${ped(s.phool)}<span class="gb-kd">${sher(s, lg)}<b>${esc(X[lg].mani)}</b></span></summary><p class="gb-mani">${esc(s.m[lg])} <small>${esc((s.tip || {})[lg] || X[lg].tip)}</small></p></details>`).join("")}</div></section>`;
 
   function matn(lg) {
     let khand = 0, n = 0, akshar = 0; const out = [], band = () => khand && out.push("</div></section>");
