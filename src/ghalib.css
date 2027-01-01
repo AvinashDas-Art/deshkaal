@@ -1,0 +1,79 @@
+/* ग़ालिब: होमपेज का कमरा (.gb-ghar) और पन्ना (.gb-panna)। ज़मीन शाहजहां एल्बम के काग़ज़ की, रंग उसी के फूलों के। लकीरें नहीं। */
+.gb{--zameen:#cba478;--kagaz:#f4e9d3;--syahi:#22140f;--lal:#a92f12;--neel:#243a73;--patta:#3c4a35;position:relative;background:var(--zameen);color:var(--syahi);overflow-x:clip}
+.gb :is(h1,h2,p,figure,blockquote){margin:0;border:0}.gb blockquote{padding:0;background:none}.gb img{display:block}
+.gb-manch{position:relative;height:clamp(600px,min(88vh,52vw),860px);overflow:hidden}
+.gb-ghar{margin-block:0}
+.gb-ghalib{position:absolute;right:max(3vw,calc(50vw - 640px));top:5%;height:118%;width:auto;max-width:none}
+.gb-naam{position:absolute;left:max(4vw,calc(50vw - 640px));top:7%;width:min(56%,760px);z-index:2}
+.gb-k{display:inline-block;background:var(--neel);color:#f6ead2;font:500 17px/1.5 var(--f-ui);padding:5px 14px}
+.gb .gb-misra{font:400 clamp(21px,2.1vw,31px)/2.1 "Noto Nastaliq Urdu",serif;color:var(--neel);width:max-content;max-width:100%;margin-top:6px}
+.gb :is(h1,.gb-naam h2){font:400 clamp(44px,5.5vw,88px)/1.16 "Rozha One",var(--f-head);color:var(--syahi);letter-spacing:0;margin-top:2px}
+.gb-naam :is(h1,h2) span{display:block}.gb-naam h2 a{color:inherit;text-decoration:none}.gb-naam h2 a::after{content:"";position:absolute;inset:0 -100vw -100vh;z-index:3}
+.gb .gb-by{font:400 clamp(22px,1.9vw,29px)/1.45 "Rozha One",var(--f-head);color:var(--lal);margin-top:12px}.gb-by b{font-weight:400;color:var(--syahi);margin-inline-end:.5em}
+.gb-dek,.gb-ishara{font:400 clamp(18px,1.4vw,21px)/1.65 var(--f-ui);max-width:29em}.gb .gb-dek,.gb .gb-ishara{margin-top:10px}
+.gb-btn{display:inline-block;background:var(--lal);color:#fff3dc;font:600 18px/1.4 var(--f-ui);padding:13px 24px;margin-top:16px}.gb-ghar:hover .gb-btn{background:#8c240b}
+.gb a:focus-visible,.gb summary:focus-visible{outline:3px solid var(--neel);outline-offset:3px}
+
+/* बाग़ */
+.gb-bagh{position:absolute;inset:auto 0 0;height:min(46%,390px);z-index:1}
+.gb-ped{position:absolute;bottom:-6px;display:block}.gb .gb-ped img{position:absolute;inset:0;width:100%;height:100%}
+.gb-ulta{transform:scaleX(-1)}
+.gb-rang{transition:clip-path 2.6s cubic-bezier(.3,.1,.2,1);clip-path:circle(125% at 50% 100%)}.gb-rekha{transition:opacity 2.2s .6s;opacity:0}
+.gb-js .gb-ped:not(.khila) .gb-rang{clip-path:circle(0 at 50% 100%)}.gb-js .gb-ped:not(.khila) .gb-rekha{opacity:1}
+.gb-ant{position:relative;height:clamp(230px,27vw,390px);margin-top:24px}
+
+/* पन्ना: एल्बम का वरक़, बीच में काग़ज़, हाशिये पर फूल */
+.gb-panna{width:100vw;margin-inline-start:calc(50% - 50vw);margin-top:24px;font-family:var(--f-body)}
+.gb-bhasha{background:var(--patta);color:#f4e9d3;font:500 17px/1.6 var(--f-ui);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:12px 20px}.gb-bhasha a{color:#ffdc9a;text-underline-offset:5px;text-decoration-thickness:1px}
+.gb-khand{padding-top:72px}
+.gb-kagaz{position:relative;width:min(100%,800px);margin:0 auto;background:var(--kagaz);padding:64px 72px 72px}
+.gb-ank{font:400 clamp(60px,6vw,92px)/1.1 "Rozha One",var(--f-head)!important;color:var(--lal)!important;margin-bottom:.25em!important}
+.gb-kagaz>p{font-size:var(--read,20px);line-height:1.95}.gb .gb-kagaz>*+*{margin-top:1.15em}
+.gb-sher p{font:500 clamp(22px,2vw,27px)/1.75 var(--f-head);color:var(--neel)}.gb-sher span{display:block}.gb-sher p>span+span{margin-inline-start:1.6em}
+.gb .gb-kagaz>.gb-sher,.gb .gb-ghazal{margin-block:2em;padding-inline-start:28px}.gb-ghazal{display:grid;gap:38px}
+.gb .gb-kagaz>.gb-pehla{padding:0;margin-top:0}.gb-pehla p{font-size:clamp(25px,2.6vw,35px)}
+.gb .gb-mool{font:400 20px/2.3 "Noto Nastaliq Urdu",serif;color:var(--lal);width:max-content;max-width:100%;text-align:right}.gb .gb-mool span+span{margin:0}
+.gb-ud{font-size:var(--read,20px)}.gb .gb-kagaz>.gb-ud{background:#e6d2ae;padding:30px 34px;margin-inline:-34px}.gb-ud p{font:400 1em/1.9 var(--f-body)}.gb-ud cite{display:block;font:400 16px/1.6 var(--f-ui);margin-top:10px}
+.gb .gb-arth{font:500 calc(var(--read,20px) + 1px)/1.8 var(--f-head);padding-inline-start:28px;color:var(--patta)}.gb-arth span{display:block}
+.gb-hash{position:absolute;bottom:auto;height:auto;width:min(236px,calc(50vw - 430px));margin:0!important}
+.gb-baye{right:calc(100% + 24px)}.gb-daye{left:calc(100% + 24px)}
+.gb-fig figcaption{font:400 16px/1.6 var(--f-ui);margin-top:10px}.gb-fig img{width:100%;height:auto}
+.gb .gb-kagaz>.gb-fig{margin-block:2.6em}
+.gb .gb-kagaz>.gb-f-bulbul,.gb .gb-kagaz>.gb-f-khat{float:inline-end;width:300px;margin:8px -36px 24px 36px}html[lang=ur] .gb .gb-kagaz>:is(.gb-f-bulbul,.gb-f-khat){margin:8px 36px 24px -36px}.gb .gb-kagaz>.gb-f-khat{width:250px}.gb-f-khat img{mix-blend-mode:multiply}
+.gb .gb-kagaz>.gb-f-hiran{margin-inline:-72px}.gb-f-hiran figcaption{padding-inline:72px}
+.gb-chauda{width:min(100%,1120px);margin:0 auto -60px!important}.gb-chauda img{filter:sepia(.25)}.gb-chauda figcaption{background:var(--syahi);color:#f4e9d3;margin:0;padding:10px 20px}.gb-f-jama{width:min(100%,960px)}
+.gb-chauda+.gb-kagaz{margin-top:60px}
+
+/* सात शेर: कली छूने पर फूल और मानी */
+.gb-saat{padding:84px max(4vw,calc(50vw - 660px)) 92px}.gb-saat header{margin-bottom:44px}.gb-saat h2{font:400 clamp(34px,4.2vw,62px)/1.25 "Rozha One",var(--f-head)}.gb-saat header p{font:400 20px/1.6 var(--f-ui);margin-top:8px}
+.gb-saat>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 44px;align-items:start}.gb-kali:last-child{grid-column:1/-1;width:min(100%,640px);justify-self:center}
+.gb-kali summary{display:grid;grid-template-columns:128px minmax(0,1fr);gap:20px;align-items:end;cursor:pointer;list-style:none}.gb-kali summary::-webkit-details-marker{display:none}
+.gb-kali .gb-ped{position:relative;bottom:0;width:100%;max-height:250px;justify-self:center}.gb-kali .gb-ped img{object-fit:contain;object-position:50% 100%}
+.gb-kali .gb-sher p{font-size:20px;color:var(--syahi)}.gb-kali .gb-sher p>span+span{margin-inline-start:0}.gb-sher p:not(.gb-mool)>span{padding-inline-start:1em;text-indent:-1em}.gb-kali .gb-sher .gb-mool{font-size:17px;color:var(--neel)}
+.gb-kd b{display:inline-block;background:var(--neel);color:#f6ead2;font:500 16px/1.5 var(--f-ui);padding:6px 14px;margin-top:12px}.gb-kali[open] .gb-kd b{visibility:hidden}
+.gb-js .gb-kali .gb-ped:not(.khila) .gb-rang{clip-path:circle(0 at 50% 100%)}.gb-js .gb-kali[open] .gb-ped .gb-rang{clip-path:circle(125% at 50% 100%)}.gb-js .gb-kali[open] .gb-ped .gb-rekha{opacity:0}
+.gb .gb-mani{background:var(--kagaz);font:400 19px/1.75 var(--f-body);padding:20px 24px;margin-top:-34px;margin-inline-start:148px;position:relative}.gb-mani small{display:block;font:400 15px/1.5 var(--f-ui);margin-top:6px;color:var(--patta)}
+
+.gb-lekhak{max-width:980px;margin:0 auto;padding:88px 20px 24px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px;align-items:start}.gb-lekhak img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.gb-lekhak h2{font:400 clamp(30px,3vw,42px)/1.3 "Rozha One",var(--f-head)}.gb-lekhak p{font-size:19px;line-height:1.85}.gb .gb-lekhak p{margin-top:.7em}
+.gb-neeche{position:relative;z-index:2;background:var(--paper);color:var(--ink);padding:44px max(20px,calc(50vw - 400px)) 40px}.gb .gb-fine{font:400 15px/1.75 var(--f-ui);color:var(--ink-2);margin:20px 0 32px}
+/* चौपाल की चिप शीर्षक के पास न बैठे; चौपाल पन्ने के अंत में है ही */
+.gb-naam>:not(.gb-k,.gb-misra,h1,h2,.gb-by,.gb-dek,.gb-ishara,.gb-btn){display:none!important}
+
+html[lang=en] .gb :is(h1,h2,.gb-naam h2,.gb-by,.gb-ank){font-family:"Rozha One",Georgia,serif!important}html[lang=en] .gb :is(h1,.gb-naam h2){line-height:1.05;font-size:clamp(42px,5.1vw,82px)}
+html[lang=ur] .gb :is(h1,h2,.gb-naam h2,.gb-by,.gb-ank){font-family:"Noto Nastaliq Urdu",serif!important;line-height:2!important;font-weight:600}html[lang=ur] .gb :is(h1,.gb-naam h2){font-size:clamp(34px,3.9vw,62px)}
+html[lang=ur] .gb-naam .gb-misra{display:none}html[lang=ur] .gb :is(.gb-kagaz>p,.gb-ud p,.gb-arth,.gb-mani,.gb-lekhak p){line-height:2.4}html[lang=ur] .gb-sher p{line-height:2.4}
+html[lang=ur] .gb-ghalib{right:auto;left:max(3vw,calc(50vw - 640px))}html[lang=ur] .gb-naam{top:3%;left:auto;right:max(4vw,calc(50vw - 640px))}html[lang=ur] .gb .gb-by{font-size:22px}
+
+@media(max-width:1180px){.gb-hash{position:relative;right:auto;left:auto;width:150px;display:block;margin:2em 0!important}.gb-hash.gb-daye{margin-inline-start:auto!important}}
+@media(max-width:820px){
+.gb-manch{height:auto;min-height:0;padding:26px 20px 0;display:grid}.gb-naam,html[lang=ur] .gb-naam{position:static;width:auto}
+.gb-ghalib,html[lang=ur] .gb-ghalib{position:relative;order:2;right:auto;left:auto;top:0;height:auto;width:78vw;max-width:420px;justify-self:center;margin:8px 0 -36vw}
+.gb-bagh{height:35vw;z-index:2}.gb-bagh .gb-kam{display:none}.gb-ant{height:48vw}
+.gb :is(h1,.gb-naam h2){font-size:clamp(38px,11.4vw,60px)}.gb .gb-misra{font-size:22px}html[lang=en] .gb :is(h1,.gb-naam h2){font-size:clamp(36px,10.4vw,56px)}html[lang=ur] .gb :is(h1,.gb-naam h2){font-size:clamp(30px,8.6vw,44px)}
+.gb-khand{padding-top:0}.gb-khand+.gb-khand{padding-top:56px}.gb-kagaz{padding:44px 20px 52px}.gb-chauda{margin:0!important}.gb-chauda+.gb-kagaz{margin-top:0}
+.gb .gb-kagaz>.gb-sher,.gb .gb-ghazal,.gb .gb-arth{padding-inline-start:12px}.gb-sher p{font-size:21px}.gb-pehla p{font-size:24px}.gb-sher p>span+span{margin-inline-start:.8em}
+.gb .gb-kagaz>.gb-ud{margin-inline:-20px;padding:24px 20px}.gb .gb-kagaz>.gb-f-hiran{margin-inline:-20px}.gb-f-hiran figcaption{padding-inline:20px}
+.gb .gb-kagaz>:is(.gb-f-bulbul,.gb-f-khat),html[lang=ur] .gb .gb-kagaz>:is(.gb-f-bulbul,.gb-f-khat){float:none;width:min(100%,330px);margin:2.2em 0}.gb-saat{padding:56px 20px 64px}.gb-saat>div{grid-template-columns:minmax(0,1fr);gap:44px}.gb-kali summary{grid-template-columns:96px minmax(0,1fr);gap:14px}.gb-kali .gb-sher p{font-size:19px}.gb .gb-mani{margin:14px 0 0}
+.gb-lekhak{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:56px}.gb-lekhak img{width:150px}}
+@media(prefers-reduced-motion:reduce){.gb-rang,.gb-rekha{transition:none}}
