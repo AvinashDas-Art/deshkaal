@@ -386,7 +386,7 @@
  },
  {
   "url": "https://www.youtube.com/watch?v=SwQm9kJ3kJ4",
-  "note": "मालिक का चयन (1 जनवरी 2027): 2027-01-03 के अंक के रोशनदान (sec: video) में यही वीडियो, एकमात्र video आइटम। `item` में सिर्फ़ `id` और `day` जोड़िए; `en` और `ur` को i18n फ़ाइलों में उसी `id` के साथ रखिए। शब्द न बदलिए, दूसरा वीडियो न खोजिए। सार सिनेइंक के अपने विवरण से है, कैप्शन नहीं खुले।",
+  "note": "मालिक का चयन (1 जनवरी 2027): 2027-01-03 के अंक के रोशनदान (sec: video) में यही वीडियो, एकमात्र video आइटम। `item` में सिर्फ़ `id` और `day` जोड़िए; `en` और `ur` को i18n फ़ाइलों में उसी `id` के साथ रखिए। शब्द न बदलिए, दूसरा वीडियो न खोजिए। सार 2 जनवरी को बातचीत के पूरे पाठ से मिलाकर सुधारा गया।",
   "item": {
    "cat": "साहित्य",
    "motif": "marks",
@@ -400,20 +400,21 @@
    "body": [
     "उर्दू की शायरा, उपन्यासकार और शिक्षाविद साजिदा ज़ैदी (1926-2011) की जन्मशती पर सिनेइंक ने 1 जनवरी 2027 को यह बातचीत जारी की है। पॉडकास्ट का नाम ‘उर्दू बाग़’ है, सवाल परवेज़ आलम के हैं और जवाब साजिदा की बेटी सबा ज़ैदी के। सबा यहां अपना निजी एलबम भी पहली बार साझा करती हैं।",
     "सिनेइंक के परिचय के मुताबिक़ सबा अपने ख़ानदान की कहानी उर्दू के बड़े शायर और आलिम अल्ताफ़ हुसैन हाली से शुरू करती हैं। इसी कुनबे में फ़िल्मकार और लेखक ख़्वाजा अहमद अब्बास हैं, सालिहा आबिद हुसैन और अनवर अज़ीम जैसे लिखने वाले भी। साजिदा की बहन ज़ाहिदा ज़ैदी अंग्रेज़ी की प्रोफ़ेसर और शायरा थीं। दोनों बहनों को लोग अलीगढ़ की ‘ब्रॉन्टी सिस्टर्स’ कहते थे।",
-    "साजिदा अलीगढ़ मुस्लिम विश्वविद्यालय में शिक्षा विभाग की प्रोफ़ेसर और अध्यक्ष रहीं। उनकी पहचान उस बाग़ी आवाज़ से बनी जो ख़ास तौर पर उनकी नज़्मों में सुनाई देती है, जहां वे अपने ज़माने के सामाजिक क़ायदों पर सवाल उठाती हैं। उनका पहला संग्रह ‘जू-ए-नग़्मा’ 1962 में आया था।",
-    "बातचीत का सबसे खुला हिस्सा वह है जहां सबा मानती हैं कि उर्दू की अदबी दुनिया के रूढ़िवादी माहौल से उनकी मां कभी-कभी परेशान हो जाती थीं। पर वे पीछे नहीं हटीं। साठ, सत्तर और अस्सी के दशकों में वे मुशायरों और महफ़िलों में जाती रहीं और अपनी आधुनिक नज़्मों से मर्दों के बनाये क़ायदों को चुनौती देती रहीं।",
+    "साजिदा अलीगढ़ मुस्लिम विश्वविद्यालय में शिक्षा विभाग की प्रोफ़ेसर और अध्यक्ष रहीं। उनकी पहचान उस बाग़ी आवाज़ से बनी जो ख़ास तौर पर उनकी नज़्मों में सुनाई देती है, जहां वे अपने ज़माने के सामाजिक क़ायदों पर सवाल उठाती हैं। उनका पहला संग्रह ‘जू-ए-नग़्मा’ साठ के दशक के शुरू में आया था।",
+    "बातचीत के सबसे जीवंत क़िस्से अलीगढ़ के हैं। सबा बताती हैं कि उनकी मां और उनकी साथिनें साड़ी पहनकर साइकिल से सर सैयद हॉल के सामने से निकलतीं, तो लड़के खिड़कियों पर जमा हो जाते और ऊपर से चॉक फेंकते थे। वे डरी नहीं। धीरे-धीरे साइकिलें बढ़ती गयीं और खिड़कियां बंद होने लगीं। मुशायरों में साजिदा अक्सर अकेली शायरा होती थीं। कोई उन्हें लड़की समझकर रियायत देता, तो वह भी उन्हें मंज़ूर नहीं था।",
+    "बंटवारे का ज़िक्र सबसे भारी है। सबा के मुताबिक़ दिल्ली में घर जला, फिर लुटा, और परिवार को एक सिख पड़ोसी ने पनाह दी। वे कहती हैं कि ख़्वाजा अहमद अब्बास की कहानी ‘सरदार जी’ इसी तजुर्बे पर लिखी गयी। मां के बदन पर एक साड़ी बची थी, पिता के पास एक क़लम, एक घड़ी और सौ रुपये का नोट। साजिदा की नज़्म ‘मेरा वतन यही है’ उसी दौर की है।",
     "सबा ने नेशनल स्कूल ऑफ़ ड्रामा से पढ़ाई की, टेलीविज़न और रंगमंच में काम किया। वे बताती हैं कि मां ने उन्हें कैसे रचनात्मक माहौल में पाला। सत्यजित राय, श्याम बेनेगल और एम एस सथ्यू की फ़िल्मों में उन्होंने कॉस्ट्यूम डिज़ाइन किये, और बेनेगल की ‘त्रिकाल’ के लिए राष्ट्रीय पुरस्कार पाया।",
-    "आख़िर में बात आने वाले दिनों की है। सबा के मुताबिक़ जन्मशती पर कई कार्यक्रम होने हैं। जनवरी 2027 के आख़िरी हफ़्ते में दिल्ली के जश्न-ए-रेख़्ता में साजिदा ज़ैदी पर एक घंटे का सत्र होगा। वहीं रेख़्ता पब्लिकेशंस की किताब ‘मैं वो तस्वीर नहीं’ भी आएगी, जिसमें उनके पांचों कविता संग्रह एक साथ होंगे।"
+    "आख़िर में बात आने वाले दिनों की है। सबा के मुताबिक़ जन्मशती पर कई कार्यक्रम होने हैं। 31 जनवरी 2027 को दिल्ली के जश्न-ए-रेख़्ता में साजिदा ज़ैदी पर एक घंटे का सत्र होगा। वहीं रेख़्ता पब्लिकेशंस की किताब ‘मैं वो तस्वीर नहीं’ भी आएगी। सबा के संपादन में बनी इस किताब में मां के पांचों संग्रहों से चुनी हुई शायरी है और वह कलाम भी, जो अब तक छपा नहीं था। सबा के मुताबिक़ यह हिंदी में भी आएगी।"
    ],
    "nazar": [
     "उर्दू शायरी में औरत सदियों तक महबूबा बनकर आयी, बोलने वाली बहुत कम बनी। साजिदा ज़ैदी उस पीढ़ी की थीं जिसने यह जगह मांगी नहीं, मुशायरे में बैठकर ले ली।",
-    "उनकी आने वाली किताब का नाम ही उनका परिचय है: ‘मैं वो तस्वीर नहीं’। सौ बरस बाद उनके पांचों संग्रह एक जिल्द में आ रहे हैं। देर हुई है, पर नयी पीढ़ी के लिए यह दरवाज़ा अब खुल रहा है।"
+    "उनकी आने वाली किताब का नाम ही उनका परिचय है: ‘मैं वो तस्वीर नहीं’। सौ बरस बाद उनके पांचों संग्रहों का चुना हुआ कलाम एक जिल्द में आ रहा है। देर हुई है, पर नयी पीढ़ी के लिए यह दरवाज़ा अब खुल रहा है।"
    ],
    "sawal": "साजिदा ज़ैदी का नाम उर्दू के बाहर इतने कम लोग क्यों जानते हैं?",
    "ref": [
     [
      "साजिदा ज़ैदी",
-     "1926 में पानीपत में जन्मीं, 2011 में दुबई में निधन। पांच कविता संग्रहों के साथ उपन्यास और काव्य-नाटक लिखे, लोर्का के नाटक ‘येरमा’ को उर्दू में ढाला।"
+     "1926 में जन्मीं। बेटी सबा जन्म की जगह मेरठ बताती हैं, कई जगह पानीपत लिखा मिलता है। 2011 में दुबई में निधन, अलीगढ़ में दफ़्न। पांच कविता संग्रहों के साथ उपन्यास और काव्य-नाटक लिखे, लोर्का के नाटक ‘येरमा’ को उर्दू में ढाला।"
     ],
     [
      "ब्रॉन्टी सिस्टर्स",
@@ -441,20 +442,21 @@
    "body": [
     "Cineink released this conversation on 1 January 2027 for the birth centenary of Sajida Zaidi (1926-2011), Urdu poet, novelist and educationist. The podcast is called ‘Urdu Bagh’; the questions are Pervaiz Alam's and the answers come from Sajida's daughter, Saba Zaidi. Saba also shares her personal album here for the first time.",
     "According to Cineink's introduction, Saba begins the family's story with the great Urdu poet and scholar Altaf Husain Hali. The same clan includes the filmmaker and writer Khwaja Ahmad Abbas, and writers such as Saliha Abid Husain and Anwar Azeem. Sajida's sister Zahida Zaidi was a professor of English and a poet. People called the two the ‘Brontë sisters’ of Aligarh.",
-    "Sajida was professor and head of the department of education at Aligarh Muslim University. She became known for a rebellious voice heard above all in her nazms, where she questioned the social conventions of her time. Her first collection, ‘Ju-e-Naghma’, came out in 1962.",
-    "The most candid part of the conversation is where Saba admits that her mother was sometimes frustrated by the conservative atmosphere of the Urdu literary world. But she did not withdraw. Through the sixties, seventies and eighties she kept going to mushairas and gatherings, challenging the rules men had made with her modern nazms.",
+    "Sajida was professor and head of the department of education at Aligarh Muslim University. She became known for a rebellious voice heard above all in her nazms, where she questioned the social conventions of her time. Her first collection, ‘Ju-e-Naghma’, came out in the early sixties.",
+    "The liveliest stories here are from Aligarh. Saba says that when her mother and her companions cycled past Sir Syed Hall in their saris, boys would crowd the windows and throw chalk from above. The women were not frightened. Slowly the bicycles grew in number and the windows began to close. At mushairas Sajida was often the only woman poet. Nor would she accept being indulged because she was a girl.",
+    "The heaviest passage is about Partition. Saba says the family's home in Delhi was burnt, the next one looted, and a Sikh neighbour gave them shelter. Khwaja Ahmad Abbas's story ‘Sardarji’, she says, was written from this experience. Her mother was left with the one sari she was wearing, her father with a pen, a watch and a hundred-rupee note. Sajida's nazm ‘Mera Watan Yahi Hai’, This Is My Homeland, belongs to that time.",
     "Saba studied at the National School of Drama and worked in television and theatre. She speaks of the creative atmosphere in which her mother raised her. She designed costumes for films by Satyajit Ray, Shyam Benegal and M.S. Sathyu, and won a National Award for Benegal's ‘Trikal’.",
-    "The end turns to the days ahead. Saba says several programmes are planned for the centenary. In the last week of January 2027, Jashn-e-Rekhta in Delhi will hold a one-hour session on Sajida Zaidi. Rekhta Publications will also launch ‘Main Wo Tasveer Nahin’ there, with all five of her poetry collections together."
+    "The end turns to the days ahead. Saba says several programmes are planned for the centenary. On 31 January 2027, Jashn-e-Rekhta in Delhi will hold a one-hour session on Sajida Zaidi. Rekhta Publications will also launch ‘Main Wo Tasveer Nahin’ there. Edited by Saba, the book brings together poems chosen from her mother's five collections and work that had never been published. Saba says it will appear in Hindi too."
    ],
    "nazar": [
     "For centuries women came into Urdu poetry as the beloved, and very rarely as the one speaking. Sajida Zaidi belonged to the generation that did not ask for that place; it sat down in the mushaira and took it.",
-    "The title of her forthcoming book is introduction enough: ‘Main Wo Tasveer Nahin’, I am not that picture. A hundred years on, her five collections are coming out in one volume. It is late, but for a new generation this door is now opening."
+    "The title of her forthcoming book is introduction enough: ‘Main Wo Tasveer Nahin’, I am not that picture. A hundred years on, a selection from her five collections is coming out in one volume. It is late, but for a new generation this door is now opening."
    ],
    "sawal": "Why do so few people outside Urdu know the name of Sajida Zaidi?",
    "ref": [
     [
      "Sajida Zaidi",
-     "Born in Panipat in 1926, died in Dubai in 2011. Along with five collections of poetry she wrote a novel and verse plays, and adapted Lorca's ‘Yerma’ into Urdu."
+     "Born in 1926. Her daughter Saba gives the birthplace as Meerut; many sources say Panipat. Died in Dubai in 2011, buried in Aligarh. Along with five collections of poetry she wrote a novel and verse plays, and adapted Lorca's ‘Yerma’ into Urdu."
     ],
     [
      "The Brontë sisters",
@@ -473,20 +475,21 @@
    "body": [
     "اردو کی شاعرہ، ناول نگار اور ماہرِ تعلیم ساجدہ زیدی (1926-2011) کی صد سالہ سالگرہ پر سنے اِنک نے 1 جنوری 2027 کو یہ گفتگو جاری کی ہے۔ پوڈکاسٹ کا نام ‘اردو باغ’ ہے، سوال پرویز عالم کے ہیں اور جواب ساجدہ کی بیٹی صبا زیدی کے۔ صبا یہاں اپنا ذاتی البم بھی پہلی بار سامنے لاتی ہیں۔",
     "سنے اِنک کے تعارف کے مطابق صبا اپنے خاندان کی کہانی اردو کے بڑے شاعر اور عالم الطاف حسین حالی سے شروع کرتی ہیں۔ اسی کنبے میں فلم ساز اور ادیب خواجہ احمد عباس ہیں، صالحہ عابد حسین اور انور عظیم جیسے لکھنے والے بھی۔ ساجدہ کی بہن زاہدہ زیدی انگریزی کی پروفیسر اور شاعرہ تھیں۔ دونوں بہنوں کو لوگ علی گڑھ کی ‘برونٹی سسٹرز’ کہتے تھے۔",
-    "ساجدہ علی گڑھ مسلم یونیورسٹی میں شعبۂ تعلیم کی پروفیسر اور صدر رہیں۔ ان کی پہچان اس باغی آواز سے بنی جو خاص طور پر ان کی نظموں میں سنائی دیتی ہے، جہاں وہ اپنے زمانے کے سماجی قاعدوں پر سوال اٹھاتی ہیں۔ ان کا پہلا مجموعہ ‘جوئے نغمہ’ 1962 میں آیا تھا۔",
-    "گفتگو کا سب سے کھلا حصہ وہ ہے جہاں صبا مانتی ہیں کہ اردو کی ادبی دنیا کے قدامت پسند ماحول سے ان کی ماں کبھی کبھی پریشان ہو جاتی تھیں۔ مگر وہ پیچھے نہیں ہٹیں۔ ساٹھ، ستر اور اسی کی دہائیوں میں وہ مشاعروں اور محفلوں میں جاتی رہیں اور اپنی جدید نظموں سے مردوں کے بنائے قاعدوں کو چیلنج کرتی رہیں۔",
+    "ساجدہ علی گڑھ مسلم یونیورسٹی میں شعبۂ تعلیم کی پروفیسر اور صدر رہیں۔ ان کی پہچان اس باغی آواز سے بنی جو خاص طور پر ان کی نظموں میں سنائی دیتی ہے، جہاں وہ اپنے زمانے کے سماجی قاعدوں پر سوال اٹھاتی ہیں۔ ان کا پہلا مجموعہ ‘جوئے نغمہ’ ساٹھ کی دہائی کے شروع میں آیا تھا۔",
+    "گفتگو کے سب سے جاندار قصے علی گڑھ کے ہیں۔ صبا بتاتی ہیں کہ ان کی ماں اور ان کی ساتھی ساڑی پہن کر سائیکل سے سر سید ہال کے سامنے سے نکلتیں تو لڑکے کھڑکیوں پر جمع ہو جاتے اور اوپر سے چاک پھینکتے تھے۔ وہ ڈری نہیں۔ آہستہ آہستہ سائیکلیں بڑھتی گئیں اور کھڑکیاں بند ہونے لگیں۔ مشاعروں میں ساجدہ اکثر اکیلی شاعرہ ہوتی تھیں۔ کوئی انہیں لڑکی سمجھ کر رعایت دیتا تو وہ بھی انہیں منظور نہیں تھا۔",
+    "تقسیم کا ذکر سب سے بھاری ہے۔ صبا کے مطابق دہلی میں گھر جلا، پھر لٹا، اور خاندان کو ایک سکھ پڑوسی نے پناہ دی۔ وہ کہتی ہیں کہ خواجہ احمد عباس کی کہانی ‘سردار جی’ اسی تجربے پر لکھی گئی۔ ماں کے بدن پر ایک ساڑی بچی تھی، والد کے پاس ایک قلم، ایک گھڑی اور سو روپے کا نوٹ۔ ساجدہ کی نظم ‘میرا وطن یہی ہے’ اسی دور کی ہے۔",
     "صبا نے نیشنل اسکول آف ڈراما سے تعلیم پائی، ٹیلی وژن اور تھیٹر میں کام کیا۔ وہ بتاتی ہیں کہ ماں نے انہیں کیسے تخلیقی ماحول میں پالا۔ ستیہ جیت رائے، شیام بینیگل اور ایم ایس ستھیو کی فلموں میں انہوں نے ملبوسات ڈیزائن کیے، اور بینیگل کی ‘تریکال’ کے لیے قومی اعزاز پایا۔",
-    "آخر میں بات آنے والے دنوں کی ہے۔ صبا کے مطابق صد سالہ سالگرہ پر کئی پروگرام ہونے ہیں۔ جنوری 2027 کے آخری ہفتے میں دہلی کے جشنِ ریختہ میں ساجدہ زیدی پر ایک گھنٹے کا سیشن ہوگا۔ وہیں ریختہ پبلیکیشنز کی کتاب ‘میں وہ تصویر نہیں’ بھی آئے گی، جس میں ان کے پانچوں شعری مجموعے ایک ساتھ ہوں گے۔"
+    "آخر میں بات آنے والے دنوں کی ہے۔ صبا کے مطابق صد سالہ سالگرہ پر کئی پروگرام ہونے ہیں۔ 31 جنوری 2027 کو دہلی کے جشنِ ریختہ میں ساجدہ زیدی پر ایک گھنٹے کا سیشن ہوگا۔ وہیں ریختہ پبلیکیشنز کی کتاب ‘میں وہ تصویر نہیں’ بھی آئے گی۔ صبا کی مرتب کی ہوئی اس کتاب میں ماں کے پانچوں مجموعوں سے چنی ہوئی شاعری ہے اور وہ کلام بھی، جو اب تک چھپا نہیں تھا۔ صبا کے مطابق یہ ہندی میں بھی آئے گی۔"
    ],
    "nazar": [
     "اردو شاعری میں عورت صدیوں تک محبوبہ بن کر آئی، بولنے والی بہت کم بنی۔ ساجدہ زیدی اس نسل کی تھیں جس نے یہ جگہ مانگی نہیں، مشاعرے میں بیٹھ کر لے لی۔",
-    "ان کی آنے والی کتاب کا نام ہی ان کا تعارف ہے: ‘میں وہ تصویر نہیں’۔ سو برس بعد ان کے پانچوں مجموعے ایک جلد میں آ رہے ہیں۔ دیر ہوئی ہے، مگر نئی نسل کے لیے یہ دروازہ اب کھل رہا ہے۔"
+    "ان کی آنے والی کتاب کا نام ہی ان کا تعارف ہے: ‘میں وہ تصویر نہیں’۔ سو برس بعد ان کے پانچوں مجموعوں کا چنا ہوا کلام ایک جلد میں آ رہا ہے۔ دیر ہوئی ہے، مگر نئی نسل کے لیے یہ دروازہ اب کھل رہا ہے۔"
    ],
    "sawal": "ساجدہ زیدی کا نام اردو کے باہر اتنے کم لوگ کیوں جانتے ہیں؟",
    "ref": [
     [
      "ساجدہ زیدی",
-     "1926 میں پانی پت میں پیدا ہوئیں، 2011 میں دبئی میں انتقال۔ پانچ شعری مجموعوں کے ساتھ ناول اور منظوم ڈرامے لکھے، لورکا کے ڈرامے ‘یرما’ کو اردو میں ڈھالا۔"
+     "1926 میں پیدا ہوئیں۔ بیٹی صبا پیدائش کی جگہ میرٹھ بتاتی ہیں، کئی جگہ پانی پت لکھا ملتا ہے۔ 2011 میں دبئی میں انتقال، علی گڑھ میں دفن۔ پانچ شعری مجموعوں کے ساتھ ناول اور منظوم ڈرامے لکھے، لورکا کے ڈرامے ‘یرما’ کو اردو میں ڈھالا۔"
     ],
     [
      "برونٹی سسٹرز",
