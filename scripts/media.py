@@ -5,7 +5,7 @@
 चलाएं: python3 scripts/media.py           (सबसे नया दिन)
        python3 scripts/media.py --all     (सारे दिन)
 """
-import json, os, sys, glob, io, re, time, urllib.request
+import json, os, sys, glob, io, re, time, urllib.request, urllib.parse
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -35,6 +35,7 @@ def fetch(src):
     for u in variants(src):
         for t in range(2):
             try:
+                u = urllib.parse.quote(u, safe=":/%?=&~+,;@!$'()*")  # ग़ैर-ASCII (जैसे रूसी) नाम वाले URL
                 with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r:
                     return Image.open(io.BytesIO(r.read())).convert("RGB")
             except Exception as e:
