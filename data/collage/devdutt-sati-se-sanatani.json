@@ -1,0 +1,14 @@
+{
+ "out": "public/media/vishesh/devdutt-sati-se-sanatani.jpg",
+ "size": [1200, 840],
+ "seed": 27010207,
+ "bg": [122, 62, 28],
+ "motif": "books",
+ "strips": [
+  {"t": "डेढ़ सौ साल पुराना नाम", "x": 40, "y": 80, "r": -6, "style": "ink", "px": 44},
+  {"t": "एक अक्षर की जालसाज़ी", "x": 60, "y": 190, "r": 4, "style": "paper", "px": 34, "front": true},
+  {"t": "जातिवाचक से व्यक्तिवाचक", "x": 760, "y": 70, "r": -4, "style": "paper", "px": 30, "front": true},
+  {"t": "जब बारिश न हो, ताक़तवर कमज़ोर को खाता है", "x": 40, "y": 700, "r": 3, "style": "paper", "px": 28, "front": true}
+ ],
+ "stamp": {"t": "सनातन?", "x": 820, "y": 600, "r": -9, "px": 78}
+}
