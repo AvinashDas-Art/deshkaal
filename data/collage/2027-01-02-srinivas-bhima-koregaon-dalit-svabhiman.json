@@ -1,0 +1,71 @@
+{
+  "out": "public/media/hamsafar/2027-01-02-srinivas-bhima-koregaon-dalit-svabhiman-1.jpg",
+  "size": [
+    1200,
+    840
+  ],
+  "seed": 1818,
+  "bg": [
+    34,
+    42,
+    82
+  ],
+  "dark": [
+    10,
+    12,
+    30
+  ],
+  "halftone": [
+    66,
+    62,
+    106
+  ],
+  "motif": "jayastambh",
+  "strips": [
+    {
+      "t": "भीमा-कोरेगांव",
+      "x": 120,
+      "y": 34,
+      "r": -4,
+      "style": "ink",
+      "px": 56,
+      "front": true
+    },
+    {
+      "t": "दलित स्वाभिमान का प्रतीक!",
+      "x": 138,
+      "y": 150,
+      "r": 2,
+      "style": "paper",
+      "px": 29,
+      "front": true
+    },
+    {
+      "t": "उनके नाम पत्थर पर खुदे थे",
+      "x": 120,
+      "y": 300,
+      "r": -2,
+      "style": "paper",
+      "px": 27,
+      "front": true
+    },
+    {
+      "t": "तभी से एक जनवरी ‘शौर्य दिन’ बना",
+      "x": 120,
+      "y": 686,
+      "r": -2,
+      "style": "red",
+      "px": 27,
+      "front": true
+    },
+    {
+      "t": "मुक़दमा अभी शुरू नहीं हुआ",
+      "x": 120,
+      "y": 430,
+      "r": 1,
+      "style": "ink",
+      "px": 25,
+      "front": true
+    }
+  ]
+}
